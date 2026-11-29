@@ -3,7 +3,7 @@
 ## 2026-11-29 · New banner
 
 - `assets/proui-banner.png` redrawn: one typeface (Inter Tight, no serif anywhere), NATURIK colours (carbon black,
-  cobalt, acid lime), a large ProUI header, tilted screenshots of Kondoru, VaultX and HMOTA, the counts (759 rules,
+  cobalt, acid lime), a large ProUI header, tilted screenshots of BrandIt Studio, ModernityRay (CourtSy) and HMOTA, the counts (759 rules,
   28 rulebooks, 30 effects, 30 briefs, 20 passes, 50 security holes) and the workflow in one row at the bottom. It
   replaces the separate how-it-works image.
 
