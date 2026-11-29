@@ -29,7 +29,7 @@ Then note what you would take (principle) and what you would not (anything that 
 
 ## Galleries
 
-### Dark — dark.design
+### Dark · dark.design
 
 - **What it is:** a hand-picked gallery of dark-themed websites, "from designers for designers".
 - **Organised by:** All, Agency, AI, Culture, Education, Hardware, Personal, Software, Web3; sorted New or
@@ -48,7 +48,7 @@ Then note what you would take (principle) and what you would not (anything that 
   - Imagery and video carry the colour; the chrome stays neutral.
 - **Watch out for:** low-contrast grey on black (`SL-06`), glow orbs (`SL-03`), purple gradients (`SL-01`).
 
-### Recent — recent.design
+### Recent · recent.design
 
 - **What it is:** a curated feed of design inspiration plus a design jobs board.
 - **Sections:** Design (main feed), Launch Videos, Websites, OG Images, App Screenshots, App Icons; resources
@@ -64,7 +64,7 @@ Then note what you would take (principle) and what you would not (anything that 
   - Custom or carefully chosen type carries most of the identity.
   - Motion studies of type and logos: a mark that animates is a brand asset, not decoration.
 
-### Saved — saved.design
+### Saved · saved.design
 
 - **What it is:** a daily collection of design from across the internet (in beta).
 - **Filters:** All, Web, Interface, Branding, Motion, 3D, Illustration, Typography, Posters.
@@ -76,7 +76,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Watch out for:** every card on the page is labelled "ad", so some placements are promoted; judge the
   work, not its position in the feed.
 
-### Mobbin — mobbin.com
+### Mobbin · mobbin.com
 
 - **What it is:** a searchable reference library of real, shipped mobile apps, web apps and websites:
   screens, multi-step flows, UI elements, website sections, with app history over time.
@@ -87,14 +87,14 @@ Then note what you would take (principle) and what you would not (anything that 
 - **How to use with ProUI:** when building a flow, look up 3–5 shipped examples of that exact flow, list the
   steps and states they all share, and make sure your version covers the same states (`ST-01`–`ST-10`).
 
-### Dribbble — "3D scroll" search
+### Dribbble · "3D scroll" search
 
 - **What it is:** a community of designers sharing shots (concepts, not necessarily shipped).
 - **Use it for:** visual ideas for 3D, scroll storytelling and product reveals. Treat it as concept art:
   great for direction, risky as a spec. Check that an idea is buildable, performant and accessible before
   committing to it.
 
-### Designeer — designeer.xyz
+### Designeer · designeer.xyz
 
 - **What it is:** a hand-reviewed catalogue for designers, developers and design engineers: design
   inspiration, UI resources, tools and portfolios, plus **Finds**, a feed of the latest visual work picked
@@ -108,7 +108,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Watch out for:** ASCII, dithering, holo and liquid-glass experiments are fun in a feed and slop on a
   client site when they carry no meaning (`SL-08`, `SL-04`).
 
-### Curated — curated.design
+### Curated · curated.design
 
 - **What it is:** a gallery of almost 3 000 live websites and landing pages, each reviewed by hand, linking
   straight to the real sites, with sections and components taken from them.
@@ -117,7 +117,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Use it for:** the Research stage when you need several real sites of the same industry and style side by
   side, for example "e-commerce, editorial, photography-led".
 
-### Details — details.so
+### Details · details.so
 
 - **What it is:** a library of single moments captured from live production sites and tagged by hand: hero
   sections, footers, preloaders, page transitions, scroll and hover animations. New examples weekly.
@@ -126,7 +126,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Use it for:** the one signature interaction (`EF-02`) and for loaders and page transitions
   (`MO-30`–`MO-32`, `MO-21`): look at how real sites time and stage them before writing your own.
 
-### Saaspo — saaspo.com
+### Saaspo · saaspo.com
 
 - **What it is:** a curated collection of SaaS landing pages, submitted by users, with pages, single sections
   and Open Graph images.
@@ -139,7 +139,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Watch out for:** the SaaS default look this gallery is full of (`SL-01`, `SL-15`, `SL-09`): collect the
   structure, not the purple gradient.
 
-### Unsection — unsection.com
+### Unsection · unsection.com
 
 - **What it is:** section-first inspiration: single sections from real sites rather than whole pages, plus
   collections, website types, industries, fonts in use and templates.
@@ -149,7 +149,7 @@ Then note what you would take (principle) and what you would not (anything that 
   by what the section has to answer (`blueprints/sections.md`), and check its Contact examples against
   `FO-19`.
 
-### Bencho — bencho.dev
+### Bencho · bencho.dev
 
 - **What it is:** a library of more than 150 live React components and micro-interactions you can try and copy,
   each tagged by its trigger (press, drag, hover, loading, type, swipe, select): a thinking orb, a liquid
@@ -160,7 +160,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Watch out for:** one signature interaction per page (`EF-02`); restyle to the brand (`SL-19`); sounds stay
   off by default (`sounds/`).
 
-### Awwwards — awwwards.com
+### Awwwards · awwwards.com
 
 - **What it is:** the long-running awards site; every Site of the Day is scored for design, usability,
   creativity and content, with a developer score for performance, responsiveness, semantics, animations and
@@ -170,7 +170,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Watch out for:** award sites often trade usability and speed for effect. Check the developer score and
   the accessibility score before copying an idea, and keep `MO-24` (no scroll hijacking) and `MO-26`.
 
-### Spell UI — spell.sh
+### Spell UI · spell.sh
 
 - **What it is:** a small open-source (MIT) library of refined, motion-first React and Tailwind components
   by a design engineer, installable through the shadcn CLI and listed on 21st.dev: text reveals, shimmer,

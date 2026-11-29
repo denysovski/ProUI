@@ -16,7 +16,7 @@
 | Level | You get |
 | --- | --- |
 | None | a calm, fast site with hover and focus feedback only |
-| Subtle | gentle motion, tilt and spotlight cards |
+| Subtle | gentle motion, small tilt and pressed states, no cursor glow (`SL-34`) |
 | Modern | an animated headline, gradients or one shader background, one interactive section |
 | Immersive 3D | a 3D hero scene, 3D galleries, scroll-driven sequences |
 
@@ -24,8 +24,8 @@
 
 | Folder | What's inside |
 | --- | --- |
-| [fx/](fx/README.md) | 12 small effects in plain HTML, CSS and JavaScript, no library, with a demo page |
-| [briefs/](briefs/README.md) | 20 detailed build briefs for signature motion: stacking cards, curtain slider, pricing roll and more |
+| [fx/](fx/README.md) | 30 small effects in plain HTML, CSS and JavaScript, no library, with demo pages: tunnels, genie scroll, press feedback, skeletons and more |
+| [briefs/](briefs/README.md) | 30 detailed build briefs for signature motion, from stacking cards to fluid heroes, particle morphs, liquid glass and chrome logos |
 | [kits/motion-primitives/](kits/motion-primitives/README.md) | the source of all 33 Motion Primitives components, saved under their MIT licence |
 
 ## Catalogues

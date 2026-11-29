@@ -1,4 +1,4 @@
-[Security](README.md) · [Attack library](ATTACKS.md) · [Self-tests](PROBES.md) · [Report template](REPORT.md)
+[Security](README.md) · [Test levels](LEVELS.md) · [The 50](VIBE-CODED-50.md) · [Attack library](ATTACKS.md) · [Self-tests](PROBES.md) · [Report template](REPORT.md)
 
 # Security checklist
 
@@ -13,6 +13,9 @@ from what the site does, run the scanner, go through every line, run the self-te
 | Only pages, maybe a contact form that sends an email | **Basic** |
 | Accounts, a database, saved forms, an API, uploads, payments, an admin area or an AI feature | **Basic + Intermediate** |
 | Health, finance, children's data, many personal records, or real money moving between users | Basic + Intermediate, then a **professional review** before launch; say so in the handoff |
+
+The level also sets how deep the test goes (automated scan, code review, attacking your own site, professional
+test): see [LEVELS.md](LEVELS.md) and write the chosen test level into the report (`SEC-54`).
 
 ## 2. Run the scanner
 
@@ -62,7 +65,14 @@ code to read.
 | I14 | AI features: nothing secret in prompts, side effects confirmed, output sanitised, per-user context | must | `AT-80`–`AT-82` | `SEC-33` |
 | I15 | Database row-level security or an equivalent second wall on multi-user data | should | `AT-10` | `SEC-27` |
 | I16 | Staff accounts with two-factor sign-in; admin actions logged | should | `AT-11` | `SEC-28` |
-| I17 | Backups exist and a restore was tried once | should | | |
+| I17 | Backups exist and a restore was tried once | must | | `SEC-51` |
+| I18 | Source maps, debug pages and preview deployments not public | must | `AT-14`, `AT-54` | `SEC-41`, `SEC-42` |
+| I19 | No default or shared passwords; signing secrets long, random and different per environment | must | `AT-13`, `AT-20` | `SEC-43`, `SEC-44` |
+| I20 | Multi-tenant apps filter every query by tenant; the database user is not the owner | must | `AT-10`, `AT-01` | `SEC-45`, `SEC-46` |
+| I21 | AI tools run with the signed-in user's permissions, never an admin key | must | `AT-81` | `SEC-47` |
+| I22 | Sensitive fields encrypted; internal dashboards behind sign-in; no secrets in build logs | must | `AT-63`, `AT-11` | `SEC-48`, `SEC-52`, `SEC-53` |
+| I23 | Audit log for sign-in, role, payment and delete actions; alerts on errors and spikes | should | | `SEC-49`, `SEC-50` |
+| I24 | [The 50](VIBE-CODED-50.md) gone through line by line | must | | `SEC-54` |
 
 ## 5. Self-tests
 

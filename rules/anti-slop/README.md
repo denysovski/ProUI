@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Anti-Slop Rulebook: Patterns that make a website look AI-generated. Everything here is a don't; the positive counterparts live in the other rulebooks." width="100%">
 
-[All rulebooks](../README.md) · Prefix `SL` · Design · 77 rules
+[All rulebooks](../README.md) · Prefix `SL` · Design · 81 rules
 
 **Patterns that make a website look AI-generated. Everything here is a don't; the positive counterparts live in the other rulebooks.**
 
@@ -13,7 +13,7 @@ Review this page against SL-01 to SL-05.
 Why does SL-01 matter here?
 ```
 
-## Don't · 77
+## Don't · 81
 
 What never ships.
 
@@ -34,7 +34,7 @@ What never ships.
 | `SL-13` | **Overusing dividers** | Hairlines between everything. Whitespace usually does the job. |
 | `SL-14` | **Tags and pills everywhere** | Small rounded labels on every item without a job to do. |
 | `SL-15` | **Badges above headlines** | "New", "Introducing" or a sparkle chip above every heading. Use one only for real news. |
-| `SL-16` | **Eyebrows on every heading** <sub>SOFT</sub> | A small kicker above each title ("FEATURES" above "Our features"). Fine occasionally when it adds information (a date or a category), never a number. |
+| `SL-16` | **A tiny label above every heading** | A small uppercase kicker over each title ("FEATURES" above "Our features", "OUR WORK" above "Selected projects"). It is one of the three defaults designers spot first in AI-made portfolios. Let the heading say it; if a section needs a name, that name is the heading. A date or a category set as real metadata is not an eyebrow. |
 | `SL-17` | **Decorative counting** <sub>HARD RULE</sub> | No counting labels anywhere: no "01 / 02 / 03" on sections, no "001", "(02)", "No. 3" or "04 —" on cards, photos, features, services, FAQ items, steps, slides or list rows, no "1/5" image counters, no numbered form steps ("1 Contact", "2 Delivery"). Give each item a name instead ("Contact", "Delivery"), and let order come from position. This holds even when the order is real and even inside styles that otherwise like catalogues or grids. Numbers that are data stay: prices, sizes, dates, times, quantities, stock left, order IDs, measurements. |
 | `SL-18` | **Squircles everywhere** | iOS-style super-rounded squares on every icon and card. |
 | `SL-19` | **Untouched component library** | shadcn/ui (or any kit) in its default look. Restyle it to the brand: colours, radii, type, spacing, states. |
@@ -52,10 +52,10 @@ What never ships.
 | `SL-31` | **Sparkle icons for anything "AI" or "new"** | ✨ as decoration. |
 | `SL-32` | **Code breadcrumbs as decoration** | `~/app`, `// comments`, `{ }` and terminal chrome on a site that is not about code. |
 | `SL-33` | **ASCII art and ASCII animations** | Text-character imagery used as an effect. |
-| `SL-34` | **Cursor-following beams and spotlights** | Glows that chase the pointer. Effect for its own sake. |
+| `SL-34` | **A glow that follows the cursor** | A soft light, beam or spotlight that chases the pointer across cards or the hero. Ask an AI for "a hover effect tied to the mouse" and this is the first thing it hands you, every time, so it reads as the default. Hover feedback belongs on the thing being hovered: a colour change, a lift, an underline. A pointer-driven scene in an immersive hero is a separate decision (`EF-01`). |
 | `SL-35` | **Everything fades in on scroll** | Every block sliding and fading as it enters. It slows reading and tires people. Animate a few key moments only (section 4). |
 | `SL-36` | **Bouncy everyday UI** | Springy overshoot on menus, toggles and dialogs (`MO-13`). |
-| `SL-37` | **Em dashes everywhere** | A dash in every sentence is the clearest sign of generated copy. Use commas, full stops and colons. |
+| `SL-37` | **Dashes as punctuation** | Em dashes, en dashes and spaced hyphens joining phrases ("Design — build — launch", "Studio - Prague", a dash in every sentence). In copy, headings, labels and lists they are the clearest sign of generated text. Use a comma, a colon, a full stop or a line break. Ranges and compound words keep their hyphen ("9–17 h", "two-step"). |
 | `SL-38` | **"It's not X, it's Y" phrasing** | "It's not just a tool, it's a revolution." Say what it does. |
 | `SL-39` | **Generic hero copy** | "Supercharge your workflow", "The future of X". Write a specific headline (`DC-09`). |
 | `SL-40` | **Verbose, redundant text** | Paragraphs that repeat the heading in other words. Cut it in half. |
@@ -95,14 +95,18 @@ What never ships.
 | `SL-74` | **An arrow on every button** <sub>SOFT</sub> | A `→` or arrow icon after every button and link label ("Start now ↗", "See pricing ↗", "Learn more ↗"). Keep an arrow where it means something: leaving the site, the one main next step, or a carousel. Everywhere else the label is enough. |
 | `SL-75` | **Dot-separated slogans** <sub>SOFT</sub> | Three words with middle dots ("Design · Build · Ship", "Fast · Simple · Secure") as a headline, tagline or hero line. Say what the business does in a sentence (`CP-04`). |
 | `SL-76` | **Everything in a card** <sub>SOFT</sub> | Every block of the page boxed in a bordered or shadowed card, so the page is a stack of boxes. Group by spacing, alignment and type first (`LY-06`); use a surface only when something is a separate object the visitor can pick or move (`SL-51`). |
-| `SL-77` | **Stacked tells** <sub>HARD RULE</sub> | One soft tell on its own (an eyebrow, an arrow, a pill, an italic word, cream background, a card) can be a choice. Three or more on one screen read as AI-made, even when each is defensible. In the slop pass, count the soft tells per screen; at three, remove until at most two remain, keeping the ones the brand needs. |
+| `SL-77` | **Stacked tells** <sub>HARD RULE</sub> | One soft tell on its own (an arrow, a pill, an italic word, a cream background, a card) can be a choice. Three or more on one screen read as AI-made, even when each is defensible. In the slop pass, count the soft tells per screen; at three, remove until at most two remain, keeping the ones the brand needs. Eyebrows, subtext under labels and a cursor glow are not soft tells: they go. |
 | `SL-78` | **Pulsing dots and the "coming soon" costume** <sub>HARD RULE</sub> | A pulsing dot, a glowing badge or a breathing button to say "live", "new" or "coming soon", usually with an italic serif line and a gradient wash behind it. Motion that never stops pulls the eye from the real content. A placeholder card stays plain: the brand mark and one line in the product font, same radius and colours as its neighbours. One quiet motion (a light running along the edge) is the most it gets. |
+| `SL-79` | **Subtext under every label** | A grey line of explanation under each card title, form label, menu item, stat or setting ("Analytics", then "Track what matters to you"). It doubles every element, flattens the hierarchy and is the third default named in portfolio reviews. Write one good label; add help text only where people get stuck, and say something the label could not. |
+| `SL-80` | **Shipping the first suggestion** | The first hover effect, layout, palette or headline an AI proposes, kept because it works. The first option is what every other generated site has. Treat it as the lump of clay: take away, swap and push until the result could only belong to this brand. |
+| `SL-81` | **The vibe-coded feel** | A button that freezes until the server answers, a screen that opens empty and fills in later, a tap with no visible response, a form lost when the connection drops. Users read this as cheap before they read a word. The fixes live in the Instant Feedback Rulebook (`IN-01` to `IN-08`). |
 
 ## How to check
 
 - Run `node scripts/proui-scan.mjs <src>` and review every finding in context.
 - Compare screenshots at 390 and 1440 px against this list, section by section.
 - Search the build for counting labels (`01`, `/ 05`, `No.`) and placeholder text.
+- Search the build for eyebrow and subtitle class names (`eyebrow`, `kicker`, `overline`, `pretitle`, `subtitle` under every heading) and for `mousemove` handlers that move a gradient.
 
 ## Sources
 

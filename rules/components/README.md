@@ -59,7 +59,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 | ID | Avoid |
 | --- | --- |
 | `SL-19` | Untouched component library |
-| `SL-34` | Cursor-following beams and spotlights |
+| `SL-34` | A glow that follows the cursor |
 | `SL-46` | Broken third-party embeds |
 | `SL-48` | Keyboard-unfriendly forms |
 

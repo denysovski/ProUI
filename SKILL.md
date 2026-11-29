@@ -33,8 +33,13 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | The list of rulebooks and how IDs work | `rules/README.md` |
 | One rulebook (Do and Don't tables, how to check, sources) | `rules/<rulebook>/README.md` |
 | The questions to ask before anything else | `templates/workflow/INTAKE.md` |
-| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI, React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 20 motion briefs, and `effects/fx/` with 25 ready effects in plain HTML, CSS and JS) |
+| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI, React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 30 motion briefs including WebGL, liquid glass and chrome logos, and `effects/fx/` with 30 ready effects in plain HTML, CSS and JS: tunnels, genie scroll, press feedback, skeletons) |
 | Sitemaps, landing page order, sections, pricing, contact, footers | `blueprints/` |
+| Landing pages that look like premium templates: anatomy, hero patterns, page types, product pages | `landing/` |
+| Never making people wait: pressed states, skeletons, optimistic actions, offline queue | `rules/instant/README.md`, `recipes/instant.md`, `effects/fx/press/`, `effects/fx/skeleton/` |
+| Honest persuasion: proof, anchors, decoys, FOMO only when true, what never ships | `psychology/`, `rules/psychology/README.md` |
+| Being found: how search works, domain first, Search Console, AI answers | `seo/` |
+| Code quality: interview, the ladder, tests where the risk is, reviewing generated code | `production/CODE.md`, `rules/code/README.md` |
 | Choosing colours and typefaces | `blueprints/colour-schemes.md`, `colors/README.md` (palettes, tuned replacements for pure colours), `blueprints/type-pairing.md`, `typography/README.md` (pairing, free alternatives, licences) |
 | Cookies, privacy, personal data, uploads, security.txt, status page, footer legal links | `blueprints/legal-and-trust.md` |
 | What the visitor came to do | `modes/` (persuade, operate, read, experience) |
@@ -45,15 +50,15 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Brief, direction board, decisions record | `templates/workflow/` |
 | Critique and audit report formats | `templates/reports/`, `references/critique-rubric.md` |
 | Inspiration sources and how to analyse them | `inspiration/` (galleries, and `inspiration/site-studies/` with 25 studied sites, build prompts and their animations; `unanim.md` is the deepest study of a brand identity) |
-| Libraries, gradients, shapes, design tools | `toolkit/` |
+| Libraries, gradients, shapes, design tools | `toolkit/` (`toolkit/ui-libraries.md`: Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, used only when asked) |
 | Code for motion, components, gradients, dashboards | `recipes/` |
 | Style keywords and modifiers named in a prompt | `style/STYLES.md` |
 | "Framer", "Framer Motion", "component page", section IDs `F-01`…`F-80` | `style/framer/` (the FRAMER style, 80 sections with prompts, Framer Motion recipes, a live gallery) |
-| Sound for hover and click, only when the user asks for sound | `sounds/` (optional, off by default, never added by the workflow) |
+| Sound for hover and click, only when the user says Yes | `sounds/` (off by default; the ProUI set or Bencho) |
 | Building for the repository owner (denysovski) | `style/MY-STYLE.md`, `style/PINS.md` |
 | Apple HIG, Fluent 2, Impeccable, OpenDesign | `references/` |
 | A mechanical scan of a project | `node scripts/proui-scan.mjs <dir>` (`commands/scan.md`) |
-| Security: attacks, checklist, self-tests, scanner | `security/README.md`, `security/CHECKLIST.md`, `node scripts/proui-security-scan.mjs <dir> --build <build dir>` |
+| Security: attacks, checklist, test levels, the 50 vibe-coded holes, self-tests, scanner | `security/README.md`, `security/CHECKLIST.md`, `security/LEVELS.md`, `security/VIBE-CODED-50.md`, `node scripts/proui-security-scan.mjs <dir> --build <build dir>` |
 | A shop's cart or a fashion lookbook | `blueprints/cart.md`, `blueprints/lookbook.md` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |
@@ -81,6 +86,10 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Platform Conventions Rulebook | `PL` | `rules/platform/README.md` |
 | Dashboards and Product UI Rulebook | `DB` | `rules/dashboards/README.md` |
 | Copy and UX Writing Rulebook | `CP` | `rules/copy/README.md` |
+| Instant Feedback Rulebook | `IN` | `rules/instant/README.md` |
+| Persuasion and Psychology Rulebook | `PS` | `rules/psychology/README.md` |
+| Commerce and Ads Rulebook | `CM` | `rules/commerce/README.md` |
+| Code Quality Rulebook | `CQ` | `rules/code/README.md` |
 | Localisation Rulebook | `LO` | `rules/localization/README.md` |
 | Launch Essentials Rulebook | `PE` | `rules/launch/README.md` |
 | SEO Rulebook | `SEO` | `rules/seo/README.md` |
@@ -92,9 +101,15 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 
 When the user asks for a website (or says "use ProUI") without further instructions:
 
-- Ask the intake questions first (`templates/workflow/INTAKE.md`): kind of site, feel (modern, classic,
-  old-school…), effect level (none, subtle, modern, immersive 3D), colours, main action, technology, content.
+- Ask the intake questions first (`templates/workflow/INTAKE.md`), in up to six rounds: the kind of site and its
+  feel, the practical side, screens and offline, effects and sound, being found and selling, safety and quality.
   Skip only what the request already answers, or everything if the user says "decide yourself".
+- Never make people wait: every control answers on press, screens open with content or a skeleton, likes and saves
+  are optimistic, and work survives a lost connection when the app is used on the move (`IN`).
+- No eyebrow labels, no subtext under every label, no cursor glows, no dashes as punctuation (`SL-16`, `SL-79`,
+  `SL-34`, `SL-37`).
+- Heavy visual tools (React Three Fiber, liquid glass, ShaderGradient, liquid chrome logos) and sound only when the
+  user chose them in the intake.
 - "Modern web" or "3D effects" means: ask the effect level, pick one kit from `effects/kits.md` and take
   every effect from it, never more than the level and the effect budget allow (`EF-01`, `EF-20`, `EF-21`).
   "A few" or "a couple" of effects or 3D models means two at most on the whole site.
@@ -146,15 +161,17 @@ number. Three or four options at most, with a one-line recommendation.
 - Type: body at least 16 px, measure 45–75 characters, real hierarchy, faces chosen for the subject.
 - Colour: strategy named, contrast passes in both themes, never colour alone (`CL-09`, `CL-10`).
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
-- Every state that applies exists (`ST`).
+- Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
 - Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`).
 - 404, legal pages, cookie consent, favicon, OG image, analytics, real contact details (`PE`).
-- Titles, descriptions, H1s, sitemap, robots, canonical, schema, llms.txt (`SEO`).
+- Own domain, titles, descriptions, H1s, sitemap, robots, canonical, schema, llms.txt, Search Console and Bing (`SEO`).
+- Persuasion only from real proof; no fake scarcity, timers or numbers (`PS`, `CM`).
+- Generated code reviewed; tests where the risk is (`CQ`, `production/CODE.md`).
 - Lighthouse run; Core Web Vitals green: LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1 (`PF-03`).
 - Cleanup pass done: no dead code, unused packages or duplicate logic left (`PE-32`, `production/CLEANUP.md`).
 - Security headers, CSP, HTTPS, no secrets, dependency audit clean (`SEC`); `security/CHECKLIST.md` passed at the
-  right level, `proui-security-scan.mjs` without hard findings, `proui/SECURITY.md` written.
+  right level, the test level from the intake reached (`security/LEVELS.md`), the 50 gone through, `proui-security-scan.mjs` without hard findings, `proui/SECURITY.md` written.
 - In a GitHub repository with README, CI, quality gates and an automated deploy (`GH`).
 - No placeholder content: search the build for "lorem", "example.com", "123 Main", "TODO".
 

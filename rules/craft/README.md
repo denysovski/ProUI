@@ -60,7 +60,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 | ID | Avoid |
 | --- | --- |
 | `SL-15` | Badges above headlines |
-| `SL-16` | Eyebrows on every heading |
+| `SL-16` | A tiny label above every heading |
 | `SL-17` | Decorative counting |
 | `SL-18` | Squircles everywhere |
 | `SL-19` | Untouched component library |
@@ -71,7 +71,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 | `SL-31` | Sparkle icons for anything "AI" or "new" |
 | `SL-32` | Code breadcrumbs as decoration |
 | `SL-33` | ASCII art and ASCII animations |
-| `SL-34` | Cursor-following beams and spotlights |
+| `SL-34` | A glow that follows the cursor |
 | `SL-49` | Side-stripe accent borders |
 | `SL-50` | Accent border on a rounded card |
 | `SL-52` | Hard offset shadows by reflex |

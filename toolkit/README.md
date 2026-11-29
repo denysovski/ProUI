@@ -9,6 +9,7 @@
 | [TOOLKIT.md](TOOLKIT.md) | GSAP, Lenis, React Bits, 21st.dev, Codrops, Spline, three.js, SVGL, SVG Doodles, Fontshare: install code, licences, guardrails |
 | [gradients.md](gradients.md) | Balsa UI Gradient Studio, Pryzm Studio, ShaderGradient, the OKLCH picker and how to use them |
 | [shapes-and-backgrounds.md](shapes-and-backgrounds.md) | Book of Shapes, Hero Patterns, Get Waves, SVGOMG and pattern guidelines |
+| [ui-libraries.md](ui-libraries.md) | Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, Bencho sounds: when each is allowed |
 | [design-tools.md](design-tools.md) | tools by project stage: brand and logos, typography, colour, icons, 3D, motion, mockups, utilities |
 
 ## Guidelines

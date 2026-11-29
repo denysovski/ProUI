@@ -24,3 +24,18 @@ not included. The motion recipes in effects/catalog/motion-recipes.md are origin
 descriptions of common motion patterns; the pattern list was studied from Annnimate
 (https://annnimate.com) and no code from it is included. The same applies to effects/briefs/.
 effects/fx/ is original ProUI code.
+
+Skill sets studied for inspiration (no text or code copied; ProUI's rules are its own):
+Ponytail by Dietrich Gebert (https://github.com/DietrichGebert/ponytail), andrej-karpathy-skills by
+Forrest Chang (https://github.com/multica-ai/andrej-karpathy-skills), skills by Matt Pocock
+(https://github.com/mattpocock/skills), Condom (https://github.com/murphyaidanbusiness-ux/condom),
+apple-design by Emil Kowalski (https://github.com/emilkowalski/skills), and Impeccable (above).
+
+Libraries and tools linked from toolkit/ui-libraries.md, effects/briefs/ and sounds/ are installed from
+their authors and keep their own licences; their source is not included: Motion (https://motion.dev),
+Kokonut UI (https://kokonutui.com, MIT), Bklit UI (https://ui.bklit.com, charts MIT, Studio proprietary),
+React Three Fiber and drei (https://github.com/pmndrs), liquidGL (https://github.com/naughtyduk/liquidGL),
+liquid-glass-js (https://github.com/dashersw/liquid-glass-js), liquid-glass-react
+(https://github.com/rdev/liquid-glass-react), ShaderGradient (https://github.com/ruucm/shadergradient),
+liquid-logo by Paper (https://github.com/paper-design/liquid-logo) and Bencho sounds by Lorenzo Cabra
+(https://bencho.dev). effects/fx/tunnel, image-tunnel, genie-scroll, press and skeleton are original ProUI code.

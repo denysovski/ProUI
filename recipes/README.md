@@ -9,6 +9,7 @@
 | [RECIPES.md](RECIPES.md) | smooth scroll, section reveals, split-text headlines, pinned gallery, magnetic button, marquee, popovers, custom select, icon swap, success pulse, toasts, light 3D hero, countdown, tracking boxes |
 | [gradients.md](gradients.md) | OKLCH tokens and gradients, soft mesh, eased stops against banding, scrims, animated gradients that stop off screen |
 | [dashboard.md](dashboard.md) | app shell, headline number with trend, data table, skeletons, widget errors |
+| [instant.md](instant.md) | pressed states, optimistic actions with rollback, an offline queue, an app shell that opens instantly, prefetching, buttons that show their work |
 
 ## Recipe or effect?
 

@@ -1,6 +1,8 @@
-# Colour schemes
+<img src="cover.jpg" alt="Colour schemes: a swatch sheet of tuned neutrals and palettes" width="100%">
 
-A growing library of modern colour schemes in one JSON file, with CSS variables and a swatch page generated from it.
+[Back to ProUI](../README.md) · [Colour Rulebook](../rules/color/README.md) · [Swatch page](index.html)
+
+**A growing library of modern colour schemes in one JSON file, with CSS variables and a swatch page generated from it.**
 
 <img src="preview.jpg" alt="Swatch sheet: tuned replacements for pure black, white, grey, blue and red, then thirteen palettes" width="100%">
 

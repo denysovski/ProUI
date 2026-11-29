@@ -1,0 +1,128 @@
+{
+  "order": 16.6,
+  "prefix": "CM",
+  "folder": "commerce",
+  "name": "Commerce and Ads Rulebook",
+  "category": "Content",
+  "summary": "How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them.",
+  "check": [
+    "Open the first product page: is the first image the product alone on a plain background, at full width on phones?",
+    "List every price on the site: whole numbers unless the market demands cents, the same format everywhere, the total visible before checkout.",
+    "Read the first second of every ad and landing hero: does it open on the promise, not the problem?"
+  ],
+  "sources": [
+    {
+      "title": "bryanwbowman: what 48 top beauty brands do (Instagram)",
+      "url": "https://www.instagram.com/p/DgS3fHVyRgX/"
+    },
+    {
+      "title": "Baymard Institute: product page UX",
+      "url": "https://baymard.com/research/product-page"
+    },
+    {
+      "title": "Baymard Institute: cart and checkout usability",
+      "url": "https://baymard.com/research/checkout-usability"
+    },
+    {
+      "title": "Shopify: product photography",
+      "url": "https://www.shopify.com/blog/product-photography"
+    }
+  ],
+  "related": [
+    "SL-42"
+  ],
+  "rules": [
+    {
+      "id": "CM-01",
+      "kind": "do",
+      "title": "The product alone, on plain white",
+      "text": "The first image on a product page is the product by itself on a plain white or very light background, sharp and well lit. 75 % of the 48 leading beauty brands studied open this way. Lifestyle shots, texture close-ups and people come after it."
+    },
+    {
+      "id": "CM-02",
+      "kind": "do",
+      "title": "A gallery that answers questions",
+      "text": "After the hero shot: the product in use, in a hand for scale, the texture or material close up, every colour, the packaging and what arrives in the box. Six to eight images, zoomable, swipeable on phones (`IM`)."
+    },
+    {
+      "id": "CM-03",
+      "kind": "do",
+      "title": "Sell the promise in ads and heroes",
+      "text": "Open on the result the customer wants (glowing skin, a calm inbox, a finished kitchen), not on the problem. 96 % of the studied brands' ads never open on the problem. Show the problem later, if at all, as the \"before\" (`PS-05`)."
+    },
+    {
+      "id": "CM-04",
+      "kind": "do",
+      "title": "Compare to the professional",
+      "text": "Put the product beside what people pay a professional for the same result: the salon, the agency, the mechanic. At a tenth or a twentieth of that price, the product looks small and smart (`PS-04`)."
+    },
+    {
+      "id": "CM-05",
+      "kind": "do",
+      "title": "Whole-number prices for premium goods",
+      "text": "Price premium, beauty, design and service products in whole numbers (\"€48\", not \"€47.99\"). 94 % of the studied brands do. Pennies signal a deal; whole numbers signal quality. Discount and grocery shops are the exception."
+    },
+    {
+      "id": "CM-06",
+      "kind": "do",
+      "title": "One price format everywhere",
+      "text": "The same currency sign, position, separators and tax note on cards, product pages, cart and emails, in the visitor's language (`LO`). Show the total including shipping and tax before the last step (`FO`)."
+    },
+    {
+      "id": "CM-07",
+      "kind": "do",
+      "title": "The buy button never leaves",
+      "text": "On product pages, the price and the main button stay visible: a sticky bar on phones once the original button scrolls away. One primary action per page (`DC-10`)."
+    },
+    {
+      "id": "CM-08",
+      "kind": "do",
+      "title": "Proof next to the price",
+      "text": "Reviews with a count and an average, a short guarantee or return line, delivery time and the payment methods sit right beside the price and the button, where the decision happens."
+    },
+    {
+      "id": "CM-09",
+      "kind": "do",
+      "title": "Shipping and returns said early",
+      "text": "Delivery cost and time, the free-shipping threshold and the return window appear on the product page, not first in checkout. Surprise costs are the main reason carts are abandoned."
+    },
+    {
+      "id": "CM-10",
+      "kind": "do",
+      "title": "Bundles and sets as the decoy",
+      "text": "Offer the single item, the set and the bigger set so that the middle option is the clear best value (`PS-06`). Name them by outcome (\"The full routine\"), never by metal (`PG-18`)."
+    },
+    {
+      "id": "CM-11",
+      "kind": "do",
+      "title": "Ads and landing page say the same thing",
+      "text": "The ad's image, promise and offer appear on the first screen it links to. A visitor who has to look for what they clicked leaves."
+    },
+    {
+      "id": "CM-12",
+      "kind": "dont",
+      "title": "Problem-first hooks and fear",
+      "text": "Ads and heroes that open on wrinkles, failure, debt or shame. They draw attention and lower trust in a premium brand."
+    },
+    {
+      "id": "CM-13",
+      "kind": "dont",
+      "title": "Cluttered first product image",
+      "text": "The hero product shot on a busy background, cropped, with stickers, text, badges and discount bursts over it."
+    },
+    {
+      "id": "CM-14",
+      "kind": "dont",
+      "title": "Fake reference prices",
+      "text": "A struck-through \"was\" price the product was never sold at. In the EU the reference must be the lowest price of the last 30 days (Omnibus Directive).",
+      "level": "hard"
+    },
+    {
+      "id": "CM-15",
+      "kind": "dont",
+      "title": "Hidden costs at the last step",
+      "text": "Fees, shipping or tax first shown on the payment step, pre-ticked add-ons or insurance in the cart.",
+      "level": "hard"
+    }
+  ]
+}

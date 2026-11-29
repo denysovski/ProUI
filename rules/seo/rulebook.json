@@ -199,6 +199,49 @@
       "kind": "dont",
       "title": "Orphan pages",
       "text": "Every page that should rank is linked from at least one other page and listed in the sitemap."
+    },
+    {
+      "id": "SEO-30",
+      "kind": "do",
+      "title": "Own domain before launch",
+      "text": "Buy the domain first and launch on it. A free `github.io`, `vercel.app` or `netlify.app` address works, but it builds trust and links for someone else's domain, can be slow to get indexed, and every link breaks the day you move. Point the custom domain at the host from day one."
+    },
+    {
+      "id": "SEO-31",
+      "kind": "do",
+      "title": "Submit to Google and Bing",
+      "text": "Verify the domain in Google Search Console and Bing Webmaster Tools, submit the sitemap in both, request indexing for the home page and key pages, and check the coverage report a week later (`SEO-15`)."
+    },
+    {
+      "id": "SEO-32",
+      "kind": "do",
+      "title": "A Google Business Profile for local businesses",
+      "text": "Shops, restaurants, studios and services with a place or an area get a verified Business Profile with the same name, address, phone and hours as the site, real photos and categories (`SEO-23`)."
+    },
+    {
+      "id": "SEO-33",
+      "kind": "do",
+      "title": "Answer first, for search and for AI",
+      "text": "Pages and sections open with the direct answer in one or two sentences, then the detail. Search snippets and AI answer engines quote the page that answers fastest and most clearly."
+    },
+    {
+      "id": "SEO-34",
+      "kind": "do",
+      "title": "Be where the answers are found",
+      "text": "Publish genuinely helpful, short answers where people and AI tools already look: an answer-first LinkedIn article, a real reply in a Reddit thread, a guide on a respected platform, each linking back. Borrowed authority brings visibility before your own domain has any."
+    },
+    {
+      "id": "SEO-35",
+      "kind": "do",
+      "title": "Write for the question people will ask next",
+      "text": "Pages that answer the question next season will bring (\"Best X in 2027\", \"What changes in 2027\") get indexed and linked before the competition writes them. Keep them honest and update them."
+    },
+    {
+      "id": "SEO-36",
+      "kind": "dont",
+      "title": "Spam on other people's sites",
+      "text": "Mass-posted links, AI-written answers that do not answer, fake reviews, and pages placed on other domains only to rank. Google treats it as site reputation abuse, and communities ban it.",
+      "level": "hard"
     }
   ]
 }

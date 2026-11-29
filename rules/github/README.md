@@ -58,6 +58,6 @@ What never ships.
 
 ---
 
-Previous: [Security Rulebook](../security/README.md) · Next: [Anti-Slop Rulebook](../anti-slop/README.md)
+Previous: [Code Quality Rulebook](../code/README.md) · Next: [Anti-Slop Rulebook](../anti-slop/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>

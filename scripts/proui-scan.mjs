@@ -69,6 +69,17 @@ const CHECKS = [
   { id: 'SL-71', level: 'warn', kind: 'text', msg: 'buzzword (CP-03)',
     re: /\b(?:seamless(?:ly)?|unlock|elevate|empower(?:s|ing)?|revolutioni[sz]e|next-level|cutting-edge|game-?changing|effortless(?:ly)?|leverage|in today's fast-paced)\b/i },
 
+  { id: 'SL-16', level: 'warn', kind: 'markup', msg: 'eyebrow label above a heading',
+    re: /class(?:Name)?=["'][^"']*\b(?:eyebrow|kicker|overline|pre-?title|super-?title|section-label|tagline-top)\b/i },
+  { id: 'SL-34', level: 'warn', kind: 'script', msg: 'pointer position written into a gradient or glow (cursor-following light)',
+    re: /(?:--(?:mouse|cursor|pointer|mx|my|x|y)\b[^;\n]*(?:clientX|clientY|offsetX|pageX))|(?:(?:clientX|clientY)[^\n]*radial-gradient)/ },
+  { id: 'SL-37', level: 'warn', kind: 'markup', msg: 'spaced dash used as punctuation in visible text',
+    re: />[^<{}]*\S\s[—–-]\s\S[^<{}]*</ },
+  { id: 'SL-79', level: 'info', kind: 'markup', msg: 'subtitle class under a label (keep only where it helps)',
+    re: /class(?:Name)?=["'][^"']*\b(?:subtext|sub-?label|card-subtitle|item-description|label-description|helper-text)\b/i },
+  { id: 'IN-03', level: 'info', kind: 'markup', msg: 'spinner as the loading state (prefer a skeleton of the real layout)',
+    re: /class(?:Name)?=["'][^"']*\b(?:spinner|loader|loading-spinner|animate-spin)\b/ },
+
   // Typography, accessibility, security
   { id: 'TY-14', level: 'warn', kind: 'style', msg: 'justified text', re: /text-align\s*:\s*justify|\btext-justify\b/ },
   { id: 'TY-06', level: 'warn', kind: 'style', msg: 'text smaller than 12px',
@@ -89,7 +100,7 @@ const CHECKS = [
 ];
 
 const findings = [];
-const stats = { files: 0, emDash: new Map(), backdrop: 0, lucide: 0, motion: false, reducedMotion: false };
+const stats = { files: 0, emDash: new Map(), backdrop: 0, lucide: 0, motion: false, reducedMotion: false, activeStates: 0, buttons: 0 };
 
 function walk(dir) {
   let entries;
@@ -124,6 +135,8 @@ function scanFile(path, ext) {
   if (/prefers-reduced-motion|useReducedMotion|motion-reduce/.test(text)) stats.reducedMotion = true;
   stats.backdrop += (text.match(/backdrop-filter\s*:\s*blur|\bbackdrop-blur/g) || []).length;
   if (/from ['"]lucide-react['"]|lucide/.test(text)) stats.lucide++;
+  stats.activeStates += (text.match(/:active\b|\bactive:|whileTap|data-pressed|aria-pressed/g) || []).length;
+  if (MARKUP.has(ext)) stats.buttons += (text.match(/<button\b/g) || []).length;
   if (MARKUP.has(ext) || PROSE.has(ext)) {
     const n = (text.match(/—/g) || []).length;
     if (n > 2) stats.emDash.set(rel, n);
@@ -146,12 +159,14 @@ function scanFile(path, ext) {
 for (const r of roots) walk(r);
 
 for (const [file, n] of stats.emDash) {
-  findings.push({ id: 'SL-37', level: 'warn', file, line: 0, msg: `${n} em dashes in copy`, match: '—' });
+  findings.push({ id: 'SL-37', level: 'warn', file, line: 0, msg: `${n} em dashes in copy (use commas, colons, full stops)`, match: '—' });
 }
 if (stats.backdrop > 4) findings.push({ id: 'SL-04', level: 'info', file: '(project)', line: 0,
   msg: `${stats.backdrop} backdrop blurs: glass may be everywhere`, match: '' });
 if (stats.lucide > 10) findings.push({ id: 'SL-29', level: 'info', file: '(project)', line: 0,
   msg: `Lucide used in ${stats.lucide} files: check icons have a job`, match: '' });
+if (stats.activeStates === 0 && stats.buttons > 3) findings.push({ id: 'IN-02', level: 'warn', file: '(project)', line: 0,
+  msg: `${stats.buttons} buttons but no :active or pressed style anywhere`, match: '' });
 if (stats.motion && !stats.reducedMotion) findings.push({ id: 'AX-12', level: 'warn', file: '(project)', line: 0,
   msg: 'animations found but no prefers-reduced-motion handling', match: '' });
 

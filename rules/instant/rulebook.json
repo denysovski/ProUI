@@ -1,0 +1,189 @@
+{
+  "order": 11.5,
+  "prefix": "IN",
+  "folder": "instant",
+  "name": "Instant Feedback Rulebook",
+  "category": "Interaction",
+  "summary": "Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app.",
+  "check": [
+    "Throttle the network to \"Slow 4G\" in DevTools and click every button: each one reacts within 100 ms, before the server answers.",
+    "Reload every screen with the cache off: no screen is ever blank; each shows its layout at once and fills in place without jumping (CLS under 0.1).",
+    "Go offline in DevTools, submit a form and add an item, then reconnect: nothing typed is lost, queued actions are sent and confirmed.",
+    "Tap every control on a phone: each shows a pressed state the moment the finger lands."
+  ],
+  "sources": [
+    {
+      "title": "Apple Human Interface Guidelines: Feedback",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/feedback"
+    },
+    {
+      "title": "Emil Kowalski: apple-design skill",
+      "url": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "title": "web.dev: Interaction to Next Paint",
+      "url": "https://web.dev/articles/inp"
+    },
+    {
+      "title": "MDN: Background Synchronization API",
+      "url": "https://developer.mozilla.org/docs/Web/API/Background_Synchronization_API"
+    },
+    {
+      "title": "Nielsen Norman Group: Response times, the three limits",
+      "url": "https://www.nngroup.com/articles/response-times-3-important-limits/"
+    }
+  ],
+  "related": [
+    "SL-81"
+  ],
+  "rules": [
+    {
+      "id": "IN-01",
+      "kind": "do",
+      "title": "Every press answers within 100 ms",
+      "text": "A tap, click or key press changes something on screen in the same frame: a pressed state, a ripple of colour, the item moving. People judge speed by this first response, not by when the server finishes. Keep the work behind it off the main thread (`PF-28`).",
+      "level": "hard"
+    },
+    {
+      "id": "IN-02",
+      "kind": "do",
+      "title": "A visible pressed state on every control",
+      "text": "Buttons, cards, rows and icons darken, shrink to about 0.97 or shift 1 px while held, with `:active` and on touch (`touch-action: manipulation`, no 300 ms delay). A control that does nothing under the finger feels broken even when it works."
+    },
+    {
+      "id": "IN-03",
+      "kind": "do",
+      "title": "Skeletons in the real layout",
+      "text": "While content loads, show the page in its final shape: grey blocks where text and images will be, at their real sizes. Content replaces them in place, nothing jumps. A spinner in an empty page is the last resort, for actions without a known shape."
+    },
+    {
+      "id": "IN-04",
+      "kind": "do",
+      "title": "Screens open with something in them",
+      "text": "Never navigate to an empty screen that fills in later. Render what is known at once (the title, the layout, cached data, the item the user just tapped) and stream the rest in. Prefetch the likely next screen on hover or when its link enters the viewport.",
+      "level": "hard"
+    },
+    {
+      "id": "IN-05",
+      "kind": "do",
+      "title": "Optimistic actions",
+      "text": "Likes, saves, toggles, renames, reorders, adding to a cart and sending a message appear done immediately. The request runs in the background; on failure the change rolls back with a short message and a retry. Only money, deletion of shared data and sign-in wait for the server."
+    },
+    {
+      "id": "IN-06",
+      "kind": "do",
+      "title": "Buttons never wait silently",
+      "text": "When an action must wait for the server (payment, sign-in, upload), the button shows progress inside itself within 100 ms, keeps its width, and cannot be pressed twice. The rest of the screen stays usable."
+    },
+    {
+      "id": "IN-07",
+      "kind": "do",
+      "title": "Show old data while new data loads",
+      "text": "Keep the last result on screen and refresh it in the background (stale-while-revalidate), with a quiet \"Updated\" or a small progress line. Clearing a list to a spinner on every refresh makes a fast app feel slow."
+    },
+    {
+      "id": "IN-08",
+      "kind": "do",
+      "title": "Work survives a lost connection",
+      "text": "Typed text, form answers, drafts and cart contents are saved locally as the user types. Actions taken offline go into a queue, show as \"Waiting to send\", and are sent in order when the connection returns, each with a unique key so nothing is sent twice (`ST-04`).",
+      "level": "hard"
+    },
+    {
+      "id": "IN-09",
+      "kind": "do",
+      "title": "Say when you are offline, then carry on",
+      "text": "A small, calm banner says the connection is gone and what still works; it disappears by itself when the connection returns and the queue has been sent. No modal, no blocked screen."
+    },
+    {
+      "id": "IN-10",
+      "kind": "do",
+      "title": "Cache the shell for return visits",
+      "text": "A service worker or the framework cache keeps the app shell, fonts and last data, so a second visit opens instantly, even on a bad network. Pages that change often are revalidated, never served stale for good."
+    },
+    {
+      "id": "IN-11",
+      "kind": "do",
+      "title": "Progress for anything over a second",
+      "text": "Uploads, exports and long jobs show real progress (percent, step 2 of 4, time left) and let the user leave the screen. Under a second, show nothing extra: a flash of spinner is worse than none."
+    },
+    {
+      "id": "IN-12",
+      "kind": "do",
+      "title": "Motion that follows the finger",
+      "text": "Drags, sheets, carousels and swipes move 1:1 with the pointer and keep its speed when released. Animations can be interrupted and reversed mid-way; a second tap never waits for the first animation to finish."
+    },
+    {
+      "id": "IN-13",
+      "kind": "do",
+      "title": "Springs, critically damped by default",
+      "text": "Interface motion uses springs that settle without bouncing (or an ease-out of 150 to 300 ms). Bounce only where a physical object would bounce. Nothing animates longer than the user needs to understand what changed (`MO-01`)."
+    },
+    {
+      "id": "IN-14",
+      "kind": "do",
+      "title": "Inputs that keep up",
+      "text": "Typing never lags: filters and search show results as you type with a short debounce, and heavy work runs after the keystroke has painted (`PF-09`, `PF-28`)."
+    },
+    {
+      "id": "IN-15",
+      "kind": "do",
+      "title": "Instant navigation feel",
+      "text": "Links prefetch, page transitions start on press, not on load, and the back button returns to the same scroll position with content already there (`PF-27`)."
+    },
+    {
+      "id": "IN-16",
+      "kind": "do",
+      "title": "Retry by itself, then ask",
+      "text": "A failed request retries quietly with backoff two or three times before showing an error. The error says what happened and offers one clear action: try again, keep a copy, or continue offline."
+    },
+    {
+      "id": "IN-17",
+      "kind": "do",
+      "title": "Tactile extras, never required",
+      "text": "Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`sounds/`). Every confirmation also shows on screen."
+    },
+    {
+      "id": "IN-18",
+      "kind": "dont",
+      "title": "A spinner instead of a page",
+      "text": "A centred spinner on a blank screen while data loads. It hides how long the wait is and what is coming. Use the skeleton of the real layout."
+    },
+    {
+      "id": "IN-19",
+      "kind": "dont",
+      "title": "Blocking the screen for background work",
+      "text": "A full-screen overlay or disabled page while something saves. Save in the background and let people keep working."
+    },
+    {
+      "id": "IN-20",
+      "kind": "dont",
+      "title": "Refreshing away what the user did",
+      "text": "Reloading the page, clearing a form or jumping to the top after an action. Update the part that changed and keep focus where it was."
+    },
+    {
+      "id": "IN-21",
+      "kind": "dont",
+      "title": "Layout jumping when content arrives",
+      "text": "Images without dimensions, late fonts and inserted banners pushing content down after the first paint (`PF-03`)."
+    },
+    {
+      "id": "IN-22",
+      "kind": "dont",
+      "title": "Fake speed",
+      "text": "Progress bars that move on a timer, skeletons that stay after content has arrived, \"optimistic\" changes that are never sent. Perceived speed must be backed by the real thing."
+    },
+    {
+      "id": "IN-23",
+      "kind": "dont",
+      "title": "Double submits",
+      "text": "A slow button pressed twice creating two orders, two messages or two charges. Disable on first press, send an idempotency key, and make the server ignore repeats (`SEC-31`).",
+      "level": "hard"
+    },
+    {
+      "id": "IN-24",
+      "kind": "dont",
+      "title": "Animations that make people wait",
+      "text": "Entrance animations on every screen, page transitions longer than 400 ms, or a loader shown on purpose to look busy. Motion explains a change; it never sits between the user and their content."
+    }
+  ]
+}

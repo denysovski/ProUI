@@ -17,13 +17,13 @@ General rules for every resource here:
 
 ## Motion and scroll
 
-### GSAP (+ ScrollTrigger) — the motion engine
+### GSAP (+ ScrollTrigger) · the motion engine
 
 - **Use for:** timelines, scroll-linked animation, pinning, staggered reveals, text splitting, SVG motion.
 - **Notes:** pair with Lenis for smooth scroll (below). Use `gsap.matchMedia()` to give mobile and
   reduced-motion users simpler timelines. Kill timelines and ScrollTriggers on route change.
 
-### Made With GSAP — madewithgsap.com
+### Made With GSAP · madewithgsap.com
 
 - **What it is:** a growing collection (126+ at the time of writing, one new each week) of GSAP effects:
   scroll animations, mouse interactions, drag, infinite loops. Built with JavaScript and GSAP, without Canvas
@@ -34,7 +34,7 @@ General rules for every resource here:
 - **Use it for:** proven recipes for draggable galleries, infinite sliders, cursor-follow media, scroll
   scenes. Study how they structure timelines; adapt rather than paste.
 
-### Lenis — lenis.dev
+### Lenis · lenis.dev
 
 - **What it is:** a lightweight (under 5 kB) smooth-scroll library by darkroom.engineering, MIT licensed. Works
   with plain JS, React and Vue; supports horizontal, nested and infinite scroll, and snapping via
@@ -74,7 +74,7 @@ General rules for every resource here:
 - **Guardrails:** keep native behaviour for keyboard, find-in-page and anchors; skip smooth scroll entirely
   for `prefers-reduced-motion` users.
 
-### React Bits — reactbits.dev
+### React Bits · reactbits.dev
 
 - **What it is:** an open-source collection of 110+ animated React components: text animations, animations,
   components, backgrounds and micro-interactions. Every component comes in JS or TS and CSS or Tailwind.
@@ -95,7 +95,7 @@ General rules for every resource here:
   (`SL-03`, `SL-34`). Use a background only when it expresses the brand, tune its colours to the palette, and
   pause it off-screen.
 
-### 21st.dev — community components
+### 21st.dev · community components
 
 - **What it is:** a community marketplace of React + Tailwind components: marketing blocks (heroes,
   features, pricing, testimonials) and UI components (buttons, cards, forms, dropdowns), with themed
@@ -107,7 +107,7 @@ General rules for every resource here:
   with marketing blocks: they are where the generic three-cards / three-tier-pricing / fake-testimonial
   patterns live (`SL-09`, `SL-11`, `SL-43`).
 
-### Codrops — tympanus.net/codrops
+### Codrops · tympanus.net/codrops
 
 - **What it is:** tutorials, case studies and a demos hub of 500+ experimental demos: WebGL and three.js image
   transitions, shaders, on-scroll layouts, text effects, 3D carousels, GSAP techniques, R3F, OGL, WebGPU.
@@ -120,7 +120,7 @@ General rules for every resource here:
 
 ## 3D
 
-### Spline — spline.design
+### Spline · spline.design
 
 - **What it is:** a browser-based 3D design tool ("Figma for 3D"): objects, materials, states, events,
   physics, export to the web.
@@ -146,7 +146,7 @@ General rules for every resource here:
 
 ## Icons, logos and illustration
 
-### SVGL — svgl.app
+### SVGL · svgl.app
 
 - **What it is:** a library of 600+ brand and tech logos as SVG, many with light/dark and wordmark variants,
   MIT-licensed code. Logos stay the trademarks of their owners.
@@ -158,7 +158,7 @@ General rules for every resource here:
 - **Guardrails:** use logos only to name real integrations or partners, follow each brand's guidelines, and
   never imply an endorsement that does not exist (`SL-42`).
 
-### SVG Doodles — svgdoodles.com
+### SVG Doodles · svgdoodles.com
 
 - **What it is:** hand-made, editable SVG doodles and shapes (lines, arrows, circles, blobs, highlights, 3D
   shapes such as the striped 3D bar, striped sphere, warped torus, twisted donut) by Michael Andreuzza.
@@ -173,7 +173,7 @@ General rules for every resource here:
 
 ## Type
 
-### Fontshare — fontshare.com
+### Fontshare · fontshare.com
 
 - **What it is:** a free font service by the Indian Type Foundry with 100+ families, many of them variable.
 - **Licence:** ITF Free Font License: free for personal and commercial use, no attribution required. Do not

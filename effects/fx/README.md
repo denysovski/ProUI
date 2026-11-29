@@ -1,8 +1,8 @@
-<img src="cover.jpg" alt="ProUI fx: twelve small effects in plain HTML, CSS and JavaScript" width="100%">
+<img src="cover.jpg" alt="ProUI fx: thirty small effects in plain HTML, CSS and JavaScript" width="100%">
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Twenty-five small effects, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Thirty small effects, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 ## The effects
 
@@ -43,10 +43,17 @@ the [seven reference sites](../../inspiration/site-studies/reference-sites.md), 
 | [Focus pull](focus-pull/) | hovering a menu word blurs the film behind it like a camera losing focus | CSS | blurred.tv |
 | [Underline swap](underline-swap/) | underline leaves to the right and returns from the left; optional `./` prefix | CSS | unanim.studio |
 | [Hide header](hide-header/) | header hides on the way down, returns on the way up, always shown with focus inside | CSS + JS | most reference sites |
+| [Tunnel](tunnel/) | 3D tunnel vision: the page flies through rings or squares while the section is pinned | Canvas + JS | offbrand.studio, outpacestudios.com |
+| [Image tunnel](image-tunnel/) | project images sit on the four walls of a CSS 3D tunnel and pass the viewer as you scroll; a grid with reduced motion | CSS 3D + JS | Codrops tunnel demos, offbrand.studio |
+| [Genie scroll](genie-scroll/) | the section pinches to a point and slides into it like the macOS genie effect | CSS clip-path + JS | jhey.dev, macOS |
+| [Press](press/) | every button answers on pointer-down; optimistic toggles roll back with a message when the request fails (`IN-01`, `IN-02`, `IN-05`) | CSS + JS | Apple, Emil Kowalski apple-design |
+| [Skeleton](skeleton/) | skeletons drawn inside the real layout, shown only after 150 ms, last data kept while refreshing (`IN-03`, `IN-07`) | CSS + JS | Linear, Vercel dashboard |
 
 Budget: the dock menu, underline swap and hide header are navigation details and do not count against
 `EF-20`. The recede hero, word split, section stack and card expand are signature scroll moments: one
-per page. Hover members is a signature section: one per site.
+per page. Hover members is a signature section: one per site. The tunnel, image tunnel and genie scroll are
+signature moments too. Press and skeleton are not effects but basic feedback: use them on every interactive page
+(see [Instant Feedback](../../rules/instant/README.md)). Open [signature-demo.html](signature-demo.html) to see the five.
 
 Optional and off by default: [interface sounds](../../sounds/README.md) for hover and click, only when the
 user asks for sound.

@@ -8,7 +8,7 @@
 
 | Style keyword | Background or hero | Text | Interaction | Level needed |
 | --- | --- | --- | --- | --- |
-| BLACK COAL | React Bits `DarkVeil`, `Silk`, `Threads` | `BlurText`, `SplitText` | `SpotlightCard`, `Magnet` | Modern |
+| BLACK COAL | React Bits `DarkVeil`, `Silk`, `Threads` | `BlurText`, `SplitText` | `Magnet` on one button (no `SpotlightCard`, `SL-34`) | Modern |
 | LIGHT BEAM | `LightRays`, `Beams`, `LightPillar` | `ShinyText` | `StarBorder` on the primary button | Modern |
 | VOID PARTICLES | `Particles`, `Antigravity`, `Galaxy`; 21st Aether Vortex, Orb Flow Background | `DecryptedText` | `ClickSpark` | Modern or Immersive |
 | CHROME OBJECT | `MetallicPaint`, `LiquidChrome`; 21st Spline Scene, Lycoris Specimen, Liquid Metal | `SplitText` | `TiltedCard`, `GlareHover` | Immersive 3D |

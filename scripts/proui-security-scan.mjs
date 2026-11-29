@@ -22,7 +22,7 @@ if (roots.length === 0) roots.push('.');
 const IGNORE_DIRS = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.nuxt', '.astro', '.svelte-kit',
   '.vercel', '.netlify', 'coverage', 'vendor', '.cache', '.turbo', 'out', '.output', '__tests__', 'test', 'tests']);
 const CODE = new Set(['.js', '.mjs', '.cjs', '.ts', '.mts', '.cts', '.jsx', '.tsx', '.vue', '.svelte', '.astro', '.php', '.py', '.rb']);
-const CONFIG = new Set(['.json', '.yml', '.yaml', '.toml', '.env']);
+const CONFIG = new Set(['.json', '.yml', '.yaml', '.toml', '.env', '.rules']);
 const CLIENT_DIR = /(^|[\\/])(components|app[\\/](?!api[\\/])[^\\/]*\.(?:tsx|jsx)$|pages[\\/](?!api[\\/])|src[\\/](?:ui|client|views|hooks)|public)([\\/]|$)/;
 
 // A key that is secret by name. Public build prefixes ship it to every visitor.
@@ -84,6 +84,21 @@ const CHECKS = [
     re: /(?:dangerouslySetInnerHTML\s*=\s*\{\{\s*__html\s*:\s*(?:completion|message|answer|response|output|reply|content))|rehypeRaw|allowDangerousHtml\s*:\s*true/ },
   { id: 'SEC-03', at: 'AT-41', level: 'info', kind: 'code', msg: 'iframe allowed from anywhere: set frame-ancestors',
     re: /frame-ancestors\s+\*|X-Frame-Options["']?\s*[:,]\s*["']ALLOWALL/i },
+  // The 50 vibe-coded vulnerabilities (security/VIBE-CODED-50.md)
+  { id: 'SEC-41', at: 'AT-54', level: 'warn', kind: 'any', msg: 'source maps published in production builds: turn them off or upload them privately',
+    re: /productionBrowserSourceMaps\s*:\s*true|(?:^|[\s,{])sourcemap\s*:\s*(?:true|['"]inline['"])/ },
+  { id: 'SEC-27', at: 'AT-10', level: 'hard', kind: 'any', msg: 'database or storage rules open to everyone (allow read, write: if true)', // proui-ignore SEC-27 scanner pattern
+    re: /allow\s+(?:read|write|read,\s*write)\s*:\s*if\s+true|["']\.(?:read|write)["']\s*:\s*true/ },
+  { id: 'SEC-38', at: 'AT-24', level: 'warn', kind: 'code', msg: 'session or access token kept in localStorage: use an HttpOnly cookie',
+    re: /localStorage\.setItem\(\s*["'`][^"'`]*(?:token|jwt|session|auth)[^"'`]*["'`]/i },
+  { id: 'SEC-44', at: 'AT-13', level: 'hard', kind: 'code', msg: 'signing secret is a short or example value: use 32+ random bytes from the environment',
+    re: /(?:jwt|session|cookie|signing)[_-]?secret["']?\s*[:=]\s*["'](?:secret|changeme|your[-_]?secret[^"']*|test|dev|password|[^"']{1,15})["']/i },
+  { id: 'SEC-43', at: 'AT-20', level: 'hard', kind: 'any', msg: 'default credentials in code or config',
+    re: /(?:password|passwd|pwd)["']?\s*[:=]\s*["'](?:admin|password|123456|changeme|root|test)["']/i },
+  { id: 'SEC-10', at: 'AT-13', level: 'hard', kind: 'code', msg: 'token library allows the "none" algorithm',
+    re: /algorithms\s*:\s*\[[^\]]*["']none["']/i },
+  { id: 'SEC-47', at: 'AT-81', level: 'warn', kind: 'code', msg: 'AI tool or agent uses a service-role or admin client: run tools with the user\'s permissions',
+    re: /(?:tools?|tool_call|function_call)[\s\S]{0,80}(?:service_?role|supabaseAdmin|adminClient|SERVICE_ROLE_KEY)/i }, // proui-ignore SEC-47 scanner pattern
 ];
 
 const findings = [];

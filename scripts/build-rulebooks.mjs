@@ -98,7 +98,7 @@ function renderIndex() {
   const cats = [...new Set(books.map((b) => b.category))];
   const out = [];
   const total = [...allIds.values()].length;
-  out.push('<img src="cover.jpg" alt="Rulebooks: 24 rulebooks of Do and Don\'t rules that keep a site looking designed, not generated" width="100%">', '');
+  out.push(`<img src="cover.jpg" alt="Rulebooks: ${books.length} rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">`, '');
   out.push(`[Back to ProUI](../README.md) · ${books.length} rulebooks · ${total} rules`, '');
   out.push('**Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don\'t rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.', '');
   out.push('## How rules are named', '', 'Every rule has an ID made of a **prefix** and a **number**:', '', '```text',
@@ -119,8 +119,8 @@ function renderIndex() {
   const hard = [...allIds.values()].filter((r) => r.level === 'hard');
   out.push('## Hard rules', '', '| ID | Never |', '| --- | --- |', ...hard.map((r) => `| \`${r.id}\` | ${esc(r.title)} |`), '');
   out.push('## Which rulebooks lead in each mode', '', '| Mode | Lead with | Then |', '| --- | --- | --- |',
-    '| [Persuade](../modes/persuade.md) | Anti-Slop, Craft, Typography, Colour, Copy | everything else |',
-    '| [Operate](../modes/operate.md) | Dashboards, Components, Forms, States, Accessibility | everything else; Gradients rarely apply |',
+    '| [Persuade](../modes/persuade.md) | Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce | everything else |',
+    '| [Operate](../modes/operate.md) | Dashboards, Components, Forms, States, Instant Feedback, Accessibility | everything else; Gradients rarely apply |',
     '| [Read](../modes/read.md) | Typography, Layout, Navigation, Accessibility, SEO | everything else |',
     '| [Experience](../modes/experience.md) | Anti-Slop, Effects, Motion, Images, Performance, Accessibility | everything else |', '');
   out.push('## Adding or changing a rule', '', '```bash',

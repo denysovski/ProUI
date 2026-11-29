@@ -1,0 +1,14 @@
+/* Shared look of the ProUI README images: near-black canvas, faint grid, one blue accent. Fonts are loaded by render.py. */
+:root{--bg:#0b0d12;--panel:#12151c;--line:rgba(255,255,255,.08);--wire:rgba(255,255,255,.16);--fill:rgba(255,255,255,.045);--text:#f4f5f8;--muted:#9aa1b2;--blue:#3b6dff;--blue2:#7da0ff;--green:#5ee09a;--red:#ff8a8a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Hanken;overflow:hidden;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;opacity:.35}
+.mono{font-family:JB}
+.win{background:linear-gradient(180deg,#151924,#10131a);border:1px solid rgba(255,255,255,.1);border-radius:18px;box-shadow:0 30px 90px rgba(0,0,0,.5);overflow:hidden;position:relative}
+.bar{height:40px;display:flex;align-items:center;gap:7px;padding:0 16px;border-bottom:1px solid var(--line)}
+.bar i{width:10px;height:10px;border-radius:50%;background:#2a2f3b}
+.bar em{margin-left:10px;font:500 13px JB;color:var(--muted);font-style:normal}
+.tag{display:inline-block;font:600 11px Hanken;letter-spacing:.06em;text-transform:uppercase;padding:4px 0;border-radius:6px;text-align:center;width:52px}
+.do{background:rgba(52,199,123,.14);color:var(--green)}.dont{background:rgba(255,92,92,.13);color:var(--red)}
+.chip{display:inline-block;font:500 13px JB;color:#cfd3dd;border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:7px 12px;background:rgba(255,255,255,.03)}
+.chip.on{border-color:rgba(59,109,255,.6);background:rgba(59,109,255,.15);color:#dfe7ff}

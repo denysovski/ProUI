@@ -261,12 +261,12 @@ planning, industrial design, design studios. Full study of a site built in it: [
 
 ## Combinations that work
 
-- `BLACK COAL + MEGA TYPE` — streetwear drop, studio landing page.
-- `RED SIGNAL + POSTER COLLAGE, MAXIMAL` — event, festival, music release.
-- `EDITORIAL CREAM + GALLERY CLASSIC` — museum, gallery, cultural institution.
-- `SWISS MINIMAL + MEGA TYPE` — architecture office or design studio portfolio.
-- `CONCRETE LIME + MEGA TYPE` — architecture or engineering studio with a 3D model on the first screen.
-- `LIGHT BEAM + CHROME OBJECT` — developer tool or AI product launch.
-- `VOID PARTICLES + DITHER GRAIN, DARK` — music, generative art, creative tech.
-- `NOIR PORTRAIT + MINIMAL` — personal brand, photographer, model portfolio.
-- `PRODUCT CLEAN + ACCENT orange` — SaaS or fintech product site.
+- `BLACK COAL + MEGA TYPE`: streetwear drop, studio landing page.
+- `RED SIGNAL + POSTER COLLAGE, MAXIMAL`: event, festival, music release.
+- `EDITORIAL CREAM + GALLERY CLASSIC`: museum, gallery, cultural institution.
+- `SWISS MINIMAL + MEGA TYPE`: architecture office or design studio portfolio.
+- `CONCRETE LIME + MEGA TYPE`: architecture or engineering studio with a 3D model on the first screen.
+- `LIGHT BEAM + CHROME OBJECT`: developer tool or AI product launch.
+- `VOID PARTICLES + DITHER GRAIN, DARK`: music, generative art, creative tech.
+- `NOIR PORTRAIT + MINIMAL`: personal brand, photographer, model portfolio.
+- `PRODUCT CLEAN + ACCENT orange`: SaaS or fintech product site.

@@ -38,7 +38,7 @@ Feel: soft fades and blurs, gentle springs, no glow.
 | Hero | MP `text-effect` (preset `fade-in-blur`, per word) on the headline |
 | Content blocks | MP `in-view` and `animated-group` entrances, once |
 | Logos | MP `infinite-slider` with `progressive-blur` |
-| Cards | MP `tilt` (small angle) or `spotlight` inside the card |
+| Cards | MP `tilt` (small angle); no `spotlight` that follows the cursor (`SL-34`) |
 | Work | MP `morphing-dialog` to open a project |
 | Numbers | MP `animated-number` |
 | Pricing toggle | MP `animated-background` + `sliding-number` |
@@ -51,7 +51,7 @@ Install: copy from [kits/motion-primitives](kits/motion-primitives/) or `npx mot
 ### Modern dark (Motion Primitives + Aceternity light effects)
 
 For: Modern level, SaaS, developer tools, agencies, dark products.
-Feel: thin beams and spotlights on near-black, glowing borders, crisp type.
+Feel: one beam or light in the hero on near-black, crisp type, quiet cards. No glow that follows the cursor (`SL-34`).
 
 | Section | Component |
 | --- | --- |
@@ -59,7 +59,7 @@ Feel: thin beams and spotlights on near-black, glowing borders, crisp type.
 | Hero (signature) | **one of** ACE `spotlight-new`, `background-beams`, `lamp`; headline with MP `text-effect` |
 | Product | real screenshot in ACE `container-scroll-animation` |
 | Logos | MP `infinite-slider` |
-| Features | ACE `bento-grid` with `glowing-effect` borders |
+| Features | ACE `bento-grid` with real content in each cell, plain borders (no pointer-tracking `glowing-effect`, `SL-34`) |
 | Feature tour | ACE `sticky-scroll-reveal` (counts as the inner-page signature if used there) |
 | Testimonials | ACE `animated-testimonials` |
 | Pricing | ACE `moving-border` on the recommended plan's button only |

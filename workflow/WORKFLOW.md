@@ -12,15 +12,16 @@ available (see "When the user is not there").
      Build the rest ◀── ◆ First screen ◀── Build the first screen ◀────────────────────────────────┘
           │
           ▼
-     Design passes:     Anti-slop and craft ─▶ Type and colour ─▶ Layout and structure ─▶ Effects ─▶ Images ─▶ Navigation ─▶ Copy
-     Behaviour passes:  Components ─▶ Forms ─▶ Product UI* ─▶ States ─▶ Motion ─▶ Accessibility
-     Production passes: SEO ─▶ Localisation** ─▶ Performance ─▶ Security ─▶ Launch and legal
+     Design passes:     Anti-slop and craft ─▶ Type and colour ─▶ Layout and structure ─▶ Effects ─▶ Images ─▶ Navigation ─▶ Copy ─▶ Psychology and commerce***
+     Behaviour passes:  Components ─▶ Forms ─▶ Product UI* ─▶ States ─▶ Instant feedback ─▶ Motion ─▶ Accessibility
+     Production passes: SEO ─▶ Localisation** ─▶ Performance ─▶ Code ─▶ Security ─▶ Launch and legal
           │
           ▼
      Cleanup ──▶ Quality check ──▶ GitHub and deploy ──▶ Handoff
 
 *  only for operate surfaces (dashboards, tools, settings)
 ** only for sites in more than one language or market
+*** only for sites that sell, collect sign-ups or run ads
 
 ◆ = checkpoint: the agent shows options, asks, and waits for the user's choice
 ```
@@ -37,43 +38,66 @@ exactly where the last one stopped.
 
 ## Stage: Intake questions
 
-Goal: know what kind of website the user imagines before anything else. This stage is never skipped. The
-agent asks with the question tool (multiple choice, the user can always type their own answer), at most four
-questions at a time, in two short rounds. Questions already answered by the request are not asked again.
-The full list with options is in `templates/workflow/INTAKE.md`.
+Goal: know what the user imagines, and every constraint that changes the build, before anything else. This stage
+is never skipped. The agent asks with the question tool (multiple choice, the user can always type their own
+answer), at most four questions at a time. Questions already answered by the request are not asked again. The
+full list with options and defaults is in [`templates/workflow/INTAKE.md`](../templates/workflow/INTAKE.md).
 
-**Round one: the kind of site**
-
-| Question | Options |
-| --- | --- |
-| What kind of website is it? | business or service · shop · product or SaaS · portfolio or creative · personal or blog · dashboard or app |
-| What should it feel like? | modern · classic and timeless · old-school or retro · editorial or magazine · minimal · playful · luxury |
-| How much effect should it have? | none (calm and fast) · subtle (gentle motion) · modern (animation, gradients, one shader) · immersive 3D (3D scenes and scroll effects) |
-| Light, dark or colourful? | light · dark · colourful with gradients · let ProUI decide |
-
-**Round two: the practical side**
-
-| Question | Options |
-| --- | --- |
-| What is the one thing a visitor should do? | book or reserve · buy · contact or call · sign up · read or learn |
-| Which technology? | plain HTML and CSS · React / Next.js · already decided in the project · let ProUI decide |
-| What content exists? | texts and photos ready · some of it · nothing yet |
-| Languages and size? | one language, one page · one language, several pages · several languages |
-| Legal and data? | who runs the site (company name, ID, address) · does it collect data (forms, accounts, uploads, analytics) · is it sold to EU consumers |
+| Round | Asks about | Asked when |
+| --- | --- | --- |
+| 1. The kind of site | kind, feel, effect level, light or dark | always |
+| 2. The practical side | the one action, technology, content, languages and size | always |
+| 3. Screens, speed and offline | main device, the screens it must be designed for, app feel and offline, accessibility level | always |
+| 4. Effects, 3D and sound | effect budget, signature moment (3D, liquid glass, shader gradient, chrome logo, tunnel), hero pattern, sound (default No) | effect level above None |
+| 5. Being found and selling | search and AI answers, domain, countries, proof that exists, how much persuasion | public sites |
+| 6. Safety and quality | the data the site handles, security test level, prototype or product, what matters most | always |
 
 How the answers are used:
 
 - **Effect level** caps the effects (`effects/levels.md`, `EF-01`). Modern and immersive 3D pick components
-  from the effects library (`effects/presets.md`); React-only components need React (`effects/install.md`).
+  from the effects library (`effects/presets.md`); React-only components need React (`effects/install.md`). Heavy
+  visual tools (React Three Fiber, liquid glass, ShaderGradient, liquid chrome logos) are used only when chosen in
+  round 4 ([toolkit/ui-libraries.md](../toolkit/ui-libraries.md)).
 - **Feel** narrows the style keywords offered at the direction checkpoint: modern → BLACK COAL, LIGHT BEAM,
   PRODUCT CLEAN, VOID PARTICLES, CONCRETE LIME; classic → GALLERY CLASSIC, EDITORIAL CREAM, SWISS MINIMAL; old-school →
   DITHER GRAIN, POSTER COLLAGE, RED SIGNAL; luxury → NOIR PORTRAIT, CHROME OBJECT; playful → PLAYFUL POP,
   MEGA TYPE.
 - **Light, dark or colourful** sets the colour strategy question (`CL-01`, `CL-02`, `GR`).
+- **Screens** become the breakpoints the layout pass verifies; **app feel** switches on the instant feedback pass
+  (`IN`) and, for offline, the offline queue ([recipes/instant.md](../recipes/instant.md)).
+- **Sound** stays off unless the answer is a clear Yes (`sounds/README.md`).
+- **Being found** sets the SEO pass and, without a domain, puts "buy the domain" first in the launch list
+  ([seo/LAUNCH.md](../seo/LAUNCH.md), `SEO-30`).
+- **Proof and persuasion** decide which sections and components from [psychology/](../psychology/README.md) and
+  [landing/](../landing/README.md) are built, only from real proof.
+- **Data and test level** pick the security checklist level and the test level ([security/LEVELS.md](../security/LEVELS.md));
+  **prototype or product** sets how deep the code and cleanup passes go.
 - Everything goes into `proui/DECISIONS.md` under Intake.
 
-If the user says "decide yourself" or is not there, the agent picks the most likely answers from the request,
-writes them at the top of the decisions file, and continues.
+If the user says "decide yourself" or is not there, the agent uses the defaults in `INTAKE.md`, writes them at the
+top of the decisions file under "Assumed", and continues.
+
+---
+
+## Folder coverage
+
+Every folder of ProUI has a stage that reads it, so nothing is skipped. The agent ticks each row in
+`DECISIONS.md` as used or not applicable.
+
+| Stage or pass | Reads |
+| --- | --- |
+| Intake | `templates/workflow/INTAKE.md` |
+| Brief and research | `templates/workflow/BRIEF.md`, `inspiration/`, `references/`, `modes/` |
+| Direction | `style/`, `templates/workflow/DIRECTIONS.md`, `landing/HEROES.md` |
+| Design system | `typography/`, `colors/`, `toolkit/`, `templates/context/`, `templates/brand-guidelines/` |
+| Structure | `blueprints/`, `landing/TEMPLATES.md`, `landing/ANATOMY.md` |
+| Build | `recipes/`, `effects/` (levels, kits, fx, briefs, catalog), `toolkit/ui-libraries.md`, `sounds/` (only on Yes) |
+| Design passes | `rules/` (anti-slop, craft, typography, color, gradients, layout, structure, effects, images, navigation, copy), `psychology/`, `landing/COMMERCE.md` |
+| Behaviour passes | `rules/` (components, forms, dashboards, states, instant, motion, accessibility), `recipes/instant.md` |
+| Production passes | `seo/`, `rules/` (seo, localization, performance, code, security, launch), `production/`, `security/` |
+| Quality check | `commands/`, `scripts/proui-scan.mjs`, `scripts/proui-security-scan.mjs`, `templates/reports/` |
+| GitHub and deploy | `workflow/GITHUB.md`, `templates/github/`, `rules/github/` |
+| Handoff | `templates/workflow/DECISIONS.md`, `assets/` for the README badge |
 
 ---
 
@@ -285,7 +309,7 @@ why). Send the user one short line per finished pass.
 ### Pass: Slop and craft (`SL`, `DC`)
 
 - Run `node scripts/proui-scan.mjs <src>` (`commands/scan.md`) and open every finding in context.
-- Check every page against `SL-01`–`SL-72` and `DC-01`–`DC-20`.
+- Check every page against `SL-01`–`SL-81` and `DC-01`–`DC-20`; eyebrows, subtext under every label and cursor glows go (`SL-16`, `SL-79`, `SL-34`).
 - Hard rules are absolute: `SL-17` (search for `01`, `02`, `/ 05`, `No.`), `SL-43`, `SL-44`, `SL-49`, `CP-14`.
 - Verify: screenshots of every page at desktop and mobile, compared side by side with the chosen direction.
 
@@ -319,6 +343,17 @@ why). Send the user one short line per finished pass.
 - Run `commands/clarify.md` over all text, errors and buttons.
 - Verify: read every button out of context; search for buzzwords, em dashes and "Oops".
 
+### Pass: Psychology and commerce (`PS`, `CM`, sites that sell or collect sign-ups)
+
+- Proof next to the action, real and attributed (`PS-01`, `CM-08`); one recommended plan, an honest anchor and
+  decoy (`PS-03` to `PS-06`); whole-number prices in one format (`CM-05`, `CM-06`).
+- Product pages: the first image alone on white (`CM-01`), shipping and returns early (`CM-09`), the buy button
+  always reachable (`CM-07`). Ads and the landing hero say the same promise (`CM-11`).
+- At most two persuasion techniques per screen (`PS-26`); no fake scarcity, invented numbers, confirmshaming or
+  hard-to-cancel flows (`PS-22` to `PS-25`, `CM-14`, `CM-15`).
+- Guides: [psychology/](../psychology/README.md), [landing/COMMERCE.md](../landing/COMMERCE.md).
+- Verify: every number and review on the page traced to its source; cancel and unsubscribe tried end to end.
+
 ### Pass: Components and forms (`IX`, `FO`)
 
 - Every control with every state; standard controls; overlays by the rules; undo over confirm.
@@ -344,6 +379,17 @@ why). Send the user one short line per finished pass.
 - Verify: throttle to Slow 3G and go offline mid-save in DevTools; make the API return HTML; double-click
   every submit; delete shared, last, parent and paid things with two test accounts.
 
+### Pass: Instant feedback (`IN`)
+
+- Every control answers within 100 ms with a pressed state (`IN-01`, `IN-02`); screens open with content or a
+  skeleton in the real layout, never a blank page or a lone spinner (`IN-03`, `IN-04`, `IN-18`).
+- Likes, saves, toggles and reorders are optimistic with rollback (`IN-05`); buttons that wait show progress and
+  cannot be pressed twice (`IN-06`, `IN-23`); old data stays while new data loads (`IN-07`).
+- Apps people use on the move keep working offline and send later (`IN-08`, `IN-09`), with the shell cached (`IN-10`).
+- Code: [effects/fx/press](../effects/fx/press/), [effects/fx/skeleton](../effects/fx/skeleton/), [recipes/instant.md](../recipes/instant.md).
+- Verify: record a phone tapping every control at 4× CPU slowdown; go offline mid-action and come back; double-tap
+  every submit; open each screen on Slow 3G.
+
 ### Pass: Motion (`MO`, motion recipes, `PF-21`)
 
 - Durations and easings from the tokens; entrances ease-out, moves ease-in-out, exits about 20 % shorter;
@@ -368,7 +414,10 @@ why). Send the user one short line per finished pass.
 - `lang`, `hreflang`, locale formats, language switcher in native names, everything translated.
 - Verify: switch language on a deep page; check long translations.
 
-### Pass: SEO (`SEO`, `PE-05`, `PE-06`)
+### Pass: SEO (`SEO`, `PE-05`, `PE-06`, `seo/`)
+
+- Domain first: the site launches on its own domain, not a free subdomain (`SEO-30`, [seo/LAUNCH.md](../seo/LAUNCH.md)).
+- Answer first in every section, real authors, the next question covered (`SEO-33` to `SEO-35`); no spam tactics (`SEO-36`).
 
 - Unique titles and descriptions, canonical URLs, heading order, alt text, structured data, sitemap.xml,
   robots.txt, no stray `noindex`, clean slugs, internal links, Open Graph and favicons, llms.txt.
@@ -383,6 +432,14 @@ why). Send the user one short line per finished pass.
 - Verify: Lighthouse on mobile for every page type; Core Web Vitals in the green (LCP under 2.5 s, INP under
   200 ms, CLS under 0.1); bundle size noted in `DECISIONS.md`.
 
+### Pass: Code (`CQ`, `production/CODE.md`)
+
+- Read every generated line: security first, then "does it do what was asked", then "can it be half as long"
+  (`CQ-11`). Climb the ladder: platform before library before custom code (`CQ-03`, `CQ-13`).
+- Tests where the risk is: money, permissions, data loss, dates, parsing (`CQ-07`); no silent catch-alls (`CQ-16`).
+- Never cut a security check to save lines (`CQ-12`).
+- Verify: type check, lint and tests pass; the diff of this pass is smaller, not larger.
+
 ### Pass: Security (`SEC`, `security/`)
 
 Follow [security/CHECKLIST.md](../security/CHECKLIST.md):
@@ -392,12 +449,13 @@ Follow [security/CHECKLIST.md](../security/CHECKLIST.md):
    or money between users: also tell the owner to book a professional review.
 2. **Run the scanner:** `node <proui>/scripts/proui-security-scan.mjs . --build <build dir>`. Fix every hard
    finding; read every warning in context (`security/ATTACKS.md` has the fix for each `AT` id).
-3. **Go through the checklist** (B1–B11, and I1–I17 for intermediate). While building, the same rules apply
+3. **Go through the checklist** (B1–B11, and I1–I24 for intermediate), then [the 50](../security/VIBE-CODED-50.md). While building, the same rules apply
    already: secret keys only on the server (`SEC-04`), owner checked on every object (`SEC-27`), admin checked
    on the server (`SEC-28`), allow-listed fields (`SEC-29`), prices from the server (`SEC-30`), atomic
    coupons (`SEC-31`), budgets on paid APIs (`SEC-32`), AI that does not trust prompts (`SEC-33`).
-4. **Run the self-tests** that apply from [security/PROBES.md](../security/PROBES.md), only against localhost or
-   staging, with two test accounts.
+4. **Test at the level chosen in the intake** ([security/LEVELS.md](../security/LEVELS.md)): level 1 scan, level 2
+   code review, level 3 the self-tests from [security/PROBES.md](../security/PROBES.md), only against localhost or
+   staging, with two test accounts. Level 4 is a professional test the owner books (`SEC-54`).
 5. **Write `proui/SECURITY.md`** from [security/REPORT.md](../security/REPORT.md) and add the owner's to-dos
    (rotate leaked keys, set provider budgets) to the handoff.
 

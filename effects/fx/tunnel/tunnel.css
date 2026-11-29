@@ -1,0 +1,6 @@
+/* ProUI fx: 3D tunnel vision */
+.xfx-tunnel { position: relative; height: calc(var(--xfx-tunnel-len, 3) * 100svh); background: var(--bg, #0b0b0c); }
+.xfx-tunnel canvas { position: sticky; top: 0; display: block; width: 100%; height: 100svh; }
+.xfx-tunnel-copy { position: absolute; inset: 0 0 auto; height: 100svh; display: grid; place-items: center; text-align: center; pointer-events: none; color: var(--text, #f2f2f2); }
+.xfx-tunnel-copy > * { pointer-events: auto; max-width: 18ch; }
+@media (prefers-reduced-motion: reduce) { .xfx-tunnel { height: 100svh; } }

@@ -1,6 +1,6 @@
-[Back to ProUI](../README.md) · [Concepts](CONCEPTS.md) · [Resilience](RESILIENCE.md) · [Cleanup](CLEANUP.md) · [Security](../security/README.md)
+<img src="cover.jpg" alt="Production: a checklist beside a server status board" width="100%">
 
-# Production
+[Back to ProUI](../README.md) · [Code quality](CODE.md) · [Concepts](CONCEPTS.md) · [Resilience](RESILIENCE.md) · [Cleanup](CLEANUP.md) · [Security](../security/README.md)
 
 **A site that looks finished in the demo is not finished.** It still has to survive bad Wi-Fi, a double
 tap on "Pay", a deleted post that someone shared, a provider outage and a codebase full of what the agent
@@ -10,12 +10,14 @@ tried and threw away. This folder covers what happens after the design is done.
 | --- | --- |
 | [CONCEPTS.md](CONCEPTS.md) | about 90 engineering terms ("who's gonna tell vibe coders about…") sorted into **now**, **grows** and **big**, each with what it means and what to do for a website or small app |
 | [RESILIENCE.md](RESILIENCE.md) | what bad networks do (11 cases) and what deleting breaks (11 cases), with fixes, a fetch helper with timeout and retry, and tests |
+| [CODE.md](CODE.md) | the code quality pass: interview, the ladder, tests where the risk is, reviewing generated code, with credits |
 | [CLEANUP.md](CLEANUP.md) | the cleanup pass at the end of every project: dead code, duplicates, unused components, overbuilt code, legacy, redundant queries, abandoned files, technical debt |
 
 ## Where it plugs into the workflow
 
 - **Pass: States** checks the resilience cases (`ST-17` to `ST-21`, `FO-20`).
 - **Pass: Launch and legal** checks the **now** column of the concepts (`PE-31`).
+- **Pass: Code** reviews generated code with [CODE.md](CODE.md) (`CQ` rules) before the security pass.
 - **Pass: Cleanup** is the last pass before the quality check and handoff (`PE-32`).
 
 Short commands: `ProUI pass states`, `ProUI pass cleanup`.

@@ -7,7 +7,7 @@
 | Level | Feels like | Allowed | Not allowed |
 | --- | --- | --- | --- |
 | **None** | classic, calm, fast | hover and focus states, button feedback, a simple page fade | scroll animations, animated text, canvas, WebGL |
-| **Subtle** | refined, quietly modern | CSS transitions, one entrance per page, tilt or spotlight cards, a marquee with real content | WebGL, Spline, cursor effects, animated backgrounds |
+| **Subtle** | refined, quietly modern | CSS transitions, one entrance per page, small tilt on cards, a marquee with real content | WebGL, Spline, cursor effects and cursor glows (`SL-34`), animated backgrounds |
 | **Modern** | contemporary, alive | everything in Subtle, one animated headline, one interactive component (gallery, carousel, card stack), one shader or gradient background in the hero, lazy-loaded | more than one GPU canvas per view, effects behind body text, cursor replacements |
 | **Immersive 3D** | an experience | everything in Modern, one 3D hero scene (Spline, R3F, globe, 3D object), one scroll-driven 3D sequence, a matching background | 3D on every section, several WebGL canvases at once, effects that block reading or input |
 

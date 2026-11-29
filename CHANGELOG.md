@@ -1,5 +1,40 @@
 # Changelog
 
+## 5.3.0 (2026-11-29)
+
+Studied from short videos by design, development and marketing creators on Instagram, and from other skill sets.
+
+- **Anti-slop:** the three defaults go. `SL-16` a tiny label above every heading, `SL-34` a glow that follows the
+  cursor and the new `SL-79` subtext under every label are no longer soft; `SL-37` dashes as punctuation. New
+  `SL-80` shipping the first suggestion and `SL-81` the vibe-coded feel. The scanner finds eyebrow classes,
+  pointer-driven glows, spaced dashes, subtitle classes, lone spinners and missing pressed states.
+- **New rulebooks:** Instant Feedback (`IN`, 24 rules: every press answers in 100 ms, skeletons, optimistic actions,
+  offline queue), Persuasion and Psychology (`PS`, 27 rules: proof, anchoring, decoy, pratfall, aesthetic-usability,
+  verbatim, FOMO only when true, no dark patterns), Commerce and Ads (`CM`, 15 rules from a study of 48 brands:
+  product alone on white, sell the promise, compare to the professional, whole-number prices), Code Quality (`CQ`,
+  16 rules inspired by Ponytail, Karpathy's guidelines, Matt Pocock's skills, Impeccable and Condom).
+- **Security:** `SEC-41` to `SEC-54`; `security/LEVELS.md` with four test levels; `security/VIBE-CODED-50.md`
+  maps the fifty holes of vibe-coded apps to rules, attacks and levels; checklist I17 to I24; seven new scanner
+  checks (source maps, open database rules, tokens in localStorage, weak signing secrets, default passwords,
+  `alg: none`, AI tools with admin clients).
+- **SEO:** `SEO-30` to `SEO-36`; new folder `seo/`: how search works, domain first (why GitHub Pages is slow to rank),
+  the launch list, being the answer AI tools quote, and what counts as spam.
+- **New folders:** `landing/` (anatomy of premium landing pages, fourteen hero patterns, ten page types, commerce),
+  `psychology/` (27 effects and the components that carry them, video and ad structure with FOMO at the end).
+- **Effects:** five new plain effects in `effects/fx/` (3D tunnel, image tunnel, genie scroll, press feedback with
+  optimistic toggles, skeletons) with `signature-demo.html`; ten new briefs (fluid simulation hero, physics
+  playground, particle morph, 3D tunnel, genie scroll, full-screen interface hero, liquid glass, shader gradient,
+  liquid chrome logo, products that orbit and swap); `toolkit/ui-libraries.md` (Motion, Kokonut UI, Bklit UI,
+  React Three Fiber, ShaderGradient, liquid glass, liquid-logo); cursor glows removed from levels, kits and presets.
+- **Recipes:** `recipes/instant.md` with pressed states, optimistic actions, an IndexedDB offline queue, an app
+  shell, prefetching and buttons that show their work. `production/CODE.md` for the new code pass.
+- **Workflow:** six intake rounds (style, screens and offline, effects and 3D, sound only on Yes, search and
+  selling, security level and code quality); new passes Psychology and commerce, Instant feedback and Code; a
+  folder coverage table so no folder is skipped. Sounds: Bencho as an option, only on an explicit Yes.
+- **Consistency:** every folder README opens with a cover, a navigation line and one bold sentence. Covers
+  redrawn without the eyebrow crumb and glow, counts read from the repository. New `assets/how-it-works.jpg`,
+  workflow diagram and banner rebuilt (`assets/src/render.py`). 759 rules.
+
 ## 2026-11-28 · SL-78
 
 - `SL-78` pulsing dots and the "coming soon" costume (hard rule), learned from a BrandIt card that used an italic serif line, a pulsing dot and a gradient wash. 653 rules.

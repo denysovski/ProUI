@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Security Rulebook: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/." width="100%">
 
-[All rulebooks](../README.md) · Prefix `SEC` · Production · 40 rules
+[All rulebooks](../README.md) · Prefix `SEC` · Production · 54 rules
 
 **Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/.**
 
@@ -10,7 +10,7 @@ Review this page against SEC-01 to SEC-05.
 Why does SEC-01 matter here?
 ```
 
-## Do · 30
+## Do · 41
 
 What a finished, professional site does.
 
@@ -46,8 +46,19 @@ What a finished, professional site does.
 | `SEC-35` | **Server-side fetches only to allowed hosts** | A feature that fetches a URL given by a user (link previews, imports, webhooks to test) fetches only allow-listed hosts, refuses private, loopback and link-local addresses after resolving and after redirects, and has short timeouts and size limits (AT-52). |
 | `SEC-36` | **Redirect only to your own paths** | `next`, `returnTo` and `callbackUrl` parameters accept only relative paths on the same site (starting with `/`, not `//`), checked against an allow-list; OAuth redirect URIs are registered exactly (AT-42, AT-25). |
 | `SEC-39` | **Verify the email before it counts** | A new account's email is verified before it can receive credits, invite others, send email through the site or become an admin, and before it is linked to an existing account. Otherwise anyone can sign up as someone else or farm free credits (`AT-71`). |
+| `SEC-44` | **Strong, unique signing secrets** <sub>HARD RULE</sub> | JWT and session secrets are long random values (32 bytes or more), different in every environment, stored only on the server and rotated when someone leaves or a leak is suspected. The algorithm is pinned; `none` is rejected (`SEC-09`, `SEC-10`). |
+| `SEC-45` | **Tenant isolation in every query** <sub>HARD RULE</sub> | In apps with teams or organisations, every query is filtered by the tenant as well as the user, ideally enforced by the database (row-level security) so one missing check cannot leak another customer's data (`SEC-27`). |
+| `SEC-46` | **The app's database user has only what it needs** | The application connects with a user that can read and write its own tables, not drop them, create users or read other databases. Migrations run with a separate account. |
+| `SEC-47` | **AI tools act with the user's permissions** <sub>HARD RULE</sub> | Tools and actions an AI feature can call (search records, send email, change data) run with the signed-in user's permissions and go through the same server checks as a normal request. The model never chooses whose data to read (`SEC-33`). |
+| `SEC-48` | **Sensitive data encrypted** | Passwords hashed with a slow algorithm (Argon2id, bcrypt); tokens, health, identity and financial fields encrypted at rest; backups encrypted; everything encrypted in transit (`SEC-01`). |
+| `SEC-49` | **Audit log for important actions** | Sign-ins, failed sign-ins, role changes, exports, deletions, payments and admin actions are written to a log with who, what and when, without passwords or tokens (`SEC-26`). |
+| `SEC-50` | **Monitoring and alerts** | Errors, sudden traffic, failed sign-in spikes, provider spend and uptime are watched, and someone gets a message when they cross a limit (`SEC-32`). |
+| `SEC-51` | **Backups you have restored** | Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan. |
+| `SEC-52` | **Internal dashboards behind sign-in** | Admin panels, analytics, queues, feature flags and database consoles are never on a public URL without authentication, and are not linked or indexed. |
+| `SEC-53` | **Build logs and CI without secrets** | Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run. |
+| `SEC-54` | **Pick a test level and run it** | Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data. |
 
-## Don't · 10
+## Don't · 13
 
 What never ships.
 
@@ -63,6 +74,9 @@ What never ships.
 | `SEC-37` | **File paths and shell commands from input** | Never build a file path, an archive entry path or a shell command from user input. Map IDs to stored paths, check that resolved paths stay inside their folder, and call programs with `execFile` and an argument array (AT-04, AT-51). |
 | `SEC-38` | **Session tokens in localStorage** <sub>HARD RULE</sub> | Never keep session or refresh tokens in `localStorage` or `sessionStorage`: any script on the page, including an XSS or a compromised third-party script, can read them. Use `HttpOnly`, `Secure`, `SameSite` cookies set by the server (`SEC-09`). |
 | `SEC-40` | **Public storage buckets** <sub>HARD RULE</sub> | Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `PE-25`). |
+| `SEC-41` | **Source maps and debug pages in production** <sub>HARD RULE</sub> | Public `.map` files, `/debug`, `/_next/static/*.map`, test routes, GraphQL playgrounds and framework error overlays on the live site. They hand an attacker the code and the internals. Turn them off in the production build and check the deployed URL. |
+| `SEC-42` | **Public test and staging environments** | Preview, staging and test deployments reachable by anyone and indexed by search engines, often with real data, debug mode and weaker auth. Protect them with a password or the host's access control and `noindex`, and never copy production data into them. |
+| `SEC-43` | **Default and shared credentials** <sub>HARD RULE</sub> | Admin accounts, database users and dashboards left with the default or a shared password. Change every default before launch, one account per person, two-factor sign-in on every admin and provider account. |
 
 ## How to check
 
@@ -78,6 +92,6 @@ What never ships.
 
 ---
 
-Previous: [Performance Rulebook](../performance/README.md) · Next: [GitHub Workflow Rulebook](../github/README.md)
+Previous: [Performance Rulebook](../performance/README.md) · Next: [Code Quality Rulebook](../code/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>

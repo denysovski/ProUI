@@ -89,6 +89,6 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 
 ---
 
-Previous: [States Rulebook](../states/README.md) · Next: [Accessibility Rulebook](../accessibility/README.md)
+Previous: [Instant Feedback Rulebook](../instant/README.md) · Next: [Accessibility Rulebook](../accessibility/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>

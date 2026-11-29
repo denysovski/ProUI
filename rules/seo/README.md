@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="SEO Rulebook: Being found: technical SEO, content signals, structured data and what search engines penalise." width="100%">
 
-[All rulebooks](../README.md) · Prefix `SEO` · Production · 29 rules
+[All rulebooks](../README.md) · Prefix `SEO` · Production · 36 rules
 
 **Being found: technical SEO, content signals, structured data and what search engines penalise.**
 
@@ -10,7 +10,7 @@ Review this page against SEO-01 to SEO-05.
 Why does SEO-01 matter here?
 ```
 
-## Do · 22
+## Do · 28
 
 What a finished, professional site does.
 
@@ -38,8 +38,14 @@ What a finished, professional site does.
 | `SEO-22` | **Show who is behind the site** | About, contact and author information make the site trustworthy to people and search engines. |
 | `SEO-23` | **Local business consistency** | Local businesses keep name, address and phone identical on the site, Google Business Profile and directories, and add LocalBusiness schema with opening hours. |
 | `SEO-24` | **Accurate sitemap dates** | `lastmod` in the sitemap changes only when the page content really changes. |
+| `SEO-30` | **Own domain before launch** | Buy the domain first and launch on it. A free `github.io`, `vercel.app` or `netlify.app` address works, but it builds trust and links for someone else's domain, can be slow to get indexed, and every link breaks the day you move. Point the custom domain at the host from day one. |
+| `SEO-31` | **Submit to Google and Bing** | Verify the domain in Google Search Console and Bing Webmaster Tools, submit the sitemap in both, request indexing for the home page and key pages, and check the coverage report a week later (`SEO-15`). |
+| `SEO-32` | **A Google Business Profile for local businesses** | Shops, restaurants, studios and services with a place or an area get a verified Business Profile with the same name, address, phone and hours as the site, real photos and categories (`SEO-23`). |
+| `SEO-33` | **Answer first, for search and for AI** | Pages and sections open with the direct answer in one or two sentences, then the detail. Search snippets and AI answer engines quote the page that answers fastest and most clearly. |
+| `SEO-34` | **Be where the answers are found** | Publish genuinely helpful, short answers where people and AI tools already look: an answer-first LinkedIn article, a real reply in a Reddit thread, a guide on a respected platform, each linking back. Borrowed authority brings visibility before your own domain has any. |
+| `SEO-35` | **Write for the question people will ask next** | Pages that answer the question next season will bring ("Best X in 2027", "What changes in 2027") get indexed and linked before the competition writes them. Keep them honest and update them. |
 
-## Don't · 7
+## Don't · 8
 
 What never ships.
 
@@ -52,6 +58,7 @@ What never ships.
 | `SEO-27` | **Keyword stuffing and hidden text** | No repeated keywords for search engines, no text hidden from people. Write for readers. |
 | `SEO-28` | **Doorway pages** | No near-identical pages for every city or keyword. One good page per real offer. |
 | `SEO-29` | **Orphan pages** | Every page that should rank is linked from at least one other page and listed in the sitemap. |
+| `SEO-36` | **Spam on other people's sites** <sub>HARD RULE</sub> | Mass-posted links, AI-written answers that do not answer, fake reviews, and pages placed on other domains only to rank. Google treats it as site reputation abuse, and communities ban it. |
 
 ## How to check
 

@@ -1,41 +1,54 @@
-<!doctype html>
-<html><head><meta charset="utf-8">
-<style>
-  @import url('https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap');
-  * { box-sizing: border-box; margin: 0; }
-  body { width: 1600px; background: #0B0B0D; color: #EDEDEF; font-family: 'General Sans', system-ui, sans-serif; padding: 72px 80px 80px; }
-  .top { display: flex; justify-content: space-between; align-items: end; margin-bottom: 48px; }
-  h1 { font-size: 44px; font-weight: 600; letter-spacing: -0.02em; }
-  h1 span { color: #FF5A1F; }
-  .legend { display: flex; gap: 28px; font-size: 15px; color: #8B8B93; }
-  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
-  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; margin-bottom: 40px; }
-  .cell { display: flex; align-items: stretch; }
-  .card { flex: 1; background: #141417; border: 1px solid #26262B; border-radius: 16px; padding: 22px 22px 24px; min-height: 176px; }
-  .card.cp { background: #1A120D; border-color: #FF5A1F; }
-  .card.pass { background: #10141A; border-color: #2B3A52; }
-  .kind { font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: #6C6C74; margin-bottom: 14px; }
-  .cp .kind { color: #FF8A5B; }
-  .pass .kind { color: #7FA6E0; }
-  .title { font-size: 22px; font-weight: 600; margin-bottom: 10px; letter-spacing: -0.01em; }
-  .desc { font-size: 15px; line-height: 1.45; color: #A1A1AA; }
-  .arrow { width: 36px; flex: none; display: grid; place-items: center; color: #4A4A52; font-size: 22px; }
-  .cell:last-child .arrow { display: none; }
-  .turn { text-align: right; color: #4A4A52; font-size: 15px; margin: -26px 0 14px; padding-right: 8px; }
-  .foot { margin-top: 8px; display: flex; justify-content: space-between; font-size: 15px; color: #6C6C74; }
-  .foot b { color: #EDEDEF; font-weight: 500; }
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><style>
+body{width:1600px;height:1100px;padding:64px 72px}
+.grid{opacity:.25}
+.top{position:relative;display:flex;justify-content:space-between;align-items:end;margin-bottom:40px}
+h1{font:700 52px/1 Bricolage;letter-spacing:-.035em}
+h1 b{color:var(--blue);font-weight:700}
+.legend{display:flex;gap:26px;font-size:15px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:9px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.row{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:36px;margin-bottom:34px}
+.card{position:relative;background:#12151c;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px 22px 24px;min-height:184px}
+.card.cp{border-color:var(--blue);background:rgba(59,109,255,.10)}
+.card.pass{background:#0f1218;border-style:dashed;border-color:rgba(255,255,255,.18)}
+.card:not(:last-child):after{content:"";position:absolute;right:-28px;top:50%;width:20px;height:2px;background:rgba(255,255,255,.18)}
+.card:not(:last-child):before{content:"";position:absolute;right:-29px;top:calc(50% - 4px);width:8px;height:8px;border-top:2px solid rgba(255,255,255,.18);border-right:2px solid rgba(255,255,255,.18);transform:rotate(45deg)}
+.title{display:flex;align-items:center;gap:12px;font:700 23px/1.1 Bricolage;letter-spacing:-.015em;margin-bottom:12px}
+.title i{width:13px;height:13px;transform:rotate(45deg);background:var(--blue);border:1.5px solid var(--blue2);flex:none}
+.desc{font-size:15.5px;line-height:1.45;color:#aeb4c3}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips .chip{font-size:11.5px;padding:5px 9px}
+.foot{position:relative;margin-top:6px;display:flex;justify-content:space-between;font-size:15px;color:#6f7686}
+.foot b{color:var(--text);font-weight:500;font-family:JB;font-size:14px}
 </style></head><body>
+<div class="grid"></div>
 <div class="top">
-  <h1><span>X</span>Slop workflow</h1>
-  <div class="legend"><span><i style="background:#26262B"></i>Stage the agent runs</span><span><i style="background:#FF5A1F"></i>Checkpoint: you choose</span><span><i style="background:#2B3A52"></i>Passes and shipping</span></div>
+  <h1>The Pro<b>UI</b> workflow</h1>
+  <div class="legend"><span><i style="background:#12151c;border:1px solid rgba(255,255,255,.2)"></i>The agent works</span><span><i style="background:var(--blue)"></i>Checkpoint: you choose</span><span><i style="border:1.5px dashed rgba(255,255,255,.35)"></i>Passes and shipping</span></div>
 </div>
-
-<div class="row"><div class="cell"><div class="card cp"><div class="kind">Checkpoint</div><div class="title">Intake questions</div><div class="desc">Kind of site, feel, effect level, colours, action, tech, content.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">Brief</div><div class="desc">What the site is, for whom, the one main action, the mode. PRODUCT.md.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">Research</div><div class="desc">8–15 real designs from galleries, Mobbin, Dribbble and the Pinterest board.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card cp"><div class="kind">Checkpoint</div><div class="title">Direction</div><div class="desc">Three or four directions named after style keywords, with screenshots.</div></div><div class="arrow">→</div></div></div>
-<div class="turn">↓ continues</div>
-<div class="row"><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">Design system</div><div class="desc">Type, OKLCH colours, gradient, effects from the library.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card cp"><div class="kind">Checkpoint</div><div class="title">Type and colour</div><div class="desc">Specimens side by side; the chosen tokens go into the code.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">Structure</div><div class="desc">Sitemap, sections per page, states, the signature moment.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card cp"><div class="kind">Checkpoint</div><div class="title">Outline</div><div class="desc">Add, remove or reorder sections before anything is built.</div></div><div class="arrow">→</div></div></div>
-<div class="turn">↓ continues</div>
-<div class="row"><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">First screen</div><div class="desc">The hero and the next section built for real, desktop and mobile.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card cp"><div class="kind">Checkpoint</div><div class="title">Approve the look</div><div class="desc">Keep going in this direction, or adjust first.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card"><div class="kind">Stage</div><div class="title">Build the rest</div><div class="desc">Page by page with the recipes and toolkit, real content only.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card pass"><div class="kind">Passes</div><div class="title">Design passes</div><div class="desc">Anti-slop, craft, type, colour, layout, effects, images, copy.</div></div><div class="arrow">→</div></div></div>
-<div class="turn">↓ continues</div>
-<div class="row"><div class="cell"><div class="card pass"><div class="kind">Passes</div><div class="title">Behaviour passes</div><div class="desc">Components, forms, states, motion, accessibility, product UI.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card pass"><div class="kind">Passes</div><div class="title">Production passes</div><div class="desc">SEO, performance, security, launch essentials and legal.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card pass"><div class="kind">Shipping</div><div class="title">Quality and GitHub</div><div class="desc">Scored critique and audit, CI and quality gates, deploy from main.</div></div><div class="arrow">→</div></div><div class="cell"><div class="card pass"><div class="kind">Shipping</div><div class="title">Handoff</div><div class="desc">Live link, DESIGN.md from the build, what still needs real content.</div></div><div class="arrow">→</div></div></div>
-<div class="foot"><span>Every decision is saved in <b>proui/DECISIONS.md</b>, so any session can continue with <b>ProUI continue</b>.</span><span>github.com/denysovski/ProUI</span></div>
+<div class="row">
+  <div class="card cp"><div class="title"><i></i>Intake</div><div class="desc">Six short rounds of questions before anything is drawn.</div><div class="chips"><span class="chip">style</span><span class="chip">screens</span><span class="chip">effects</span><span class="chip">sound</span><span class="chip">SEO</span><span class="chip">security</span></div></div>
+  <div class="card"><div class="title">Brief</div><div class="desc">What the site is, for whom, the one main action, the mode, the effect budget.</div></div>
+  <div class="card"><div class="title">Research</div><div class="desc">Eight to fifteen real designs from galleries, studies and award sites.</div></div>
+  <div class="card cp"><div class="title"><i></i>Direction</div><div class="desc">Three or four directions named after style keywords, shown as pictures.</div></div>
+</div>
+<div class="row">
+  <div class="card"><div class="title">Design system</div><div class="desc">Type pair on a specimen, OKLCH colours, spacing, radius, motion tokens.</div></div>
+  <div class="card cp"><div class="title"><i></i>Type and colour</div><div class="desc">Specimens side by side; the chosen tokens go into the code.</div></div>
+  <div class="card"><div class="title">Structure</div><div class="desc">Sitemap, landing anatomy, hero pattern, every state, the signature moment.</div></div>
+  <div class="card cp"><div class="title"><i></i>Outline</div><div class="desc">Add, remove or reorder sections before anything is built.</div></div>
+</div>
+<div class="row">
+  <div class="card"><div class="title">First screen</div><div class="desc">The hero and the next section, built for real on phone and desktop.</div></div>
+  <div class="card cp"><div class="title"><i></i>Approve the look</div><div class="desc">Keep going in this direction, or adjust first.</div></div>
+  <div class="card"><div class="title">Build the rest</div><div class="desc">Page by page with recipes and effects, real content only, nothing waits.</div></div>
+  <div class="card pass"><div class="title">Design passes</div><div class="desc">Anti-slop, type, colour, layout, effects, images, copy, psychology.</div></div>
+</div>
+<div class="row">
+  <div class="card pass"><div class="title">Behaviour passes</div><div class="desc">Components, forms, states, instant feedback, motion, accessibility.</div></div>
+  <div class="card pass"><div class="title">Production passes</div><div class="desc">SEO, performance, code review, security at the chosen test level, launch.</div></div>
+  <div class="card pass"><div class="title">Quality and GitHub</div><div class="desc">Scored critique and audit, cleanup, CI with quality gates, deploy.</div></div>
+  <div class="card pass"><div class="title">Handoff</div><div class="desc">Live link, DESIGN.md from the build, the owner's to-do list.</div></div>
+</div>
+<div class="foot"><span>Every decision is saved in <b>proui/DECISIONS.md</b>, so any session continues with <b>ProUI continue</b>.</span><span class="mono">github.com/denysovski/ProUI</span></div>
 </body></html>

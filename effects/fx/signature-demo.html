@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI fx: tunnels, genie and instant feedback</title>
+<link rel="stylesheet" href="tunnel/tunnel.css">
+<link rel="stylesheet" href="image-tunnel/image-tunnel.css">
+<link rel="stylesheet" href="genie-scroll/genie-scroll.css">
+<link rel="stylesheet" href="press/press.css">
+<link rel="stylesheet" href="skeleton/skeleton.css">
+<style>
+  :root { --bg: #0b0b0c; --text: #f2f1ee; --accent: #e8401c; --font-body: "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.45 var(--font-body); }
+  h1, h2 { margin: 0; font-weight: 500; letter-spacing: -.03em; line-height: .95; }
+  .intro { min-height: 70svh; display: grid; align-content: end; padding: 26px; }
+  .intro h1 { font-size: clamp(48px, 9vw, 150px); max-width: 12ch; }
+  .xfx-tunnel-copy h2 { font-size: clamp(40px, 7vw, 110px); }
+  .light { background: #f2f1ee; color: #0b0b0c; --bg: #f2f1ee; --text: #0b0b0c; }
+  .genie-card { display: grid; align-content: center; padding: 26px; background: var(--accent); color: #fff; }
+  .genie-card h2 { font-size: clamp(44px, 8vw, 130px); max-width: 10ch; }
+  .after { min-height: 80svh; padding: 26px; display: grid; align-content: center; }
+  .after h2 { font-size: clamp(36px, 5vw, 80px); }
+  .ui { padding: 12vh 26px; display: grid; gap: 28px; max-width: 760px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .btn { font: 500 16px/1 var(--font-body); padding: 14px 20px; border-radius: 12px; border: 0; background: #0b0b0c; color: #fff; cursor: pointer; }
+  .btn.line { background: transparent; color: #0b0b0c; box-shadow: inset 0 0 0 1px #0b0b0c33; }
+  .orders { display: grid; gap: 10px; }
+  .order { display: grid; grid-template-columns: 56px 1fr auto; gap: 14px; align-items: center; padding: 12px; border-radius: 12px; background: #fff; }
+  .order .thumb { width: 56px; height: 56px; border-radius: 8px; background: linear-gradient(135deg, #d9cfc0, #8a7a6a); }
+  .order p { margin: 0; }
+  .order .muted { opacity: .6; font-size: 14px; }
+</style>
+</head>
+<body>
+<section class="intro"><h1>Fly through the work</h1></section>
+
+<section class="xfx-tunnel" data-xfx-tunnel data-shape="square" data-length="2.5">
+  <canvas></canvas>
+  <div class="xfx-tunnel-copy"><h2>Twelve years of projects</h2></div>
+</section>
+
+<section class="xfx-itunnel" data-xfx-itunnel aria-label="Selected projects">
+  <div class="xfx-itunnel-view"><div class="xfx-itunnel-world" id="itw"></div></div>
+</section>
+
+<div class="xfx-genie" data-xfx-genie data-target="50">
+  <section class="xfx-genie-card genie-card"><h2>This chapter folds away</h2></section>
+</div>
+<section class="after"><h2>And the next one is already here.</h2></section>
+
+<section class="light">
+  <div class="ui" data-xfx-press-all>
+    <h2 style="font-size:clamp(32px,4vw,56px)">Nothing waits for the server</h2>
+    <div class="row">
+      <button class="btn" data-xfx-press>Press and hold</button>
+      <button class="btn line" data-xfx-press data-xfx-toggle aria-pressed="false">Save <span data-count>41</span></button>
+      <button class="btn line" data-xfx-press id="reload">Load orders again</button>
+    </div>
+    <div class="orders" id="orders"></div>
+  </div>
+</section>
+
+<script>
+  // generated images instead of photos
+  const tones = [['#c9b8a5', '#3b2f27'], ['#9fb3c8', '#1e2a38'], ['#e8401c', '#2a0d05'], ['#d6d1c4', '#4a4a44'], ['#b7c7a3', '#26331d'], ['#e9d8c4', '#7a5c3e']];
+  const svg = (a, b, i) => 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><circle cx="${120 + i * 23 % 180}" cy="160" r="${60 + i * 7 % 40}" fill="${b}" opacity=".35"/></svg>`);
+  document.getElementById('itw').innerHTML = Array.from({ length: 16 }, (_, i) => { const [a, b] = tones[i % tones.length]; return `<a href="#project-${i + 1}"><img src="${svg(a, b, i)}" alt="Project ${i + 1}"></a>`; }).join(''); // proui-ignore SEC-06 generated demo markup, no user input
+  // orders region: real layout first, data after a fake slow request
+  const region = document.getElementById('orders');
+  const template = () => Array.from({ length: 3 }, () => `<div class="order"><div class="thumb"></div><div><p>Order name placeholder</p><p class="muted">Delivery date</p></div><p>€00</p></div>`).join('');
+  region.innerHTML = template(); // proui-ignore SEC-06 static template
+  const render = (el, data) => { el.innerHTML = data.map((o) => `<div class="order"><div class="thumb"></div><div><p>${o.name}</p><p class="muted">${o.when}</p></div><p>€${o.price}</p></div>`).join(''); }; // proui-ignore SEC-06 demo data, not user input
+  const slow = () => new Promise((r) => setTimeout(() => r([{ name: 'Linen shirt, sand', when: 'Arrives Thursday', price: 89 }, { name: 'Wool scarf', when: 'Arrives Friday', price: 54 }, { name: 'Leather tote', when: 'Shipped', price: 210 }]), 1200));
+</script>
+<script src="tunnel/tunnel.js"></script>
+<script src="image-tunnel/image-tunnel.js"></script>
+<script src="genie-scroll/genie-scroll.js"></script>
+<script src="press/press.js"></script>
+<script src="skeleton/skeleton.js"></script>
+<script>
+  xfxLoad(region, slow, render, null);
+  document.getElementById('reload').addEventListener('click', () => xfxLoad(region, slow, render, null));
+</script>
+</body>
+</html>

@@ -13,6 +13,19 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..')
 TMP = os.path.join(os.path.dirname(os.path.abspath(__file__)), '_html')
 os.makedirs(TMP, exist_ok=True)
 
+def _count_rules():
+    books = rules = 0
+    for f in os.listdir(os.path.join(ROOT, 'rules')):
+        j = os.path.join(ROOT, 'rules', f, 'rulebook.json')
+        if os.path.exists(j): books += 1; rules += len(json.load(open(j))['rules'])
+    return books, rules
+N_BOOKS, N_RULES = _count_rules()
+N_FX = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path.isdir(os.path.join(ROOT, 'effects', 'fx', d)))
+N_BRIEFS = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if f.endswith('.md') and f != 'README.md')
+N_STUDIES = sum(1 for l in open(os.path.join(ROOT, 'inspiration', 'site-studies', 'README.md')) if l.startswith('| ['))
+N_COMMANDS = sum(1 for f in os.listdir(os.path.join(ROOT, 'commands')) if f.endswith('.md') and f != 'README.md')
+N_PASSES = sum(1 for l in open(os.path.join(ROOT, 'workflow', 'WORKFLOW.md')) if l.startswith('### Pass:'))
+
 def ff(name, path, weight='400', extra=''):
     return f"@font-face{{font-family:{name};src:url(file://{NM}/{path}) format('woff2');font-weight:{weight};{extra}}}"
 
@@ -31,12 +44,9 @@ CSS = FONTS + """
 --text:#f4f5f8;--muted:#9aa1b2;--blue:#3b6dff;--blue2:#7da0ff;--green:#5ee09a;--red:#ff8a8a}
 *{box-sizing:border-box;margin:0;padding:0}
 body{width:1600px;height:560px;background:var(--bg);color:var(--text);font-family:Hanken;overflow:hidden;position:relative}
-.glow{position:absolute;right:-160px;top:-300px;width:1100px;height:900px;background:radial-gradient(closest-side,rgba(59,109,255,.20),transparent 70%)}
 .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:40px 40px;mask:radial-gradient(ellipse 60% 90% at 72% 50%,#000,transparent 75%);opacity:.6}
 .left{position:absolute;left:84px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center}
-.crumb{font:500 15px JB;letter-spacing:.06em;color:var(--blue2);text-transform:uppercase}
-.crumb span{color:#5d6475}
-h1{font-family:Bricolage;font-weight:700;font-size:var(--h,88px);line-height:.95;letter-spacing:-.04em;margin-top:22px}
+h1{font-family:Bricolage;font-weight:700;font-size:var(--h,88px);line-height:.95;letter-spacing:-.04em}
 .lede{font-size:23px;line-height:1.4;color:#c9ced9;margin-top:22px;max-width:600px}
 .chips{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap}
 .chip{font:500 14px JB;color:#cfd3dd;border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:8px 14px;background:rgba(255,255,255,.03);letter-spacing:.02em}
@@ -106,8 +116,8 @@ def sk_workflow():
 
 def sk_rules():
     rows = [('SL-17', 'dont', 'Decorative counting'), ('TY-26', 'do', 'Test the pair on a specimen'), ('CL-23', 'dont', 'Garish colour'),
-            ('PE-23', 'do', 'Consent before tracking'), ('MO-29', 'do', 'One transition for filtering'), ('ST-02', 'do', 'Loading state')]
-    s = lbl(36, 26, 'rules / anti-slop · typography · colour · launch · motion · states')
+            ('PE-23', 'do', 'Consent before tracking'), ('IN-01', 'do', 'Every press answers within 100 ms'), ('PS-22', 'dont', 'Fake scarcity and fake timers')]
+    s = lbl(36, 26, f'{N_BOOKS} rulebooks · {N_RULES} rules')
     for i, (id_, k, t) in enumerate(rows):
         y = 62 + i * 54
         s += f'<div class="a" style="left:36px;top:{y}px;width:648px;height:44px;display:grid;grid-template-columns:76px 60px 1fr;align-items:center;border-top:1px solid var(--line);{"background:rgba(59,109,255,.08);box-shadow:inset 2px 0 0 #3b6dff;" if i==1 else ""}padding-left:12px"><code class="mono" style="font-size:14px;color:#cfd3dd">{id_}</code><span class="tag {k}">{"Do" if k=="do" else "Don\'t"}</span><span style="font-size:17px">{t}</span></div>'
@@ -126,7 +136,7 @@ def sk_effects():
     return s + cursor(640, 210)
 
 def sk_fx():
-    names = ['Progressive blur', 'Scroll fade', 'Expanding panels', 'Stack scroll', 'Coverflow', 'Theme toggle', 'Roll link', 'Gooey', 'Scroll draw', 'Progress ring', 'Count up', 'Filter swap']
+    names = ['Progressive blur', 'Scroll fade', 'Expanding panels', 'Stack scroll', 'Coverflow', 'Theme toggle', 'Roll link', 'Gooey', 'Scroll draw', 'Tunnel', 'Skeleton', 'Press']
     s = ''
     for i, n in enumerate(names):
         c, r = i % 4, i // 4
@@ -143,9 +153,9 @@ def sk_fx():
              '<div class="a mono" style="left:18px;top:24px;font-size:20px;color:#dfe3ec">r<span style="position:relative;top:-6px">o</span>ll</div>',
              '<div class="a" style="left:40px;top:18px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.3)"></div><div class="a" style="left:70px;top:24px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.3)"></div>',
              '<svg class="a" style="left:14px;top:14px" width="128" height="48"><path d="M2 40 C30 0 60 50 90 14 S120 20 126 8" fill="none" stroke="#dfe3ec" stroke-width="2.5" stroke-dasharray="120 200"/></svg>',
-             '<svg class="a" style="left:56px;top:12px" width="48" height="48"><circle cx="24" cy="24" r="19" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="4"/><circle cx="24" cy="24" r="19" fill="none" stroke="#7da0ff" stroke-width="4" stroke-dasharray="80 200" transform="rotate(-90 24 24)"/></svg>',
-             '<div class="a mono" style="left:22px;top:18px;font-size:30px;color:#dfe3ec;font-weight:500">1 290</div>',
-             ''.join(f'<div class="a" style="left:{14+k*44}px;top:{18+(6 if k==2 else 0)}px;width:38px;height:36px;border-radius:5px;background:rgba(255,255,255,{.08 if k==2 else .22})"></div>' for k in range(3))][i]
+             ''.join(f'<div class="a" style="left:{78-w/2:.0f}px;top:{36-w*.17:.0f}px;width:{w:.0f}px;height:{w*.34:.0f}px;border:1.5px solid rgba(255,255,255,{.12+k*.08});border-radius:3px"></div>' for k, w in enumerate((124, 86, 56, 34, 18))),
+             '<div class="a" style="left:14px;top:16px;width:30px;height:30px;border-radius:6px;background:rgba(255,255,255,.12)"></div>' + ''.join(f'<div class="a" style="left:52px;top:{18+k*12}px;width:{90-k*24}px;height:7px;border-radius:4px;background:rgba(255,255,255,.14)"></div>' for k in range(3)),
+             '<div class="a" style="left:34px;top:18px;width:88px;height:36px;border-radius:10px;background:#dfe3ec;transform:scale(.94)"></div><div class="a mono" style="left:58px;top:28px;font-size:13px;color:#0b0d12">Save</div>'][i]
         s += f'<div class="a" style="left:{x}px;top:{y}px;width:156px;height:112px">{g}<div class="a" style="left:14px;top:80px;font-size:13.5px;color:#cfd3dd">{n}</div></div>'
     return s + cursor(310, 92)
 
@@ -327,6 +337,90 @@ def sk_assets():
     s += box(30, 236, 536, 140) + ''.join(f'<div class="a" style="left:{54+i*100}px;top:290px;width:70px;height:34px;border-radius:8px;border:1.5px solid {"#3b6dff" if i in (3,4) else "var(--wire)"}"></div>' for i in range(5))
     return s
 
+def sk_landing():
+    s = box(30, 22, 400, 360)
+    s += ln(50, 40, 60) + ln(290, 40, 40, 's') + ln(340, 40, 40, 's') + '<div class="pill" style="left:380px;top:34px;width:40px;height:20px"></div>'
+    s += ln(110, 86, 220, 't') + ln(140, 110, 160, 't') + ln(130, 136, 180, 's') + '<div class="pill" style="left:186px;top:158px;width:68px;height:22px"></div>'
+    for i in range(5): s += f'<div class="a" style="left:{62+i*70}px;top:200px;width:48px;height:10px;border-radius:5px;background:rgba(255,255,255,.12)"></div>'
+    s += box(50, 228, 180, 136, 'border-color:#3b6dff;background:rgba(59,109,255,.12)') + box(240, 228, 170, 64) + box(240, 300, 80, 64) + box(330, 300, 80, 64)
+    s += sel(42, 76, 376, 112, 'Hero · one promise')
+    rows = ['Navigation', 'Hero', 'Proof bar', 'How it works', 'Features bento', 'Proof in depth', 'Pricing', 'FAQ', 'Final call']
+    for i, r in enumerate(rows):
+        on = i in (1, 4)
+        s += f'<div class="a" style="left:470px;top:{28+i*39}px;display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;border-radius:3px;background:{"#3b6dff" if on else "rgba(255,255,255,.2)"}"></span><span style="font-size:16px;color:{"#f4f5f8" if on else "#aeb4c3"}">{r}</span></div>'
+    return s + cursor(360, 150)
+
+def sk_psychology():
+    s = ''
+    plans = [('Starter', '19', False), ('Studio', '49', True), ('Team', '129', False)]
+    for i, (n, p, on) in enumerate(plans):
+        x = 30 + i * 150
+        s += box(x, 40 if not on else 26, 138, 250 if not on else 278, 'border-color:#3b6dff;background:rgba(59,109,255,.12)' if on else '')
+        if on: s += f'<div class="a mono" style="left:{x+14}px;top:38px;font-size:11px;color:#dfe7ff;background:#3b6dff;border-radius:999px;padding:3px 9px">Most chosen</div>'
+        s += txt(x + 14, 78, n, 15, 'color:#cfd3dd') + txt(x + 14, 104, f'{p} EUR', 30, 'font-family:Bricolage;font-weight:700;letter-spacing:-.03em')
+        for k in range(4): s += ln(x + 14, 160 + k * 22, 100 - k * 10, 's')
+    s += box(30, 316, 438, 66) + txt(48, 330, '4.8', 26, 'font-family:Bricolage;font-weight:700') + txt(96, 334, '2 100 reviews · real, attributed', 15, 'color:#aeb4c3')
+    s += lbl(500, 30, 'Honest by default')
+    for i, (t, ok) in enumerate([('Anchor', 1), ('Decoy', 1), ('Social proof', 1), ('Pratfall', 1), ('Fake timer', 0), ('Invented crowd', 0)]):
+        s += f'<div class="a" style="left:500px;top:{66+i*48}px;display:flex;align-items:center;gap:12px"><span class="tag {"do" if ok else "dont"}">{"Do" if ok else "Don&#39;t"}</span><span style="font-size:16px">{t}</span></div>'
+    return s + cursor(250, 220)
+
+def sk_seo():
+    s = box(30, 26, 430, 46, 'border-radius:999px') + txt(56, 38, 'kitchen renovation brno', 16, 'color:#cfd3dd')
+    for i in range(4):
+        y = 96 + i * 72; on = i == 0
+        s += f'<div class="a mono" style="left:44px;top:{y}px;font-size:12px;color:{"#7da0ff" if on else "#6f7686"}">{"studio-kuchyne.cz" if on else "example result"}</div>'
+        s += ln(44, y + 22, 300 if on else 260, 't' if on else '') + ln(44, y + 46, 360, 's')
+    s += sel(36, 90, 420, 70, 'own domain · answer first')
+    s += lbl(500, 30, 'Launch list')
+    for i, (t, on) in enumerate([('Domain bought', 1), ('HTTPS, one address', 1), ('Sitemap, robots', 1), ('Search Console', 1), ('Bing Webmaster', 0), ('Business Profile', 0)]):
+        s += f'<div class="a" style="left:500px;top:{66+i*48}px;display:flex;align-items:center;gap:12px"><span style="width:18px;height:18px;border-radius:5px;border:1.5px solid {"#3b6dff" if on else "var(--wire)"};background:{"#3b6dff" if on else "transparent"}"></span><span style="font-size:16px;color:{"#f4f5f8" if on else "#aeb4c3"}">{t}</span></div>'
+    return s + cursor(400, 150)
+
+def sk_security():
+    s = lbl(30, 24, 'Test levels')
+    for i, (n, t) in enumerate([('1', 'Automated scan'), ('2', 'Code review'), ('3', 'Attack your own site'), ('4', 'Professional test')]):
+        on = i < 3
+        s += f'<div class="a" style="left:30px;top:{58+i*62}px;width:330px;height:50px;border-radius:10px;border:1.5px solid {"#3b6dff" if i==2 else "var(--wire)"};background:{"rgba(59,109,255,.12)" if i==2 else "rgba(255,255,255,.03)"};display:flex;align-items:center;gap:14px;padding-left:14px"><span class="mono" style="width:26px;height:26px;border-radius:7px;display:grid;place-items:center;font-size:13px;background:{"#3b6dff" if on else "#1b2030"}">{n}</span><span style="font-size:16px">{t}</span></div>'
+    s += box(390, 30, 300, 344)
+    for i, (a, t, h) in enumerate([('SEC-27', 'owner checked', 0), ('SEC-30', 'price from server', 0), ('SEC-04', 'no keys in client', 0), ('SEC-20', 'webhook verified', 0), ('SEC-38', 'token in localStorage', 1), ('SEC-41', 'source maps public', 1)]):
+        s += f'<div class="a" style="left:408px;top:{50+i*52}px;display:grid;grid-template-columns:76px 1fr;gap:8px;align-items:center;width:270px"><code class="mono" style="font-size:13px;color:{"#ff8a8a" if h else "#5ee09a"}">{a}</code><span style="font-size:15px;color:#cfd3dd">{t}</span></div>'
+    s += txt(30, 320, 'The 50 vibe-coded holes, mapped', 15, 'color:#9aa1b2')
+    return s + cursor(320, 200)
+
+def sk_production():
+    s = lbl(30, 24, 'Code quality ladder')
+    for i, t in enumerate(['Does it need to exist?', 'Does the platform do it?', 'Does the project have it?', 'A small library?', 'Then write it, short']):
+        on = i == 1
+        s += f'<div class="a" style="left:{30+i*16}px;top:{58+i*58}px;width:{330-i*16}px;height:46px;border-radius:10px;border:1.5px solid {"#3b6dff" if on else "var(--wire)"};background:{"rgba(59,109,255,.12)" if on else "rgba(255,255,255,.03)"};display:flex;align-items:center;padding-left:14px;font-size:15px">{t}</div>'
+    s += box(400, 30, 290, 344) + lbl(420, 50, 'Status')
+    for i, (t, c) in enumerate([('Requests: timeout + retry', '#5ee09a'), ('Offline queue', '#5ee09a'), ('Double submit locked', '#5ee09a'), ('Dead code', '#ff8a8a'), ('Backups restored', '#5ee09a')]):
+        s += f'<div class="a" style="left:420px;top:{90+i*52}px;display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;border-radius:50%;background:{c}"></span><span style="font-size:15px;color:#cfd3dd">{t}</span></div>'
+    return s + cursor(250, 140)
+
+def sk_sounds():
+    s = ''
+    for i, (n, w) in enumerate([('tap', 3), ('toggle-on', 5), ('success', 9), ('error', 6), ('pop', 4)]):
+        y = 30 + i * 70; on = i == 2
+        s += box(30, y, 420, 58, 'border-color:#3b6dff;background:rgba(59,109,255,.12)' if on else '')
+        s += txt(50, y + 18, n, 15, 'font-family:JB')
+        s += ''.join(f'<div class="a" style="left:{180+k*12}px;top:{y+29-(abs((k%w)-w/2)*4+4):.0f}px;width:6px;height:{abs((k%w)-w/2)*8+8:.0f}px;border-radius:3px;background:{"#7da0ff" if on else "rgba(255,255,255,.25)"}"></div>' for k in range(20))
+    s += box(490, 30, 200, 120) + txt(510, 50, 'Sound', 16) + '<div class="a" style="left:510px;top:92px;width:64px;height:34px;border-radius:17px;background:rgba(255,255,255,.12)"></div><div class="a" style="left:514px;top:96px;width:26px;height:26px;border-radius:50%;background:#dfe3ec"></div>'
+    s += txt(490, 176, 'Off by default.', 15, 'color:#9aa1b2') + txt(490, 200, 'Only on a clear Yes.', 15, 'color:#9aa1b2')
+    return s + cursor(540, 110)
+
+def sk_colors():
+    pals = [['#0f1115', '#f4f1ea', '#e8401c', '#9aa1b2'], ['#f7f5f0', '#1d1c1a', '#2b59ff', '#c9c4b8'], ['#0b2a22', '#e9f0e6', '#c8f169', '#6c8a7d'], ['#1a1424', '#f3ecff', '#ff7ab6', '#8c7fa6']]
+    s = ''
+    for i, p in enumerate(pals):
+        y = 26 + i * 90
+        for k, c in enumerate(p):
+            s += f'<div class="a" style="left:{30+k*104}px;top:{y}px;width:96px;height:74px;border-radius:10px;background:{c};border:1px solid rgba(255,255,255,.1)"></div>'
+    s += lbl(470, 30, 'Tuned replacements')
+    for i, (a, b) in enumerate([('#000000', '#0f1115'), ('#ffffff', '#f7f5f0'), ('#0000ff', '#2b59ff'), ('#ff0000', '#e8401c')]):
+        s += f'<div class="a mono" style="left:470px;top:{66+i*48}px;font-size:13px;display:flex;align-items:center;gap:10px"><span style="width:22px;height:22px;border-radius:6px;background:{a};border:1px solid rgba(255,255,255,.2)"></span><span style="color:#6f7686">{a}</span><span style="color:#9aa1b2">→</span><span style="width:22px;height:22px;border-radius:6px;background:{b}"></span><span>{b}</span></div>'
+    return s + cursor(300, 120)
+
 def sk_root():
     return sk_blueprints()
 
@@ -335,29 +429,38 @@ SKETCH = {
     'commands': sk_commands, 'modes': sk_modes, 'inspiration': sk_inspiration, 'typography': sk_typography, 'recipes': sk_recipes,
     'scripts': sk_scripts, 'style': sk_style, 'templates': sk_templates, 'github': sk_github, 'toolkit': sk_toolkit,
     'references': sk_references, 'site-studies': sk_studies, 'motion-primitives': sk_primitives, 'assets': sk_assets,
+    'landing': sk_landing, 'psychology': sk_psychology, 'seo': sk_seo, 'security': sk_security, 'production': sk_production,
+    'sounds': sk_sounds, 'colors': sk_colors,
 }
 
 # (out path, crumb, title, lede, chips, sketch key, frame label)
 COVERS = [
     ('blueprints/cover.jpg', 'blueprints', 'Blueprints', 'How real websites are put together: pages, sections, pricing, contact, footers and legal pages.', ['10 guides', 'Structure', 'Design system'], 'blueprints', 'Landing page · 1440'),
-    ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with four checkpoints where you decide.', ['10 stages', '4 checkpoints', 'GitHub'], 'workflow', 'Workflow · stages'),
-    ('rules/cover.jpg', 'rules', 'Rulebooks', '24 rulebooks of Do and Don\'t rules that keep a site looking designed, not generated.', ['24 rulebooks', '587 rules', 'IDs you can switch'], 'rules', 'rules / overview'),
+    ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with six intake rounds and four checkpoints where you decide.', ['6 intake rounds', '4 checkpoints', f'{N_PASSES} passes'], 'workflow', 'Workflow · stages'),
+    ('rules/cover.jpg', 'rules', 'Rulebooks', f'{N_BOOKS} rulebooks of Do and Don\'t rules that keep a site looking designed, not generated.', [f'{N_BOOKS} rulebooks', f'{N_RULES} rules', 'IDs you can switch'], 'rules', 'rules / overview'),
     ('effects/cover.jpg', 'effects', 'Effects library', 'Kits, levels and an effect budget, plus catalogues of ready components and motion recipes.', ['4 levels', '7 kits', '133 recipes'], 'effects', 'Motion · kit and budget'),
-    ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', 'Twelve small effects in plain HTML, CSS and JavaScript. No library, no credit line.', ['12 effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
-    ('effects/briefs/cover.jpg', 'effects / briefs', 'Motion briefs', 'Twenty detailed briefs for signature motion: structure, timeline, options and access.', ['20 briefs', 'GSAP', 'own words'], 'briefs', 'briefs / stacking-cards.md'),
+    ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from tunnels to pressed states. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
+    ('effects/briefs/cover.jpg', 'effects / briefs', 'Motion briefs', f'{N_BRIEFS} detailed briefs for signature motion, from stacking cards to liquid glass and chrome logos.', [f'{N_BRIEFS} briefs', 'GSAP and WebGL', 'own words'], 'briefs', 'briefs / stacking-cards.md'),
     ('effects/kits/motion-primitives/cover.jpg', 'effects / kits', 'Motion Primitives', 'All 33 Motion Primitives components by ibelick, saved here under their MIT licence.', ['33 components', 'MIT', 'Quiet kit'], 'motion-primitives', 'motion-primitives / components'),
-    ('commands/cover.jpg', 'commands', 'Commands', 'Short commands for the agent: build, review, polish, ship and continue.', ['21 commands', 'combine with rule IDs'], 'commands', 'agent'),
+    ('commands/cover.jpg', 'commands', 'Commands', 'Short commands for the agent: build, review, polish, ship and continue.', [f'{N_COMMANDS} commands', 'combine with rule IDs'], 'commands', 'agent'),
     ('modes/cover.jpg', 'modes', 'Modes', 'What the visitor came to do decides how far the style may lead.', ['persuade', 'operate', 'read', 'experience'], 'modes', 'modes / four surfaces'),
-    ('inspiration/cover.jpg', 'inspiration', 'Inspiration', 'Where to look before designing, and what good sites have in common.', ['galleries', '17 site studies', 'palettes'], 'inspiration', 'palettes measured on real sites'),
-    ('inspiration/site-studies/cover.jpg', 'inspiration / site-studies', 'Site studies', 'Seventeen live sites studied in the browser, each with a prompt that rebuilds the idea.', ['17 sites', 'animations', 'easing'], 'site-studies', 'site-studies / measured'),
+    ('inspiration/cover.jpg', 'inspiration', 'Inspiration', 'Where to look before designing, and what good sites have in common.', ['galleries', f'{N_STUDIES} site studies', 'palettes'], 'inspiration', 'palettes measured on real sites'),
+    ('inspiration/site-studies/cover.jpg', 'inspiration / site-studies', 'Site studies', f'{N_STUDIES} live sites studied in the browser, each with a prompt that rebuilds the idea.', [f'{N_STUDIES} sites', 'animations', 'easing'], 'site-studies', 'site-studies / measured'),
     ('typography/cover.jpg', 'typography', 'Typography', 'Which fonts modern sites use, which free fonts match them, and which fit which site.', ['32 brands', '76 free fonts', 'specimens'], 'typography', 'type / metrics'),
     ('recipes/cover.jpg', 'recipes', 'Recipes', 'Tested code for motion, components, gradients and dashboards, adapted to the project\'s tokens.', ['motion', 'components', 'gradients'], 'recipes', 'recipes / RECIPES.md'),
     ('scripts/cover.jpg', 'scripts', 'Scripts', 'The slop scanner and the builders for rulebooks, catalogues and the marketplace package.', ['Node 18+', 'no dependencies'], 'scripts', 'terminal'),
     ('style/cover.jpg', 'style', 'Style keywords', 'Named directions you can put in a prompt to say exactly what a site should look like.', ['14 styles', '11 modifiers'], 'style', 'style / STYLES.md'),
     ('templates/cover.jpg', 'templates', 'Templates', 'Files the agent copies into a project and fills in: brief, decisions, reports, GitHub setup.', ['context', 'workflow', 'reports', 'github'], 'templates', 'templates'),
     ('templates/github/cover.jpg', 'templates / github', 'GitHub templates', 'CI, quality gates and deploy workflows to copy into a website project.', ['CI', 'Lighthouse', 'Pages'], 'github', 'github / checks'),
-    ('toolkit/cover.jpg', 'toolkit', 'Toolkit', 'Libraries, assets and design tools, and when the agent reaches for each.', ['libraries', 'gradients', 'design tools'], 'toolkit', 'toolkit'),
+    ('toolkit/cover.jpg', 'toolkit', 'Toolkit', 'Libraries, UI kits, 3D and glass tools, assets and design tools, and when the agent reaches for each.', ['libraries', 'UI kits', 'design tools'], 'toolkit', 'toolkit'),
     ('references/cover.jpg', 'references', 'References', 'The guidelines and tools the rulebooks are built on, distilled and mapped to rule IDs.', ['Apple HIG', 'Fluent 2', 'Impeccable'], 'references', 'references'),
+    ('landing/cover.jpg', 'landing', 'Landing pages', 'Built the way the best template designers build them: anatomy, heroes, page types, product pages.', ['14 heroes', '10 page types', 'commerce'], 'landing', 'landing / anatomy'),
+    ('psychology/cover.jpg', 'psychology', 'Psychology', 'Components that persuade because they are true: proof, anchors, decoys, and what never ships.', ['27 effects', 'honest', 'no dark patterns'], 'psychology', 'pricing / three plans'),
+    ('seo/cover.jpg', 'seo', 'SEO', 'How a site gets found: how search works, domain first, the launch list, being the AI answer.', ['domain first', 'Search Console', 'AI answers'], 'seo', 'search / results'),
+    ('security/cover.jpg', 'security', 'Security', 'Attacks, a checklist, four test levels and the fifty holes of vibe-coded apps, each mapped to a rule.', ['4 test levels', 'the 50', 'scanner'], 'security', 'security / levels'),
+    ('production/cover.jpg', 'production', 'Production', 'After the design: code quality, bad networks, deleting things, production concepts and cleanup.', ['code quality', 'resilience', 'cleanup'], 'production', 'production / checks'),
+    ('sounds/cover.jpg', 'sounds', 'Interface sounds', 'Small sounds for tap, toggle and success. Off by default, only on a clear Yes.', ['off by default', 'Web Audio', 'Bencho'], 'sounds', 'sounds / demo.html'),
+    ('colors/cover.jpg', 'colors', 'Colour schemes', 'Modern palettes in one JSON file, with tuned replacements for pure black, white, blue and red.', ['palettes', 'CSS variables', 'swatch page'], 'colors', 'colors / swatches'),
     ('assets/cover.jpg', 'assets', 'Assets', 'The banner, logo and diagrams used in the READMEs, with their sources.', ['banner', 'logo', 'covers'], 'assets', 'assets'),
 ]
 
@@ -384,27 +487,26 @@ def rule_cover(folder):
 
 def page(crumb, title, lede, chips, frame, sketch_html):
     hsize = 88 if len(title) <= 16 else 72 if len(title) <= 24 else 60
-    parts = crumb.split(' / ')
-    crumb_html = 'ProUI <span>/</span> ' + ' <span>/</span> '.join(html.escape(p) for p in parts)
     chip_html = ''.join(f'<span class="chip{" b" if i == 0 else ""}">{html.escape(c)}</span>' for i, c in enumerate(chips))
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body style="--h:{hsize}px">
-<div class="glow"></div><div class="grid"></div>
-<div class="left"><div class="crumb">{crumb_html}</div><h1>{html.escape(title)}</h1><p class="lede">{html.escape(lede)}</p><div class="chips">{chip_html}</div></div>
+<div class="grid"></div>
+<div class="left"><h1>{html.escape(title)}</h1><p class="lede">{html.escape(lede)}</p><div class="chips">{chip_html}</div></div>
 <div class="canvas"><div class="ctop"><i></i><i></i><i></i><em>{html.escape(frame)}</em></div><div class="stage">{sketch_html}</div></div>
 </body></html>"""
 
-MAP = [('rules', 'rules', '24 rulebooks · 587 rules'), ('workflow', 'workflow', 'brief to launch'), ('blueprints', 'blueprints', 'pages and sections'), ('typography', 'typography', 'fonts and specimens'),
-       ('effects', 'effects', 'kits, levels, catalogues'), ('fx', 'effects / fx', '12 plain effects'), ('inspiration', 'inspiration', 'galleries and studies'), ('commands', 'commands', 'critique, polish, ship')]
+MAP = [('rules', 'rules', f'{N_BOOKS} rulebooks · {N_RULES} rules'), ('workflow', 'workflow', 'brief to launch'), ('blueprints', 'blueprints', 'pages and sections'), ('landing', 'landing', 'premium landing pages'),
+       ('effects', 'effects', 'kits, levels, catalogues'), ('fx', 'effects / fx', f'{N_FX} plain effects'), ('psychology', 'psychology', 'honest persuasion'), ('seo', 'seo', 'being found'),
+       ('security', 'security', 'levels and the 50'), ('typography', 'typography', 'fonts and specimens'), ('inspiration', 'inspiration', 'galleries and studies'), ('commands', 'commands', 'critique, polish, ship')]
 
 def map_page():
     frames = ''
     for i, (key, name, sub) in enumerate(MAP):
-        x, y = 64 + (i % 4) * 376, 120 + (i // 4) * 300
+        x, y = 64 + (i % 4) * 376, 140 + (i // 4) * 300
         frames += f'<div class="a mono" style="left:{x}px;top:{y-26}px;font-size:14px;color:#9aa1b2">{name} <span style="color:#5d6475">· {sub}</span></div>'
         frames += f'<div class="a" style="left:{x}px;top:{y}px;width:352px;height:236px;border-radius:14px;background:linear-gradient(180deg,#141821,#0f1218);border:1px solid {"#3b6dff" if i==0 else "rgba(255,255,255,.1)"};overflow:hidden"><div style="position:absolute;left:0;top:0;width:720px;height:448px;transform:scale(.4889);transform-origin:0 0"><div class="stage" style="top:22px">{SKETCH[key]()}</div></div></div>'
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS} body{{height:680px}}</style></head><body>
-<div class="glow"></div><div class="grid" style="background-size:32px 32px;mask:none;opacity:.35"></div>
-<div class="a" style="left:64px;top:36px;font:500 15px JB;letter-spacing:.06em;color:#7da0ff;text-transform:uppercase">ProUI <span style="color:#5d6475">/</span> what is inside</div>
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS} body{{height:1020px}}</style></head><body>
+<div class="grid" style="background-size:32px 32px;mask:none;opacity:.35"></div>
+<div class="a" style="left:64px;top:34px;font:700 40px Bricolage;letter-spacing:-.03em">What is inside ProUI</div>
 {frames}</body></html>"""
 
 async def main():
@@ -424,7 +526,7 @@ async def main():
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox', '--allow-file-access-from-files'])
         pg = await b.new_page(viewport={'width': 1600, 'height': 560}, device_scale_factor=1.25)
         for out, doc_ in jobs:
-            await pg.set_viewport_size({'width': 1600, 'height': 680 if out == 'assets/map.jpg' else 560})
+            await pg.set_viewport_size({'width': 1600, 'height': 1020 if out == 'assets/map.jpg' else 560})
             path = os.path.join(TMP, out.replace('/', '__') + '.html')
             open(path, 'w').write(doc_)
             await pg.goto('file://' + path)

@@ -4,9 +4,9 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | GSAP tools | Use in |
+| Level | Tools | Use in |
 | --- | --- | --- |
-| Subtle | GSAP, ScrambleTextPlugin, ScrollTrigger | tech brands, labels, numbers, hero kicker |
+| Subtle | GSAP, ScrambleTextPlugin, ScrollTrigger | tech brands, codes, numbers, data readouts |
 
 ## Structure
 

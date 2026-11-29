@@ -55,6 +55,6 @@ What never ships.
 
 ---
 
-Previous: [Forms and Checkout Rulebook](../forms/README.md) · Next: [Motion Rulebook](../motion/README.md)
+Previous: [Forms and Checkout Rulebook](../forms/README.md) · Next: [Instant Feedback Rulebook](../instant/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>

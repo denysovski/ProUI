@@ -4,7 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | GSAP tools | Use in |
+| Level | Tools | Use in |
 | --- | --- | --- |
 | Modern | GSAP, three.js, ScrollTrigger | tech, data, gaming, editorial heroes |
 

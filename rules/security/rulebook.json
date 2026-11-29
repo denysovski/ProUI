@@ -275,6 +275,95 @@
       "title": "Public storage buckets",
       "text": "Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `PE-25`).",
       "level": "hard"
+    },
+    {
+      "id": "SEC-41",
+      "kind": "dont",
+      "title": "Source maps and debug pages in production",
+      "text": "Public `.map` files, `/debug`, `/_next/static/*.map`, test routes, GraphQL playgrounds and framework error overlays on the live site. They hand an attacker the code and the internals. Turn them off in the production build and check the deployed URL.",
+      "level": "hard"
+    },
+    {
+      "id": "SEC-42",
+      "kind": "dont",
+      "title": "Public test and staging environments",
+      "text": "Preview, staging and test deployments reachable by anyone and indexed by search engines, often with real data, debug mode and weaker auth. Protect them with a password or the host's access control and `noindex`, and never copy production data into them."
+    },
+    {
+      "id": "SEC-43",
+      "kind": "dont",
+      "title": "Default and shared credentials",
+      "text": "Admin accounts, database users and dashboards left with the default or a shared password. Change every default before launch, one account per person, two-factor sign-in on every admin and provider account.",
+      "level": "hard"
+    },
+    {
+      "id": "SEC-44",
+      "kind": "do",
+      "title": "Strong, unique signing secrets",
+      "text": "JWT and session secrets are long random values (32 bytes or more), different in every environment, stored only on the server and rotated when someone leaves or a leak is suspected. The algorithm is pinned; `none` is rejected (`SEC-09`, `SEC-10`).",
+      "level": "hard"
+    },
+    {
+      "id": "SEC-45",
+      "kind": "do",
+      "title": "Tenant isolation in every query",
+      "text": "In apps with teams or organisations, every query is filtered by the tenant as well as the user, ideally enforced by the database (row-level security) so one missing check cannot leak another customer's data (`SEC-27`).",
+      "level": "hard"
+    },
+    {
+      "id": "SEC-46",
+      "kind": "do",
+      "title": "The app's database user has only what it needs",
+      "text": "The application connects with a user that can read and write its own tables, not drop them, create users or read other databases. Migrations run with a separate account."
+    },
+    {
+      "id": "SEC-47",
+      "kind": "do",
+      "title": "AI tools act with the user's permissions",
+      "text": "Tools and actions an AI feature can call (search records, send email, change data) run with the signed-in user's permissions and go through the same server checks as a normal request. The model never chooses whose data to read (`SEC-33`).",
+      "level": "hard"
+    },
+    {
+      "id": "SEC-48",
+      "kind": "do",
+      "title": "Sensitive data encrypted",
+      "text": "Passwords hashed with a slow algorithm (Argon2id, bcrypt); tokens, health, identity and financial fields encrypted at rest; backups encrypted; everything encrypted in transit (`SEC-01`)."
+    },
+    {
+      "id": "SEC-49",
+      "kind": "do",
+      "title": "Audit log for important actions",
+      "text": "Sign-ins, failed sign-ins, role changes, exports, deletions, payments and admin actions are written to a log with who, what and when, without passwords or tokens (`SEC-26`)."
+    },
+    {
+      "id": "SEC-50",
+      "kind": "do",
+      "title": "Monitoring and alerts",
+      "text": "Errors, sudden traffic, failed sign-in spikes, provider spend and uptime are watched, and someone gets a message when they cross a limit (`SEC-32`)."
+    },
+    {
+      "id": "SEC-51",
+      "kind": "do",
+      "title": "Backups you have restored",
+      "text": "Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan."
+    },
+    {
+      "id": "SEC-52",
+      "kind": "do",
+      "title": "Internal dashboards behind sign-in",
+      "text": "Admin panels, analytics, queues, feature flags and database consoles are never on a public URL without authentication, and are not linked or indexed."
+    },
+    {
+      "id": "SEC-53",
+      "kind": "do",
+      "title": "Build logs and CI without secrets",
+      "text": "Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run."
+    },
+    {
+      "id": "SEC-54",
+      "kind": "do",
+      "title": "Pick a test level and run it",
+      "text": "Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data."
     }
   ]
 }

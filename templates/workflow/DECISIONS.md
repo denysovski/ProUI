@@ -18,7 +18,20 @@ continues from here with `ProUI continue`.
 - Technology:
 - Content available:
 - Languages and size:
-- Answered by: the user / inferred by the agent
+- Main device and screens designed for:
+- App feel (website / instant feedback / offline):
+- Accessibility level:
+- Effect budget and signature moment (3D, liquid glass, shader gradient, chrome logo, tunnel, none):
+- Hero pattern (`landing/HEROES.md`):
+- Sound (No by default / Yes, ProUI set or Bencho):
+- Found in search (domain bought? countries, local business, AI crawlers):
+- Proof that exists (reviews, logos, numbers, press):
+- Persuasion (calm / standard / strong, never fake):
+- Data handled and security checklist level (Basic / Basic + Intermediate / + professional):
+- Security test level (1 scan / 2 code review / 3 self-tests / 4 professional):
+- Prototype or product:
+- What matters most:
+- Answered by: the user / inferred by the agent (list assumed answers)
 
 ## Effects
 
@@ -79,15 +92,18 @@ Tick when every rule of the group is met or marked not applicable (with the reas
 - [ ] Effects (`EF`), matching the intake effect level, the kit and the budget
 - [ ] Images and navigation (`IM`, `NV`)
 - [ ] Copy (`CP`)
+- [ ] Psychology and commerce (`PS`, `CM`), selling sites only: every number and review traced to its source
 - [ ] Components and forms (`IX`, `FO`)
 - [ ] Product UI (`DB`), operate surfaces only
 - [ ] States (`ST`)
+- [ ] Instant feedback (`IN`): pressed states, skeletons, optimistic actions, offline if asked
 - [ ] Motion (`MO`, `PF-21`)
 - [ ] Accessibility (`AX`, `DC-15`, `PE-14`)
 - [ ] Localisation (`LO`), multi-language sites only
-- [ ] SEO (`SEO`)
+- [ ] SEO (`SEO`): own domain, Search Console and Bing, Business Profile if local
 - [ ] Performance (`PF`): Lighthouse mobile scores:
-- [ ] Security (`SEC`): headers checked, audit clean:
+- [ ] Code (`CQ`): generated code reviewed, tests where the risk is
+- [ ] Security (`SEC`): checklist level, test level reached, the 50 gone through, scanner clean:
 - [ ] Launch and legal (`PE`)
 - [ ] Quality check (final checklist in `SKILL.md`): critique score /40, audit score /20
 - [ ] GitHub and deploy (`GH`): repo, CI, quality gates, live URL:

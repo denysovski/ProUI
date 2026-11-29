@@ -46,6 +46,6 @@ What never ships.
 
 ---
 
-Previous: [Copy and UX Writing Rulebook](../copy/README.md) · Next: [Launch Essentials Rulebook](../launch/README.md)
+Previous: [Commerce and Ads Rulebook](../commerce/README.md) · Next: [Launch Essentials Rulebook](../launch/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>

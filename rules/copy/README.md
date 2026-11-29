@@ -52,7 +52,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 
 | ID | Avoid |
 | --- | --- |
-| `SL-37` | Em dashes everywhere |
+| `SL-37` | Dashes as punctuation |
 | `SL-38` | "It's not X, it's Y" phrasing |
 | `SL-39` | Generic hero copy |
 | `SL-40` | Verbose, redundant text |
@@ -74,6 +74,6 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 
 ---
 
-Previous: [Dashboards and Product UI Rulebook](../dashboards/README.md) · Next: [Localisation Rulebook](../localization/README.md)
+Previous: [Dashboards and Product UI Rulebook](../dashboards/README.md) · Next: [Persuasion and Psychology Rulebook](../psychology/README.md)
 
 <sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>
