@@ -1,73 +1,57 @@
-<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="shared.css"><style>
-body{width:1600px;height:900px}
-.grid{mask:radial-gradient(ellipse 70% 80% at 75% 40%,#000 0%,transparent 75%);background-size:64px 64px;opacity:.55}
-.left{position:absolute;left:96px;top:92px;width:660px}
-.brand{display:flex;align-items:center;gap:18px}
-.brand img{width:72px;height:72px}
-.brand span{font:600 22px/1 Hanken;color:var(--muted);letter-spacing:.02em}
-h1{font-family:Bricolage;font-weight:750;font-size:168px;line-height:.9;letter-spacing:-.045em;margin-top:64px}
-h1 b{color:var(--blue);font-weight:750}
-.lede{font-size:30px;line-height:1.35;color:#cfd3dd;margin-top:30px;max-width:620px;letter-spacing:-.005em}
-.stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;column-gap:52px;margin-top:58px}
-.stat strong{display:block;font:700 54px/1 Bricolage;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.stat span{display:block;margin-top:10px;font:500 17px/1.2 Hanken;color:var(--muted)}
-.win{position:absolute;left:820px;top:118px;width:700px;height:640px}
-.bar{height:52px}.bar em{font-size:15px}
-.body{display:grid;grid-template-columns:230px 1fr;height:calc(100% - 52px)}
-.tree{border-right:1px solid var(--line);padding:22px 18px;font:15px/2.05 JB;color:#aeb4c3}
-.tree div{white-space:nowrap}.tree .d{color:var(--text)}.tree .on{color:var(--text);background:rgba(59,109,255,.16);border-radius:8px;margin:0 -10px;padding:0 10px;box-shadow:inset 2px 0 0 var(--blue)}
-.tree .s{padding-left:18px}
-.main{padding:30px 28px}
-.main h2{font:700 30px/1.1 Bricolage;letter-spacing:-.02em;margin:0 0 20px}
-.rule{display:grid;grid-template-columns:64px 52px 1fr;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line);font-size:16.5px}
-.rule code{font:500 14px JB;color:#cfd3dd}
-.chips{display:flex;gap:8px;margin-top:22px;flex-wrap:wrap}
-.cursor{position:absolute;left:1214px;top:668px;width:58px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.5))}
-.foot{position:absolute;left:96px;bottom:70px;font:500 16px JB;color:#6f7686}
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* ProUI banner. One family (Inter Tight), NATURIK colours: carbon black, cobalt, acid lime. Fonts are injected by render.py. */
+:root{--ink:#050506;--carbon:#121214;--paper:#f3f3f1;--steel:#8b8b8f;--cobalt:#1638ff;--mist:#7d8fe8;--lime:#b6ff2e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1600px;height:1000px;overflow:hidden;position:relative;font-family:'Inter Tight';color:var(--paper);
+  background:linear-gradient(180deg,var(--ink) 0%,var(--ink) 52%,#07135e 72%,var(--cobalt) 100%)}
+.shots{position:absolute;left:760px;top:-40px;width:1000px;height:760px;perspective:1600px}
+.shot{position:absolute;width:560px;aspect-ratio:16/10;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.12);transform-style:preserve-3d}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.fade{position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(5,5,6,0) 36%),linear-gradient(0deg,rgba(5,5,6,.9) 0%,rgba(5,5,6,0) 30%);pointer-events:none}
+.left{position:absolute;left:88px;top:78px;width:760px}
+.brand{display:flex;align-items:center;gap:14px;font-size:21px;font-weight:500;color:#c9c9cc}
+.brand img{width:46px;height:46px}
+h1{margin-top:28px;font-size:236px;font-weight:800;line-height:.8;letter-spacing:-.06em}
+h1 b{color:var(--lime);font-weight:800}
+.lede{margin-top:34px;font-size:30px;line-height:1.25;font-weight:500;letter-spacing:-.015em;max-width:640px;color:#e7e7ea}
+.stats{position:absolute;left:88px;top:512px;display:flex;gap:44px}
+.stat strong{display:block;font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.stat span{display:block;margin-top:8px;font-size:17px;font-weight:500;color:#a9a9ad}
+.stat.hi strong{color:var(--lime)}
+.flow{position:absolute;left:88px;right:88px;bottom:76px;display:grid;grid-template-columns:repeat(6,1fr);gap:28px}
+.step{position:relative;padding:20px 20px 22px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px)}
+.step.cp{background:var(--lime);border-color:var(--lime);color:#0c0d07}
+.step h3{font-size:23px;font-weight:700;letter-spacing:-.02em}
+.step p{margin-top:6px;font-size:15.5px;line-height:1.3;font-weight:500;opacity:.78}
+.step:not(:last-child):after{content:"";position:absolute;right:-21px;top:50%;width:14px;height:14px;border-top:2px solid rgba(255,255,255,.55);border-right:2px solid rgba(255,255,255,.55);transform:translateY(-50%) rotate(45deg)}
+.foot{position:absolute;left:88px;right:88px;bottom:28px;display:flex;justify-content:space-between;font-size:16px;font-weight:500;color:rgba(255,255,255,.7)}
 </style></head><body>
-<div class="grid"></div>
+<div class="shots">
+  <div class="shot" style="left:500px;top:30px;transform:rotateY(-24deg) rotateX(8deg) rotateZ(3deg)"><img src="../showcase/vaultx.jpg"></div>
+  <div class="shot" style="left:150px;top:120px;transform:rotateY(-24deg) rotateX(10deg) rotateZ(-3deg)"><img src="../showcase/kondoru.jpg"></div>
+  <div class="shot" style="left:430px;top:360px;transform:rotateY(-20deg) rotateX(8deg) rotateZ(2deg)"><img src="../showcase/hmota-home.jpg"></div>
+</div>
+<div class="fade"></div>
 <div class="left">
-  <div class="brand"><img src="../proui-logo.svg" alt=""><span>A skill for Claude and other coding agents</span></div>
+  <div class="brand"><img src="../proui-logo.svg" alt="">A skill for Claude and other coding agents</div>
   <h1>Pro<b>UI</b></h1>
-  <p class="lede">The playbook for beautiful websites. Questions first, a direction you choose, a design system, and rulebooks that keep it looking designed.</p>
-  <div class="stats">
-    <div class="stat"><strong>{{BOOKS}}</strong><span>rulebooks</span></div>
-    <div class="stat"><strong>{{RULES}}</strong><span>rules</span></div>
-    <div class="stat"><strong>{{FX}}</strong><span>plain effects</span></div>
-    <div class="stat"><strong>{{BRIEFS}}</strong><span>motion briefs</span></div>
-  </div>
+  <p class="lede">Websites that look made by a designer, built by an agent that works like one.</p>
 </div>
-<div class="win">
-  <div class="bar"><i></i><i></i><i></i><em>proui / rules / instant</em></div>
-  <div class="body">
-    <div class="tree">
-      <div class="d">blueprints/</div>
-      <div class="d">effects/</div>
-      <div class="s">fx/</div>
-      <div class="d">landing/</div>
-      <div class="d">psychology/</div>
-      <div class="d">rules/</div>
-      <div class="s">anti-slop/</div>
-      <div class="s">typography/</div>
-      <div class="s on">instant/</div>
-      <div class="s">security/</div>
-      <div class="d">security/</div>
-      <div class="d">seo/</div>
-      <div class="d">workflow/</div>
-      <div>SKILL.md</div>
-    </div>
-    <div class="main">
-      <h2>Never make people wait</h2>
-      <div class="rule"><code>IN-01</code><span class="tag do">Do</span><span>Every press answers within 100 ms</span></div>
-      <div class="rule"><code>IN-03</code><span class="tag do">Do</span><span>Skeletons in the real layout</span></div>
-      <div class="rule"><code>IN-05</code><span class="tag do">Do</span><span>Optimistic actions</span></div>
-      <div class="rule"><code>IN-08</code><span class="tag do">Do</span><span>Work survives a lost connection</span></div>
-      <div class="rule"><code>IN-18</code><span class="tag dont">Don't</span><span>A spinner instead of a page</span></div>
-      <div class="rule"><code>IN-23</code><span class="tag dont">Don't</span><span>Double submits</span></div>
-      <div class="chips"><span class="chip">Quiet</span><span class="chip on">Modern dark</span><span class="chip">Studio</span><span class="chip">Immersive</span></div>
-    </div>
-  </div>
+<div class="stats">
+  <div class="stat hi"><strong>{{RULES}}</strong><span>rules</span></div>
+  <div class="stat"><strong>{{BOOKS}}</strong><span>rulebooks</span></div>
+  <div class="stat"><strong>{{FX}}</strong><span>plain effects</span></div>
+  <div class="stat"><strong>{{BRIEFS}}</strong><span>motion briefs</span></div>
+  <div class="stat"><strong>{{PASSES}}</strong><span>review passes</span></div>
+  <div class="stat"><strong>50</strong><span>security holes checked</span></div>
 </div>
-<svg class="cursor" viewBox="-8 -8 136 196"><path d="M0 0 L0 150 L38 114 L66 176 L94 163 L66 102 L118 100 Z" fill="#3b6dff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/></svg>
-<div class="foot">github.com/denysovski/ProUI</div>
+<div class="flow">
+  <div class="step cp"><h3>Asks first</h3><p>Six rounds: style, screens, effects, search, security</p></div>
+  <div class="step"><h3>Researches</h3><p>Real sites, never its first idea</p></div>
+  <div class="step cp"><h3>You choose</h3><p>Directions shown as pictures</p></div>
+  <div class="step"><h3>Design system</h3><p>Type, colour, spacing, motion</p></div>
+  <div class="step"><h3>Builds</h3><p>Real content, nothing waits</p></div>
+  <div class="step"><h3>Checks</h3><p>Every rule, pass by pass</p></div>
+</div>
+<div class="foot"><span>github.com/denysovski/ProUI</span><span>agensi.io/skills/proui</span></div>
 </body></html>

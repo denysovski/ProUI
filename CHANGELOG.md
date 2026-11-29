@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29 · New banner
+
+- `assets/proui-banner.png` redrawn: one typeface (Inter Tight, no serif anywhere), NATURIK colours (carbon black,
+  cobalt, acid lime), a large ProUI header, tilted screenshots of Kondoru, VaultX and HMOTA, the counts (759 rules,
+  28 rulebooks, 30 effects, 30 briefs, 20 passes, 50 security holes) and the workflow in one row at the bottom. It
+  replaces the separate how-it-works image.
+
 ## 5.3.0 (2026-11-29)
 
 Studied from short videos by design, development and marketing creators on Instagram, and from other skill sets.
@@ -32,8 +39,7 @@ Studied from short videos by design, development and marketing creators on Insta
   selling, security level and code quality); new passes Psychology and commerce, Instant feedback and Code; a
   folder coverage table so no folder is skipped. Sounds: Bencho as an option, only on an explicit Yes.
 - **Consistency:** every folder README opens with a cover, a navigation line and one bold sentence. Covers
-  redrawn without the eyebrow crumb and glow, counts read from the repository. New `assets/how-it-works.jpg`,
-  workflow diagram and banner rebuilt (`assets/src/render.py`). 759 rules.
+  redrawn without the eyebrow crumb and glow, counts read from the repository. Workflow diagram and banner rebuilt (`assets/src/render.py`). 759 rules.
 
 ## 2026-11-28 · SL-78
 

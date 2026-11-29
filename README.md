@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-banner.png" alt="ProUI: the playbook for beautiful websites. 28 rulebooks, 759 rules, 30 plain effects, 30 motion briefs" width="100%">
+<img src="assets/proui-banner.png" alt="ProUI: a skill for Claude and other coding agents. 759 rules in 28 rulebooks, 30 plain effects, 30 motion briefs, 20 review passes, 50 security holes checked, with tilted screenshots of sites built with it and the workflow from asking first to checking" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.** Blueprints, type and colour methods, effect kits, a workflow from brief to launch, and the rules that keep a site looking designed instead of generated.
 
@@ -57,8 +57,6 @@ ProUI is a skill for AI coding agents such as Claude Code, Codex or Cursor. Load
 | [`SKILL.md`](SKILL.md) | the entry point the agent reads first |
 
 ## How it works
-
-<img src="assets/how-it-works.jpg" alt="Claude, working like a designer: a one-line request, then questions, research, a direction you choose, a design system, the build and the checks, ending in a finished ceramics studio site" width="100%">
 
 ProUI is a skill set for Claude (and other coding agents). It makes the agent work the way a real designer works, by a
 workflow, so the result looks made by a person who cared.
