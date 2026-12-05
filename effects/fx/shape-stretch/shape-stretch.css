@@ -1,0 +1,13 @@
+/* ProUI fx: shape stretch. A row of shapes (plus, circle, octagon, diamond, rect) stretch tall and open onto a photo.
+   The outline is redrawn in real pixels, so corners stay round and nothing is squashed. */
+.xfx-ss { display: grid; grid-template-columns: repeat(var(--count, 3), 1fr); gap: clamp(12px, 2vw, 28px); align-items: end; min-height: 80svh; padding-block: 10svh; }
+.xfx-ss-item { position: relative; height: var(--h0, 22vw); transition: height .9s cubic-bezier(.7,0,.2,1); }
+.xfx-ss-item.is-open { height: var(--h1, 58vw); }
+.xfx-ss-item.is-closing { transition-duration: .5s; }
+.xfx-ss-item svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.xfx-ss-item image { transform-box: fill-box; transform-origin: center; transform: scale(1.12); transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.xfx-ss-item.is-open image { transform: none; }
+.xfx-ss-name { position: absolute; left: 12px; bottom: 12px; color: #fff; font: 500 15px/1 var(--font-body, system-ui); opacity: 0; transform: translateY(10px); transition: .5s .4s; }
+.xfx-ss-item.is-open .xfx-ss-name { opacity: 1; transform: none; }
+@media (max-width: 640px) { .xfx-ss { --count: 2 !important; } }
+@media (prefers-reduced-motion: reduce) { .xfx-ss-item { transition: none; } }

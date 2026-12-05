@@ -22,6 +22,7 @@ palette, type, layout, imagery and motion, built from my Pinterest board (`PINS.
 | `POSTER COLLAGE` | Maximalist print energy: collage, torn paper, stickers, halftone, overlapping type. Events, music, fashion drops, youth brands. |
 | `SWISS MINIMAL` | Strict grid, lots of white, small precise type. Studios, portfolios, architecture offices, consultancies. |
 | `FRAMER` | The look of the best Framer and studio sites: one grotesk in two weights, full-bleed photos, springs and layout animations, 80 ready sections. Also triggered by "Framer Motion" or "component page". See [framer/](framer/README.md). |
+| `MODERN SWISS` | The current premium look: real photography in inset rounded cards, one giant wordmark interacting with the subject, two-tone statements, glass proof chips, pill buttons with an arrow chip, a strict grid with lots of air. Real estate, architecture, energy, travel, sport, studios. See [references/swiss-modern.md](../references/swiss-modern.md). |
 | `MEGA TYPE` | The headline is the image: one or two words so big they run off the edges. Can be combined with any palette. |
 | `LIGHT BEAM` | Dark tech and SaaS where the product sits in a beam or glow of light in the brand colour. |
 | `VOID PARTICLES` | Particle and point-cloud typography on black: generative, techy, music or AI brands. |
@@ -43,6 +44,21 @@ palette, type, layout, imagery and motion, built from my Pinterest board (`PINS.
 | `STILL` / `CALM` / `KINETIC` | motion level: none, slow and subtle, or scroll-driven and expressive |
 | `MONO` | removes the accent colour completely |
 | `ACCENT <colour>` | replaces the default accent, for example `ACCENT cobalt` |
+
+## MODERN SWISS
+
+Keyword: `MODERN SWISS` or `modern-swiss`
+
+The current premium look, distilled from the latest 150 pins and nine chosen reference designs
+([references/swiss-modern.md](../references/swiss-modern.md), [references/modern-look.md](../references/modern-look.md)).
+
+- **Palette:** page #F3F2EE or #FFFFFF, ink #111111, greys #6E6E6E and #BDBDBD, photos bring the colour; one accent used once per view (lime #C8F169, orange #F26A1B or forest #1F5F3A)
+- **Type:** One grotesk in two weights (Inter Tight, Neue Montreal, Switzer, Saans); display 300 to 500, tracking -0.04 em; uppercase only for short statements; two-tone sentences (ink, then grey)
+- **Layout and imagery:** Full-bleed daylight photography of real places, often in an inset rounded hero card; one giant wordmark behind or around the subject; small glass or white proof cards on photos; scattered photos with two-line captions; ruled numbered lists; big-number stats rows
+- **Motion:** Lines rise once, photos settle from 1.06, the wordmark drifts slightly with scroll; one signature moment per page ([effects/fx](../effects/fx/README.md))
+- **ProUI rules it allows:** SL-26 (caps labels) for meta text in corners; glass only over photos (SL-04)
+- **Avoid:** illustrations and 3D blobs, more than one accent, gradients that are not light, serif display faces
+- **Example pins:** [1](https://cz.pinterest.com/pin/661255157835625520/) · [2](https://cz.pinterest.com/pin/661255157835618565/) · [3](https://cz.pinterest.com/pin/661255157835585321/) · [4](https://cz.pinterest.com/pin/661255157835584876/) · [5](https://cz.pinterest.com/pin/661255157835605630/) · [6](https://cz.pinterest.com/pin/661255157835582177/) · [7](https://cz.pinterest.com/pin/661255157835584898/) · [8](https://cz.pinterest.com/pin/661255157835585022/) · [9](https://cz.pinterest.com/pin/661255157835584937/) · [10](https://cz.pinterest.com/pin/661255157835586596/)
 
 ## BLACK COAL
 

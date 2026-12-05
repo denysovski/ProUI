@@ -2,7 +2,7 @@
 
 [Back to ProUI](../README.md) · [Rulebooks](../rules/README.md) · [Credits](../NOTICE)
 
-**The material the rulebooks are built on.** Design guidelines and tools ProUI learned from, distilled in our own words and mapped to rule IDs, plus the review rubric and the checklists the project started from.
+**The material the rulebooks are built on.** Guidelines, studied sites, templates and pins, distilled in our own words and mapped to rule IDs. Start with [modern-look.md](modern-look.md).
 
 ## Documents
 
@@ -14,6 +14,12 @@
 | [opendesign.md](opendesign.md) | OpenDesign and the idea of one `DESIGN.md` per brand |
 | [critique-rubric.md](critique-rubric.md) | heuristics scored 0–4, cognitive load, personas, P0–P3 severity |
 | [source-checklists.md](source-checklists.md) | the screenshot checklists ProUI started from, mapped to rule IDs |
+| [modern-look.md](modern-look.md) | the current look in decisions: layout, gradients, fonts, text, how much text, UX, motion, glass, speed |
+| [buttons.md](buttons.md) | one button system with states, sizes and words; live demo in [buttons.html](buttons.html) |
+| [swiss-modern.md](swiss-modern.md) | nine chosen reference designs analysed, the shared MODERN SWISS system and a build prompt |
+| [pins.md](pins.md) | the latest 150 Pinterest pins with links and what each shows |
+| [lexington.md](lexington.md) | all 58 Lexington Themes templates reduced to reusable patterns |
+| [Skiper UI index](../effects/catalog/skiper-ui.md#full-index) | all 106 Skiper UI components by category, free and pro, with ProUI equivalents |
 
 ## Screenshots
 

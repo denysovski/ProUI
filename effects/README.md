@@ -24,8 +24,8 @@
 
 | Folder | What's inside |
 | --- | --- |
-| [fx/](fx/README.md) | 30 small effects in plain HTML, CSS and JavaScript, no library, with demo pages: tunnels, genie scroll, press feedback, skeletons and more |
-| [briefs/](briefs/README.md) | 30 detailed build briefs for signature motion, from stacking cards to fluid heroes, particle morphs, liquid glass and chrome logos |
+| [fx/](fx/README.md) | 52 small effects in plain HTML, CSS and JavaScript, no library, with demo pages: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more |
+| [briefs/](briefs/README.md) | 63 detailed build briefs with prompts, from page transitions and morphing UI to fluid heroes, particle morphs, liquid glass and chrome logos |
 | [kits/motion-primitives/](kits/motion-primitives/README.md) | the source of all 33 Motion Primitives components, saved under their MIT licence |
 
 ## Catalogues

@@ -1,0 +1,8 @@
+/* ProUI fx: gooey preloader. Blobs merge into one disc, a counter steps to 100, the disc grows over the hero. */
+.xfx-gp { position: fixed; inset: 0; z-index: var(--z-cover, 1400); display: grid; place-items: center; background: var(--bg, #0c0c0c); color: var(--text, #f2f1ee); overflow: hidden; }
+.xfx-gp-goo { position: absolute; inset: 0; filter: url(#xfx-goo); }
+.xfx-gp-blob, .xfx-gp-disc { position: absolute; left: 50%; top: 50%; border-radius: 50%; background: var(--accent, #e8401c); translate: -50% -50%; }
+.xfx-gp-disc { width: 34vmin; height: 34vmin; scale: 0; overflow: hidden; background-size: cover; background-position: center; }
+.xfx-gp-logo { position: relative; z-index: 2; opacity: 0; font: 600 clamp(20px, 3vw, 34px)/1 var(--font-display, system-ui); letter-spacing: -.02em; }
+.xfx-gp-count { position: absolute; left: 24px; bottom: 20px; font: 500 clamp(40px, 8vw, 110px)/.9 var(--font-display, system-ui); font-variant-numeric: tabular-nums; letter-spacing: -.04em; }
+@media (prefers-reduced-motion: reduce) { .xfx-gp { display: none; } }

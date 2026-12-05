@@ -1,0 +1,10 @@
+/* ProUI fx: hover index. A lens follows the pointer down a list; rows light up by distance; a fixed card wipes in the photo. */
+.xfx-hi { position: relative; background: var(--ink, #0d0d0d); color: var(--paper, #f2f1ee); padding: clamp(24px, 5vw, 72px); }
+.xfx-hi-list { list-style: none; margin: 0; padding: 0; }
+.xfx-hi-row a { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; color: inherit; text-decoration: none; border-top: 1px solid color-mix(in oklab, currentColor 14%, transparent);
+  font: 500 clamp(26px, 4.6vw, 64px)/1 var(--font-display, system-ui); letter-spacing: -.035em; opacity: var(--o, 1); transition: opacity .12s linear; }
+.xfx-hi-row small { font: 400 13px/1 var(--font-body, system-ui); letter-spacing: 0; align-self: center; opacity: .7; }
+.xfx-hi-card { position: fixed; right: 24px; bottom: 24px; width: min(30vw, 380px); aspect-ratio: 4 / 5; border-radius: 10px; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .3s; z-index: 5; }
+.xfx-hi.is-active .xfx-hi-card { opacity: 1; }
+.xfx-hi-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (hover: none), (max-width: 760px) { .xfx-hi-card { display: none; } .xfx-hi-row a { --o: 1; } }

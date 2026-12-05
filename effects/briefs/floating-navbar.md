@@ -8,6 +8,8 @@
 | --- | --- | --- |
 | Subtle | GSAP, ScrollTrigger | most marketing sites at Subtle level and above |
 
+Ready code: [`effects/fx/floating-navbar`](../fx/floating-navbar/) (plain JS, no library).
+
 ## Structure
 
 A header with logo, nav links and a call to action; a background layer that changes shape.

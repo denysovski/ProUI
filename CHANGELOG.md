@@ -1,5 +1,29 @@
 # Changelog
 
+## 5.4.0 (2026-12-05)
+
+- **Studio effects:** 22 new plain effects in `effects/fx/` (52 in total), written from scratch after studying
+  33 Annnimate animations: page transitions (fade, slide, window, card, wipe, columns, smoke), gooey preloader,
+  bubble tabs, image tabs, alternating timeline, timeline steps, hover index, floating navbar, gooey menu, goo
+  accordion, morphing dialog, list and bento, infinite grid, orbit gallery, zoom through text, image handoff,
+  gradient reveal, horizontal case study, year dial and portrait ring, shape stretch, linked panels. Two demos:
+  `studio-demo.html` and `transitions-demo.html`.
+- **Rebus headline** (`fx/rebus`): centred lines mixing words, inline photos, icons and outlined words.
+- **Glass** (`fx/glass`): a CSS-only glass surface with fallbacks for no blur and reduced transparency.
+- **Briefs:** 33 new build briefs with prompts (63 in total).
+- **Dropdowns:** `IX-29` and `IX-30`, `recipes/dropdowns.md` (popover, anchor positioning with flips, bottom
+  sheets, a z-index scale) and a scanner check for hand-picked huge z-index values. 761 rules.
+- **References:** `modern-look.md` (layout, gradients, fonts, text, how much text, UX, motion, speed),
+  `buttons.md` with a live `buttons.html`, `swiss-modern.md` (nine chosen designs and a build prompt),
+  `pins.md` (the latest 150 pins with links), `lexington.md` (all 58 Lexington Themes templates).
+- **Skiper UI:** all 106 components indexed by category.
+- **Style keyword `MODERN SWISS`.**
+- **Own code passes the ProUI scanner:** the new effects default to a calm expo-out ease (a spring is an opt-in
+  `--xfx-ease`, `MO-13`), build markup with DOM methods instead of `innerHTML` (`SEC-06`), and use `--z-cover` from
+  the z-index scale (`IX-30`). Two demos no longer scroll sideways on phones.
+- **Repository:** a short root README with contents; READMEs added to `effects/catalog`, `effects/kits` and the
+  template subfolders.
+
 ## 2026-11-29 · New banner
 
 - `assets/proui-banner.png` redrawn: one typeface (Inter Tight, no serif anywhere), NATURIK colours (carbon black,

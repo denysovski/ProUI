@@ -1,0 +1,850 @@
+[
+ {
+  "id": 105,
+  "category": "New releases",
+  "name": "Auto scale input",
+  "free": false,
+  "what": "text field whose type shrinks to keep long input on one line",
+  "proui": ""
+ },
+ {
+  "id": 106,
+  "category": "New releases",
+  "name": "Smooth caret input",
+  "free": true,
+  "what": "input with a caret that glides between characters instead of jumping",
+  "proui": ""
+ },
+ {
+  "id": 107,
+  "category": "New releases",
+  "name": "Knockout bracket",
+  "free": false,
+  "what": "tournament bracket where winners advance with motion",
+  "proui": ""
+ },
+ {
+  "id": 1,
+  "category": "Out of the box",
+  "name": "Anime.js scrollbar",
+  "free": false,
+  "what": "custom scroll indicator driven by Anime.js",
+  "proui": "scroll-fill"
+ },
+ {
+  "id": 2,
+  "category": "Out of the box",
+  "name": "Dynamic island",
+  "free": false,
+  "what": "pill that morphs into notifications and controls, like the iPhone island",
+  "proui": "morph"
+ },
+ {
+  "id": 5,
+  "category": "Out of the box",
+  "name": "Drag and scroll things",
+  "free": false,
+  "what": "objects you can throw around that also respond to scroll",
+  "proui": "infinite-grid"
+ },
+ {
+  "id": 24,
+  "category": "Out of the box",
+  "name": "Tick colour list",
+  "free": false,
+  "what": "list where each row ticks into its own colour on hover",
+  "proui": ""
+ },
+ {
+  "id": 29,
+  "category": "Out of the box",
+  "name": "Siena parallax",
+  "free": false,
+  "what": "layered photo parallax for a travel or place story",
+  "proui": "recede-hero"
+ },
+ {
+  "id": 73,
+  "category": "Out of the box",
+  "name": "Infinite canvas",
+  "free": false,
+  "what": "pannable endless board of images",
+  "proui": "infinite-grid"
+ },
+ {
+  "id": 76,
+  "category": "Out of the box",
+  "name": "Apple feature block",
+  "free": false,
+  "what": "product feature tiles that expand into detail",
+  "proui": "card-expand"
+ },
+ {
+  "id": 80,
+  "category": "Out of the box",
+  "name": "Projects showcase",
+  "free": false,
+  "what": "project list with a preview that follows the hovered row",
+  "proui": "hover-index"
+ },
+ {
+  "id": 96,
+  "category": "Out of the box",
+  "name": "Expandable tabs navigation",
+  "free": false,
+  "what": "icon tabs that open to show their label",
+  "proui": "bubble-tabs"
+ },
+ {
+  "id": 101,
+  "category": "Out of the box",
+  "name": "Custom tooltip",
+  "free": true,
+  "what": "tooltip with a soft spring and pointer",
+  "proui": ""
+ },
+ {
+  "id": 3,
+  "category": "Minimal interactions",
+  "name": "Apple play button",
+  "free": true,
+  "what": "play button that morphs into pause on press",
+  "proui": "press"
+ },
+ {
+  "id": 4,
+  "category": "Minimal interactions",
+  "name": "Theme toggle buttons",
+  "free": true,
+  "what": "set of light and dark toggles with small transitions",
+  "proui": "theme-toggle"
+ },
+ {
+  "id": 25,
+  "category": "Minimal interactions",
+  "name": "Music toggle button",
+  "free": true,
+  "what": "sound on and off with animated bars",
+  "proui": "theme-toggle"
+ },
+ {
+  "id": 26,
+  "category": "Minimal interactions",
+  "name": "Theme toggle button",
+  "free": true,
+  "what": "single theme switch with a circular reveal",
+  "proui": "theme-toggle"
+ },
+ {
+  "id": 27,
+  "category": "Minimal interactions",
+  "name": "Rolling text",
+  "free": false,
+  "what": "letters roll to new text on hover",
+  "proui": "roll-link"
+ },
+ {
+  "id": 37,
+  "category": "Minimal interactions",
+  "name": "Animated number",
+  "free": true,
+  "what": "digits roll when a value changes",
+  "proui": "count-up"
+ },
+ {
+  "id": 40,
+  "category": "Minimal interactions",
+  "name": "CSS link",
+  "free": true,
+  "what": "link underline animated in pure CSS",
+  "proui": "underline-swap"
+ },
+ {
+  "id": 42,
+  "category": "Minimal interactions",
+  "name": "Animated icons 001",
+  "free": false,
+  "what": "interface icons with small purposeful motion",
+  "proui": ""
+ },
+ {
+  "id": 58,
+  "category": "Minimal interactions",
+  "name": "Text roll navigation",
+  "free": true,
+  "what": "menu links whose words roll on hover",
+  "proui": "roll-link"
+ },
+ {
+  "id": 61,
+  "category": "Minimal interactions",
+  "name": "Mouse follow animations",
+  "free": true,
+  "what": "elements that trail the pointer with a lag",
+  "proui": ""
+ },
+ {
+  "id": 63,
+  "category": "Minimal interactions",
+  "name": "Apple squircle effect",
+  "free": true,
+  "what": "smooth continuous corners instead of plain radius",
+  "proui": ""
+ },
+ {
+  "id": 64,
+  "category": "Minimal interactions",
+  "name": "Gooey effect",
+  "free": true,
+  "what": "blobs that merge through an SVG goo filter",
+  "proui": "gooey"
+ },
+ {
+  "id": 66,
+  "category": "Minimal interactions",
+  "name": "SVG clip path mask",
+  "free": true,
+  "what": "image revealed through an animated SVG clip path",
+  "proui": "shape-stretch"
+ },
+ {
+  "id": 68,
+  "category": "Minimal interactions",
+  "name": "Animated number input",
+  "free": false,
+  "what": "stepper whose digits roll as the value changes",
+  "proui": "count-up"
+ },
+ {
+  "id": 69,
+  "category": "Minimal interactions",
+  "name": "Number flow",
+  "free": false,
+  "what": "numbers that morph digit by digit, for prices and counters",
+  "proui": "count-up"
+ },
+ {
+  "id": 70,
+  "category": "Minimal interactions",
+  "name": "Text reveal box",
+  "free": false,
+  "what": "text revealed by a sliding block",
+  "proui": "word-split"
+ },
+ {
+  "id": 72,
+  "category": "Minimal interactions",
+  "name": "Horizontal text reveal",
+  "free": false,
+  "what": "line of text wiped in from the side",
+  "proui": "word-split"
+ },
+ {
+  "id": 86,
+  "category": "Minimal interactions",
+  "name": "Apple AI gradient",
+  "free": false,
+  "what": "glowing animated border in the Apple Intelligence manner",
+  "proui": ""
+ },
+ {
+  "id": 87,
+  "category": "Minimal interactions",
+  "name": "Scroll with fade",
+  "free": true,
+  "what": "scroll area whose edges fade out",
+  "proui": "scroll-fade"
+ },
+ {
+  "id": 99,
+  "category": "Minimal interactions",
+  "name": "Animated icons 002",
+  "free": true,
+  "what": "second set of small animated icons",
+  "proui": ""
+ },
+ {
+  "id": 103,
+  "category": "Minimal interactions",
+  "name": "Bouncy accordion",
+  "free": false,
+  "what": "accordion that opens with a springy settle",
+  "proui": "goo-accordion"
+ },
+ {
+  "id": 6,
+  "category": "Crazy hover",
+  "name": "Hover members",
+  "free": false,
+  "what": "team names that show a portrait on hover",
+  "proui": "hover-members"
+ },
+ {
+  "id": 18,
+  "category": "Crazy hover",
+  "name": "Image cursor trail",
+  "free": false,
+  "what": "images dropped along the pointer path",
+  "proui": ""
+ },
+ {
+  "id": 35,
+  "category": "Crazy hover",
+  "name": "Hover expand",
+  "free": false,
+  "what": "tiles that widen on hover",
+  "proui": "expand-panels"
+ },
+ {
+  "id": 52,
+  "category": "Crazy hover",
+  "name": "Expand on hover",
+  "free": true,
+  "what": "row of panels where the hovered one grows",
+  "proui": "expand-panels"
+ },
+ {
+  "id": 53,
+  "category": "Crazy hover",
+  "name": "Expand on hover, vertical",
+  "free": true,
+  "what": "stacked panels where the hovered one grows",
+  "proui": "expand-panels"
+ },
+ {
+  "id": 59,
+  "category": "Crazy hover",
+  "name": "Drawing cursor",
+  "free": false,
+  "what": "pointer leaves a fading line",
+  "proui": ""
+ },
+ {
+  "id": 90,
+  "category": "Crazy hover",
+  "name": "Gradient hover cards",
+  "free": false,
+  "what": "cards that light up with a gradient under the pointer",
+  "proui": ""
+ },
+ {
+  "id": 7,
+  "category": "Preloaders",
+  "name": "Nike preloader",
+  "free": false,
+  "what": "bold images flashing before the page opens",
+  "proui": "gooey-preloader"
+ },
+ {
+  "id": 8,
+  "category": "Preloaders",
+  "name": "Words preloader",
+  "free": false,
+  "what": "greetings in several languages before the page opens",
+  "proui": "gooey-preloader"
+ },
+ {
+  "id": 9,
+  "category": "Preloaders",
+  "name": "Stairs preloader",
+  "free": false,
+  "what": "columns lift away in steps",
+  "proui": "page-transitions"
+ },
+ {
+  "id": 10,
+  "category": "Preloaders",
+  "name": "Double stairs preloader",
+  "free": false,
+  "what": "two rows of columns lift away in steps",
+  "proui": "page-transitions"
+ },
+ {
+  "id": 11,
+  "category": "Preloaders",
+  "name": "Pixel preloader",
+  "free": false,
+  "what": "screen dissolves in squares",
+  "proui": "page-transitions"
+ },
+ {
+  "id": 15,
+  "category": "Preloaders",
+  "name": "Box loading preloader",
+  "free": false,
+  "what": "box fills, then opens into the page",
+  "proui": "petal-loader"
+ },
+ {
+  "id": 12,
+  "category": "Crazy hero",
+  "name": "Liquid simulation",
+  "free": false,
+  "what": "fluid that reacts to the pointer behind the headline",
+  "proui": ""
+ },
+ {
+  "id": 14,
+  "category": "Crazy hero",
+  "name": "ASCII simulation",
+  "free": false,
+  "what": "image rendered as moving ASCII characters",
+  "proui": ""
+ },
+ {
+  "id": 36,
+  "category": "Crazy hero",
+  "name": "Interactive 3D hero",
+  "free": false,
+  "what": "3D object that turns with the pointer",
+  "proui": ""
+ },
+ {
+  "id": 39,
+  "category": "Crazy hero",
+  "name": "Canvas crowd",
+  "free": true,
+  "what": "animated crowd of illustrated people walking across",
+  "proui": ""
+ },
+ {
+  "id": 13,
+  "category": "Navigation bars",
+  "name": "Nike menu",
+  "free": false,
+  "what": "full-screen menu with big type and images",
+  "proui": "dock-menu"
+ },
+ {
+  "id": 38,
+  "category": "Navigation bars",
+  "name": "Apple navbar 001",
+  "free": false,
+  "what": "bar with dropdown panels in the Apple manner",
+  "proui": ""
+ },
+ {
+  "id": 57,
+  "category": "Navigation bars",
+  "name": "Vercel navigation bar",
+  "free": false,
+  "what": "bar with a highlight that slides between links",
+  "proui": "bubble-tabs"
+ },
+ {
+  "id": 75,
+  "category": "Navigation bars",
+  "name": "Apple navbar 002",
+  "free": false,
+  "what": "second Apple-style bar with a full-width panel",
+  "proui": ""
+ },
+ {
+  "id": 16,
+  "category": "Scroll effects",
+  "name": "Card stack scroll",
+  "free": true,
+  "what": "cards stack on each other as you scroll",
+  "proui": "section-stack"
+ },
+ {
+  "id": 17,
+  "category": "Scroll effects",
+  "name": "Card stack with rotation",
+  "free": true,
+  "what": "stacking cards with a slight turn, built with GSAP",
+  "proui": "stack-scroll"
+ },
+ {
+  "id": 19,
+  "category": "Scroll effects",
+  "name": "SVG follows scroll",
+  "free": true,
+  "what": "line drawn along a path with scroll",
+  "proui": "scroll-draw"
+ },
+ {
+  "id": 28,
+  "category": "Scroll effects",
+  "name": "3D perspective text",
+  "free": true,
+  "what": "headline tilting in perspective with scroll",
+  "proui": ""
+ },
+ {
+  "id": 30,
+  "category": "Scroll effects",
+  "name": "Oliver parallax",
+  "free": true,
+  "what": "images moving at different speeds in a grid",
+  "proui": "recede-hero"
+ },
+ {
+  "id": 31,
+  "category": "Scroll effects",
+  "name": "Text scroll animation",
+  "free": true,
+  "what": "words that fill in as you scroll",
+  "proui": "scroll-fill"
+ },
+ {
+  "id": 32,
+  "category": "Scroll effects",
+  "name": "Scroll image reveal 001",
+  "free": false,
+  "what": "images uncovered by scroll",
+  "proui": "image-handoff"
+ },
+ {
+  "id": 33,
+  "category": "Scroll effects",
+  "name": "Scroll image reveal 002",
+  "free": false,
+  "what": "second scroll uncover pattern",
+  "proui": "image-handoff"
+ },
+ {
+  "id": 34,
+  "category": "Scroll effects",
+  "name": "Scroll image reveal 003",
+  "free": true,
+  "what": "images grow from small to full with scroll",
+  "proui": "image-tunnel"
+ },
+ {
+  "id": 55,
+  "category": "Scroll effects",
+  "name": "Parallax image",
+  "free": false,
+  "what": "single photo with inner parallax",
+  "proui": ""
+ },
+ {
+  "id": 60,
+  "category": "Scroll effects",
+  "name": "Side scroll navigation",
+  "free": false,
+  "what": "page index on the side that follows scroll",
+  "proui": ""
+ },
+ {
+  "id": 71,
+  "category": "Scroll effects",
+  "name": "Image reveal",
+  "free": false,
+  "what": "photo revealed by a wipe on entry",
+  "proui": "image-handoff"
+ },
+ {
+  "id": 74,
+  "category": "Scroll effects",
+  "name": "Timeline calendar",
+  "free": false,
+  "what": "dates moving past as you scroll",
+  "proui": "alternating-timeline"
+ },
+ {
+  "id": 79,
+  "category": "Scroll effects",
+  "name": "Team showcase scroll",
+  "free": false,
+  "what": "team members swapping as you scroll",
+  "proui": "hover-members"
+ },
+ {
+  "id": 88,
+  "category": "Scroll effects",
+  "name": "3D rolling text on scroll",
+  "free": false,
+  "what": "text on a rotating drum driven by scroll",
+  "proui": ""
+ },
+ {
+  "id": 89,
+  "category": "Scroll effects",
+  "name": "Scroll progress 001",
+  "free": true,
+  "what": "bar that shows how far you have read",
+  "proui": "progress-ring"
+ },
+ {
+  "id": 94,
+  "category": "Scroll effects",
+  "name": "Scroll progress 002",
+  "free": false,
+  "what": "second progress style",
+  "proui": "progress-ring"
+ },
+ {
+  "id": 95,
+  "category": "Scroll effects",
+  "name": "Scroll progress 003",
+  "free": false,
+  "what": "third progress style",
+  "proui": "progress-ring"
+ },
+ {
+  "id": 104,
+  "category": "Scroll effects",
+  "name": "Scroll reveal grid cards",
+  "free": false,
+  "what": "grid cards rising in as they enter",
+  "proui": ""
+ },
+ {
+  "id": 20,
+  "category": "Web3",
+  "name": "Country dialog",
+  "free": false,
+  "what": "searchable country picker in a dialog",
+  "proui": "morph"
+ },
+ {
+  "id": 21,
+  "category": "Web3",
+  "name": "Wallet",
+  "free": false,
+  "what": "wallet panel with smooth state changes",
+  "proui": "morph"
+ },
+ {
+  "id": 22,
+  "category": "Web3",
+  "name": "Token swap",
+  "free": false,
+  "what": "swap form with animated amounts",
+  "proui": "count-up"
+ },
+ {
+  "id": 23,
+  "category": "Web3",
+  "name": "Minimal card expand",
+  "free": false,
+  "what": "small card that opens into a detail view",
+  "proui": "card-expand"
+ },
+ {
+  "id": 45,
+  "category": "Web3",
+  "name": "Receive button",
+  "free": false,
+  "what": "button that turns into an address and QR panel",
+  "proui": "morph"
+ },
+ {
+  "id": 41,
+  "category": "Rauno",
+  "name": "Progressive blur",
+  "free": true,
+  "what": "blur that strengthens toward an edge, for headers over content",
+  "proui": "progressive-blur"
+ },
+ {
+  "id": 44,
+  "category": "Rauno",
+  "name": "Scroll with blur",
+  "free": false,
+  "what": "content blurring as it passes under the header",
+  "proui": "progressive-blur"
+ },
+ {
+  "id": 56,
+  "category": "Rauno",
+  "name": "Detailed sign in",
+  "free": false,
+  "what": "sign-in form with careful micro states",
+  "proui": ""
+ },
+ {
+  "id": 43,
+  "category": "Vercel",
+  "name": "Tooltip",
+  "free": false,
+  "what": "compact tooltip with quick motion",
+  "proui": ""
+ },
+ {
+  "id": 46,
+  "category": "Vercel",
+  "name": "Gooey menu",
+  "free": false,
+  "what": "menu items that drip out of the trigger",
+  "proui": "gooey-menu"
+ },
+ {
+  "id": 92,
+  "category": "Vercel",
+  "name": "Command search",
+  "free": false,
+  "what": "command palette with keyboard navigation",
+  "proui": ""
+ },
+ {
+  "id": 98,
+  "category": "Vercel",
+  "name": "Vertical tooltip menu",
+  "free": false,
+  "what": "icon rail with tooltips",
+  "proui": ""
+ },
+ {
+  "id": 100,
+  "category": "Vercel",
+  "name": "Draggable snap button",
+  "free": false,
+  "what": "floating button you can drag that snaps to the nearest edge",
+  "proui": ""
+ },
+ {
+  "id": 47,
+  "category": "Carousels",
+  "name": "Perspective carousel",
+  "free": true,
+  "what": "cards on a curved row",
+  "proui": "coverflow"
+ },
+ {
+  "id": 48,
+  "category": "Carousels",
+  "name": "Card swipe carousel",
+  "free": true,
+  "what": "stack you swipe through like cards",
+  "proui": "stack-scroll"
+ },
+ {
+  "id": 49,
+  "category": "Carousels",
+  "name": "Inverted perspective carousel",
+  "free": true,
+  "what": "curved row bending the other way",
+  "proui": "coverflow"
+ },
+ {
+  "id": 50,
+  "category": "Carousels",
+  "name": "Creative carousel 001",
+  "free": true,
+  "what": "slides with a distinctive transition",
+  "proui": "coverflow"
+ },
+ {
+  "id": 51,
+  "category": "Carousels",
+  "name": "Creative carousel 002",
+  "free": true,
+  "what": "second creative slide transition",
+  "proui": "coverflow"
+ },
+ {
+  "id": 54,
+  "category": "Carousels",
+  "name": "Clip-path carousel",
+  "free": true,
+  "what": "slides revealed through a clip path",
+  "proui": "shape-stretch"
+ },
+ {
+  "id": 77,
+  "category": "Carousels",
+  "name": "Apple carousel",
+  "free": false,
+  "what": "wide cards with a dot pager in the Apple manner",
+  "proui": ""
+ },
+ {
+  "id": 78,
+  "category": "Carousels",
+  "name": "Browser-style carousel",
+  "free": false,
+  "what": "carousel styled after a browser's tab stack",
+  "proui": ""
+ },
+ {
+  "id": 62,
+  "category": "Development tools",
+  "name": "Loop animation hook",
+  "free": true,
+  "what": "hook for running a loop that pauses off screen",
+  "proui": ""
+ },
+ {
+  "id": 65,
+  "category": "Development tools",
+  "name": "Breakpoint indicator",
+  "free": true,
+  "what": "small badge showing the active breakpoint during development",
+  "proui": ""
+ },
+ {
+  "id": 102,
+  "category": "Development tools",
+  "name": "Debug panel",
+  "free": true,
+  "what": "floating panel for tweaking values while building",
+  "proui": ""
+ },
+ {
+  "id": 67,
+  "category": "Video players",
+  "name": "Video player 001",
+  "free": true,
+  "what": "minimal player with custom controls",
+  "proui": ""
+ },
+ {
+  "id": 91,
+  "category": "Video players",
+  "name": "Video player 002",
+  "free": false,
+  "what": "second player style",
+  "proui": ""
+ },
+ {
+  "id": 97,
+  "category": "Video players",
+  "name": "Video player 003",
+  "free": false,
+  "what": "third player style",
+  "proui": ""
+ },
+ {
+  "id": 81,
+  "category": "AI input",
+  "name": "AI input 001",
+  "free": false,
+  "what": "prompt box with attachments and send",
+  "proui": ""
+ },
+ {
+  "id": 82,
+  "category": "AI input",
+  "name": "AI input 002",
+  "free": false,
+  "what": "prompt box with model picker",
+  "proui": ""
+ },
+ {
+  "id": 83,
+  "category": "AI input",
+  "name": "AI input 003",
+  "free": false,
+  "what": "prompt box that grows with the text",
+  "proui": ""
+ },
+ {
+  "id": 84,
+  "category": "AI input",
+  "name": "AI input 004",
+  "free": false,
+  "what": "prompt box with suggestion chips",
+  "proui": ""
+ },
+ {
+  "id": 85,
+  "category": "AI input",
+  "name": "AI input 005",
+  "free": false,
+  "what": "prompt box with voice input",
+  "proui": ""
+ }
+]

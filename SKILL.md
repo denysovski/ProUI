@@ -33,7 +33,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | The list of rulebooks and how IDs work | `rules/README.md` |
 | One rulebook (Do and Don't tables, how to check, sources) | `rules/<rulebook>/README.md` |
 | The questions to ask before anything else | `templates/workflow/INTAKE.md` |
-| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI, React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 30 motion briefs including WebGL, liquid glass and chrome logos, and `effects/fx/` with 30 ready effects in plain HTML, CSS and JS: tunnels, genie scroll, press feedback, skeletons) |
+| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `effects/fx/` with 52 ready effects in plain HTML, CSS and JS: tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass) |
 | Sitemaps, landing page order, sections, pricing, contact, footers | `blueprints/` |
 | Landing pages that look like premium templates: anatomy, hero patterns, page types, product pages | `landing/` |
 | Never making people wait: pressed states, skeletons, optimistic actions, offline queue | `rules/instant/README.md`, `recipes/instant.md`, `effects/fx/press/`, `effects/fx/skeleton/` |
@@ -52,10 +52,13 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Inspiration sources and how to analyse them | `inspiration/` (galleries, and `inspiration/site-studies/` with 25 studied sites, build prompts and their animations; `unanim.md` is the deepest study of a brand identity) |
 | Libraries, gradients, shapes, design tools | `toolkit/` (`toolkit/ui-libraries.md`: Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, used only when asked) |
 | Code for motion, components, gradients, dashboards | `recipes/` |
+| Dropdowns, selects, popovers and tooltips that stay inside the window and on top | `recipes/dropdowns.md` (`IX-29`, `IX-30`) |
 | Style keywords and modifiers named in a prompt | `style/STYLES.md` |
 | "Framer", "Framer Motion", "component page", section IDs `F-01`…`F-80` | `style/framer/` (the FRAMER style, 80 sections with prompts, Framer Motion recipes, a live gallery) |
 | Sound for hover and click, only when the user says Yes | `sounds/` (off by default; the ProUI set or Bencho) |
 | Building for the repository owner (denysovski) | `style/MY-STYLE.md`, `style/PINS.md` |
+| The current look: layout, gradients, fonts, how much text, buttons, motion, speed | `references/modern-look.md`, `references/buttons.md`, `references/swiss-modern.md` (`MODERN SWISS`) |
+| Fresh visual references: latest pins, 58 studied templates | `references/pins.md`, `references/lexington.md` |
 | Apple HIG, Fluent 2, Impeccable, OpenDesign | `references/` |
 | A mechanical scan of a project | `node scripts/proui-scan.mjs <dir>` (`commands/scan.md`) |
 | Security: attacks, checklist, test levels, the 50 vibe-coded holes, self-tests, scanner | `security/README.md`, `security/CHECKLIST.md`, `security/LEVELS.md`, `security/VIBE-CODED-50.md`, `node scripts/proui-security-scan.mjs <dir> --build <build dir>` |

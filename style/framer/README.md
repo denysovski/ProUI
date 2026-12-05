@@ -1,4 +1,4 @@
-# FRAMER
+<img src="../cover.jpg" alt="Style keywords cover" width="100%">
 
 [Style keywords](../STYLES.md) · [80 sections](sections.md) · [Motion recipes](motion.md) · [Live gallery](gallery/index.html) · [Unanim study](../../inspiration/site-studies/unanim.md)
 

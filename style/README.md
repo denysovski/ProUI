@@ -19,6 +19,7 @@ ProUI workflow, direction BLACK COAL, ACCENT cobalt: portfolio for a photographe
 | `GALLERY CLASSIC` | museum feel, archive material in modern layout | art, heritage, publishing |
 | `POSTER COLLAGE` | collage, torn paper, halftone, overlapping type | music, events, fashion drops |
 | `SWISS MINIMAL` | strict grid, white space, small precise type | studios, portfolios, consultancies |
+| `MODERN SWISS` | photo in an inset card, giant wordmark, two-tone statements, glass proof, pill buttons | real estate, architecture, energy, travel, sport, studios |
 | `MEGA TYPE` | the headline is the image | combines with any palette |
 | `LIGHT BEAM` | product in a beam of brand-coloured light | dark tech and SaaS |
 | `VOID PARTICLES` | point-cloud typography on black | AI, music, generative brands |

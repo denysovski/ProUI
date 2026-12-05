@@ -1,0 +1,19 @@
+/* Calm expo-out by default (MO-13). For a rare playful moment, set --xfx-ease to a spring with a little overshoot. */
+/* ProUI fx: dial. A big ring of photos that clicks round one step per scroll stop with a firm landing.
+   data-mode="year": months on a dial, the active one on the left. data-mode="portrait": portraits, the active one at the top. */
+.xfx-dl { position: relative; height: calc(var(--steps, 12) * 40svh); }
+.xfx-dl-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; }
+.xfx-dl-ring { position: absolute; width: var(--d, min(150vh, 150vw)); aspect-ratio: 1; border-radius: 50%; transition: transform .9s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)); }
+.xfx-dl[data-mode="year"] .xfx-dl-ring { left: 42%; }
+.xfx-dl[data-mode="portrait"] .xfx-dl-ring { top: 22%; }
+.xfx-dl-item { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.xfx-dl-item > div { position: absolute; transform: translate(-50%, -50%); display: grid; gap: 10px; justify-items: center; transition: opacity .5s, filter .5s, rotate .9s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)); opacity: var(--o, .25); }
+.xfx-dl-item img { width: clamp(90px, 12vw, 170px); aspect-ratio: 3 / 4; object-fit: cover; border-radius: 8px; }
+.xfx-dl[data-mode="portrait"] .xfx-dl-item img { border-radius: 50%; aspect-ratio: 1; filter: grayscale(1); transition: filter .6s; }
+.xfx-dl[data-mode="portrait"] .is-active img { filter: none; outline: 1.5px solid currentColor; outline-offset: 8px; }
+.xfx-dl-item span { font: 500 14px/1 var(--font-body, system-ui); letter-spacing: .02em; white-space: nowrap; }
+.xfx-dl-tick { position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; background: currentColor; opacity: .25; }
+.xfx-dl[data-mode="year"] .xfx-dl-name { position: absolute; left: clamp(20px, 6vw, 96px); top: 50%; translate: 0 -50%; text-align: left; }
+.xfx-dl-name { position: relative; z-index: 2; font: 500 clamp(32px, 6vw, 84px)/.95 var(--font-display, system-ui); letter-spacing: -.04em; text-align: center; }
+.xfx-dl-bg { position: absolute; inset: 0; z-index: -1; } .xfx-dl-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .18; }
+@media (prefers-reduced-motion: reduce) { .xfx-dl-ring { transition: none; } }

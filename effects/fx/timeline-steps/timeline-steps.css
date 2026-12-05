@@ -1,0 +1,16 @@
+/* ProUI fx: timeline steps. A sticky photo frame beside the steps; each step wipes its photo in on a diagonal. */
+.xfx-ts { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 96px); }
+.xfx-ts-frame { position: sticky; top: max(24px, calc(50svh - 30vw)); height: min(70svh, 60vw); border-radius: var(--radius, 14px); overflow: hidden; background: var(--surface, #ddd); }
+.xfx-ts-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--focus, 50% 50%);
+  clip-path: polygon(0 0, 0 0, 0 0, 0 0); transform: scale(1.08); transition: clip-path .9s cubic-bezier(.7,0,.2,1), transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.xfx-ts-frame img.is-on { clip-path: polygon(0 0, 200% 0, 0 200%, 0 0); transform: none; }
+.xfx-ts-frame img.is-off { transition-duration: .5s; }
+.xfx-ts-steps { display: grid; gap: var(--step-gap, 50svh); padding: 25svh 0; }
+.xfx-ts-step { opacity: .35; transition: opacity .4s; }
+.xfx-ts-step.is-on { opacity: 1; }
+@media (max-width: 760px) {
+  .xfx-ts { grid-template-columns: 1fr; }
+  .xfx-ts-frame { top: 64px; height: 42svh; z-index: 1; }
+  .xfx-ts-steps { --step-gap: 40svh; padding: 10svh 0 30svh; }
+}
+@media (prefers-reduced-motion: reduce) { .xfx-ts-frame img { transition: none; } }

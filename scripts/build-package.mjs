@@ -29,6 +29,7 @@ const EDITS = [
   ['style/README.md', "\n## Personal files\n\n| File | What it is |\n| --- | --- |\n", ''],
   ['references/README.md', "- Pinterest board `web-design`: all 878 loadable pins viewed and measured (see `style/MY-STYLE.md`, with links\n  to example pins by theme). The pin images are not copied here because most were made by other designers.\n", ''],
   ['NOTICE', '\nPinterest pins listed in style/PINS.md belong to their authors and are linked only.\n', ''],
+  ['references/pins.md', ' · [All 878 older pins](../style/PINS.md)', ''],
 ];
 
 const files = execSync('git ls-files', { cwd: root, encoding: 'utf8' })

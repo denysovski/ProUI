@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI buttons</title>
+<link rel="stylesheet" href="buttons.css">
+<style>
+  body { margin: 0; background: #f3f2ee; color: #111; font: 400 16px/1.5 "Inter", system-ui, sans-serif; }
+  main { width: min(1100px, 100% - 40px); margin: 0 auto; padding: 72px 0 120px; display: grid; gap: 56px; }
+  h1 { font: 600 clamp(36px, 5vw, 64px)/1 "Inter Tight", system-ui; letter-spacing: -.04em; margin: 0; }
+  h2 { font: 500 14px/1.35 "Inter", system-ui; margin: 0 0 18px; color: rgb(17 17 17 / .55); }
+  @media (max-width: 560px) { .photo, .dark { padding: 28px; } }
+  .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .photo { border-radius: 22px; padding: 48px; min-height: 260px; display: grid; align-content: end; gap: 18px;
+    background: linear-gradient(in oklch, #8fb0a0, #1d3a30); color: #fff; }
+  .photo p { margin: 0; font: 500 clamp(26px, 3vw, 40px)/1.05 "Inter Tight", system-ui; letter-spacing: -.03em; max-width: 14ch; }
+  .dark { background: #111; color: #fff; border-radius: 22px; padding: 40px; --btn-ink: #fff; --btn-paper: #111; --btn-line: rgb(255 255 255 / .25); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Buttons</h1>
+  <section><h2>Primary with arrow chip, the main action</h2><div class="row">
+    <a class="b chip" href="#">Book a call <i><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
+    <a class="b chip accent" href="#">Get started <i><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
+    <a class="b chip sm" href="#">Small <i><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
+  </div></section>
+  <section><h2>Plain, outline, with a text link as the second action</h2><div class="row">
+    <button class="b">Subscribe</button><button class="b line">See pricing</button><button class="b accent">Join the club</button>
+    <a class="tl" href="#"><span>How it works</span> <svg width="14" height="14" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+  </div></section>
+  <section><h2>States: pressed (hold), loading, disabled, focus (tab to it)</h2><div class="row">
+    <button class="b" id="load">Send request</button><button class="b" disabled>Disabled</button><button class="b icon light" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2"/></svg></button>
+    <div class="seg" role="group" aria-label="Billing"><button aria-pressed="true">Monthly</button><button aria-pressed="false">Yearly, save 48 EUR</button></div>
+  </div></section>
+  <section><h2>On a photo: white pill, glass pill</h2><div class="photo"><p>A little more outside.</p><div class="row">
+    <a class="b chip light" href="#">Find your home <i><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
+    <a class="b glass" href="#">Watch the film</a></div></div></section>
+  <section><h2>On dark</h2><div class="dark"><div class="row">
+    <a class="b chip" href="#">Start a project <i><svg viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></i></a>
+    <a class="b line" href="#">Our work</a><a class="tl" href="#"><span>Read the case</span></a></div></div></section>
+</main>
+<script>
+  document.getElementById('load').onclick = (e) => { const b = e.currentTarget; b.setAttribute('aria-busy', 'true'); setTimeout(() => b.removeAttribute('aria-busy'), 1600); };
+  document.querySelectorAll('.seg button').forEach((b) => (b.onclick = () => b.parentElement.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)))));
+</script>
+</body>
+</html>

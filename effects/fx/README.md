@@ -1,8 +1,8 @@
-<img src="cover.jpg" alt="ProUI fx: thirty small effects in plain HTML, CSS and JavaScript" width="100%">
+<img src="cover.jpg" alt="ProUI fx: fifty-two small effects in plain HTML, CSS and JavaScript" width="100%">
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Thirty small effects, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Fifty-two small effects, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 ## The effects
 
@@ -57,6 +57,37 @@ signature moments too. Press and skeleton are not effects but basic feedback: us
 
 Optional and off by default: [interface sounds](../../sounds/README.md) for hover and click, only when the
 user asks for sound.
+
+## Studio set
+
+Rebuilt from studying Annnimate component pages in December 2026, written from scratch without GSAP. Open
+[studio-demo.html](studio-demo.html) for all of them on one page, and [transitions-demo.html](transitions-demo.html)
+for the seven page transitions. Detailed build prompts for each are in [briefs](../briefs/README.md).
+
+| Effect | What it does | Files | Similar idea in |
+| --- | --- | --- | --- |
+| [Page transitions](page-transitions/) | fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`MO-11`) | CSS + JS | Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns |
+| [Gooey preloader](gooey-preloader/) | blobs swirl and melt into one disc while a counter steps to 100 in four beats, the disc grows over the hero; waits for load and a minimum time, then fires `xfx:loaded` | CSS + JS + SVG filter | Annnimate Gooey Preloader |
+| [Bubble tabs](bubble-tabs/) | each tab is a packed cluster of word and photo circles; shared circles glide on an arc, others pop; deterministic packing, wide on desktop and tall on phones; WAI tabs keys | CSS + JS | Annnimate Bubble Tabs |
+| [Image tabs](image-tabs/) | the frame pulls back to 90 %, hard-cuts at full speed, the next shot drifts in from 110 %; copy rises line by line; clicks mid-way continue from where the frame is | CSS + JS | Annnimate Image Tabs |
+| [Alternating timeline](alternating-timeline/) | only the centre line follows the scroll; each entry plays its own reveal (text rises, photo opens, dot becomes a ring) and reverses faster; one column on phones | CSS + JS | Annnimate Alternating Timeline |
+| [Timeline steps](timeline-steps/) | a sticky photo frame beside the steps; each step wipes its photo in on a diagonal on its own clock, so a photo never stops half covered | CSS + JS | Annnimate Timeline Steps |
+| [Hover index](hover-index/) | a lens follows the pointer down a dark list, rows light up by distance; a fixed card wipes the next photo in from the direction of travel; keyboard moves the lens too | CSS + JS | Annnimate Hover Index |
+| [Floating navbar](floating-navbar/) | full-width header that docks into a centred pill as you scroll; the brand folds to its first letter; optional hide on the way down inside one section | CSS + JS | Annnimate Floating Navbar |
+| [Gooey menu](gooey-menu/) | a floating button fans out its actions on an arc, line, grid or circle while the shapes melt together; icons stay sharp; Escape closes | CSS + JS + SVG filter | Annnimate Gooey Menu, Skiper `skiper46` |
+| [Morphing accordion](goo-accordion/) | the answer pours out of its question pill and settles into a clean panel; real buttons and regions | CSS + JS + SVG filter | Annnimate Morphing Accordion |
+| [Morph](morph/) | shared-element transitions with FLIP: a card morphs into a dialog, a row grows into a detail panel, a bento tile takes the big slot; `xfxFlip()` helper | CSS + JS | Annnimate Morphing Dialog, Morphing List, Bento Focus |
+| [Infinite grid](infinite-grid/) | a gallery that wraps in every direction; drag, swipe, sideways wheel or arrow keys, with momentum; a drag is never a click | CSS + JS | Annnimate Infinite Draggable Grid, Skiper `skiper73` |
+| [Orbit gallery](orbit-gallery/) | a ring of soft photos turns around the headline with scroll and drag; fast turns stretch the shapes while the photos counter-stretch and stay upright | CSS + JS | Annnimate Orbit Gallery |
+| [Zoom through text](zoom-text/) | a giant word grows until the camera flies through the gap between two letters into the next section | CSS + JS | Annnimate Zoom Through Text |
+| [Image handoff](image-handoff/) | a photo card rises under the hero card, fills the frame, then lands in a real empty slot of the next section while its copy arrives from both sides | CSS + JS | Annnimate Image Handoff |
+| [Gradient reveal](gradient-reveal/) | a soft banded hill rises from the page and swells until its dark core fills the screen; plain 2D canvas, leans toward the pointer | Canvas + JS | Annnimate Gradient Reveal |
+| [Horizontal case](horizontal-case/) | vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a counter and hairline show progress; stacks on phones | CSS + JS | Annnimate Horizontal Case Study |
+| [Dial](dial/) | a big ring of photos that clicks round one step per scroll stop with an elastic landing; `year` mode (months, active on the left) and `portrait` mode (active at the top in colour) | CSS + JS | Annnimate Year Dial, Portrait Ring |
+| [Shape stretch](shape-stretch/) | plus, capsule, octagon and diamond shapes stretch tall and open onto photos; the outline is redrawn in pixels so corners stay round | CSS + JS + SVG | Annnimate Shape Stretch |
+| [Linked panels](linked-panels/) | cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck and it grows back | CSS + JS + SVG filter | Annnimate Linked Panels |
+| [Rebus](rebus/) | a headline of words, small photos, icons and one outlined word in centred lines, like a festival poster; pops in once, photos widen on hover | CSS + JS | music and festival posters |
+| [Glass](glass/) | frosted panels that stay readable: blur and saturation behind, tint, hairline border, top highlight; solid fallback and `prefers-reduced-transparency` | CSS | Dribbble glassmorphism, Apple |
 
 ## Use one
 

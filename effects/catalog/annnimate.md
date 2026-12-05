@@ -2,7 +2,7 @@
 
 > Every animation listed on [annnimate.com/animations](https://annnimate.com/animations) in November 2026
 > (168 pages), described in our own words so you can ask for the idea by name and build it with GSAP.
-> Annnimate is a paid library; nothing from its code is in ProUI. The 21 free ones have full build
+> Annnimate is a paid library; nothing from its code is in ProUI. The 21 free ones and 33 more studied in December 2026 have full build
 > briefs in [effects/briefs](../briefs/README.md).
 
 [Effects library](../README.md) · [Motion briefs](../briefs/README.md) · [Motion recipes](motion-recipes.md) · [Plain-JS fx](../fx/README.md) · [Kits](../kits.md)

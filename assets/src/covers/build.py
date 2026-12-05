@@ -24,6 +24,7 @@ N_FX = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path
 N_BRIEFS = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if f.endswith('.md') and f != 'README.md')
 N_STUDIES = sum(1 for l in open(os.path.join(ROOT, 'inspiration', 'site-studies', 'README.md')) if l.startswith('| ['))
 N_COMMANDS = sum(1 for f in os.listdir(os.path.join(ROOT, 'commands')) if f.endswith('.md') and f != 'README.md')
+N_STYLES = sum(1 for l in open(os.path.join(ROOT, 'style', 'STYLES.md')).read().split('## Modifiers')[0].splitlines() if l.startswith('| `'))
 N_PASSES = sum(1 for l in open(os.path.join(ROOT, 'workflow', 'WORKFLOW.md')) if l.startswith('### Pass:'))
 
 def ff(name, path, weight='400', extra=''):
@@ -301,10 +302,10 @@ def sk_toolkit():
 
 def sk_references():
     s = ''
-    for i, n in enumerate(['apple-hig.md', 'fluent-2.md', 'impeccable.md', 'opendesign.md']):
+    for i, n in enumerate(['modern-look.md', 'buttons.md', 'pins.md', 'lexington.md']):
         s += doc(30 + i * 168, 30, n, 6, i == 0)
     s += lbl(30, 250, 'Distilled in our own words · mapped to rule IDs')
-    for i, t in enumerate(['PL-03', 'TY-05', 'AX-12', 'DC-10', 'LY-05', 'CL-09']):
+    for i, t in enumerate(['GR-15', 'SL-16', 'IX-29', 'IN-02', 'TY-05', 'PL-03']):
         s += f'<div class="a mono" style="left:{30+i*110}px;top:288px;font-size:14px;padding:8px 12px;border-radius:8px;border:1px solid var(--wire);color:#cfd3dd">{t}</div>'
     return s
 
@@ -439,7 +440,7 @@ COVERS = [
     ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with six intake rounds and four checkpoints where you decide.', ['6 intake rounds', '4 checkpoints', f'{N_PASSES} passes'], 'workflow', 'Workflow · stages'),
     ('rules/cover.jpg', 'rules', 'Rulebooks', f'{N_BOOKS} rulebooks of Do and Don\'t rules that keep a site looking designed, not generated.', [f'{N_BOOKS} rulebooks', f'{N_RULES} rules', 'IDs you can switch'], 'rules', 'rules / overview'),
     ('effects/cover.jpg', 'effects', 'Effects library', 'Kits, levels and an effect budget, plus catalogues of ready components and motion recipes.', ['4 levels', '7 kits', '133 recipes'], 'effects', 'Motion · kit and budget'),
-    ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from tunnels to pressed states. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
+    ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from page transitions to gooey menus. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
     ('effects/briefs/cover.jpg', 'effects / briefs', 'Motion briefs', f'{N_BRIEFS} detailed briefs for signature motion, from stacking cards to liquid glass and chrome logos.', [f'{N_BRIEFS} briefs', 'GSAP and WebGL', 'own words'], 'briefs', 'briefs / stacking-cards.md'),
     ('effects/kits/motion-primitives/cover.jpg', 'effects / kits', 'Motion Primitives', 'All 33 Motion Primitives components by ibelick, saved here under their MIT licence.', ['33 components', 'MIT', 'Quiet kit'], 'motion-primitives', 'motion-primitives / components'),
     ('commands/cover.jpg', 'commands', 'Commands', 'Short commands for the agent: build, review, polish, ship and continue.', [f'{N_COMMANDS} commands', 'combine with rule IDs'], 'commands', 'agent'),
@@ -449,11 +450,11 @@ COVERS = [
     ('typography/cover.jpg', 'typography', 'Typography', 'Which fonts modern sites use, which free fonts match them, and which fit which site.', ['32 brands', '76 free fonts', 'specimens'], 'typography', 'type / metrics'),
     ('recipes/cover.jpg', 'recipes', 'Recipes', 'Tested code for motion, components, gradients and dashboards, adapted to the project\'s tokens.', ['motion', 'components', 'gradients'], 'recipes', 'recipes / RECIPES.md'),
     ('scripts/cover.jpg', 'scripts', 'Scripts', 'The slop scanner and the builders for rulebooks, catalogues and the marketplace package.', ['Node 18+', 'no dependencies'], 'scripts', 'terminal'),
-    ('style/cover.jpg', 'style', 'Style keywords', 'Named directions you can put in a prompt to say exactly what a site should look like.', ['14 styles', '11 modifiers'], 'style', 'style / STYLES.md'),
+    ('style/cover.jpg', 'style', 'Style keywords', 'Named directions you can put in a prompt to say exactly what a site should look like.', [f'{N_STYLES} styles', '11 modifiers', 'MODERN SWISS'], 'style', 'style / STYLES.md'),
     ('templates/cover.jpg', 'templates', 'Templates', 'Files the agent copies into a project and fills in: brief, decisions, reports, GitHub setup.', ['context', 'workflow', 'reports', 'github'], 'templates', 'templates'),
     ('templates/github/cover.jpg', 'templates / github', 'GitHub templates', 'CI, quality gates and deploy workflows to copy into a website project.', ['CI', 'Lighthouse', 'Pages'], 'github', 'github / checks'),
     ('toolkit/cover.jpg', 'toolkit', 'Toolkit', 'Libraries, UI kits, 3D and glass tools, assets and design tools, and when the agent reaches for each.', ['libraries', 'UI kits', 'design tools'], 'toolkit', 'toolkit'),
-    ('references/cover.jpg', 'references', 'References', 'The guidelines and tools the rulebooks are built on, distilled and mapped to rule IDs.', ['Apple HIG', 'Fluent 2', 'Impeccable'], 'references', 'references'),
+    ('references/cover.jpg', 'references', 'References', 'The current look, buttons, the latest pins, studied templates and guidelines, mapped to rule IDs.', ['modern look', '150 pins', '58 templates', 'buttons'], 'references', 'references'),
     ('landing/cover.jpg', 'landing', 'Landing pages', 'Built the way the best template designers build them: anatomy, heroes, page types, product pages.', ['14 heroes', '10 page types', 'commerce'], 'landing', 'landing / anatomy'),
     ('psychology/cover.jpg', 'psychology', 'Psychology', 'Components that persuade because they are true: proof, anchors, decoys, and what never ships.', ['27 effects', 'honest', 'no dark patterns'], 'psychology', 'pricing / three plans'),
     ('seo/cover.jpg', 'seo', 'SEO', 'How a site gets found: how search works, domain first, the launch list, being the AI answer.', ['domain first', 'Search Console', 'AI answers'], 'seo', 'search / results'),

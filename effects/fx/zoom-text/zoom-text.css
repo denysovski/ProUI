@@ -1,0 +1,7 @@
+/* ProUI fx: zoom through text. A big word grows until the camera flies through the gap between two letters. */
+.xfx-zt { position: relative; height: 300svh; }
+.xfx-zt-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; place-items: center; background: var(--bg, #0d0d0d); color: var(--text, #f2f1ee); }
+.xfx-zt-word { margin: 0; font: 700 clamp(64px, 17vw, 280px)/.85 var(--font-display, system-ui); letter-spacing: -.04em; white-space: nowrap; will-change: transform; }
+.xfx-zt-next { position: absolute; inset: 0; display: grid; place-items: center; opacity: 0; transition: opacity .6s; background: var(--next-bg, #f2f1ee); color: var(--next-ink, #0d0d0d); }
+.xfx-zt.is-through .xfx-zt-next { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .xfx-zt { height: auto; } .xfx-zt-stage { position: relative; } .xfx-zt-next { position: relative; opacity: 1; height: 60svh; } }

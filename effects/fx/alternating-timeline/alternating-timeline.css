@@ -1,0 +1,25 @@
+/* Calm expo-out by default (MO-13). For a rare playful moment, set --xfx-ease to a spring with a little overshoot. */
+/* ProUI fx: alternating timeline. Only the centre line follows scroll; each entry plays its own reveal once reached. */
+.xfx-at { position: relative; display: grid; gap: clamp(48px, 9vw, 120px); padding: 40px 0; --line: color-mix(in oklab, currentColor 18%, transparent); }
+.xfx-at::before, .xfx-at-head { content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; background: var(--line); }
+.xfx-at-head { background: currentColor; transform-origin: top; transform: scaleY(var(--p, 0)); bottom: 0; }
+.xfx-at-item { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 8vw, 120px); align-items: center; }
+.xfx-at-item:nth-child(even of .xfx-at-item) .xfx-at-text { order: 2; }
+.xfx-at-dot { position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--bg, #fff); border: 1px solid currentColor; transition: transform .5s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)), background .3s; }
+.xfx-at-item.is-on .xfx-at-dot { transform: scale(1.9); background: currentColor; box-shadow: 0 0 0 4px var(--bg, #fff), 0 0 0 5px currentColor; }
+.xfx-at-text > * { opacity: 0; transform: translateY(24px); transition: opacity .6s, transform .8s cubic-bezier(.2,.8,.2,1); }
+.xfx-at-text > *:nth-child(2) { transition-delay: .08s; } .xfx-at-text > *:nth-child(3) { transition-delay: .16s; }
+.xfx-at-media { clip-path: inset(0 0 100% 0 round var(--radius, 12px)); transition: clip-path 1s cubic-bezier(.7,0,.2,1); aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radius, 12px); }
+.xfx-at-media img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.12); transition: transform 1.4s cubic-bezier(.2,.8,.2,1); }
+.xfx-at-item.is-on .xfx-at-text > * { opacity: 1; transform: none; }
+.xfx-at-item.is-on .xfx-at-media { clip-path: inset(0 0 0 0 round var(--radius, 12px)); }
+.xfx-at-item.is-on .xfx-at-media img { transform: none; }
+/* leaving upward: reverse faster */
+.xfx-at-item.is-back .xfx-at-text > *, .xfx-at-item.is-back .xfx-at-media { transition-duration: .35s; transition-delay: 0s; }
+@media (max-width: 760px) {
+  .xfx-at::before, .xfx-at-head, .xfx-at-dot { left: 8px; }
+  .xfx-at-item { grid-template-columns: 1fr; padding-left: 36px; gap: 18px; }
+  .xfx-at-item .xfx-at-text { order: 0 !important; }
+  .xfx-at-dot { top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .xfx-at-text > *, .xfx-at-media, .xfx-at-media img { opacity: 1 !important; transform: none !important; clip-path: none !important; transition: none !important; } }

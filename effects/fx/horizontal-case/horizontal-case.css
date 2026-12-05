@@ -1,0 +1,19 @@
+/* ProUI fx: horizontal case study. Vertical scroll walks sideways through a magazine strip; on phones it stacks. */
+.xfx-hc { position: relative; height: var(--len, 400svh); }
+.xfx-hc-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.xfx-hc-track { display: flex; align-items: flex-start; gap: clamp(24px, 4vw, 64px); height: 100%; padding: 12svh clamp(20px, 5vw, 72px) 0; width: max-content; will-change: transform; }
+.xfx-hc-panel { flex: none; }
+.xfx-hc-panel.text { width: min(32vw, 420px); }
+.xfx-hc-panel figure { margin: 0; overflow: hidden; border-radius: 6px; height: var(--h, 52svh); aspect-ratio: var(--ar, 4 / 5); clip-path: inset(100% 0 0 0); transition: clip-path 1s cubic-bezier(.7,0,.2,1); }
+.xfx-hc-panel img { width: 115%; height: 100%; object-fit: cover; transform: translateX(var(--px, 0)) scale(1.12); transition: scale 1.4s; }
+.xfx-hc-panel.is-in figure { clip-path: inset(0 0 0 0); }
+.xfx-hc-panel.is-in img { transform: translateX(var(--px, 0)) scale(1); }
+.xfx-hc-panel .line { display: block; overflow: clip; } .xfx-hc-panel .line > span { display: inline-block; transform: translateY(105%); transition: transform .8s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--i, 0) * 70ms); }
+.xfx-hc-panel.is-in .line > span { transform: none; }
+.xfx-hc-progress { position: absolute; left: clamp(20px, 5vw, 72px); right: clamp(20px, 5vw, 72px); bottom: 28px; display: flex; align-items: center; gap: 16px; font: 500 13px/1 var(--font-body, system-ui); font-variant-numeric: tabular-nums; }
+.xfx-hc-progress i { flex: 1; height: 1px; background: color-mix(in oklab, currentColor 20%, transparent); position: relative; }
+.xfx-hc-progress i::after { content: ""; position: absolute; inset: 0; background: currentColor; transform-origin: left; transform: scaleX(var(--p, 0)); }
+@media (max-width: 760px), (prefers-reduced-motion: reduce) {
+  .xfx-hc { height: auto; } .xfx-hc-stage { position: relative; height: auto; } .xfx-hc-track { flex-direction: column; width: auto; padding-top: 48px; transform: none !important; }
+  .xfx-hc-panel.text { width: auto; } .xfx-hc-panel figure { height: auto; width: 100%; } .xfx-hc-progress { display: none; }
+}

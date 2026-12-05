@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Components and Interaction Rulebook: Controls, overlays, feedback and behaviour that feel familiar and trustworthy." width="100%">
 
-[All rulebooks](../README.md) · Prefix `IX` · Interaction · 28 rules
+[All rulebooks](../README.md) · Prefix `IX` · Interaction · 30 rules
 
 **Controls, overlays, feedback and behaviour that feel familiar and trustworthy.**
 
@@ -10,7 +10,7 @@ Review this page against IX-01 to IX-05.
 Why does IX-01 matter here?
 ```
 
-## Do · 22
+## Do · 23
 
 What a finished, professional site does.
 
@@ -38,8 +38,9 @@ What a finished, professional site does.
 | `IX-20` | **Confirm destructive actions by name** | Irreversible actions say exactly what will be lost and use a specific button label ("Delete 3 invoices"), not "OK". |
 | `IX-27` | **Fewer choices, in groups** | Each decision point offers few options (Hick's law): one primary action, at most one secondary, the rest behind "More". Longer lists are grouped into chunks of about five to seven with headings (Miller's law), and the usual place for things is kept (Jakob's law: people expect your site to work like the ones they already use). |
 | `IX-28` | **Toasts wait while you read them** | A toast's timer pauses while the pointer is over it, while it has focus and while the tab is hidden, and restarts when the person comes back, so nobody misses a message that disappeared in another tab (`IX-10`). |
+| `IX-29` | **Dropdowns stay inside the window and on top** <sub>HARD RULE</sub> | Every dropdown, menu, select list, popover, date picker and tooltip opens fully inside the visible window on every screen size: it flips above or to the other side when there is no room, its width is capped at the window minus 16 px on each side, and a long list scrolls inside the menu (`max-height: calc(100dvh - 32px)`, `overflow-y: auto`) instead of running off the page. It renders on the top layer (popover API or `<dialog>`), or in a portal with a z-index from the shared scale above headers, sticky bars, cards and video, so nothing on the page ever covers it. On phones under 480 px a long menu becomes a bottom sheet. Test every dropdown at 360 px wide, at the bottom and the right edge of the screen, and inside a scrolled container (`IX-30`). |
 
-## Don't · 6
+## Don't · 7
 
 What never ships.
 
@@ -51,6 +52,7 @@ What never ships.
 | `IX-24` | **Infinite scroll that hides the footer** | Infinite lists offer "Load more" or pagination when the footer, contact or legal links live below them. |
 | `IX-25` | **Custom cursors in working interfaces** | The system cursor stays in product UI and forms. Custom cursors are a style choice for portfolios and experiences only. |
 | `IX-26` | **Pop-ups on arrival** | No newsletter, discount or chat pop-up on page load or within the first scroll. Offer it inline or after a clear sign of interest. |
+| `IX-30` | **Menus that spill out or hide under content** <sub>HARD RULE</sub> | No dropdown that causes horizontal scrolling, gets cut off by the edge of the window or an `overflow: hidden` parent, or opens underneath a sticky header, a card, a map or a later section because of a stacking context (`transform`, `filter`, `opacity` or `z-index` on a parent). Fix the cause (move it to the top layer), never raise z-index to 9999 by hand (`IX-29`). |
 
 ## Related anti-slop rules
 

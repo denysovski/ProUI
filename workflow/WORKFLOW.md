@@ -58,7 +58,7 @@ How the answers are used:
   from the effects library (`effects/presets.md`); React-only components need React (`effects/install.md`). Heavy
   visual tools (React Three Fiber, liquid glass, ShaderGradient, liquid chrome logos) are used only when chosen in
   round 4 ([toolkit/ui-libraries.md](../toolkit/ui-libraries.md)).
-- **Feel** narrows the style keywords offered at the direction checkpoint: modern → BLACK COAL, LIGHT BEAM,
+- **Feel** narrows the style keywords offered at the direction checkpoint: modern → MODERN SWISS, BLACK COAL, LIGHT BEAM,
   PRODUCT CLEAN, VOID PARTICLES, CONCRETE LIME; classic → GALLERY CLASSIC, EDITORIAL CREAM, SWISS MINIMAL; old-school →
   DITHER GRAIN, POSTER COLLAGE, RED SIGNAL; luxury → NOIR PORTRAIT, CHROME OBJECT; playful → PLAYFUL POP,
   MEGA TYPE.

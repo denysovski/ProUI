@@ -1,0 +1,61 @@
+/* ProUI buttons: one system, pills, states included. Tokens first; change them per brand. */
+:root {
+  --btn-ink: #111; --btn-paper: #fff; --btn-accent: #c8f169; --btn-accent-ink: #10140a; --btn-line: rgb(17 17 17 / .16);
+  --btn-font: 500 15px/1 var(--font-body, "Inter", system-ui, sans-serif);
+  --btn-h: 48px; --btn-h-sm: 38px; --btn-pad: 22px; --btn-r: 999px;
+  --btn-ease: cubic-bezier(.2, .8, .2, 1);
+}
+.b { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: var(--btn-h); padding: 0 var(--btn-pad);
+  border-radius: var(--btn-r); border: 0; font: var(--btn-font); letter-spacing: -.005em; text-decoration: none; white-space: nowrap; cursor: pointer;
+  background: var(--btn-ink); color: var(--btn-paper); touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  transition: transform .18s var(--btn-ease), background-color .2s, color .2s, box-shadow .2s; }
+.b:hover { background: color-mix(in oklab, var(--btn-ink) 86%, white); }
+.b:active { transform: scale(.97); transition-duration: 0s; }                    /* pressed at once (IN-02) */
+.b:focus-visible { outline: 2px solid var(--btn-ink); outline-offset: 3px; }
+.b[disabled], .b[aria-disabled="true"] { opacity: .4; pointer-events: none; }
+.b.sm { height: var(--btn-h-sm); padding: 0 16px; font-size: 14px; }
+
+/* Arrow chip: the main action. The chip is a circle inset 5 px; the arrow slides on hover. */
+.b.chip { padding: 0 5px 0 var(--btn-pad); gap: 14px; }
+.b.chip i { width: calc(var(--btn-h) - 10px); height: calc(var(--btn-h) - 10px); border-radius: 50%; background: var(--btn-paper); color: var(--btn-ink);
+  display: grid; place-items: center; font-style: normal; overflow: hidden; }
+.b.chip i svg { width: 16px; height: 16px; transition: transform .35s var(--btn-ease); }
+.b.chip:hover i svg { transform: translateX(3px); }
+.b.chip.sm i { width: calc(var(--btn-h-sm) - 8px); height: calc(var(--btn-h-sm) - 8px); }
+
+/* Variants */
+.b.light { background: var(--btn-paper); color: var(--btn-ink); }
+.b.light:hover { background: #f1f1ef; }
+.b.light.chip i { background: var(--btn-ink); color: var(--btn-paper); }
+.b.accent { background: var(--btn-accent); color: var(--btn-accent-ink); }
+.b.accent:hover { background: color-mix(in oklab, var(--btn-accent) 88%, black); }
+.b.accent.chip i { background: var(--btn-accent-ink); color: var(--btn-accent); }
+.b.line { background: transparent; color: var(--btn-ink); box-shadow: inset 0 0 0 1px var(--btn-line); }
+.b.line:hover { box-shadow: inset 0 0 0 1px var(--btn-ink); background: transparent; }
+.b.glass { background: rgb(255 255 255 / .16); color: #fff; -webkit-backdrop-filter: blur(14px) saturate(150%); backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / .35), inset 0 1px 0 rgb(255 255 255 / .4); }
+.b.glass:hover { background: rgb(255 255 255 / .24); }
+.b.icon { width: var(--btn-h); padding: 0; }
+.b.icon svg { width: 18px; height: 18px; }
+
+/* Text link with arrow: the second action next to a primary button */
+.tl { display: inline-flex; align-items: center; gap: 8px; color: inherit; font: var(--btn-font); text-decoration: none; padding: 12px 2px; }
+.tl span { background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; transition: background-size .35s var(--btn-ease); padding-bottom: 2px; }
+.tl:hover span { background-size: 0 1px; background-position: 100% 100%; }
+.tl:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+
+/* Loading: keeps its width, shows a small spinner, cannot be pressed twice (IN-06, IN-23) */
+.b[aria-busy="true"] { pointer-events: none; color: transparent; position: relative; }
+.b[aria-busy="true"]::after { content: ""; position: absolute; width: 18px; height: 18px; border-radius: 50%; border: 2px solid currentColor;
+  border-color: var(--btn-paper) var(--btn-paper) transparent transparent; animation: b-spin .7s linear infinite; }
+.b.light[aria-busy="true"]::after { border-color: var(--btn-ink) var(--btn-ink) transparent transparent; }
+@keyframes b-spin { to { transform: rotate(1turn); } }
+
+/* Segmented control: two to four choices */
+.seg { display: inline-flex; padding: 4px; border-radius: 999px; background: rgb(17 17 17 / .06); gap: 2px; }
+.seg button { all: unset; cursor: pointer; padding: 9px 16px; border-radius: 999px; font: var(--btn-font); font-size: 14px; color: rgb(17 17 17 / .6); transition: background .2s, color .2s; }
+.seg button[aria-pressed="true"] { background: #fff; color: #111; box-shadow: 0 1px 2px rgb(0 0 0 / .08); }
+.seg button:focus-visible { outline: 2px solid #111; outline-offset: 1px; }
+
+@media (prefers-reduced-motion: reduce) { .b, .b * , .tl span { transition: none !important; } .b:active { transform: none; filter: brightness(.94); } }
+@media (max-width: 480px) { .b.block-sm { width: 100%; } }

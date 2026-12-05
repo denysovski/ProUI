@@ -1,0 +1,7 @@
+/* ProUI fx: infinite draggable grid. Drag, swipe, wheel or arrow keys; it wraps in every direction with momentum. */
+.xfx-ig { position: relative; height: min(100svh, 900px); overflow: hidden; touch-action: none; cursor: grab; user-select: none; background: var(--bg, #f2f1ee); }
+.xfx-ig.is-dragging { cursor: grabbing; }
+.xfx-ig-tile { position: absolute; left: 0; top: 0; width: var(--tw, 260px); height: var(--th, 320px); will-change: transform; border-radius: 10px; overflow: hidden; }
+.xfx-ig-tile img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; -webkit-user-drag: none; }
+.xfx-ig-tile:focus-visible { outline: 2px solid var(--accent, #3b6dff); outline-offset: 3px; }
+@media (max-width: 640px) { .xfx-ig { --tw: 170px; --th: 210px; } }

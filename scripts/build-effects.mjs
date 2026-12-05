@@ -140,13 +140,14 @@ const outputs = new Map();
 // ---------- Skiper UI (free components, catalogue only) ----------
 {
   const data = JSON.parse(readFileSync('effects/catalog/skiper-ui.json', 'utf8'));
+  const index = JSON.parse(readFileSync('effects/catalog/skiper-ui-index.json', 'utf8'));
   const order = [...new Set(data.map((d) => d.category))];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const out = ['# Skiper UI catalogue', '',
-    `> The ${data.length} free components of [Skiper UI](https://skiper-ui.com/components?source=free), read from each component page. Small, polished Framer Motion pieces: scroll stacks, carousels, expanding panels, toggles, progressive blur.`, '',
+    `> All ${index.length} components of [Skiper UI](https://skiper-ui.com/components) are in the [full index](#full-index) at the end; the ${data.length} free ones, read from each component page, are described in detail first. Small, polished Framer Motion pieces: scroll stacks, carousels, expanding panels, toggles, progressive blur.`, '',
     '[Effects library](../README.md) · [Kits](../kits.md) · [Motion recipes](motion-recipes.md) · [Install guide](../install.md)', '',
     '> [!IMPORTANT]',
-    '> Free Skiper UI components may be used and changed in personal and commercial projects, **with attribution to Skiper UI** (for example a credit in the footer or the colophon). Their source is not copied into ProUI. Pro components need a paid licence key and are not listed.', '',
+    '> Free Skiper UI components may be used and changed in personal and commercial projects, **with attribution to Skiper UI** (for example a credit in the footer or the colophon). Their source is not copied into ProUI. Pro components need a paid licence key; they appear only in the full index, as ideas.', '',
     '## Install', '', '```bash',
     'npm i framer-motion clsx tailwind-merge lucide-react',
     'npx shadcn@latest add @skiper-ui/skiper40', '```', '',
@@ -156,6 +157,14 @@ const outputs = new Map();
     out.push(`## ${cat}`, '', '| Component | Use it for | Dependencies | Install |', '| --- | --- | --- | --- |');
     for (const c of data.filter((d) => d.category === cat))
       out.push(`| [${esc(c.name)}](${c.url}) | ${esc(c.use)} | ${c.deps.length ? c.deps.join(', ') : 'none'} | \`${c.install}\` |`);
+    out.push('');
+  }
+  out.push('## Full index', '',
+    `Every component on the site in December 2026 (${index.length}: ${index.filter((c) => c.free).length} free, ${index.filter((c) => !c.free).length} Pro), in our own words, with the ProUI effect that covers the same idea. Pro components need a paid licence: treat them as ideas and build with the ProUI piece. Whatever you use, keep to the effect budget (\`EF-20\`), restyle instead of shipping the library look (\`SL-19\`), test at 360 px, and keep menus inside the window (\`IX-29\`).`, '');
+  for (const cat of [...new Set(index.map((c) => c.category))]) {
+    out.push(`### ${cat}`, '', '| Component | Licence | What it is | In ProUI |', '| --- | --- | --- | --- |');
+    for (const c of index.filter((d) => d.category === cat))
+      out.push(`| [${esc(c.name)}](https://skiper-ui.com/v1/skiper${c.id}) | ${c.free ? 'Free' : 'Pro'} | ${esc(c.what)} | ${c.proui ? `[${c.proui}](../fx/${c.proui}/)` : ''} |`);
     out.push('');
   }
   out.push('---', '', NOTE, '');

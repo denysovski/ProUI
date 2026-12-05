@@ -193,6 +193,20 @@
       "kind": "do",
       "title": "Toasts wait while you read them",
       "text": "A toast's timer pauses while the pointer is over it, while it has focus and while the tab is hidden, and restarts when the person comes back, so nobody misses a message that disappeared in another tab (`IX-10`)."
+    },
+    {
+      "id": "IX-29",
+      "kind": "do",
+      "title": "Dropdowns stay inside the window and on top",
+      "level": "hard",
+      "text": "Every dropdown, menu, select list, popover, date picker and tooltip opens fully inside the visible window on every screen size: it flips above or to the other side when there is no room, its width is capped at the window minus 16 px on each side, and a long list scrolls inside the menu (`max-height: calc(100dvh - 32px)`, `overflow-y: auto`) instead of running off the page. It renders on the top layer (popover API or `<dialog>`), or in a portal with a z-index from the shared scale above headers, sticky bars, cards and video, so nothing on the page ever covers it. On phones under 480 px a long menu becomes a bottom sheet. Test every dropdown at 360 px wide, at the bottom and the right edge of the screen, and inside a scrolled container (`IX-30`)."
+    },
+    {
+      "id": "IX-30",
+      "kind": "dont",
+      "title": "Menus that spill out or hide under content",
+      "level": "hard",
+      "text": "No dropdown that causes horizontal scrolling, gets cut off by the edge of the window or an `overflow: hidden` parent, or opens underneath a sticky header, a card, a map or a later section because of a stacking context (`transform`, `filter`, `opacity` or `z-index` on a parent). Fix the cause (move it to the top layer), never raise z-index to 9999 by hand (`IX-29`)."
     }
   ]
 }

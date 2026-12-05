@@ -8,6 +8,8 @@
 | --- | --- | --- |
 | Modern | GSAP | portfolio and studio work lists |
 
+Ready code: [`effects/fx/hover-index`](../fx/hover-index/) (plain JS, no library).
+
 ## Structure
 
 A list of links (project names with metadata) and a fixed preview frame with an image layer.

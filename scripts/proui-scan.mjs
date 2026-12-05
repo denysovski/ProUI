@@ -77,6 +77,8 @@ const CHECKS = [
     re: />[^<{}]*\S\s[—–-]\s\S[^<{}]*</ },
   { id: 'SL-79', level: 'info', kind: 'markup', msg: 'subtitle class under a label (keep only where it helps)',
     re: /class(?:Name)?=["'][^"']*\b(?:subtext|sub-?label|card-subtitle|item-description|label-description|helper-text)\b/i },
+  { id: 'IX-30', level: 'warn', kind: 'style', msg: 'hand-picked huge z-index: use the z-index scale or the top layer (popover, dialog)',
+    re: /z-index\s*:\s*(?:[1-9]\d{3,})\b/ },
   { id: 'IN-03', level: 'info', kind: 'markup', msg: 'spinner as the loading state (prefer a skeleton of the real layout)',
     re: /class(?:Name)?=["'][^"']*\b(?:spinner|loader|loading-spinner|animate-spin)\b/ },
 

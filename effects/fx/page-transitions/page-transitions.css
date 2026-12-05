@@ -1,0 +1,54 @@
+/* ProUI fx: page transitions for multi-page sites.
+   Two families:
+   1. Both pages move (fade, slide, window, card): the View Transitions API, CSS only. Put this file on every page
+      and set <html data-xfx-vt="slide">. Browsers without cross-document view transitions just navigate.
+   2. A cover passes (wipe, columns, smoke): page-transitions.js covers the old page, navigates, and uncovers the new one.
+   Titles marked [data-xfx-pt-title] rise in on arrival in both families. */
+@view-transition { navigation: auto; }
+:root { --xfx-vt-dur: .8s; --xfx-vt-ease: cubic-bezier(.7, 0, .2, 1); --xfx-pt-cover: #111; }
+
+/* Fade: the old page stays solid, the new page fades in over it (no grey midpoint). */
+html[data-xfx-vt="fade"]::view-transition-old(root) { animation: none; }
+html[data-xfx-vt="fade"]::view-transition-new(root) { animation: xfx-vt-in var(--xfx-vt-dur) ease both; mix-blend-mode: normal; }
+
+/* Slide over: the new page slides up over the old one, which sinks, dims and drifts up behind it. */
+html[data-xfx-vt="slide"]::view-transition-old(root) { animation: xfx-vt-sink var(--xfx-vt-dur) var(--xfx-vt-ease) both; }
+html[data-xfx-vt="slide"]::view-transition-new(root) { animation: xfx-vt-rise var(--xfx-vt-dur) var(--xfx-vt-ease) both; }
+
+/* Window: the new page opens from a thin strip at the bottom while the old page moves past and dims. */
+html[data-xfx-vt="window"]::view-transition-old(root) { animation: xfx-vt-past var(--xfx-vt-dur) var(--xfx-vt-ease) both; }
+html[data-xfx-vt="window"]::view-transition-new(root) { animation: xfx-vt-window var(--xfx-vt-dur) var(--xfx-vt-ease) both; }
+
+/* Card: the old page shrinks into a card on a dark stage, the new one rises in the card and grows to full screen. */
+html[data-xfx-vt="card"]::view-transition { background: var(--xfx-pt-cover); }
+html[data-xfx-vt="card"]::view-transition-old(root) { animation: xfx-vt-card-out calc(var(--xfx-vt-dur) * 1.2) var(--xfx-vt-ease) both; }
+html[data-xfx-vt="card"]::view-transition-new(root) { animation: xfx-vt-card-in calc(var(--xfx-vt-dur) * 1.2) var(--xfx-vt-ease) both; }
+
+@keyframes xfx-vt-in { from { opacity: 0; } }
+@keyframes xfx-vt-sink { to { transform: translateY(-6%) scale(.94); filter: brightness(.55); } }
+@keyframes xfx-vt-rise { from { transform: translateY(100%); } }
+@keyframes xfx-vt-past { to { transform: translateY(-18%) scale(1.04); filter: brightness(.45); } }
+@keyframes xfx-vt-window { from { clip-path: inset(calc(100% - 7vh) 0 0 0); transform: translateY(6%); } }
+@keyframes xfx-vt-card-out { 0% { transform: none; border-radius: 0; } 45%, 100% { transform: scale(.82); border-radius: 24px; filter: brightness(.6); } }
+@keyframes xfx-vt-card-in {
+  0%, 30% { transform: scale(.82) translateY(110%); clip-path: inset(0 round 24px); }
+  60% { transform: scale(.82) translateY(0); clip-path: inset(0 round 24px); }
+  100% { transform: none; clip-path: inset(0 round 0); }
+}
+
+/* Cover transitions (driven by page-transitions.js) */
+.xfx-pt-cover { position: fixed; inset: 0; z-index: var(--z-cover, 1400); pointer-events: none; display: flex; }
+.xfx-pt-cover > i { flex: 1; background: var(--xfx-pt-cover); }
+.xfx-pt-smoke { position: fixed; inset: 0; z-index: var(--z-cover, 1400); pointer-events: none; background: var(--xfx-pt-cover);
+  -webkit-mask: radial-gradient(circle at var(--x, 50%) var(--y, 50%), #000 calc(var(--r, 0px) - 60px), transparent var(--r, 0px));
+          mask: radial-gradient(circle at var(--x, 50%) var(--y, 50%), #000 calc(var(--r, 0px) - 60px), transparent var(--r, 0px)); }
+
+/* Titles rise on arrival */
+[data-xfx-pt-title] { overflow: clip; }
+html.xfx-pt-arrive [data-xfx-pt-title] > * { animation: xfx-pt-title .9s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--xfx-pt-enter, .25s) + var(--i, 0) * 70ms); }
+@keyframes xfx-pt-title { from { transform: translateY(105%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  html.xfx-pt-arrive [data-xfx-pt-title] > * { animation: none; }
+}

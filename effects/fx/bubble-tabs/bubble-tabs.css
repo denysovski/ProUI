@@ -1,0 +1,10 @@
+/* ProUI fx: bubble tabs. Each tab is a packed cluster of circles; shared circles glide, others pop. */
+.xfx-bt { display: grid; gap: 20px; }
+.xfx-bt [role="tablist"] { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.xfx-bt [role="tab"] { font: 500 15px/1 var(--font-body, system-ui); padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line, #0002); background: transparent; color: inherit; cursor: pointer; }
+.xfx-bt [role="tab"][aria-selected="true"] { background: var(--text, #111); color: var(--bg, #fff); border-color: transparent; }
+.xfx-bt-stage { position: relative; height: clamp(320px, 55vw, 560px); }
+.xfx-bt-c { position: absolute; left: 0; top: 0; border-radius: 50%; overflow: hidden; display: grid; place-items: center; text-align: center;
+  background: var(--surface, #ecebe6); color: var(--text, #111); font: 600 clamp(12px, 1.4vw, 17px)/1.1 var(--font-body, system-ui); padding: 8%; will-change: transform; }
+.xfx-bt-c img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 640px) { .xfx-bt-stage { height: 520px; } }

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI fx: studio set</title>
+<link rel="stylesheet" href="gooey-preloader/gooey-preloader.css">
+<link rel="stylesheet" href="floating-navbar/floating-navbar.css">
+<link rel="stylesheet" href="rebus/rebus.css">
+<link rel="stylesheet" href="glass/glass.css">
+<link rel="stylesheet" href="bubble-tabs/bubble-tabs.css">
+<link rel="stylesheet" href="image-tabs/image-tabs.css">
+<link rel="stylesheet" href="alternating-timeline/alternating-timeline.css">
+<link rel="stylesheet" href="timeline-steps/timeline-steps.css">
+<link rel="stylesheet" href="hover-index/hover-index.css">
+<link rel="stylesheet" href="image-handoff/image-handoff.css">
+<link rel="stylesheet" href="gradient-reveal/gradient-reveal.css">
+<link rel="stylesheet" href="zoom-text/zoom-text.css">
+<link rel="stylesheet" href="orbit-gallery/orbit-gallery.css">
+<link rel="stylesheet" href="horizontal-case/horizontal-case.css">
+<link rel="stylesheet" href="dial/dial.css">
+<link rel="stylesheet" href="shape-stretch/shape-stretch.css">
+<link rel="stylesheet" href="linked-panels/linked-panels.css">
+<link rel="stylesheet" href="goo-accordion/goo-accordion.css">
+<link rel="stylesheet" href="morph/morph.css">
+<link rel="stylesheet" href="infinite-grid/infinite-grid.css">
+<link rel="stylesheet" href="gooey-menu/gooey-menu.css">
+<style>
+  :root { --bg: #f3f2ee; --text: #121212; --surface: #e6e4dd; --accent: #1f5f3a; --font-display: "Inter Tight", "Helvetica Neue", Arial, sans-serif; --font-body: "Inter", "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--text); font: 400 16px/1.5 var(--font-body); }
+  .wrap { width: min(1200px, 100% - 40px); margin: 0 auto; } section.pad { padding: 14svh 0; }
+  h2.t { font: 600 clamp(30px, 4vw, 54px)/1 var(--font-display); letter-spacing: -.035em; margin: 0 0 32px; }
+  .hero { min-height: 100svh; display: grid; place-items: center; padding: 120px 20px 40px; }
+  .glass-stage { position: relative; min-height: 80svh; border-radius: 24px; overflow: hidden; display: grid; place-items: center; background: center / cover; }
+  .glass-card { padding: 28px; width: min(420px, 90%); } .glass-card h3 { margin: 0 0 6px; font: 600 26px/1.1 var(--font-display); letter-spacing: -.02em; } .glass-card p { margin: 0; opacity: .85; }
+  .btn { display: inline-flex; align-items: center; gap: 10px; padding: 10px 10px 10px 18px; border-radius: 999px; background: #111; color: #fff; text-decoration: none; font-weight: 500; }
+  .btn i { width: 30px; height: 30px; border-radius: 50%; background: #fff; display: grid; place-items: center; color: #111; font-style: normal; }
+  .ml-row { display: grid; grid-template-columns: 64px 1fr auto; gap: 16px; align-items: center; padding: 14px; border-top: 1px solid #0002; }
+  .ml-row.is-open { grid-template-columns: 1fr; } .ml-row img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; } .ml-row.is-open img { width: 100%; height: 280px; }
+  .bf-tile { background: center / cover; display: flex; align-items: end; padding: 12px; color: #fff; font-weight: 600; }
+  .lp-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; } @media (max-width: 760px) { .lp-wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="xfx-gp" data-xfx-gp data-min="1400" data-blobs="6"><span class="xfx-gp-logo">Nord</span></div>
+
+<header class="xfx-fn" data-xfx-fn data-threshold="80"><nav class="xfx-fn-bar" aria-label="Main">
+  <a class="xfx-fn-brand" href="#">N<span class="rest">ord Studio</span></a>
+  <div class="xfx-fn-links"><a href="#work">Work</a><a href="#services">Services</a><a href="#faq">FAQ</a></div>
+  <a class="btn" href="#contact">Contact <i>→</i></a></nav></header>
+
+<section class="hero">
+  <h1 class="xfx-rb" data-xfx-rb aria-label="Sleep, lofi beats, calming piano, acoustic guitar, ambient, baby lullabies, jazz, lounge">
+    <span class="xfx-rb-line"><span>Sleep</span><span class="xfx-rb-img" data-ph="0"></span><span>Lofi beats</span><span class="xfx-rb-img" data-ph="1"></span></span>
+    <span class="xfx-rb-line"><span class="xfx-rb-icon"><svg viewBox="0 0 24 24"><path d="M12 2l2.6 7.4H22l-6 4.6 2.3 7.4L12 17l-6.3 4.4L8 14 2 9.4h7.4z" fill="currentColor"/></svg></span><span class="xfx-rb-script">Calming</span><span class="xfx-rb-img" data-ph="2"></span><span>Piano</span></span>
+    <span class="xfx-rb-line"><span class="xfx-rb-img" data-ph="3"></span><span>Acoustic guitar</span><span class="xfx-rb-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="2.4"/></svg></span></span>
+    <span class="xfx-rb-line"><span>Ambient</span><span class="xfx-rb-img" data-ph="4"></span><span class="xfx-rb-script">Baby</span><span>Lullabies</span></span>
+  </h1>
+</section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Glass, only over imagery</h2>
+  <div class="glass-stage" data-bg="5"><div class="glass-card xfx-glass"><h3>Book a viewing</h3><p>Glass with a tint, a hairline border and a top highlight. Text stays readable.</p></div></div></div></section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Bubble tabs</h2>
+  <div class="xfx-bt" data-xfx-bt><div role="tablist" aria-label="Disciplines"></div><div class="xfx-bt-stage" id="bt1" role="tabpanel"></div>
+    <template data-tab="Design"><span data-key="type" data-size="1.4">Type</span><span data-key="p1" data-size="1.1"><img data-ph="0" alt=""></span><span data-key="grid" data-size=".9">Grids</span><span data-key="p2" data-size="1"><img data-ph="1" alt=""></span><span data-key="colour" data-size="1">Colour</span><span data-key="motion" data-size=".8">Motion</span></template>
+    <template data-tab="Build"><span data-key="type" data-size=".9">Type</span><span data-key="code" data-size="1.4">Code</span><span data-key="p2" data-size="1.2"><img data-ph="1" alt=""></span><span data-key="perf" data-size="1">Speed</span><span data-key="p3" data-size="1"><img data-ph="2" alt=""></span><span data-key="motion" data-size="1.1">Motion</span><span data-key="a11y" data-size=".8">Access</span></template>
+    <template data-tab="Launch"><span data-key="seo" data-size="1.2">Search</span><span data-key="p3" data-size="1.3"><img data-ph="2" alt=""></span><span data-key="perf" data-size=".8">Speed</span><span data-key="ads" data-size="1">Ads</span></template>
+  </div></div></section>
+
+<section class="pad" id="services"><div class="wrap"><h2 class="t">Image tabs</h2>
+  <div class="xfx-it" data-xfx-it><div class="xfx-it-frame"><img data-ph="3" alt="Workshop"><img data-ph="4" alt="Studio"><img data-ph="5" alt="Site"></div>
+    <div><div role="tablist" aria-label="Services"><button role="tab">Brand</button><button role="tab">Web</button><button role="tab">Space</button></div>
+      <div role="tabpanel"><h3>Identity that holds up.</h3><p>Names, marks and systems that work on a sign and a phone.</p></div>
+      <div role="tabpanel"><h3>Sites that load first.</h3><p>Fast, accessible, built to be edited.</p></div>
+      <div role="tabpanel"><h3>Rooms people remember.</h3><p>Interiors for studios and shops.</p></div></div></div></div></section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Alternating timeline</h2>
+  <ol class="xfx-at" data-xfx-at style="list-style:none;margin:0;padding:0">
+    <li class="xfx-at-item"><div class="xfx-at-text"><h3>2019</h3><p>Two people and a borrowed room.</p></div><figure class="xfx-at-media" style="margin:0"><img data-ph="0" alt=""></figure></li>
+    <li class="xfx-at-item"><div class="xfx-at-text"><h3>2022</h3><p>First museum client.</p></div><figure class="xfx-at-media" style="margin:0"><img data-ph="1" alt=""></figure></li>
+    <li class="xfx-at-item"><div class="xfx-at-text"><h3>2026</h3><p>Twelve people, two cities.</p></div><figure class="xfx-at-media" style="margin:0"><img data-ph="2" alt=""></figure></li>
+  </ol></div></section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Timeline steps</h2>
+  <div class="xfx-ts" data-xfx-ts><div class="xfx-ts-frame"><img data-ph="3" alt=""><img data-ph="4" alt=""><img data-ph="5" alt=""></div>
+    <div class="xfx-ts-steps"><article class="xfx-ts-step"><h3>Listen</h3><p>One workshop to agree what matters.</p></article><article class="xfx-ts-step"><h3>Shape</h3><p>Directions as pictures, not decks.</p></article><article class="xfx-ts-step"><h3>Build</h3><p>Real content, then the passes.</p></article></div></div></div></section>
+
+<section class="xfx-hi" data-xfx-hi id="work"><ul class="xfx-hi-list">
+  <li class="xfx-hi-row" data-ph="0"><a href="#">Hlína <small>Ceramics, 2026</small></a></li><li class="xfx-hi-row" data-ph="1"><a href="#">Nordlys <small>Hotel, 2025</small></a></li>
+  <li class="xfx-hi-row" data-ph="2"><a href="#">Ferro <small>Bikes, 2025</small></a></li><li class="xfx-hi-row" data-ph="3"><a href="#">Mosaic <small>Museum, 2024</small></a></li>
+  <li class="xfx-hi-row" data-ph="4"><a href="#">Ostra <small>Restaurant, 2024</small></a></li><li class="xfx-hi-row" data-ph="5"><a href="#">Kavka <small>Coffee, 2023</small></a></li></ul></section>
+
+<section class="xfx-ih" data-xfx-ih><div class="xfx-ih-stage"><div class="xfx-ih-hero" style="display:grid;place-items:center"><h2 class="t" style="margin:0">A hero card</h2></div>
+  <div class="xfx-ih-photo"><img data-ph="2" alt="A landscape"></div>
+  <div class="xfx-ih-next"><div class="xfx-ih-copy"><h3>The photo lands here.</h3></div><div class="xfx-ih-slot" data-xfx-ih-slot></div><div class="xfx-ih-copy right"><p>In a real slot of the layout, so it fits every screen.</p></div></div></div></section>
+
+<section class="xfx-gr" data-xfx-gr><canvas aria-hidden="true"></canvas><div class="xfx-gr-after"><h2 class="t" style="color:#f2f1ee">Into the dark section</h2></div></section>
+
+<section class="xfx-zt" data-xfx-zt data-gap="2"><div class="xfx-zt-stage"><h2 class="xfx-zt-word">Studio</h2><div class="xfx-zt-next"><h2 class="t">Through the gap.</h2></div></div></section>
+
+<section class="xfx-og" data-xfx-og><div class="xfx-og-stage"><h2 class="xfx-og-title">Selected work</h2>
+  <a class="xfx-og-item" href="#"><img data-ph="0" alt="Project one"></a><a class="xfx-og-item" href="#"><img data-ph="1" alt="Project two"></a><a class="xfx-og-item" href="#"><img data-ph="2" alt="Project three"></a>
+  <a class="xfx-og-item" href="#"><img data-ph="3" alt="Project four"></a><a class="xfx-og-item" href="#"><img data-ph="4" alt="Project five"></a><a class="xfx-og-item" href="#"><img data-ph="5" alt="Project six"></a>
+  <a class="xfx-og-item" href="#"><img data-ph="1" alt="Project seven"></a><a class="xfx-og-item" href="#"><img data-ph="3" alt="Project eight"></a></div></section>
+
+<section class="xfx-hc" data-xfx-hc><div class="xfx-hc-stage"><div class="xfx-hc-track">
+  <div class="xfx-hc-panel text"><h2 class="t">Ferro, a bike that folds.</h2><p>Three months, one prototype, a launch in Milan.</p></div>
+  <div class="xfx-hc-panel" style="--h:62svh;--ar:3/4"><figure><img data-ph="0" alt=""></figure></div>
+  <div class="xfx-hc-panel" style="--h:44svh;--ar:4/3"><figure><img data-ph="1" alt=""></figure></div>
+  <div class="xfx-hc-panel text"><p>Chapter two. The hinge took eleven tries.</p></div>
+  <div class="xfx-hc-panel" style="--h:56svh;--ar:1"><figure><img data-ph="2" alt=""></figure></div>
+  <div class="xfx-hc-panel text"><blockquote>It finally feels like one object.</blockquote></div></div></div></section>
+
+<section class="xfx-dl" data-xfx-dl data-mode="year"><div class="xfx-dl-stage"><div class="xfx-dl-name" aria-live="polite"></div><ul class="xfx-dl-ring" style="list-style:none;margin:0;padding:0">
+  <li class="xfx-dl-item" data-name="January"><div><img data-ph="0" alt=""><span>Jan</span></div></li><li class="xfx-dl-item" data-name="February"><div><img data-ph="1" alt=""><span>Feb</span></div></li>
+  <li class="xfx-dl-item" data-name="March"><div><img data-ph="2" alt=""><span>Mar</span></div></li><li class="xfx-dl-item" data-name="April"><div><img data-ph="3" alt=""><span>Apr</span></div></li>
+  <li class="xfx-dl-item" data-name="May"><div><img data-ph="4" alt=""><span>May</span></div></li><li class="xfx-dl-item" data-name="June"><div><img data-ph="5" alt=""><span>Jun</span></div></li>
+  <li class="xfx-dl-item" data-name="July"><div><img data-ph="0" alt=""><span>Jul</span></div></li><li class="xfx-dl-item" data-name="August"><div><img data-ph="1" alt=""><span>Aug</span></div></li></ul></div></section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Shape stretch</h2>
+  <div class="xfx-ss" data-xfx-ss style="--count:4"><figure class="xfx-ss-item" data-shape="plus" data-ph-img="0" style="margin:0"><figcaption class="xfx-ss-name">Ceramics</figcaption></figure>
+    <figure class="xfx-ss-item" data-shape="circle" data-ph-img="1" style="margin:0"><figcaption class="xfx-ss-name">Glass</figcaption></figure>
+    <figure class="xfx-ss-item" data-shape="octagon" data-ph-img="2" style="margin:0"><figcaption class="xfx-ss-name">Wood</figcaption></figure>
+    <figure class="xfx-ss-item" data-shape="diamond" data-ph-img="3" style="margin:0"><figcaption class="xfx-ss-name">Stone</figcaption></figure></div></div></section>
+
+<section class="pad" id="faq"><div class="wrap lp-wrap">
+  <div><h2 class="t">Linked panels</h2><div class="xfx-lp" data-xfx-lp><article class="xfx-lp-panel" tabindex="0"><h3>Discover</h3><p>Two weeks.</p></article><article class="xfx-lp-panel" tabindex="0"><h3>Design</h3><p>Four weeks.</p></article><article class="xfx-lp-panel" tabindex="0"><h3>Build</h3><p>Six weeks.</p></article></div></div>
+  <div><h2 class="t">Questions</h2><div class="xfx-ga" data-xfx-ga>
+    <div class="xfx-ga-item"><button class="xfx-ga-q"><span>How long does a website take?</span><span>+</span></button><div class="xfx-ga-a"><div><p>Most sites take six to ten weeks from the first workshop to launch.</p></div></div></div>
+    <div class="xfx-ga-item"><button class="xfx-ga-q"><span>Do you write the copy?</span><span>+</span></button><div class="xfx-ga-a"><div><p>Yes, with you. You know the business; we make it short.</p></div></div></div>
+    <div class="xfx-ga-item"><button class="xfx-ga-q"><span>What does it cost?</span><span>+</span></button><div class="xfx-ga-a"><div><p>From 9 000 EUR for a small site. We send a fixed quote after the first call.</p></div></div></div></div></div></div></section>
+
+<section class="pad"><div class="wrap"><h2 class="t">Morph: dialog, list, bento</h2>
+  <button class="btn" data-xfx-md="#md1" style="border:0;cursor:pointer;padding:12px"><img data-ph="4" data-flip-id="img" alt="" style="width:56px;height:56px;border-radius:10px;object-fit:cover"><span data-flip-id="title">Ostra, a fish bar</span></button>
+  <dialog class="xfx-md" id="md1"><div class="xfx-md-sheet"><img data-ph="4" data-flip-id="img" alt="" style="width:100%;height:280px;object-fit:cover"><div style="padding:24px"><h3 data-flip-id="title" style="margin:0 0 8px">Ostra, a fish bar</h3><p>Identity, menu system and a site with live table booking.</p><form method="dialog"><button class="btn" style="border:0">Close</button></form></div></div></dialog>
+  <div style="margin-top:40px"><div class="ml-row xfx-ml-row" tabindex="0"><img data-ph="0" data-flip-id="m1" alt=""><strong>Hlína</strong><span>2026</span><p class="xfx-ml-detail">A ceramics studio with a spring workshop.</p></div>
+    <div class="ml-row xfx-ml-row" tabindex="0"><img data-ph="1" data-flip-id="m2" alt=""><strong>Nordlys</strong><span>2025</span><p class="xfx-ml-detail">A hotel by a fjord, booked in three taps.</p></div></div>
+  <div class="xfx-bf" style="margin-top:40px"><div class="bf-tile is-big" data-bg="0">Hlína</div><div class="bf-tile" data-bg="1">Nordlys</div><div class="bf-tile" data-bg="2">Ferro</div><div class="bf-tile" data-bg="3">Mosaic</div><div class="bf-tile" data-bg="4">Ostra</div><div class="bf-tile" data-bg="5">Kavka</div></div></div></section>
+
+<section class="xfx-ig" data-xfx-ig data-cols="5" tabindex="0" aria-label="Gallery, drag or use the arrow keys" id="ig"></section>
+
+<section class="pad" id="contact"><div class="wrap"><h2 class="t">Gooey menu, bottom right</h2><p>Press the round button.</p></div></section>
+<div class="xfx-gm" data-xfx-gm data-pattern="arc">
+  <a class="xfx-gm-item" href="#contact" aria-label="Call"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M6 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 014 5a2 2 0 012-2z" fill="currentColor"/></svg></a>
+  <a class="xfx-gm-item" href="#contact" aria-label="Email"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+  <a class="xfx-gm-item" href="#work" aria-label="Work"><svg width="20" height="20" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" fill="currentColor"/><rect x="13" y="13" width="8" height="8" fill="currentColor"/></svg></a>
+  <button class="xfx-gm-toggle" aria-label="Actions"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2.4"/></svg></button></div>
+
+
+
+<script>
+  // Generated placeholder photos (no third-party images in the repo).
+  const tones = [['#c9b8a5','#3b2f27'],['#9fb3c8','#1e2a38'],['#b7c7a3','#26331d'],['#e8c9a6','#7a4a2e'],['#d6d1c4','#4a4a44'],['#8fb0a0','#1d3a30']];
+  const ph = (i) => { const [a,b] = tones[i % tones.length]; return 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="300" fill="url(#g)"/><circle cx="${120+i*41%160}" cy="170" r="${70+i*9%30}" fill="${b}" opacity=".35"/><rect x="0" y="230" width="400" height="70" fill="${b}" opacity=".25"/></svg>`); };
+  document.querySelectorAll('img[data-ph]').forEach((im) => (im.src = ph(+im.dataset.ph)));
+  document.querySelectorAll('template').forEach((t) => t.content.querySelectorAll('img[data-ph]').forEach((im) => (im.src = ph(+im.dataset.ph))));
+  document.querySelectorAll('.xfx-rb-img[data-ph]').forEach((s) => (s.innerHTML = `<img src="${ph(+s.dataset.ph)}" alt="">`)); // proui-ignore SEC-06: generated demo markup, no user input
+  document.querySelectorAll('[data-bg]').forEach((el) => (el.style.backgroundImage = `url("${ph(+el.dataset.bg)}")`));
+  document.querySelectorAll('[data-xfx-hi] .xfx-hi-row').forEach((r) => (r.dataset.img = ph(+r.dataset.ph)));
+  document.querySelectorAll('[data-ph-img]').forEach((f) => (f.dataset.img = ph(+f.dataset.phImg)));
+  document.getElementById('ig').innerHTML = Array.from({ length: 20 }, (_, i) => `<a class="xfx-ig-tile" href="#"><img src="${ph(i)}" alt="Gallery item ${i + 1}"></a>`).join(''); // proui-ignore SEC-06: generated demo markup, no user input
+</script>
+<script src="gooey-preloader/gooey-preloader.js"></script>
+<script src="floating-navbar/floating-navbar.js"></script>
+<script src="rebus/rebus.js"></script>
+<script src="bubble-tabs/bubble-tabs.js"></script>
+<script src="image-tabs/image-tabs.js"></script>
+<script src="alternating-timeline/alternating-timeline.js"></script>
+<script src="timeline-steps/timeline-steps.js"></script>
+<script src="hover-index/hover-index.js"></script>
+<script src="image-handoff/image-handoff.js"></script>
+<script src="gradient-reveal/gradient-reveal.js"></script>
+<script src="zoom-text/zoom-text.js"></script>
+<script src="orbit-gallery/orbit-gallery.js"></script>
+<script src="horizontal-case/horizontal-case.js"></script>
+<script src="dial/dial.js"></script>
+<script src="shape-stretch/shape-stretch.js"></script>
+<script src="linked-panels/linked-panels.js"></script>
+<script src="goo-accordion/goo-accordion.js"></script>
+<script src="morph/morph.js"></script>
+<script src="infinite-grid/infinite-grid.js"></script>
+<script src="gooey-menu/gooey-menu.js"></script>
+</body>
+</html>

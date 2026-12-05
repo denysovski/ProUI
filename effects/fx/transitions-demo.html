@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI fx: page transitions</title>
+<script>
+  // Pick the transition from ?t=…; a real site sets data-xfx-vt or data-xfx-pt once in the layout.
+  const t = new URLSearchParams(location.search).get('t') || 'slide';
+  document.documentElement.dataset[['wipe', 'columns', 'smoke'].includes(t) ? 'xfxPt' : 'xfxVt'] = t;
+</script>
+<link rel="stylesheet" href="page-transitions/page-transitions.css">
+<style>
+  body { margin: 0; min-height: 100svh; display: grid; align-content: center; gap: 28px; padding: 6vw; background: var(--bg, #f3f2ee); color: #111; font: 400 17px/1.5 "Inter", system-ui; }
+  body.alt { --bg: #1d3a30; color: #f2f1ee; }
+  h1 { margin: 0; font: 600 clamp(44px, 9vw, 140px)/.9 "Inter Tight", system-ui; letter-spacing: -.04em; }
+  nav { display: flex; flex-wrap: wrap; gap: 10px; } nav a { color: inherit; padding: 10px 16px; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1 data-xfx-pt-title>Page transitions</h1>
+<p>Each link opens this page again with another transition. Fade, slide, window and card use the View Transitions API; wipe, columns and smoke use a cover.</p>
+<nav></nav>
+<script>
+  const kinds = ['fade', 'slide', 'window', 'card', 'wipe', 'columns', 'smoke'];
+  if (new URLSearchParams(location.search).get('alt')) document.body.classList.add('alt');
+  document.querySelector('nav').innerHTML = kinds.map((k) => `<a href="?t=${k}${document.body.classList.contains('alt') ? '' : '&alt=1'}">${k}</a>`).join(''); // proui-ignore SEC-06: generated demo markup, no user input
+</script>
+<script src="page-transitions/page-transitions.js"></script>
+</body>
+</html>
