@@ -22,6 +22,8 @@ Every section answers one of them. A section that cannot be filled with real con
 | [Landing page](landing-page.md) | which sections, in which order, where the main button repeats, what comes after |
 | [Sections](sections.md) | what each section needs and which component fits each effect level |
 | [Tables on phones](tables-on-phones.md) | rebuild a wide table for phones in six moves (rank, stack, slot, label, reveal, container breakpoint) with markup and CSS |
+| [Portfolio](portfolio.md) | who reads a portfolio and what they look for, the pages it needs, the case study in seven parts, the project list, the hero, being found, a checklist |
+| [Service and project lists](service-lists.md) | ten list patterns that do not look generated: unfolding, stacking, diagonal, sideways, hover reveals, pointer images, more work on hover |
 | [Lookbook](lookbook.md) | a clothing brand's lookbook in three levels: grid with stepper, full-screen stories with tap zones, shop the look |
 | [Cart drawer](cart.md) | a shop's cart drawer: layout, free-gift ladder, one-click add-ons, paid extras done legally, what to measure |
 | [Pricing](pricing.md) | three named packages for services, tiers and comparison tables for products |
@@ -43,5 +45,5 @@ Every section answers one of them. A section that cannot be filled with real con
 | --- | --- | --- |
 | Intake | the kind of site and the feel | a sitemap from [site-types.md](site-types.md) and a section order from [landing-page.md](landing-page.md) |
 | Design system | [colour-schemes.md](colour-schemes.md), [type-pairing.md](type-pairing.md) | two or three palettes and pairings to choose from |
-| Structure | [sections.md](sections.md), [pricing.md](pricing.md), [cart.md](cart.md), [lookbook.md](lookbook.md), [contact.md](contact.md), [footer.md](footer.md), [legal-and-trust.md](legal-and-trust.md) | every page with its sections, content and one component each |
+| Structure | [sections.md](sections.md), [service-lists.md](service-lists.md), [portfolio.md](portfolio.md), [pricing.md](pricing.md), [cart.md](cart.md), [lookbook.md](lookbook.md), [contact.md](contact.md), [footer.md](footer.md), [legal-and-trust.md](legal-and-trust.md) | every page with its sections, content and one component each |
 | Outline checkpoint | everything above | you see the plan and approve it before anything is built |

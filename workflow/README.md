@@ -11,6 +11,7 @@
 | Guide | What it covers |
 | --- | --- |
 | [WORKFLOW.md](WORKFLOW.md) | every stage, checkpoint and pass in order: what the agent shows you and when it waits |
+| [PRACTICE.md](PRACTICE.md) | six habits that train the eye, and the greyscale and blur tests an agent runs on every page |
 | [GITHUB.md](GITHUB.md) | repository, branches, commits, pull requests, CI, quality gates, deploy and releases |
 
 ## The four checkpoints

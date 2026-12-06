@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Rulebooks: 28 rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">
 
-[Back to ProUI](../README.md) · 28 rulebooks · 761 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 763 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -41,7 +41,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 | Rulebook | Prefix | Rules | Covers |
 | --- | --- | --- | --- |
 | [Navigation Rulebook](navigation/README.md) | `NV` | 16 | Menus, wayfinding, search, footers and URLs that let people find things and know where they are. |
-| [Components and Interaction Rulebook](components/README.md) | `IX` | 30 | Controls, overlays, feedback and behaviour that feel familiar and trustworthy. |
+| [Components and Interaction Rulebook](components/README.md) | `IX` | 32 | Controls, overlays, feedback and behaviour that feel familiar and trustworthy. |
 | [Forms and Checkout Rulebook](forms/README.md) | `FO` | 20 | Forms people can finish: fields, labels, validation, errors and checkout. |
 | [States Rulebook](states/README.md) | `ST` | 21 | Every situation the interface has to handle, not only the happy path. |
 | [Instant Feedback Rulebook](instant/README.md) | `IN` | 24 | Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app. |

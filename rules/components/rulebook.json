@@ -207,6 +207,18 @@
       "title": "Menus that spill out or hide under content",
       "level": "hard",
       "text": "No dropdown that causes horizontal scrolling, gets cut off by the edge of the window or an `overflow: hidden` parent, or opens underneath a sticky header, a card, a map or a later section because of a stacking context (`transform`, `filter`, `opacity` or `z-index` on a parent). Fix the cause (move it to the top layer), never raise z-index to 9999 by hand (`IX-29`)."
+    },
+    {
+      "id": "IX-31",
+      "kind": "do",
+      "title": "Make what is clickable look clickable",
+      "text": "The main action is a filled button, links in text are underlined, and the current tab or page is marked by more than colour. Flat, borderless controls make people slower: in Nielsen Norman Group's eyetracking study, pages with weak clickability signifiers took 22% longer to scan. See [references/clickability.md](../../references/clickability.md)."
+    },
+    {
+      "id": "IX-32",
+      "kind": "dont",
+      "title": "Ghost buttons for the main action",
+      "text": "No outline-only or text-only button for the one thing the page wants people to do, and no link styled exactly like body text. A softer second action may be an outline button; the primary one is filled. Hiding an option (Refuse, Cancel, Unsubscribe) by making it look like plain text is a dark pattern (`PS` rules)."
     }
   ]
 }

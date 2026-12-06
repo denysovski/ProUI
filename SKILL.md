@@ -63,6 +63,11 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | A mechanical scan of a project | `node scripts/proui-scan.mjs <dir>` (`commands/scan.md`) |
 | Security: attacks, checklist, test levels, the 50 vibe-coded holes, self-tests, scanner | `security/README.md`, `security/CHECKLIST.md`, `security/LEVELS.md`, `security/VIBE-CODED-50.md`, `node scripts/proui-security-scan.mjs <dir> --build <build dir>` |
 | A shop's cart or a fashion lookbook | `blueprints/cart.md`, `blueprints/lookbook.md` |
+| A portfolio: pages, case studies, the project list | `blueprints/portfolio.md` |
+| Services or projects lists that do not look generated | `blueprints/service-lists.md` (ten patterns) |
+| Heroes people remember: Split, Full-bleed, Orbit, Gallery, Wordmark | `landing/HEROES.md#five-heroes-people-remember` |
+| Making controls look clickable (filled main button, underlined links, current tab) | `references/clickability.md` (`IX-31`, `IX-32`) |
+| Training the eye; greyscale and blur tests | `workflow/PRACTICE.md` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |
 | A brand book for the client | `templates/brand-guidelines/` |
@@ -160,6 +165,8 @@ number. Three or four options at most, with a one-line recommendation.
 - No don'ts unless the user kept a soft one; no hard-rule violations. `node scripts/proui-scan.mjs <src>`
   reports no hard findings, and every warning was checked in context.
 - One clear primary action per page and a first screen that says what this is and for whom (`DC-10`, `PE-02`).
+- Greyscale and blur tests passed: the hierarchy holds without colour, the main action is findable as a shape, every
+  control looks clickable (`IX-31`, `workflow/PRACTICE.md`).
 - Tokens exist and are used; nothing off-scale (`DC-05`, `TY-05`, `LY-05`, `CL-04`).
 - Type: body at least 16 px, measure 45–75 characters, real hierarchy, faces chosen for the subject.
 - Colour: strategy named, contrast passes in both themes, never colour alone (`CL-09`, `CL-10`).

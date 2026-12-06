@@ -70,6 +70,8 @@ Information-heavy companies need a [fat footer](footer.md) and usually a search 
 
 ## Portfolio or creative work
 
+The full guide, with the case study structure and the project list, is [portfolio.md](portfolio.md).
+
 | Page | Job |
 | --- | --- |
 | **Home** | the work itself, immediately; name and discipline in one line |

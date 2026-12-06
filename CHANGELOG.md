@@ -1,5 +1,22 @@
 # Changelog
 
+## 5.5.0 (2026-12-06)
+
+- **Portfolio** (`blueprints/portfolio.md`): who reads a portfolio and what they look for (NN/g survey of 204 hiring
+  managers), the pages it needs, a seven-part case study, showing the work, the project list, the hero, being found,
+  keeping it alive and a checklist, with sources.
+- **Service and project lists** (`blueprints/service-lists.md`): ten list patterns that do not look generated,
+  each with build notes, the level it needs and the ProUI effect to start from.
+- **Five heroes people remember** in `landing/HEROES.md`: Split, Full-bleed, Orbit, Gallery and Wordmark, each with
+  the businesses it fits, how to build it and a phone version designed on purpose.
+- **Clickability** (`references/clickability.md`) and two new rules: `IX-31` make what is clickable look clickable,
+  `IX-32` no ghost button for the main action. 763 rules.
+- **Practice** (`workflow/PRACTICE.md`): six habits that train the eye, and the greyscale and blur tests, now part of
+  the final checklist.
+- **Built with ProUI:** BONE added to the showcase.
+- Sources: posts by ose.builds, teseria.dev, lnunesdesigns and kopp on Instagram, credited where used; descriptions
+  are paraphrased and the build notes are ProUI's.
+
 ## 5.4.0 (2026-12-05)
 
 - **Studio effects:** 22 new plain effects in `effects/fx/` (52 in total), written from scratch after studying
