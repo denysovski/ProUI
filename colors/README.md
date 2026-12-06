@@ -13,6 +13,8 @@
 | `palettes.json` | the source: replacements and palettes, each colour named by its role |
 | `palettes.css` | generated; every palette as `[data-palette="id"]` with `--role` variables |
 | `index.html` | generated swatch sheet with the contrast between the darkest and lightest colour |
+| `contrast.md` | the contrast check to run before choosing a palette and fonts, with `scripts/proui-contrast.mjs` |
+| `contrast.example.json` | a palette file with named pairs in light and dark, failing on purpose in three places |
 | `build.mjs` | `node colors/build.mjs` rebuilds the CSS and the sheet |
 
 ## Never the true colour

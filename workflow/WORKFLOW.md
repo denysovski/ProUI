@@ -215,7 +215,14 @@ Goal: turn the chosen direction into concrete tokens.
 5. **Effect kit:** from the feel and the effect level, pick one kit in `effects/kits.md` and write the effect
    budget into `DECISIONS.md` (`EF-20`, `EF-21`). Level None means no kit.
 
-Output: a specimen page or image with the pairings side by side, the palette and the kit.
+6. **Contrast check** (`colors/contrast.md`, `CL-09`, `AX-05`): before showing anything, list every text and UI
+   pair each candidate palette will use (body, secondary, links, button labels, text on the accent, borders, focus,
+   both themes) with the size and weight of the chosen faces, and run
+   `node scripts/proui-contrast.mjs contrast.json`. Fix failures by moving OKLCH lightness, keep the hue. Drop any
+   palette that cannot pass. Write the table into `DECISIONS.md`.
+
+Output: a specimen page or image with the pairings side by side, the palette, its contrast table and the kit. Only
+palettes that pass WCAG 2.2 AA in every pair are shown at the checkpoint.
 
 ---
 

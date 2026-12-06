@@ -1,0 +1,16 @@
+{
+  "themes": {
+    "light": { "bg": "#f5f3ee", "surface": "#ffffff", "text": "#16140f", "muted": "#6b675e", "accent": "#e00b0b", "on-accent": "#ffffff", "border": "#d9d5cc", "focus": "#1747d4" },
+    "dark":  { "bg": "#0d0d0c", "surface": "#171715", "text": "#f2f0ea", "muted": "#9a968c", "accent": "#ff4a3d", "on-accent": "#0d0d0c", "border": "#3a3833", "focus": "#8fb0ff" }
+  },
+  "pairs": [
+    { "name": "Body text",            "fg": "text",      "bg": "bg",      "size": 17, "weight": 400 },
+    { "name": "Body text on cards",   "fg": "text",      "bg": "surface", "size": 17, "weight": 400 },
+    { "name": "Secondary text",       "fg": "muted",     "bg": "bg",      "size": 15, "weight": 400 },
+    { "name": "Headline",             "fg": "text",      "bg": "bg",      "size": 56, "weight": 500 },
+    { "name": "Link in text",         "fg": "accent",    "bg": "bg",      "size": 17, "weight": 400 },
+    { "name": "Primary button label", "fg": "on-accent", "bg": "accent",  "size": 16, "weight": 600 },
+    { "name": "Input border",         "fg": "border",    "bg": "surface", "use": "border" },
+    { "name": "Focus ring",           "fg": "focus",     "bg": "bg",      "use": "focus" }
+  ]
+}

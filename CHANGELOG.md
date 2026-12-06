@@ -1,5 +1,16 @@
 # Changelog
 
+## 5.6.0 (2026-12-06)
+
+- **Contrast check** (`colors/contrast.md`): a step before the type and colour checkpoint. List every text and UI
+  pair with the size and weight of the chosen faces, check both themes, fix by moving OKLCH lightness, show only
+  palettes that pass, check text on images and the final CSS again.
+- **`scripts/proui-contrast.mjs`:** no dependencies. Reads hex, rgb, hsl, oklch, oklab and CSS variables, handles
+  transparency, prints the WCAG 2.2 ratio with AA and AAA, APCA Lc as advice by size and weight, and the nearest
+  passing colour for each failure. Takes one pair, a palette JSON with named pairs per theme, or a stylesheet.
+  `--json` and `--ci`; CI now runs it.
+- `colors/contrast.example.json`, the workflow, the skill map and the final checklist point to it.
+
 ## 5.5.0 (2026-12-06)
 
 - **Portfolio** (`blueprints/portfolio.md`): who reads a portfolio and what they look for (NN/g survey of 204 hiring

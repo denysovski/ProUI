@@ -68,6 +68,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Heroes people remember: Split, Full-bleed, Orbit, Gallery, Wordmark | `landing/HEROES.md#five-heroes-people-remember` |
 | Making controls look clickable (filled main button, underlined links, current tab) | `references/clickability.md` (`IX-31`, `IX-32`) |
 | Training the eye; greyscale and blur tests | `workflow/PRACTICE.md` |
+| Checking contrast before choosing colours and fonts | `colors/contrast.md`, `node scripts/proui-contrast.mjs <palette.json \| styles.css \| fg bg>` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |
 | A brand book for the client | `templates/brand-guidelines/` |
@@ -123,7 +124,8 @@ When the user asks for a website (or says "use ProUI") without further instructi
   "A few" or "a couple" of effects or 3D models means two at most on the whole site.
 - Build the structure from `blueprints/`: the sitemap for the kind of site, the landing page order, then
   pricing (packages for services), contact and the footer size that fits the amount of information (`PG`).
-- Choose colours and type with the methods in `blueprints/colour-schemes.md` and `blueprints/type-pairing.md`;
+- Choose colours and type with the methods in `blueprints/colour-schemes.md` and `blueprints/type-pairing.md`,
+  and run the contrast check (`colors/contrast.md`) on every text pair before showing palettes;
   test the pair on a specimen and confirm licences (`TY-26`, `TY-27`); keep colour restrained (`CL-22`, `CL-23`).
 - Add the legal and trust pages the site needs and consent before tracking (`blueprints/legal-and-trust.md`, `PE-23` to `PE-26`).
 - Decide the mode of each surface (`modes/README.md`) and lead with the rulebooks that matter most for it
@@ -169,7 +171,8 @@ number. Three or four options at most, with a one-line recommendation.
   control looks clickable (`IX-31`, `workflow/PRACTICE.md`).
 - Tokens exist and are used; nothing off-scale (`DC-05`, `TY-05`, `LY-05`, `CL-04`).
 - Type: body at least 16 px, measure 45–75 characters, real hierarchy, faces chosen for the subject.
-- Colour: strategy named, contrast passes in both themes, never colour alone (`CL-09`, `CL-10`).
+- Colour: strategy named, contrast passes in both themes, never colour alone (`CL-09`, `CL-10`):
+  `node scripts/proui-contrast.mjs` reports no AA failure, run before the type and colour checkpoint and again on the final CSS.
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).

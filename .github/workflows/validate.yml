@@ -18,3 +18,5 @@ jobs:
       - run: node scripts/build-rulebooks.mjs --check
       - run: node scripts/build-effects.mjs --check
       - run: node --check scripts/proui-scan.mjs
+      - run: node --check scripts/proui-contrast.mjs
+      - run: node scripts/proui-contrast.mjs "#16140f" "#f5f3ee" --ci
