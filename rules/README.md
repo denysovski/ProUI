@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Rulebooks: 28 rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">
 
-[Back to ProUI](../README.md) · 28 rulebooks · 763 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 764 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -68,7 +68,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 | Rulebook | Prefix | Rules | Covers |
 | --- | --- | --- | --- |
-| [Launch Essentials Rulebook](launch/README.md) | `PE` | 32 | What every real, launched website has: system pages, legal pages, contact details, monitoring. |
+| [Launch Essentials Rulebook](launch/README.md) | `PE` | 33 | What every real, launched website has: system pages, legal pages, contact details, monitoring. |
 | [SEO Rulebook](seo/README.md) | `SEO` | 36 | Being found: technical SEO, content signals, structured data and what search engines penalise. |
 | [Performance Rulebook](performance/README.md) | `PF` | 34 | Fast loading, smooth interaction and stable layout, measured with Core Web Vitals. |
 | [Security Rulebook](security/README.md) | `SEC` | 54 | Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/. |

@@ -69,6 +69,8 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Making controls look clickable (filled main button, underlined links, current tab) | `references/clickability.md` (`IX-31`, `IX-32`) |
 | Training the eye; greyscale and blur tests | `workflow/PRACTICE.md` |
 | The clean studio look: soft grey canvas, white panels, stat rows, service cards, captioned grids (`QUIET STUDIO`) | `references/quiet-components.md`, `references/components.css` |
+| A rebus headline / "rebus design": words, small photos, icons and an outlined word in centred lines | `effects/fx/rebus/` (ready CSS and JS), `effects/briefs/rebus-headline.md` |
+| Testing what real people do before launch (19 break tests) | `production/BREAK-TESTS.md` (`PE-33`) |
 | Checking contrast before choosing colours and fonts | `colors/contrast.md`, `node scripts/proui-contrast.mjs <palette.json \| styles.css \| fg bg>` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |
@@ -177,7 +179,7 @@ number. Three or four options at most, with a one-line recommendation.
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
-- Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`).
+- Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`), and the break tests that apply run and recorded (`PE-33`, `production/BREAK-TESTS.md`).
 - 404, legal pages, cookie consent, favicon, OG image, analytics, real contact details (`PE`).
 - Own domain, titles, descriptions, H1s, sitemap, robots, canonical, schema, llms.txt, Search Console and Bing (`SEO`).
 - Persuasion only from real proof; no fake scarcity, timers or numbers (`PS`, `CM`).

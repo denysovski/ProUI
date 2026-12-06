@@ -9,6 +9,7 @@ tried and threw away. This folder covers what happens after the design is done.
 | File | What it is for |
 | --- | --- |
 | [CONCEPTS.md](CONCEPTS.md) | about 90 engineering terms ("who's gonna tell vibe coders about…") sorted into **now**, **grows** and **big**, each with what it means and what to do for a website or small app |
+| [BREAK-TESTS.md](BREAK-TESTS.md) | nineteen things real people do that a demo never does (back at checkout, emoji names, airplane mode, huge text, Arabic, two phones…), each with what to check and how to fix it (`PE-33`) |
 | [RESILIENCE.md](RESILIENCE.md) | what bad networks do (11 cases) and what deleting breaks (11 cases), with fixes, a fetch helper with timeout and retry, and tests |
 | [CODE.md](CODE.md) | the code quality pass: interview, the ladder, tests where the risk is, reviewing generated code, with credits |
 | [CLEANUP.md](CLEANUP.md) | the cleanup pass at the end of every project: dead code, duplicates, unused components, overbuilt code, legacy, redundant queries, abandoned files, technical debt |

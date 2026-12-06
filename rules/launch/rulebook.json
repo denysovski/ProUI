@@ -217,6 +217,12 @@
       "title": "Clean up before handing over",
       "text": "The last pass before handoff removes dead code, unused components, routes, files and packages, merges duplicate logic, simplifies overbuilt code and fixes redundant queries, in small commits with a build and test after each, and records what changed (`production/CLEANUP.md`).",
       "level": "hard"
+    },
+    {
+      "id": "PE-33",
+      "kind": "do",
+      "title": "Run the break tests before launch",
+      "text": "Try the things real people do that a demo never does: back during checkout, double taps, emoji and very long text, airplane mode, slow data, rotation, foldables, huge text, dark mode, another time zone, right-to-left, denied permissions, two devices. Record each result. See [production/BREAK-TESTS.md](../../production/BREAK-TESTS.md)."
     }
   ]
 }

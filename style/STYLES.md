@@ -43,6 +43,7 @@ palette, type, layout, imagery and motion, built from my Pinterest board (`PINS.
 | `WARM` / `COLD` | shifts neutrals to cream and stone, or to blue-grey and steel |
 | `STILL` / `CALM` / `KINETIC` | motion level: none, slow and subtle, or scroll-driven and expressive |
 | `MONO` | removes the accent colour completely |
+| `REBUS` | adds one rebus headline (words, inline photos, icons, an outlined word) as the page's signature moment; built from `effects/fx/rebus/` |
 | `ACCENT <colour>` | replaces the default accent, for example `ACCENT cobalt` |
 
 ## MODERN SWISS

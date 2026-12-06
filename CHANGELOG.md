@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.8.0 (2026-12-06)
+
+- **Break tests** (`production/BREAK-TESTS.md`): nineteen things real people do that a demo never does, each with
+  what to check and how to fix it, a quick list and which ones a static site needs. New rule `PE-33`. 764 rules.
+- **Rebus by name:** "rebus" or "rebus design" now leads straight to `effects/fx/rebus/` and the brief from the skill
+  map, and `REBUS` is a style modifier.
+
 ## 5.7.0 (2026-12-06)
 
 - **Quiet components** (`references/quiet-components.md`): the clean studio look studied from three reference sites,

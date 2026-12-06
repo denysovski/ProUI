@@ -11,7 +11,7 @@
 ---
 
 ProUI is a skill for Claude Code, Codex and Cursor. It makes the agent work like a designer: questions first,
-research, a direction you choose, a design system, then 20 review passes against 763 rules.
+research, a direction you choose, a design system, then 20 review passes against 764 rules.
 
 > [!NOTE]
 > ProUI is an add-on. Your instructions come first, then your project's own rules, then ProUI.
@@ -33,7 +33,7 @@ research, a direction you choose, a design system, then 20 review passes against
 
 | Folder | In short |
 | --- | --- |
-| [`rules/`](rules/README.md) | 28 rulebooks, 763 Do and Don't rules with fixed IDs |
+| [`rules/`](rules/README.md) | 28 rulebooks, 764 Do and Don't rules with fixed IDs |
 | [`workflow/`](workflow/README.md) | brief to launch, six intake rounds, four checkpoints |
 | [`blueprints/`](blueprints/README.md) | pages, sections, portfolio, service lists, pricing, contact, footers |
 | [`landing/`](landing/README.md) | landing anatomy, 19 heroes, 10 page types |
