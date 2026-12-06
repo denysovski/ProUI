@@ -70,6 +70,8 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Training the eye; greyscale and blur tests | `workflow/PRACTICE.md` |
 | The clean studio look: soft grey canvas, white panels, stat rows, service cards, captioned grids (`QUIET STUDIO`) | `references/quiet-components.md`, `references/components.css` |
 | A rebus headline / "rebus design": words, small photos, icons and an outlined word in centred lines | `effects/fx/rebus/` (ready CSS and JS), `effects/briefs/rebus-headline.md` |
+| Pen-test level attacks and the security plan | `security/attacks/advanced.md` (`AT-90` to `AT-109`), `security/PLAN.md` |
+| Sign in with Google (or any OAuth) safely: no e-mail as key, minimal scopes | `recipes/google-sign-in.md` |
 | Testing what real people do before launch (19 break tests) | `production/BREAK-TESTS.md` (`PE-33`) |
 | Checking contrast before choosing colours and fonts | `colors/contrast.md`, `node scripts/proui-contrast.mjs <palette.json \| styles.css \| fg bg>` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |

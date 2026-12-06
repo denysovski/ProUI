@@ -1,5 +1,19 @@
 # Changelog
 
+## 5.9.0 (2026-12-06)
+
+- **Advanced attacks** (`security/attacks/advanced.md`, `AT-90` to `AT-109`): twenty pen-test level attacks (HTTP/2
+  Rapid Reset, bcrypt's 72-byte limit behind Okta's 52-character usernames, SAML signature wrapping, nOAuth, GraphQL
+  aliases, 2FA replay, ReDoS, JWT algorithm confusion, request smuggling, cache poisoning and deception, spoofed IP
+  headers, views that bypass RLS, `Math.random()` tokens, timing attacks, padding oracles, prototype pollution, SSTI,
+  XXE, WebSocket hijacking, Spotify's Unicode usernames), each with a real case, defence and test. New level **A**.
+- **Security plan** (`security/PLAN.md`): four phases from static checks to a professional test.
+- **Scanner:** ten new checks for the advanced attacks; `.sql` files are now scanned (views without
+  `security_invoker`).
+- **Sign in with Google** (`recipes/google-sign-in.md`): `openid profile` only, account key provider + `sub`, PKCE,
+  `state`, `nonce`, verified ID token, no e-mail linking, a nickname asked on first sign-in, data model and code for
+  Auth.js and `openid-client`.
+
 ## 5.8.0 (2026-12-06)
 
 - **Break tests** (`production/BREAK-TESTS.md`): nineteen things real people do that a demo never does, each with

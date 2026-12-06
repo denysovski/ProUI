@@ -22,7 +22,7 @@ if (roots.length === 0) roots.push('.');
 const IGNORE_DIRS = new Set(['node_modules', '.git', 'dist', 'build', '.next', '.nuxt', '.astro', '.svelte-kit',
   '.vercel', '.netlify', 'coverage', 'vendor', '.cache', '.turbo', 'out', '.output', '__tests__', 'test', 'tests']);
 const CODE = new Set(['.js', '.mjs', '.cjs', '.ts', '.mts', '.cts', '.jsx', '.tsx', '.vue', '.svelte', '.astro', '.php', '.py', '.rb']);
-const CONFIG = new Set(['.json', '.yml', '.yaml', '.toml', '.env', '.rules']);
+const CONFIG = new Set(['.json', '.yml', '.yaml', '.toml', '.env', '.rules', '.sql']);
 const CLIENT_DIR = /(^|[\\/])(components|app[\\/](?!api[\\/])[^\\/]*\.(?:tsx|jsx)$|pages[\\/](?!api[\\/])|src[\\/](?:ui|client|views|hooks)|public)([\\/]|$)/;
 
 // A key that is secret by name. Public build prefixes ship it to every visitor.
@@ -84,6 +84,27 @@ const CHECKS = [
     re: /(?:dangerouslySetInnerHTML\s*=\s*\{\{\s*__html\s*:\s*(?:completion|message|answer|response|output|reply|content))|rehypeRaw|allowDangerousHtml\s*:\s*true/ },
   { id: 'SEC-03', at: 'AT-41', level: 'info', kind: 'code', msg: 'iframe allowed from anywhere: set frame-ancestors',
     re: /frame-ancestors\s+\*|X-Frame-Options["']?\s*[:,]\s*["']ALLOWALL/i },
+  // Advanced attacks (security/attacks/advanced.md, AT-90 to AT-109)
+  { id: 'SEC-10', at: 'AT-97', level: 'hard', kind: 'code', msg: 'jwt.verify without a fixed algorithms list: pass { algorithms: [\'RS256\'] } (or your one algorithm)',
+    re: /\bjwt\.verify\s*\(\s*[^,()]+,\s*[^,()]+\s*\)/ },
+  { id: 'SEC-10', at: 'AT-93', level: 'hard', kind: 'code', msg: 'account found by the e-mail from an OAuth profile (nOAuth): look up by provider + sub',
+    re: /(?:profile|claims|idToken|id_token|userinfo|token)\??\.email\b[\s\S]{0,80}(?:findUnique|findFirst|findOne|where|eq\(|\.match\()|(?:findUnique|findFirst|findOne|where)[\s\S]{0,60}email\s*:\s*(?:profile|claims|userinfo|idToken)\??\.email/ },
+  { id: 'SEC-10', at: 'AT-93', level: 'hard', kind: 'code', msg: 'Auth.js allowDangerousEmailAccountLinking: accounts are merged by e-mail',
+    re: /allowDangerousEmailAccountLinking\s*:\s*true/ },
+  { id: 'SEC-48', at: 'AT-91', level: 'warn', kind: 'code', msg: 'bcrypt over joined values: bcrypt ignores everything after 72 bytes; hash only the password',
+    re: /bcrypt\w*\.(?:hash|hashSync|compare|compareSync)\s*\(\s*(?:`[^`]*\$\{[^`]*\$\{|[\w.]+\s*\+\s*[\w.]+\s*\+)/ },
+  { id: 'SEC-10', at: 'AT-100', level: 'warn', kind: 'code', msg: 'client IP taken from X-Forwarded-For as sent: use your host\'s trusted header or the framework\'s trust-proxy setting',
+    re: /x-forwarded-for['"]\s*\]?\s*\)?\s*(?:\?\.)?\s*\.?split\(\s*['"],['"]\s*\)\s*\[\s*0\s*\]|trust\s+proxy['"]\s*,\s*true/i },
+  { id: 'SEC-25', at: 'AT-103', level: 'warn', kind: 'code', msg: 'secret compared with === or !==: use crypto.timingSafeEqual',
+    re: /\b(?:signature|sig|hmac|digest|apiKey|api_key|secret|token)\w*\s*(?:===|!==)\s*(?:req\.|request\.|headers|expected|computed|provided)|(?:expected|computed)\w*\s*(?:===|!==)\s*(?:signature|sig|hmac|digest|token)\b/i },
+  { id: 'SEC-25', at: 'AT-104', level: 'warn', kind: 'code', msg: 'AES-CBC in your own code: use AES-GCM or libsodium (padding oracle)',
+    re: /createDecipheriv\(\s*['"]aes-\d+-cbc['"]|createCipheriv\(\s*['"]aes-\d+-cbc['"]/i },
+  { id: 'SEC-29', at: 'AT-105', level: 'warn', kind: 'code', msg: 'deep merge of a request body (prototype pollution): validate with a schema instead',
+    re: /\b(?:_\.merge|merge|deepmerge|defaultsDeep|mergeWith|extend\(\s*true)\s*\(\s*[^)]*(?:req\.body|request\.json\(\)|await\s+req\.json\(\)|body)\b/ },
+  { id: 'SEC-27', at: 'AT-101', level: 'warn', kind: 'any', msg: 'Postgres view without security_invoker: it bypasses row-level security when exposed',
+    re: /create\s+(?:or\s+replace\s+)?view\s+(?![^;]*security_invoker)[^;]*\bas\b/i },
+  { id: 'SEC-12', at: 'AT-108', level: 'info', kind: 'code', msg: 'WebSocket server: check the Origin header on upgrade and authenticate with a token',
+    re: /new\s+WebSocketServer\s*\(|new\s+WebSocket\.Server\s*\(/ },
   // The 50 vibe-coded vulnerabilities (security/VIBE-CODED-50.md)
   { id: 'SEC-41', at: 'AT-54', level: 'warn', kind: 'any', msg: 'source maps published in production builds: turn them off or upload them privately',
     re: /productionBrowserSourceMaps\s*:\s*true|(?:^|[\s,{])sourcemap\s*:\s*(?:true|['"]inline['"])/ },

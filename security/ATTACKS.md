@@ -6,7 +6,8 @@ Every attack the security pass checks for, in plain words, with the defence at t
 it on your own site. IDs (`AT-xx`) are fixed, so a report can say "AT-33 fails on /api/coupon".
 
 **Level** says which sites need it: **B** basic, every site including static ones; **I** intermediate,
-sites with forms that store data, accounts, payments, APIs, uploads or AI features.
+sites with forms that store data, accounts, payments, APIs, uploads or AI features; **A** advanced, apps with
+accounts, an API or single sign-on, before a professional test ([plan](PLAN.md)).
 
 ## Injection · [injection.md](attacks/injection.md)
 
@@ -101,6 +102,31 @@ sites with forms that store data, accounts, payments, APIs, uploads or AI featur
 | `AT-82` | Leaking data through the answer | I | sanitise output, per-user context |
 | `AT-83` | The request chooses the model and limits | I | server-fixed model and limits (`SEC-32`) |
 | `AT-84` | The AI key in the app | I | call through your own server (`SEC-04`) |
+
+## Advanced (pen-test level) · [advanced.md](attacks/advanced.md)
+
+| ID | Attack | Level | Main defence |
+| --- | --- | --- | --- |
+| `AT-90` | HTTP/2 Rapid Reset | A | patched server or a CDN in front |
+| `AT-91` | Long input truncated by bcrypt (the 52-character username) | A | hash only the password, cap at 72 bytes |
+| `AT-92` | SAML signature wrapping | A | maintained library, latest version |
+| `AT-93` | nOAuth: e-mail claim trusted from a provider | A | identify by `sub` + issuer, never by e-mail |
+| `AT-94` | GraphQL aliases and batching | A | cost limits, rate limits per operation |
+| `AT-95` | Two-factor code replay | A | one use per code, attempt limits |
+| `AT-96` | ReDoS: a regex that takes forever | A | safe patterns, input length caps |
+| `AT-97` | JWT algorithm confusion | A | fixed algorithm list in `verify` |
+| `AT-98` | Request smuggling | A | one HTTP parser, reject ambiguous requests |
+| `AT-99` | Cache poisoning and cache deception | A | cache keys, `Vary`, never cache personal pages |
+| `AT-100` | Spoofed IP header | A | trust only your proxy's header |
+| `AT-101` | Views that bypass row-level security | A | `security_invoker = on` |
+| `AT-102` | `Math.random()` tokens | A | `crypto.getRandomValues`, `randomUUID` |
+| `AT-103` | Timing attack on secret comparison | A | constant-time comparison |
+| `AT-104` | Padding oracle | A | AEAD (AES-GCM), proven libraries |
+| `AT-105` | Prototype pollution | A | no deep merge of input, schema validation |
+| `AT-106` | Server-side template injection | A | user text only as data |
+| `AT-107` | XXE: external entities in XML | A | entities off, no XML parsing of uploads |
+| `AT-108` | WebSocket hijacking | A | check `Origin`, token on connect |
+| `AT-109` | Unicode usernames and look-alikes | A | normalise once (NFKC), compare canonical forms |
 
 ## Sources
 

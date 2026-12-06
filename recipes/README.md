@@ -10,6 +10,7 @@
 | [gradients.md](gradients.md) | OKLCH tokens and gradients, soft mesh, eased stops against banding, scrims, animated gradients that stop off screen |
 | [dashboard.md](dashboard.md) | app shell, headline number with trend, data table, skeletons, widget errors |
 | [dropdowns.md](dropdowns.md) | dropdowns, menus and popovers that always open inside the window and above the page: popover API, flipping, bottom sheets (`IX-29`) |
+| [google-sign-in.md](google-sign-in.md) | "Sign in with Google" done safely: `openid profile` only, accounts keyed by provider + `sub` (never e-mail), PKCE, state, nonce, a nickname on first sign-in, code for Auth.js and openid-client |
 | [instant.md](instant.md) | pressed states, optimistic actions with rollback, an offline queue, an app shell that opens instantly, prefetching, buttons that show their work |
 
 ## Recipe or effect?

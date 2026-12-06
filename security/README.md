@@ -16,11 +16,12 @@ browser decides, an API key in the JavaScript, a `.env` in Git. This folder is h
 
 | File | What it is for |
 | --- | --- |
-| [ATTACKS.md](ATTACKS.md) | the attack library: 49 attacks in 9 groups, each with ID, level and main defence |
+| [ATTACKS.md](ATTACKS.md) | the attack library: 69 attacks in 10 groups, each with ID, level and main defence |
 | [attacks/](attacks/) | one page per group: what happens, an example, the impact, the defence at two levels, how to test it |
 | [CHECKLIST.md](CHECKLIST.md) | the security pass: pick the level, run the scanner, 11 basic and 24 intermediate checks |
 | [LEVELS.md](LEVELS.md) | four test levels: automated scan, code review, attacking your own site, professional test |
 | [VIBE-CODED-50.md](VIBE-CODED-50.md) | the fifty holes of vibe-coded apps, each mapped to a rule, an attack and a test level |
+| [PLAN.md](PLAN.md) | the plan from basic checks to pen-test level, in four phases, with what is done and what is next |
 | [PROBES.md](PROBES.md) | self-tests with `curl` and two test accounts, for your own local or staging site |
 | [REPORT.md](REPORT.md) | the report template the agent fills in as `proui/SECURITY.md` |
 | [`scripts/proui-security-scan.mjs`](../scripts/proui-security-scan.mjs) | a static scanner for the patterns behind most of these attacks |
@@ -39,6 +40,7 @@ browser decides, an API key in the JavaScript, a `.env` in Git. This folder is h
 | [Secrets and dependencies](attacks/secrets-and-supply-chain.md) | keys in the browser, `.env` in Git, bad packages |
 | [Abuse and cost](attacks/abuse-and-cost.md) | denial of wallet: paid APIs, maps, AI and voice running up the bill |
 | [AI features](attacks/ai-features.md) | prompt injection, data leaks through answers, client-chosen models |
+| [Advanced](attacks/advanced.md) | pen-test level: Rapid Reset, bcrypt truncation, SAML wrapping, nOAuth, GraphQL aliases, 2FA replay, ReDoS, JWT confusion, smuggling, cache poisoning, spoofed IPs, RLS views, weak randomness, timing, padding oracle, prototype pollution, SSTI, XXE, WebSocket hijacking, Unicode usernames |
 
 ## How the agent uses it
 
