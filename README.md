@@ -121,3 +121,21 @@ motion and the intro loader, 3D performance, SEO, accessibility and phones; the 
 keyword [`CONCRETE LIME`](style/STYLES.md#concrete-lime), and what we learned building it is written up in
 [the HMOTA study](inspiration/site-studies/hmota.md) so the next site starts from there.
 [Live site](https://denysovski.github.io/HMOTA/) · [Source](https://github.com/denysovski/HMOTA)
+
+<br>
+
+<a href="https://denysovski.github.io/BONED/"><img src="assets/showcase/bone-home.jpg" alt="BONE: a chrome-black humanoid face on, the headline Robots that live quietly at home and the BONE mark" width="100%"></a>
+
+<table>
+<tr>
+<td width="50%"><a href="https://denysovski.github.io/BONED/technology"><img src="assets/showcase/bone-technology.jpg" alt="BONE technology page: the headline Machines that learn the home, two captioned photos and circuit traces leading to a rebus line" width="100%"></a></td>
+<td width="50%"><a href="https://denysovski.github.io/BONED/"><img src="assets/showcase/bone-robots.jpg" alt="BONE three robots: one photo card per model with figures and a red card that leads to all robots" width="100%"></a></td>
+</tr>
+</table>
+
+**[BONE](https://denysovski.github.io/BONED/)**, a showcase for three invented home robots, was started with
+ProUI: the intake, the [`MODERN SWISS`](style/STYLES.md#modern-swiss) direction, the design system, the page structure,
+motion, accessibility, security and the first full build all came from this repository. The final touches,
+from the pixel hover and the circuit traces to the photo crops and the page-change safeguards, were then
+made in a workflow of my own, round after round of small reviewed changes on the live site.
+[Live site](https://denysovski.github.io/BONED/) · [Source](https://github.com/denysovski/BONED)
