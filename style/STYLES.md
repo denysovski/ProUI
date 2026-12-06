@@ -60,7 +60,21 @@ The current premium look, distilled from the latest 150 pins and nine chosen ref
 - **Avoid:** illustrations and 3D blobs, more than one accent, gradients that are not light, serif display faces
 - **Example pins:** [1](https://cz.pinterest.com/pin/661255157835625520/) · [2](https://cz.pinterest.com/pin/661255157835618565/) · [3](https://cz.pinterest.com/pin/661255157835585321/) · [4](https://cz.pinterest.com/pin/661255157835584876/) · [5](https://cz.pinterest.com/pin/661255157835605630/) · [6](https://cz.pinterest.com/pin/661255157835582177/) · [7](https://cz.pinterest.com/pin/661255157835584898/) · [8](https://cz.pinterest.com/pin/661255157835585022/) · [9](https://cz.pinterest.com/pin/661255157835584937/) · [10](https://cz.pinterest.com/pin/661255157835586596/)
 
-## BLACK COAL
+## QUIET STUDIO
+
+Keyword: `QUIET STUDIO` or `quiet-studio`
+
+The clean studio look: soft grey canvas, white rounded panels, small text, big calm numbers, real photos. Built from
+the components in [references/quiet-components.md](../references/quiet-components.md) and
+[references/components.css](../references/components.css).
+
+- **Palette:** canvas #F2F2F0, panel #FFFFFF, soft panel #F7F7F5, ink #141414, grey #5F5F5C (checked 5.7:1), hairline ink at 10 %; photos bring the colour; usually no accent, the black pill button is it
+- **Type:** one grotesk (Inter Tight, Neue Montreal, Switzer) at 400 to 500; labels 12 to 14 px, statements 26 to 44 px in two tones, numbers 30 to 48 px light; no uppercase headings
+- **Layout and imagery:** inset photo hero with a giant wordmark and a glass card; centred statement; tall nearly empty service cards; stat rows in a panel; editorial intro with a captioned photo grid; photo feature cards; process on glass; 100 to 160 px of canvas between sections; radii 24, 16, 10 px and pills
+- **Motion:** photos settle from 1.04, panels rise a few pixels, process steps advance; nothing loops
+- **ProUI rules it allows:** small 12 px meta text for labels and captions only; glass only over photos (SL-04)
+- **Avoid:** borders between sections, alternating colour bands, more than one filled button per view, chips on every card, decorative numbers, bold headings
+
 
 Keyword: `BLACK COAL` or `black-coal`
 

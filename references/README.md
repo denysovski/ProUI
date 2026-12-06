@@ -15,6 +15,7 @@
 | [critique-rubric.md](critique-rubric.md) | heuristics scored 0–4, cognitive load, personas, P0–P3 severity |
 | [source-checklists.md](source-checklists.md) | the screenshot checklists ProUI started from, mapped to rule IDs |
 | [modern-look.md](modern-look.md) | the current look in decisions: layout, gradients, fonts, text, how much text, UX, motion, glass, speed |
+| [quiet-components.md](quiet-components.md) | the clean studio look as components (inset hero, statement, service cards, stat rows, editorial intro, captioned grid, feature cards, process on glass) with [components.css](components.css) and a live [components.html](components.html); style `QUIET STUDIO` |
 | [clickability.md](clickability.md) | why flat controls slow people down (22% in NN/g's eyetracking) and the three fixes: fill the main button, underline links, mark where people are |
 | [buttons.md](buttons.md) | one button system with states, sizes and words; live demo in [buttons.html](buttons.html) |
 | [swiss-modern.md](swiss-modern.md) | nine chosen reference designs analysed, the shared MODERN SWISS system and a build prompt |

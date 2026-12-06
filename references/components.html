@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI quiet components</title>
+<link rel="stylesheet" href="components.css">
+<style>
+  .sheet { display: grid; gap: var(--sec); padding-bottom: var(--sec); }
+  .wrap { width: min(1280px, 100% - 2 * var(--pad)); margin: 0 auto; }
+  .label { margin: 0 0 14px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; }
+  .features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+  .process { position: relative; border-radius: var(--r-lg); overflow: hidden; min-height: 520px; isolation: isolate; }
+  .process > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+  .process .q-glass { position: absolute; left: auto; right: var(--pad); top: var(--pad); bottom: var(--pad); display: flex; flex-direction: column; justify-content: space-between; width: min(360px, 60%); padding: 22px; background: rgb(30 30 30 / .45); color: #fff; }
+  .between { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 20px; }
+  .between h2 { margin: 0; font-size: clamp(24px, 2.6vw, 36px); font-weight: 450; line-height: 1.1; letter-spacing: -.025em; }
+  @media (max-width: 860px) { .row, .features { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="sheet">
+
+  <!-- Inset hero with wordmark and glass card -->
+  <section class="q-hero" aria-label="Inset hero">
+    <img src="components/hall.webp" alt="" width="1100" height="619">
+    <nav class="q-nav" aria-label="Example navigation" style="position:absolute;inset:0 0 auto;color:#fff">
+      <b>Studio</b><ul><li><a href="#">Studio</a></li><li><a href="#">Projects</a></li><li><a href="#">Journal</a></li></ul>
+      <a class="q-btn" href="#" style="background:#fff;color:var(--ink)">Start a project <i style="background:var(--ink);color:#fff">→</i></a>
+    </nav>
+    <h1>Designing spaces that outlast trends</h1>
+    <p class="q-wordmark" aria-hidden="true">Studio</p>
+    <div class="q-glass"><img src="components/head.webp" alt="" width="72" height="72"><div><b>Book a consultation</b><p class="q-meta" style="margin:2px 0 8px">Talk to an architect about your site.</p><a class="q-btn" href="#">Book now <i>→</i></a></div></div>
+  </section>
+
+  <!-- Statement with tag and link -->
+  <section class="wrap" style="text-align:center">
+    <p class="q-tag" style="margin:0 0 22px">About the studio</p>
+    <p class="q-statement">We bring architecture to life through craft. <span class="q-grey">Trusted by clients who demand precision and care.</span></p>
+    <p style="margin-top:22px"><a class="q-link" href="#">Who we are →</a></p>
+  </section>
+
+  <!-- Service cards -->
+  <section class="wrap">
+    <div class="between"><h2>Every project,<br>regardless of its scale</h2><a class="q-link" href="#">All services →</a></div>
+    <div class="q-services">
+      <a class="q-service" href="#"><header><img src="components/stand.webp" alt="" width="36" height="36"><span class="q-tag">Residential</span></header><h3>Private houses</h3></a>
+      <a class="q-service" href="#"><header><img src="components/head.webp" alt="" width="36" height="36"><span class="q-tag">Commercial</span></header><h3>Workplaces</h3></a>
+      <a class="q-service" href="#"><header><img src="components/arm.webp" alt="" width="36" height="36"><span class="q-tag">Cultural</span></header><h3>Public buildings</h3></a>
+      <a class="q-service" href="#"><header><img src="components/body.webp" alt="" width="36" height="36"><span class="q-tag">Urban</span></header><h3>Masterplans</h3></a>
+    </div>
+  </section>
+
+  <!-- Panel with stat rows -->
+  <section class="wrap">
+    <div class="q-panel soft row">
+      <div><p class="q-meta label">Studio in numbers</p><p class="q-statement" style="text-align:left;margin:0;font-size:clamp(24px,2.4vw,34px)">A small team, <span class="q-grey">on every project from the first sketch.</span></p></div>
+      <ul class="q-stats">
+        <li><p>Projects delivered across houses, workplaces and public buildings.</p><b>120<small>Projects</small></b></li>
+        <li><p>Architects and makers in the studio, no subcontracted design.</p><b>18<small>People</small></b></li>
+        <li><p>Years since the first house was finished.</p><b>14<small>Years</small></b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Editorial intro and photo grid -->
+  <section class="wrap">
+    <div class="q-intro">
+      <div><h2>We design one-of-a-kind homes in response to landscape, built with long-term precision.</h2>
+        <div class="q-tags"><span class="q-tag">Custom residences</span><span class="q-tag">Long-term homes</span><span class="q-tag">Built to order</span></div></div>
+      <p class="q-meta" style="max-width:52ch;margin:0">Every home starts with the site: light, wind, the view and how the family lives. We draw it, model it, then build it with the same people from start to finish.<br><br><a class="q-link" href="#">Learn more →</a></p>
+    </div>
+    <div class="q-grid" style="margin-top:clamp(28px,4vw,56px)">
+      <figure><img src="components/stand.webp" alt="A figure in a bright hall" width="1100" height="825"><figcaption><span><b>Cliff residence</b> · Coastal house</span><span>2026</span></figcaption></figure>
+      <figure><img src="components/hall.webp" alt="A long white hall" width="1100" height="825"><figcaption><span><b>Gallery house</b> · Studio and home</span><span>2025</span></figcaption></figure>
+    </div>
+  </section>
+
+  <!-- Feature cards -->
+  <section class="wrap features">
+    <a class="q-feature" href="#"><img src="components/head.webp" alt="" width="560" height="700"><h3>Vision</h3><p>We start with how you live.</p></a>
+    <a class="q-feature" href="#"><img src="components/arm.webp" alt="" width="560" height="700"><h3>Craft</h3><p>Every detail drawn by hand.</p></a>
+    <a class="q-feature" href="#"><img src="components/body.webp" alt="" width="560" height="700"><h3>Build</h3><p>One team from plan to keys.</p></a>
+  </section>
+
+  <!-- Process on glass -->
+  <section class="wrap process">
+    <img src="components/hall.webp" alt="" width="1100" height="619">
+    <div class="q-glass"><span class="q-tag" style="align-self:start;background:rgb(255 255 255 / .16);color:#fff;box-shadow:none">Our process</span>
+      <ol class="q-steps"><li aria-current="step">Listen</li><li>Sketch</li><li>Model</li><li>Build</li><li>Inhabit</li></ol></div>
+  </section>
+
+</main>
+</body>
+</html>

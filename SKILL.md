@@ -57,7 +57,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | "Framer", "Framer Motion", "component page", section IDs `F-01`…`F-80` | `style/framer/` (the FRAMER style, 80 sections with prompts, Framer Motion recipes, a live gallery) |
 | Sound for hover and click, only when the user says Yes | `sounds/` (off by default; the ProUI set or Bencho) |
 | Building for the repository owner (denysovski) | `style/MY-STYLE.md`, `style/PINS.md` |
-| The current look: layout, gradients, fonts, how much text, buttons, motion, speed | `references/modern-look.md`, `references/buttons.md`, `references/swiss-modern.md` (`MODERN SWISS`) |
+| The current look: layout, gradients, fonts, how much text, buttons, motion, speed; ready components in `references/components.css` | `references/modern-look.md`, `references/buttons.md`, `references/swiss-modern.md` (`MODERN SWISS`) |
 | Fresh visual references: latest pins, 58 studied templates | `references/pins.md`, `references/lexington.md` |
 | Apple HIG, Fluent 2, Impeccable, OpenDesign | `references/` |
 | A mechanical scan of a project | `node scripts/proui-scan.mjs <dir>` (`commands/scan.md`) |
@@ -68,6 +68,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Heroes people remember: Split, Full-bleed, Orbit, Gallery, Wordmark | `landing/HEROES.md#five-heroes-people-remember` |
 | Making controls look clickable (filled main button, underlined links, current tab) | `references/clickability.md` (`IX-31`, `IX-32`) |
 | Training the eye; greyscale and blur tests | `workflow/PRACTICE.md` |
+| The clean studio look: soft grey canvas, white panels, stat rows, service cards, captioned grids (`QUIET STUDIO`) | `references/quiet-components.md`, `references/components.css` |
 | Checking contrast before choosing colours and fonts | `colors/contrast.md`, `node scripts/proui-contrast.mjs <palette.json \| styles.css \| fg bg>` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |

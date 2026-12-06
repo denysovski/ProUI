@@ -1,5 +1,15 @@
 # Changelog
 
+## 5.7.0 (2026-12-06)
+
+- **Quiet components** (`references/quiet-components.md`): the clean studio look studied from three reference sites,
+  written down as what makes it modern, twelve components, rules of thumb and a prompt.
+- **`references/components.css`** and a live **`references/components.html`**: tokens plus inset hero with wordmark
+  and glass card, two-tone statement, pill tag, pill button and text link, tall service cards, stat rows, panel,
+  editorial intro, captioned photo grid, photo feature cards, process on glass and a quiet navigation. The grey is
+  checked with `proui-contrast.mjs`.
+- **Style keyword `QUIET STUDIO`.**
+
 ## 5.6.0 (2026-12-06)
 
 - **Contrast check** (`colors/contrast.md`): a step before the type and colour checkpoint. List every text and UI
