@@ -124,6 +124,12 @@ site and the effect level, plus "Let ProUI decide".
 **Where are the visitors?** Countries and languages, and whether it is a local business with an address or a
 service area (Google Business Profile, `SEO-32`).
 
+**What counts as success, and should it be measured?** (multiple answers; [analytics/PLAN.md](../../analytics/PLAN.md))
+- A sent form
+- A phone call
+- A booking or purchase
+- Measure it after consent with GA4 (default), add Clarity heatmaps, or no analytics
+
 **What proof exists today?** (multiple answers)
 - Reviews or ratings
 - Customer logos or case studies

@@ -422,6 +422,20 @@ def sk_colors():
         s += f'<div class="a mono" style="left:470px;top:{66+i*48}px;font-size:13px;display:flex;align-items:center;gap:10px"><span style="width:22px;height:22px;border-radius:6px;background:{a};border:1px solid rgba(255,255,255,.2)"></span><span style="color:#6f7686">{a}</span><span style="color:#9aa1b2">→</span><span style="width:22px;height:22px;border-radius:6px;background:{b}"></span><span>{b}</span></div>'
     return s + cursor(300, 120)
 
+def sk_analytics():
+    s = lbl(30, 24, 'Visits to leads')
+    for i, (t, n, w) in enumerate([('Visits', '1 240', 330), ('Read services', '610', 250), ('Started the form', '96', 150), ('Sent the form', '41', 96), ('Tapped the phone', '58', 118)]):
+        y = 58 + i * 58; on = i in (3, 4)
+        s += f'<div class="a" style="left:30px;top:{y}px;width:{w}px;height:44px;border-radius:10px;border:1.5px solid {"#3b6dff" if on else "var(--wire)"};background:{"rgba(59,109,255,.14)" if on else "rgba(255,255,255,.03)"}"></div>'
+        s += txt(46, y + 12, t, 15, 'color:#cfd3dd') + f'<div class="a mono" style="left:380px;top:{y+13}px;font-size:14px;color:{"#7da0ff" if on else "#9aa1b2"}">{n}</div>'
+    s += box(470, 30, 220, 160) + lbl(488, 48, 'Device')
+    for i, (t, a, b) in enumerate([('Mobile', 68, '#3b6dff'), ('Desktop', 32, 'rgba(255,255,255,.35)')]):
+        s += txt(488, 84 + i * 46, t, 14, 'color:#cfd3dd') + f'<div class="a" style="left:568px;top:{90+i*46}px;width:{a*1.6:.0f}px;height:10px;border-radius:5px;background:{b}"></div>'
+    s += box(470, 214, 220, 160) + lbl(488, 232, 'Consent first')
+    for i, t in enumerate(['Nothing before Accept', 'Reject as easy', 'Cookies removed on No']):
+        s += f'<div class="a" style="left:488px;top:{268+i*32}px;display:flex;align-items:center;gap:10px"><span style="width:14px;height:14px;border-radius:4px;background:#3b6dff"></span><span style="font-size:14px;color:#cfd3dd">{t}</span></div>'
+    return s + cursor(150, 250)
+
 def sk_root():
     return sk_blueprints()
 
@@ -431,7 +445,7 @@ SKETCH = {
     'scripts': sk_scripts, 'style': sk_style, 'templates': sk_templates, 'github': sk_github, 'toolkit': sk_toolkit,
     'references': sk_references, 'site-studies': sk_studies, 'motion-primitives': sk_primitives, 'assets': sk_assets,
     'landing': sk_landing, 'psychology': sk_psychology, 'seo': sk_seo, 'security': sk_security, 'production': sk_production,
-    'sounds': sk_sounds, 'colors': sk_colors,
+    'sounds': sk_sounds, 'colors': sk_colors, 'analytics': sk_analytics,
 }
 
 # (out path, crumb, title, lede, chips, sketch key, frame label)
@@ -458,6 +472,7 @@ COVERS = [
     ('landing/cover.jpg', 'landing', 'Landing pages', 'Built the way the best template designers build them: anatomy, heroes, page types, product pages.', ['14 heroes', '10 page types', 'commerce'], 'landing', 'landing / anatomy'),
     ('psychology/cover.jpg', 'psychology', 'Psychology', 'Components that persuade because they are true: proof, anchors, decoys, and what never ships.', ['27 effects', 'honest', 'no dark patterns'], 'psychology', 'pricing / three plans'),
     ('seo/cover.jpg', 'seo', 'SEO', 'How a site gets found: how search works, domain first, the launch list, being the AI answer.', ['domain first', 'Search Console', 'AI answers'], 'seo', 'search / results'),
+    ('analytics/cover.jpg', 'analytics', 'Analytics', 'What visitors actually do: sent forms, phone taps, time in each section, phone vs computer. Only after consent.', ['leads and calls', 'by device', 'consent first'], 'analytics', 'analytics / funnel'),
     ('security/cover.jpg', 'security', 'Security', 'Attacks, a checklist, four test levels and the fifty holes of vibe-coded apps, each mapped to a rule.', ['4 test levels', 'the 50', 'scanner'], 'security', 'security / levels'),
     ('production/cover.jpg', 'production', 'Production', 'After the design: code quality, bad networks, deleting things, production concepts and cleanup.', ['code quality', 'resilience', 'cleanup'], 'production', 'production / checks'),
     ('sounds/cover.jpg', 'sounds', 'Interface sounds', 'Small sounds for tap, toggle and success. Off by default, only on a clear Yes.', ['off by default', 'Web Audio', 'Bencho'], 'sounds', 'sounds / demo.html'),

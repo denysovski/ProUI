@@ -48,6 +48,7 @@
 
 | Command | Does |
 | --- | --- |
+| [`ProUI analytics`](analytics.md) | consent-first measurement: sent forms, phone taps, time per section, by device |
 | [`ProUI ship`](ship.md) | SEO, performance, security and GitHub passes, then deploy |
 
 Every command that changes files ends by updating `proui/DECISIONS.md` and running the final checklist in [SKILL.md](../SKILL.md) for the parts it touched.

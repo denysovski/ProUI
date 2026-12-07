@@ -1,5 +1,15 @@
 # Changelog
 
+## 5.10.0 (2026-12-07)
+
+- **Analytics** (`analytics/`): measuring what visitors actually do, only after consent. A measurement plan with
+  intake questions and tool choice (GA4, Clarity, Plausible, Umami), an event dictionary (`generate_lead` on a
+  confirmed send, `form_start`, `form_abandon` with the last field, `click_phone`, `section_time`, `scroll_depth`,
+  each with `device_type`), consent in Czech and EU law with basic Consent Mode v2 and Clarity Consent v2, setup and
+  the four reports to read, and **`kit/proui-analytics.js`**, one dependency-free script that does it all.
+- **`ProUI analytics`** command (22 commands); intake round 5 asks what counts as success; the launch pass installs
+  and verifies the plan.
+
 ## 5.9.0 (2026-12-06)
 
 - **Advanced attacks** (`security/attacks/advanced.md`, `AT-90` to `AT-109`): twenty pen-test level attacks (HTTP/2

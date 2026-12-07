@@ -33,6 +33,13 @@ continues from here with `ProUI continue`.
 - What matters most:
 - Answered by: the user / inferred by the agent (list assumed answers)
 
+## Analytics
+
+- Success (key events):
+- Tools and IDs:
+- Sections measured:
+- Consent tested (date, result):
+
 ## Effects
 
 - Kit (`effects/kits.md`: Quiet / Modern dark / Modern light / Studio / Immersive / Retro / Playful / none):

@@ -29,6 +29,7 @@ research, a direction you choose, a design system, then 20 review passes against
 | [landing](landing/README.md) | [colors](colors/README.md) | [effects/briefs](effects/briefs/README.md) | [seo](seo/README.md) |
 | [modes](modes/README.md) | [inspiration](inspiration/README.md) | [recipes](recipes/README.md) | [scripts](scripts/README.md) |
 | [psychology](psychology/README.md) | [references](references/README.md) | [toolkit](toolkit/README.md) | [commands](commands/README.md) |
+| | | | [analytics](analytics/README.md) |
 | [templates](templates/README.md) | [rules](rules/README.md) | [sounds](sounds/README.md) | [assets](assets/README.md) |
 
 | Folder | In short |
@@ -45,12 +46,13 @@ research, a direction you choose, a design system, then 20 review passes against
 | [`inspiration/`](inspiration/README.md) | galleries and 25 site studies |
 | [`psychology/`](psychology/README.md) | honest persuasion |
 | [`seo/`](seo/README.md) | being found, domain first |
+| [`analytics/`](analytics/README.md) | what visitors actually do: leads, calls, section time, by device, after consent |
 | [`security/`](security/README.md) | attacks, test levels, the fifty holes, scanner |
 | [`production/`](production/README.md) | code quality, resilience, cleanup |
 | [`recipes/`](recipes/README.md) | tested code: motion, dropdowns, offline, dashboards |
 | [`toolkit/`](toolkit/README.md) | libraries and when each is allowed |
 | [`modes/`](modes/README.md) | persuade, operate, read, experience |
-| [`commands/`](commands/README.md) | 21 short commands |
+| [`commands/`](commands/README.md) | 22 short commands |
 | [`templates/`](templates/README.md) | files the agent fills in |
 | [`sounds/`](sounds/README.md) | interface sounds, off unless you say Yes |
 | [`scripts/`](scripts/README.md) | slop and security scanners, builders |

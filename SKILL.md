@@ -39,6 +39,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Never making people wait: pressed states, skeletons, optimistic actions, offline queue | `rules/instant/README.md`, `recipes/instant.md`, `effects/fx/press/`, `effects/fx/skeleton/` |
 | Honest persuasion: proof, anchors, decoys, FOMO only when true, what never ships | `psychology/`, `rules/psychology/README.md` |
 | Being found: how search works, domain first, Search Console, AI answers | `seo/` |
+| Measuring what visitors do: sent forms, phone taps, time per section, mobile vs desktop, consent-first GA4 and Clarity | `analytics/` (`PLAN.md`, `EVENTS.md`, `CONSENT.md`, `REPORTS.md`, `kit/proui-analytics.js`), `commands/analytics.md` |
 | Code quality: interview, the ladder, tests where the risk is, reviewing generated code | `production/CODE.md`, `rules/code/README.md` |
 | Choosing colours and typefaces | `blueprints/colour-schemes.md`, `colors/README.md` (palettes, tuned replacements for pure colours), `blueprints/type-pairing.md`, `typography/README.md` (pairing, free alternatives, licences) |
 | Cookies, privacy, personal data, uploads, security.txt, status page, footer legal links | `blueprints/legal-and-trust.md` |
@@ -182,7 +183,7 @@ number. Three or four options at most, with a one-line recommendation.
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
 - Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`), and the break tests that apply run and recorded (`PE-33`, `production/BREAK-TESTS.md`).
-- 404, legal pages, cookie consent, favicon, OG image, analytics, real contact details (`PE`).
+- 404, legal pages, cookie consent, favicon, OG image, analytics measured after consent with leads and calls as key events (`analytics/`), real contact details (`PE`).
 - Own domain, titles, descriptions, H1s, sitemap, robots, canonical, schema, llms.txt, Search Console and Bing (`SEO`).
 - Persuasion only from real proof; no fake scarcity, timers or numbers (`PS`, `CM`).
 - Generated code reviewed; tests where the risk is (`CQ`, `production/CODE.md`).

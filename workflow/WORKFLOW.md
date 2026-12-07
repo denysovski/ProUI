@@ -49,7 +49,7 @@ full list with options and defaults is in [`templates/workflow/INTAKE.md`](../te
 | 2. The practical side | the one action, technology, content, languages and size | always |
 | 3. Screens, speed and offline | main device, the screens it must be designed for, app feel and offline, accessibility level | always |
 | 4. Effects, 3D and sound | effect budget, signature moment (3D, liquid glass, shader gradient, chrome logo, tunnel), hero pattern, sound (default No) | effect level above None |
-| 5. Being found and selling | search and AI answers, domain, countries, proof that exists, how much persuasion | public sites |
+| 5. Being found and selling | search and AI answers, domain, countries, proof that exists, how much persuasion, what counts as success and whether to measure it | public sites |
 | 6. Safety and quality | the data the site handles, security test level, prototype or product, what matters most | always |
 
 How the answers are used:
@@ -68,6 +68,8 @@ How the answers are used:
 - **Sound** stays off unless the answer is a clear Yes (`sounds/README.md`).
 - **Being found** sets the SEO pass and, without a domain, puts "buy the domain" first in the launch list
   ([seo/LAUNCH.md](../seo/LAUNCH.md), `SEO-30`).
+- **Success and measuring** become the measurement plan ([analytics/PLAN.md](../analytics/PLAN.md)): the key events
+  (usually `generate_lead` and `click_phone`) and the tools, installed in the launch pass.
 - **Proof and persuasion** decide which sections and components from [psychology/](../psychology/README.md) and
   [landing/](../landing/README.md) are built, only from real proof.
 - **Data and test level** pick the security checklist level and the test level ([security/LEVELS.md](../security/LEVELS.md));
@@ -94,7 +96,7 @@ Every folder of ProUI has a stage that reads it, so nothing is skipped. The agen
 | Build | `recipes/`, `effects/` (levels, kits, fx, briefs, catalog), `toolkit/ui-libraries.md`, `sounds/` (only on Yes) |
 | Design passes | `rules/` (anti-slop, craft, typography, color, gradients, layout, structure, effects, images, navigation, copy), `psychology/`, `landing/COMMERCE.md` |
 | Behaviour passes | `rules/` (components, forms, dashboards, states, instant, motion, accessibility), `recipes/instant.md` |
-| Production passes | `seo/`, `rules/` (seo, localization, performance, code, security, launch), `production/`, `security/` |
+| Production passes | `seo/`, `analytics/`, `rules/` (seo, localization, performance, code, security, launch), `production/`, `security/` |
 | Quality check | `commands/`, `scripts/proui-scan.mjs`, `scripts/proui-security-scan.mjs`, `templates/reports/` |
 | GitHub and deploy | `workflow/GITHUB.md`, `templates/github/`, `rules/github/` |
 | Handoff | `templates/workflow/DECISIONS.md`, `assets/` for the README badge |
@@ -479,10 +481,13 @@ A site does not deploy with an open **must** item.
   after consent (`PE-23`, `PE-26`), analytics, real contact details, code in Git, `security.txt` and a status
   page where the product needs one (`PE-24`), safe handling of uploaded files (`PE-25`), accessibility
   statement (`PE-15`). Follow `blueprints/legal-and-trust.md`.
+- Analytics (`PE-11`, [analytics/](../analytics/README.md)): the measurement plan installed with the kit; leads count
+  only on a confirmed send, phone taps and time per section are measured, every event carries the device type.
 - Verify: open every legal and system page; test cookie consent in a fresh browser (Reject on the first
   layer, same size as Accept, nothing pre-ticked, no tracker requests in the network panel before the
   choice, footer link reopens it); fetch `/.well-known/security.txt`; upload a wrong type and an oversized
-  file; confirm no placeholder business data remains.
+  file; confirm no placeholder business data remains; with `?debug_analytics` see `generate_lead`, `click_phone`
+  and `section_time` fire after Accept, on a phone-sized and a desktop window.
 
 ---
 
