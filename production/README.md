@@ -12,6 +12,7 @@ tried and threw away. This folder covers what happens after the design is done.
 | [BREAK-TESTS.md](BREAK-TESTS.md) | nineteen things real people do that a demo never does (back at checkout, emoji names, airplane mode, huge text, Arabic, two phones…), each with what to check and how to fix it (`PE-33`) |
 | [RESILIENCE.md](RESILIENCE.md) | what bad networks do (11 cases) and what deleting breaks (11 cases), with fixes, a fetch helper with timeout and retry, and tests |
 | [CODE.md](CODE.md) | the code quality pass: interview, the ladder, tests where the risk is, reviewing generated code, with credits |
+| [CUT-TEXT.md](CUT-TEXT.md) | text that is cut off (tight tracking in reveal masks, rolling counters, labels past the screen edge, fixed boxes), the fixes, and the browser check `scripts/proui-cut-text.js` (`TY-28`, HARD RULE) |
 | [CLEANUP.md](CLEANUP.md) | the cleanup pass at the end of every project: dead code, duplicates, unused components, overbuilt code, legacy, redundant queries, abandoned files, technical debt |
 
 ## Where it plugs into the workflow
@@ -19,6 +20,7 @@ tried and threw away. This folder covers what happens after the design is done.
 - **Pass: States** checks the resilience cases (`ST-17` to `ST-21`, `FO-20`).
 - **Pass: Launch and legal** checks the **now** column of the concepts (`PE-31`).
 - **Pass: Code** reviews generated code with [CODE.md](CODE.md) (`CQ` rules) before the security pass.
+- **Stage: Quality check** runs the cut-text check on every page and width (`TY-28`).
 - **Pass: Cleanup** is the last pass before the quality check and handoff (`PE-32`).
 
 Short commands: `ProUI pass states`, `ProUI pass cleanup`.

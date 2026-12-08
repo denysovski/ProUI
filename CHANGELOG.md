@@ -1,5 +1,13 @@
 # Changelog
 
+## 5.11.0 (2026-12-09)
+
+- **No cut-off text** (`TY-28`, HARD RULE): no letter, digit or word is ever clipped, at any width, zoom or state.
+  New guide `production/CUT-TEXT.md` (tight tracking inside reveal masks, rolling counters, labels past the screen
+  edge on phones, fixed boxes, `nowrap` without an ellipsis, fixed bars) and **`scripts/proui-cut-text.js`**, a
+  browser check that lists every clipped text with what cut it and by how many pixels. It is in the final checklist
+  and in the quality check stage of the workflow. 765 rules.
+
 ## 5.10.0 (2026-12-07)
 
 - **Analytics** (`analytics/`): measuring what visitors actually do, only after consent. A measurement plan with

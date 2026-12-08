@@ -76,6 +76,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Testing what real people do before launch (19 break tests) | `production/BREAK-TESTS.md` (`PE-33`) |
 | Checking contrast before choosing colours and fonts | `colors/contrast.md`, `node scripts/proui-contrast.mjs <palette.json \| styles.css \| fg bg>` |
 | Tables on phones | `blueprints/tables-on-phones.md` (`LY-26`) |
+| Text cut off anywhere: causes, fixes and the browser check (`TY-28`) | `production/CUT-TEXT.md`, `scripts/proui-cut-text.js` |
 | Bad networks, deleting things, production concepts, cleanup | `production/RESILIENCE.md`, `production/CONCEPTS.md`, `production/CLEANUP.md` |
 | A brand book for the client | `templates/brand-guidelines/` |
 
@@ -182,6 +183,8 @@ number. Three or four options at most, with a one-line recommendation.
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
+- No text cut off anywhere (`TY-28`, HARD RULE): `scripts/proui-cut-text.js` finds nothing on any page at 360 to
+  1920 px and 200 % zoom, including loaders, counters, open menus and every reveal mask (`production/CUT-TEXT.md`).
 - Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`), and the break tests that apply run and recorded (`PE-33`, `production/BREAK-TESTS.md`).
 - 404, legal pages, cookie consent, favicon, OG image, analytics measured after consent with leads and calls as key events (`analytics/`), real contact details (`PE`).
 - Own domain, titles, descriptions, H1s, sitemap, robots, canonical, schema, llms.txt, Search Console and Bing (`SEO`).

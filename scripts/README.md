@@ -8,6 +8,7 @@
 | --- | --- |
 | [proui-scan.mjs](proui-scan.mjs) | scans a website project for slop patterns and hard-rule violations |
 | [proui-security-scan.mjs](proui-security-scan.mjs) | scans a project, its Git history and its build output for the code patterns behind the attacks in [`security/`](../security/README.md) |
+| [proui-cut-text.js](proui-cut-text.js) | runs in the browser (console or Playwright) and lists every letter, digit or word that is clipped by a box or the window edge (`TY-28`, [production/CUT-TEXT.md](../production/CUT-TEXT.md)) |
 | [proui-contrast.mjs](proui-contrast.mjs) | checks every text and UI colour pair of a palette or stylesheet: WCAG 2.2 ratio, AA and AAA, APCA advice and the nearest passing colour ([colors/contrast.md](../colors/contrast.md)) |
 | [build-rulebooks.mjs](build-rulebooks.mjs) | builds every rulebook README from its `rulebook.json`; `--check` validates IDs, references and freshness |
 | [build-effects.mjs](build-effects.mjs) | builds the effect catalogues from their JSON; `--check` fails if one is out of date |

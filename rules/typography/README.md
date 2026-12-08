@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Typography Rulebook: Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly." width="100%">
 
-[All rulebooks](../README.md) · Prefix `TY` · Design · 27 rules
+[All rulebooks](../README.md) · Prefix `TY` · Design · 28 rules
 
 **Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly.**
 
@@ -37,7 +37,7 @@ What a finished, professional site does.
 | `TY-22` | **Hyphenate narrow columns** | In narrow columns and on phones, use `hyphens: auto` with the correct `lang`, so ragged edges stay calm. |
 | `TY-26` | **Test the pair on a specimen** | Before building, set the chosen faces together on one page: a headline, a paragraph, a button, a label and a table row, in every language you ship (including `Příliš žluťoučký kůň úpěl ďábelské ódy` for Czech). The pair works when the x-heights look related, the text face reads well at 16 px, the contrast between the faces is clear (serif with sans, or display with text) and no glyph is missing. See `typography/README.md`. |
 
-## Don't · 7
+## Don't · 8
 
 What never ships.
 
@@ -50,6 +50,7 @@ What never ships.
 | `TY-24` | **Display faces for body text** | Display and decorative faces are for large sizes only. Paragraphs, labels and forms use a text face designed for small sizes. |
 | `TY-25` | **Centred long paragraphs** | Centred text is for short display lines. Anything longer than two or three lines is start-aligned. |
 | `TY-27` | **Trial or unlicensed fonts in production** | Trial versions, fonts copied from another site and desktop-only licences are not shipped. Check the licence covers web use and the expected traffic; when the client will not buy the commercial face, use the free alternative listed in `typography/README.md`. |
+| `TY-28` | **Text that is cut off** <sub>HARD RULE</sub> | No letter, digit or word is ever clipped, at any width or zoom, in any state: not the last glyph of a tight-tracked heading inside an `overflow: hidden` reveal mask or a rolling counter, not a descender under a line-height mask, not a label pushed past the screen edge on a phone, not a word under a fixed bar or a fixed-height box (`LY-20`), not a line clamped without an ellipsis. Give every clipping box room for the ink: tight tracking (`letter-spacing` below 0) and italics push glyphs past their box, so pad the mask by about the tracking and pull it back with a negative margin. Only a sideways row whose next item peeks in on purpose may cross an edge. Check it with `scripts/proui-cut-text.js` at 360 to 1920 px and 200 % zoom (`production/CUT-TEXT.md`). |
 
 ## Related anti-slop rules
 
@@ -76,6 +77,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 - Check body size, measure and line height in DevTools on a phone and a desktop.
 - Zoom to 200 % and set a larger default font size: hierarchy holds, nothing overlaps.
 - Render every shipped language and check diacritics.
+- Run `scripts/proui-cut-text.js` on every page at 360, 390, 768, 1024, 1440 and 1920 px and at 200 % zoom, after the intros, during every loader and in every open state: no findings (`TY-28`).
 
 ## Sources
 

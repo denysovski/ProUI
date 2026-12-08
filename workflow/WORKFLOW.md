@@ -514,6 +514,9 @@ A final look at the whole site after all passes:
 - `commands/critique.md` (scored heuristics, personas, P0–P3) and `commands/audit.md` (five scored
   dimensions); fix every P0 and P1,
 - screenshots of every page at 390, 768, 1440 and 1920 widths,
+- the cut-text check (`scripts/proui-cut-text.js`, `production/CUT-TEXT.md`) on every page at 360 to 1920 px and
+  200 % zoom, scrolled through after the reveals, with the loader on screen and every menu and dialog open: one
+  clipped letter fails the check (`TY-28`, HARD RULE),
 - a search of the build for leftovers: `lorem`, `example.com`, `TODO`, `console.log`, counting labels,
 - for high-stakes work, a separate agent that did not build the site reviews it against ProUI and reports
   anything missed.
