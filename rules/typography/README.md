@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Typography Rulebook: Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly." width="100%">
 
-[All rulebooks](../README.md) · Prefix `TY` · Design · 28 rules
+[All rulebooks](../README.md) · Prefix `TY` · Design · 29 rules
 
 **Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly.**
 
@@ -10,7 +10,7 @@ Review this page against TY-01 to TY-05.
 Why does TY-01 matter here?
 ```
 
-## Do · 20
+## Do · 21
 
 What a finished, professional site does.
 
@@ -36,6 +36,7 @@ What a finished, professional site does.
 | `TY-21` | **Load only the weights you use** | Two or three weights per family at most, preferably one variable font file. Every extra weight is extra bytes and extra noise. |
 | `TY-22` | **Hyphenate narrow columns** | In narrow columns and on phones, use `hyphens: auto` with the correct `lang`, so ragged edges stay calm. |
 | `TY-26` | **Test the pair on a specimen** | Before building, set the chosen faces together on one page: a headline, a paragraph, a button, a label and a table row, in every language you ship (including `Příliš žluťoučký kůň úpěl ďábelské ódy` for Czech). The pair works when the x-heights look related, the text face reads well at 16 px, the contrast between the faces is clear (serif with sans, or display with text) and no glyph is missing. See `typography/README.md`. |
+| `TY-29` | **Line height that shows the whole font** | Give every line enough height for the whole font: ascenders, accents (Á, Č, Ř, Ů) and descenders (g, j, p, q, y). Body and UI text at 1.3 to 1.6. Display headings may go tight (0.85 to 1) only where no box clips them; the moment a box clips the line (a reveal mask, `overflow: hidden`, a fixed height), pad that box by about 0.22 em at the bottom and 0.08 em at the right and pull it back with negative margins, and start the reveal fully below the padding (translateY of 130 % or more), so no sliver shows on the first frame. Test the heading with a word that has a descender and an accent, at every width (`TY-28`). |
 
 ## Don't · 8
 
@@ -78,6 +79,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 - Zoom to 200 % and set a larger default font size: hierarchy holds, nothing overlaps.
 - Render every shipped language and check diacritics.
 - Run `scripts/proui-cut-text.js` on every page at 360, 390, 768, 1024, 1440 and 1920 px and at 200 % zoom, after the intros, during every loader and in every open state: no findings (`TY-28`).
+- Every clipped heading line keeps its descenders and accents: test with words like "library", "typography", "Řízení" and run `scripts/proui-cut-text.js` (`TY-29`).
 
 ## Sources
 

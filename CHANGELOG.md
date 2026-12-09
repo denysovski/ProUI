@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.12.0 (2026-12-09)
+
+- **Line height that shows the whole font** (`TY-29`): body 1.3 to 1.6, tight display lines only where nothing
+  clips them; a reveal mask gets about .22 em of room below and .08 em on the right, pulled back with negative
+  margins, and the reveal starts fully below that room. Test with descenders and accents. In the final checklist and
+  in `production/CUT-TEXT.md`. 766 rules.
+
 ## 5.11.0 (2026-12-09)
 
 - **No cut-off text** (`TY-28`, HARD RULE): no letter, digit or word is ever clipped, at any width, zoom or state.

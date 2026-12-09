@@ -9,7 +9,8 @@
     "Check body size, measure and line height in DevTools on a phone and a desktop.",
     "Zoom to 200 % and set a larger default font size: hierarchy holds, nothing overlaps.",
     "Render every shipped language and check diacritics.",
-    "Run `scripts/proui-cut-text.js` on every page at 360, 390, 768, 1024, 1440 and 1920 px and at 200 % zoom, after the intros, during every loader and in every open state: no findings (`TY-28`)."
+    "Run `scripts/proui-cut-text.js` on every page at 360, 390, 768, 1024, 1440 and 1920 px and at 200 % zoom, after the intros, during every loader and in every open state: no findings (`TY-28`).",
+    "Every clipped heading line keeps its descenders and accents: test with words like \"library\", \"typography\", \"Řízení\" and run `scripts/proui-cut-text.js` (`TY-29`)."
   ],
   "sources": [
     {
@@ -209,6 +210,12 @@
       "level": "hard",
       "title": "Text that is cut off",
       "text": "No letter, digit or word is ever clipped, at any width or zoom, in any state: not the last glyph of a tight-tracked heading inside an `overflow: hidden` reveal mask or a rolling counter, not a descender under a line-height mask, not a label pushed past the screen edge on a phone, not a word under a fixed bar or a fixed-height box (`LY-20`), not a line clamped without an ellipsis. Give every clipping box room for the ink: tight tracking (`letter-spacing` below 0) and italics push glyphs past their box, so pad the mask by about the tracking and pull it back with a negative margin. Only a sideways row whose next item peeks in on purpose may cross an edge. Check it with `scripts/proui-cut-text.js` at 360 to 1920 px and 200 % zoom (`production/CUT-TEXT.md`)."
+    },
+    {
+      "id": "TY-29",
+      "kind": "do",
+      "title": "Line height that shows the whole font",
+      "text": "Give every line enough height for the whole font: ascenders, accents (Á, Č, Ř, Ů) and descenders (g, j, p, q, y). Body and UI text at 1.3 to 1.6. Display headings may go tight (0.85 to 1) only where no box clips them; the moment a box clips the line (a reveal mask, `overflow: hidden`, a fixed height), pad that box by about 0.22 em at the bottom and 0.08 em at the right and pull it back with negative margins, and start the reveal fully below the padding (translateY of 130 % or more), so no sliver shows on the first frame. Test the heading with a word that has a descender and an accent, at every width (`TY-28`)."
     }
   ]
 }

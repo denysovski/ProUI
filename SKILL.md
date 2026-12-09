@@ -183,6 +183,7 @@ number. Three or four options at most, with a one-line recommendation.
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
+- Line heights show the whole font: descenders and accents fit inside every masked or clipped line (`TY-29`).
 - No text cut off anywhere (`TY-28`, HARD RULE): `scripts/proui-cut-text.js` finds nothing on any page at 360 to
   1920 px and 200 % zoom, including loaders, counters, open menus and every reveal mask (`production/CUT-TEXT.md`).
 - Tested at 360, 390, 768, 1024, 1440 and 1920 px (`PE-04`), and the break tests that apply run and recorded (`PE-33`, `production/BREAK-TESTS.md`).

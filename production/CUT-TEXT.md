@@ -12,7 +12,7 @@ sees, because it hides in states and widths nobody looked at.
 | --- | --- | --- |
 | Tight tracking inside a mask | The last letter of a big heading loses its right edge (`overflow: hidden` on a line or word reveal, `letter-spacing: -.05em`) | Pad the mask on the right by about the tracking and pull it back: `padding-right: .08em; margin-right: -.08em` |
 | Rolling counters and odometers | The last digit of a big number is sliced (`2048` shows as `204` and half an `8`) | The same padding on the clipping column; check the final number, not only the start |
-| Line-height masks | Descenders (g, j, p, q, y) or accents (Á, Č, Ř) cut at the bottom or top | `padding-bottom: .2em; margin-bottom: -.2em` on the mask, and test text with accents |
+| Line-height masks | Descenders (g, j, p, q, y) or accents (Á, Č, Ř) cut at the bottom or top, a sliver of the next line showing before the reveal | Line height that fits the font (`TY-29`): `padding-bottom: .22em; margin-bottom: -.22em` on the mask, start the reveal at `translateY(130%)` or more, and test with words like "library" and "Řízení" |
 | Labels around a centred object | Callouts beside a card run off the screen on a phone | On narrow screens move them above and below the object, held to the screen edges, and let the label wrap (never the number) |
 | Fixed heights and widths | A translated or zoomed label is cut by its box (`LY-20`) | Let boxes grow with their text |
 | `white-space: nowrap` with `overflow: hidden` | A name or title stops mid-word | Wrap it, or add `text-overflow: ellipsis` and the full text in a tooltip or on the next page |
