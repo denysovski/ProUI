@@ -6,6 +6,8 @@
   clips them; a reveal mask gets about .22 em of room below and .08 em on the right, pulled back with negative
   margins, and the reveal starts fully below that room. Test with descenders and accents. In the final checklist and
   in `production/CUT-TEXT.md`. 766 rules.
+- New cover `assets/proui-cover.png` (replaces `proui-banner.png`): Host Grotesk, quiet greys, four sites built
+  with ProUI as the main element, no workflow cards.
 
 ## 5.11.0 (2026-12-09)
 

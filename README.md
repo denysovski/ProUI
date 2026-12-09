@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-banner.png" alt="ProUI: a skill for Claude and other coding agents. 766 rules in 28 rulebooks, 52 plain effects, 63 motion briefs, 20 review passes, 50 security holes checked" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 766 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 

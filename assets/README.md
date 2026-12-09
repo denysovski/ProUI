@@ -6,7 +6,7 @@
 
 | File | What it is | Source |
 | --- | --- | --- |
-| `proui-banner.png` | the main README, profile and marketplace banner: Inter Tight only, NATURIK colours (carbon, cobalt, acid lime), tilted screenshots from `showcase/`, the workflow in one row and live counts | [src/proui-banner.html](src/proui-banner.html) |
+| `proui-cover.png` | the main README, profile and marketplace cover: Host Grotesk only, near-black and quiet greys, the ProUI name and one line on the left, four sites built with ProUI (BONE, BrandIt, HMOTA, CourtSy) as the main element on the right | [src/proui-cover.html](src/proui-cover.html) |
 | `proui-logo.svg`, `proui-logo.png` | the logo: "UI" with a blue cursor | drawn as SVG; the PNG is 1024 px |
 | `map.jpg` | the "what is inside" board on the main README | [src/covers/build.py](src/covers/build.py) |
 | `workflow-v2.jpg` | the workflow diagram | [src/workflow.html](src/workflow.html) |

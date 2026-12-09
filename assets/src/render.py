@@ -18,7 +18,7 @@ fx = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path.i
 briefs = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if f.endswith('.md') and f != 'README.md')
 passes = sum(1 for l in open(os.path.join(ROOT, 'workflow', 'WORKFLOW.md')) if l.startswith('### Pass:'))
 VALS = {'{{BOOKS}}': str(books), '{{RULES}}': str(rules), '{{FX}}': str(fx), '{{BRIEFS}}': str(briefs), '{{PASSES}}': str(passes)}
-JOBS = [('proui-banner.html', 'proui-banner.png', 1600, 1000, 'png'), ('workflow.html', 'workflow-v2.jpg', 1600, 1100, 'jpeg')]
+JOBS = [('proui-cover.html', 'proui-cover.png', 2000, 1250, 'png'), ('workflow.html', 'workflow-v2.jpg', 1600, 1100, 'jpeg')]
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--allow-file-access-from-files'])

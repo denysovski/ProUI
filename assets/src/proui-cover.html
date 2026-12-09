@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- ProUI cover (assets/proui-cover.png), 2000 x 1250. Render: open at 2000 x 1250 and screenshot. Host Grotesk, four sites built with ProUI. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap"><style>
+*{box-sizing:border-box;margin:0}
+body{width:2000px;height:1250px;background:#0b0b0c;color:#f2f1ee;font-family:'Host Grotesk',system-ui,sans-serif;overflow:hidden;position:relative}
+.side{position:absolute;left:96px;top:178px;bottom:186px;width:520px;display:flex;flex-direction:column;justify-content:space-between}
+.k{font-size:22px;font-weight:500;color:#8b8a86;letter-spacing:.01em}
+h1{font-size:210px;font-weight:600;letter-spacing:-.065em;line-height:1;margin:22px 0 0 -10px;padding-bottom:.08em}
+.lead{font-size:34px;line-height:1.3;color:#b9b7b2;letter-spacing:-.015em;max-width:520px;margin-top:28px}
+.lead b{color:#f2f1ee;font-weight:500}
+.meta{display:grid;gap:10px;font-size:22px;color:#8b8a86}
+.meta span{color:#f2f1ee;font-weight:500}
+.grid{position:absolute;right:96px;top:96px;bottom:96px;left:680px;display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:44px 32px}
+figure{display:grid;gap:16px}
+.shot{aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#151517;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.9);min-height:0}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;filter:saturate(.55) contrast(1.02)}
+figcaption{display:flex;justify-content:space-between;font-size:22px;color:#8b8a86}
+figcaption b{font-weight:500;color:#f2f1ee}
+</style></head><body>
+<div class="side">
+  <div>
+    <p class="k">A skill for Claude and other coding agents</p>
+    <h1>ProUI</h1>
+    <p class="lead">Websites that look made by a designer, <b>built by an agent that works like one.</b></p>
+  </div>
+  <div class="meta">
+    <p><span>766</span> rules in <span>28</span> rulebooks</p>
+    <p>github.com/denysovski/ProUI</p>
+  </div>
+</div>
+<div class="grid">
+  <figure><div class="shot"><img src="../showcase/bone-home.jpg"></div><figcaption><b>BONE</b><span>Home robots</span></figcaption></figure>
+  <figure><div class="shot"><img src="../showcase/brandit.jpg"></div><figcaption><b>BrandIt</b><span>Ad studio</span></figcaption></figure>
+  <figure><div class="shot"><img src="../showcase/hmota-home.jpg"></div><figcaption><b>HMOTA</b><span>Architecture studio</span></figcaption></figure>
+  <figure><div class="shot"><img src="../showcase/courtsy.jpg"></div><figcaption><b>CourtSy</b><span>Sport club</span></figcaption></figure>
+</div>
+</body></html>
