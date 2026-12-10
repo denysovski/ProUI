@@ -15,6 +15,8 @@ where it helps; the user does the export when the tool needs a person at the con
 
 ## Typography (design-system checkpoint)
 
+- **UNCUT.wtf** (https://uncut.wtf): 163 free indie fonts (Sans 66, Serif 27, Mono 23, Display 47) for the shortlist step
+  of the type choice; licence per font, files from the designers, self-host (`TY-27`, `typography/README.md`).
 - **Fontshare** (https://fontshare.com) and **Google Fonts** (https://fonts.google.com): free families.
 - **Typewolf** (https://www.typewolf.com): what faces real sites use, pairings and alternatives to overused ones
   (`SL-59`).

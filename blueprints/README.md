@@ -28,7 +28,8 @@ Every section answers one of them. A section that cannot be filled with real con
 | [Cart drawer](cart.md) | a shop's cart drawer: layout, free-gift ladder, one-click add-ons, paid extras done legally, what to measure |
 | [Pricing](pricing.md) | three named packages for services, tiers and comparison tables for products |
 | [Contact](contact.md) | contact pages for companies and local businesses: forms, maps, departments |
-| [Footers](footer.md) | slim, standard or fat, by the amount of information |
+| [Footers](footer.md) | slim, standard or fat, by the amount of information, plus designed footers |
+| [Conversational contact](conversational-contact.md) | a personal first question and a private call instead of "Contact us" and a form |
 | [Legal and trust](legal-and-trust.md) | cookie consent done right, privacy, personal data, uploads, security.txt, status page |
 
 ## Colour and type

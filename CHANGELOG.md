@@ -1,5 +1,17 @@
 # Changelog
 
+## 5.13.0 (2026-12-10)
+
+- **UNCUT.wtf in the type choice** (`typography/README.md`): the catalogue of 163 free indie fonts (Sans 66, Serif 27,
+  Mono 23, Display 47) is now a font source with a step-by-step pick (filter, shortlist three or four, Czech line,
+  licence file, weights, specimen, WOFF2 self-hosting) and Google Fonts stand-ins for drafts. Added to the method in
+  `blueprints/type-pairing.md`, to the Design system stage, the Type and colour checkpoint and pass in
+  `workflow/WORKFLOW.md`, to `commands/typeset.md`, the directions template and `toolkit/design-tools.md`.
+- **Designed footers** (`blueprints/footer.md`): six patterns (giant wordmark, footer reveal, two-tone, ruled rows,
+  crop marks, sentence invitation) and a six-step way to write a footer prompt that is not generic.
+- **Conversational contact** (`blueprints/conversational-contact.md`): a personal first question, a private call and a
+  named reply instead of "Contact us" and a form; wording table in Czech, a three-step flow, the footer version.
+
 ## 5.12.0 (2026-12-09)
 
 - **Line height that shows the whole font** (`TY-29`): body 1.3 to 1.6, tight display lines only where nothing

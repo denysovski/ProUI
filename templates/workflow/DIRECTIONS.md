@@ -9,7 +9,7 @@ decide. Recommended direction is marked.
 - Why it fits the brief:
 - References: ![](research/<file>.jpg) [link](<url>) · ![](research/<file>.jpg) [link](<url>)
 - Palette: `#______` background · `#______` text · `#______` accent
-- Type mood: <grotesk / serif>, candidates: <Fontshare families>
+- Type mood: <grotesk / serif>, candidates: <Fontshare, Google or UNCUT.wtf families>
 - Signature moment:
 - ProUI soft rules it switches on:
 

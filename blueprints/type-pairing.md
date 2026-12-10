@@ -2,12 +2,13 @@
 
 > A method for choosing typefaces for a website and pairing them, with free starter pairings for each feel from the intake. Every pairing is shown as a specimen with the real headline and copy before it is chosen.
 
-[Blueprints](README.md) · [Typography Rulebook](../rules/typography/README.md) · [Colour schemes](colour-schemes.md) · [Font sources](../toolkit/design-tools.md)
+[Blueprints](README.md) · [Typography Rulebook](../rules/typography/README.md) · [Colour schemes](colour-schemes.md) · [Font sources](../toolkit/design-tools.md) · [UNCUT.wtf guide](../typography/README.md#uncutwtf-the-indie-catalogue)
 
 ## The method
 
 | Step | What to do | Rules |
 | --- | --- | --- |
+| Browse a catalogue | open [UNCUT.wtf](https://uncut.wtf) (163 free indie fonts: Sans, Serif, Mono, Display) and shortlist three or four for the job, then check Czech, licence and weights; steps in [typography/README.md](../typography/README.md#uncutwtf-the-indie-catalogue) | `SL-59`, `TY-20`, `TY-27` |
 | Give each face a job | **display** for headlines (personality allowed), **text** for paragraphs and UI (readability first), optional **mono** for data, prices, code. Two families is the normal limit | `TY-03`, `SL-25` |
 | Choose the text face first | it carries most of the page: a large x-height, open counters, clear distinction between `Il1` and `O0`, real italics, the weights you need, every language you ship | `TY-06`, `TY-20` |
 | Choose the display face for the subject | what the type says has to fit the business: a geometric grotesk says "engineered", a high-contrast serif says "editorial or luxury", a rounded sans says "friendly". Not the most popular choice of the year (`SL-59`) | `TY-01` |
@@ -20,7 +21,7 @@
 
 ## Starter pairings
 
-All fonts are free: **Fontshare** (free for commercial use, served from its CSS API) or **Google Fonts**.
+All fonts are free: **Fontshare** (free for commercial use, served from its CSS API), **Google Fonts** or **UNCUT.wtf** (files from the designers, self-hosted). The table is the safe default; for a more distinctive result, swap the display face for one shortlisted on UNCUT.wtf (for example Uncut Sans or Sprat) and keep the text face.
 
 | Feel | Display | Text | Mono (optional) | Why it works |
 | --- | --- | --- | --- | --- |

@@ -42,5 +42,28 @@
 - A footer that repeats the header and nothing else.
 - Dozens of unsorted links, keyword lists for SEO, tag clouds.
 - Tiny low-contrast text: footer text meets the same contrast as body text (`CL-09`).
-- Animated or effect-heavy footers; at most a large brand wordmark in the Modern level.
+- Animated or effect-heavy footers: one restrained effect at most (see below); a large brand wordmark is allowed in the Modern level.
 - "Back to top" as the only content.
+
+## Designed footers
+
+A footer can have a point of view and still be navigation. Pick **one** idea, keep the legal row plain, and
+never let the idea hide a link (`NV-07`, `DC-10`, `EF-20`). Patterns seen on current studio and product sites:
+
+| Pattern | What it is | Fits | Watch out |
+| --- | --- | --- |
+| **Giant wordmark** | the brand name set across the full width at 25 to 50 vw, weight 400 to 500, tight tracking, sitting under a small link row | studios, portfolios, agencies | never clip the letters (`TY-28`, `TY-29`); one line, `nowrap` only with a size that fits |
+| **Footer reveal** | the page slides up and the footer is already underneath, sticky for one screen | one-page sites, brands with few links | keep it complete at rest and without motion (`MO`); no scroll hijacking |
+| **Two-tone** | a hard colour change from page to footer, ink to paper or the reverse, one accent | any, especially in `BLACK COAL` or `EDITORIAL CREAM` | text contrast on both grounds (`CL-09`) |
+| **Ruled rows** | links in rows between hairlines, label left and value right, like a spec sheet | services, B2B, editorial | enough row height for 44 px taps (`NV`) |
+| **Crop marks and tiny meta** | small corner marks, a coordinate, a version, a live local time in 11 to 12 px | studios, print-minded brands | the time is real and updates; meta text is not the only place for contact |
+| **Sentence invitation** | one big sentence is the call to action, see [conversational-contact.md](conversational-contact.md) | services sold by conversation | a real person and a true answer time |
+
+How to write a footer prompt so it is not generic:
+
+1. Name the pattern and the one effect, not "a modern footer".
+2. Give the real content: the brand name for the wordmark, true contact details, the legal row.
+3. Give the type: a face and weight, the wordmark size in `vw`, tracking, and where the small meta text sits (pick the face from [UNCUT.wtf](../typography/README.md#uncutwtf-the-indie-catalogue) when the brand needs a voice).
+4. Give the colour roles, the two grounds and the contrast pairs (`CL-04`, `CL-09`).
+5. State what stays plain: legal row, links, focus styles, reduced motion.
+6. Ask for the states: hover and focus on links, mobile order, 360 px width, no clipped letters.

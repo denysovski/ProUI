@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Typography: type metrics on the letters Ag and four font roles" width="100%">
 
-[Back to ProUI](../README.md) · [Paid display faces](#paid-display-faces-worth-buying) · [Reference tables](reference.md) · [Type pairing method](../blueprints/type-pairing.md) · [Typography Rulebook](../rules/typography/README.md)
+[Back to ProUI](../README.md) · [Paid display faces](#paid-display-faces-worth-buying) · [UNCUT.wtf](#uncutwtf-the-indie-catalogue) · [Reference tables](reference.md) · [Type pairing method](../blueprints/type-pairing.md) · [Typography Rulebook](../rules/typography/README.md)
 
 **Which fonts modern websites use, which free fonts give the same feel, and which fit which kind of site.** Every font shown here is free for commercial use. The detailed tables live in [reference.md](reference.md).
 
@@ -13,6 +13,7 @@
 3. **Add one accent voice at most.** A mono or pixel font for labels and numbers, or a serif for statements.
 4. **Two families, three at most.** Body text stays at 16 px or more.
 5. **Check Czech and the licence** before you build (`TY-26`, `TY-27`).
+6. **Browse before you pick.** Open [UNCUT.wtf](#uncutwtf-the-indie-catalogue) once per project and shortlist from it, so the choice is not the same ten fonts every time (`SL-59`).
 
 ## Pick by kind of site
 
@@ -51,6 +52,55 @@ text. Before building, buy the licence that covers web use, check that Czech acc
 The best value here: **GC Skywrath** when one family has to do everything, **Hook** or **Artocle** for a
 single huge headline, **Oklean** for a luxury wordmark. The display-only faces (Magnuvo, Forten Crush,
 Zunero Club, Nuvorqa) are for a few words per page; set them at 48 px and up.
+
+## UNCUT.wtf, the indie catalogue
+
+[uncut.wtf](https://uncut.wtf) is a curated catalogue of **163 free typefaces from independent designers**,
+described as "somewhat contemporary fonts, free for commercial use". It has no ads, can be searched, and
+shows fonts as a grid or a list. Count by style: **Sans 66, Serif 27, Mono 23, Display 47**. It is the first
+place to look when Google Fonts and Fontshare give the same answers again and again (`SL-59`).
+
+What the catalogue is, and what it is not:
+
+- **A shop window, not a host.** Each font page links to the designer's own download. You get font files, not
+  a CSS link, so self-host WOFF2 (`TY-19`). Nothing is loaded from uncut.wtf itself.
+- **Licences differ per font.** The site only says "free for commercial use" and "all fonts copyright of their
+  respective creators". Most are SIL Open Font Licence; a few have no explicit licence file. Read the licence
+  on the designer's page and keep a copy in the repository (`TY-27`). If a font has no clear licence for web use, take another.
+- **Glyph coverage varies.** Many indie fonts have no Czech letters. Run the Czech test line before you fall in
+  love with one (`TY-20`, `TY-26`).
+- **Variable files are rare.** Count the weights you need; several families come in two or three styles only.
+
+Fonts confirmed on UNCUT.wtf (open the site for the full 163; the list below is a starting point, not the catalogue):
+
+| Font | Style | Source | Character | Use it for | Check |
+| --- | --- | --- | --- | --- | --- |
+| **Uncut Sans** | Sans | Kasper Nordkvist, OFL | slightly quirky geometric grotesk, the site's own face; Regular to Bold with italics, variable file | product pages, studios, text and headlines | 58 languages listed; check Czech accents |
+| **Sprat** | Display serif | Ethan Nakache, Collletttivo | Eric Gill meets 80s movie posters, variable, 18 styles | statements, posters, a wordmark | headline sizes only |
+| **Ortica** | Serif | Benedetta Bovani, Collletttivo | warm editorial serif in several weights | editorial, food, culture, long statements | test Czech |
+| **Vercetti** | Sans | listed on UNCUT.wtf with its own download and licence page | grotesk for headings | big headings, portfolios | read the licence on its page first |
+| **FreeMono** | Mono | Primož Peterlin and Steve White | plain typewriter mono | prices, labels, code | one mono per site |
+
+More Collletttivo families (Messapia, Halibut Serif, Mazius Display, Apfel Grotezk, Coconat, Ribes, Mattone, Porpora,
+Sinistre) are in the same open-foundry circle. Confirm each on uncut.wtf and on the designer's page before using it.
+
+### Picking from UNCUT.wtf, step by step
+
+1. **Decide the job first.** Display, text or mono (`blueprints/type-pairing.md`). Display faces are only for headlines (`TY-24`).
+2. **Filter by style.** Sans for text, Serif for statements, Mono for data, Display for one wordmark.
+3. **Shortlist three or four.** Look at the grid, then at the list view with your own words typed in. Drop any that look like a font you already used on the last project.
+4. **Run the four checks**, in this order: Czech test line (`TY-20`), licence file (`TY-27`), weights you need, how it reads at 16 px (`TY-06`). A font that fails one is out.
+5. **Specimen against a safe text face.** Put each survivor next to a quiet Google Fonts or Fontshare text face (`TY-26`). Show the user the specimens named by what they are, not by number.
+6. **Build with the real file.** Download from the designer, convert to WOFF2, subset to the languages you ship, `font-display: swap`, a metric-matched fallback (`TY-19`, `TY-21`).
+7. **Artifacts and live previews** that only allow Google Fonts or cdnjs: draft with a free stand-in from the table below, name the UNCUT face in the prompt, and swap it in for the real build.
+
+| UNCUT face | Draft stand-in from Google Fonts |
+| --- | --- |
+| Uncut Sans | Host Grotesk, Hanken Grotesk |
+| Sprat | Bricolage Grotesque 800, Young Serif |
+| Ortica | Literata, Source Serif 4 |
+| Vercetti | Schibsted Grotesk, Archivo |
+| FreeMono | JetBrains Mono, IBM Plex Mono |
 
 ## Saans and the Unanim type system
 
@@ -131,6 +181,6 @@ Measured on the live sites in November 2026. Where the brand font is free it is 
 - Self-host WOFF2 files (Fontsource or the foundry), load only the weights you use, `font-display: swap`.
 - Never ship a trial font. Paid fonts are bought for the domain before launch; build with the free match until then.
 
-Where to get free fonts: [Google Fonts](https://fonts.google.com), [Fontsource](https://fontsource.org) (npm packages), [Fontshare](https://www.fontshare.com) (Satoshi, General Sans, Switzer), [Geist](https://vercel.com/font).
+Where to get free fonts: [UNCUT.wtf](https://uncut.wtf) (163 indie fonts, check each licence), [Google Fonts](https://fonts.google.com), [Fontsource](https://fontsource.org) (npm packages), [Fontshare](https://www.fontshare.com) (Satoshi, General Sans, Switzer), [Geist](https://vercel.com/font).
 
 The sheets are rendered from open-licence fonts with original sample text; the generator is in [`specimens/src`](specimens/src/). Brand names identify the sites measured; no logos or brand fonts are included.

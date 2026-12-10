@@ -175,7 +175,7 @@ after a style keyword or a combination from `style/STYLES.md` and shows:
 
 - two or three reference screenshots with links,
 - one line on the idea, one line on why it fits the brief,
-- the palette (hex swatches), the type mood (grotesk or serif, which Fontshare candidates),
+- the palette (hex swatches), the type mood (grotesk or serif, which Fontshare or UNCUT.wtf candidates),
 - the signature moment (the one thing people will remember),
 - what ProUI rules it relies on or switches on (soft rules only; hard rules such as `SL-17` stay off).
 
@@ -193,13 +193,17 @@ Send the screenshots as files or a page the user can open, then ask in one messa
 Goal: turn the chosen direction into concrete tokens.
 
 1. **Type:** follow `blueprints/type-pairing.md`: give each face a job, choose the text face first, then a
-   display face for the subject. Propose two or three pairings that fit the direction and the feel (start
-   from the starter table, mostly Fontshare and Google Fonts). Check `SL-59` and `TY-01` to `TY-04`. Render a
+   display face for the subject. **Browse [UNCUT.wtf](https://uncut.wtf) first** (163 free indie fonts, filter
+   Sans, Serif, Mono, Display), shortlist three or four, and drop any that fail the Czech line, the licence file
+   or the weights you need (`typography/README.md`, steps under "UNCUT.wtf"). Propose two or three pairings that
+   fit the direction and the feel: at least one with a face from UNCUT.wtf, the rest from the starter table
+   (Fontshare and Google Fonts). Check `SL-59` and `TY-01` to `TY-04`. Render a
    specimen for each: the real headline, a paragraph of real copy, a button, a price or number.
    **Pairing check** (`TY-26`, `typography/README.md`): x-heights related, clear contrast between the faces,
    the text face reads at 16 px, every character of every language exists (Czech test line), weights only
    300–500 for display unless the direction asks for heavy. **Licence check** (`TY-27`): web licence
-   confirmed, or a free alternative from the typography guide; no trial fonts.
+   confirmed, or a free alternative from the typography guide; no trial fonts. For an UNCUT.wtf face, save the
+   designer's licence file in the repository and note the source in `DECISIONS.md`.
 2. **Colour:** follow `blueprints/colour-schemes.md`: start from the subject's own colours, name the strategy
    (`CL-01`) and the light/dark reason (`CL-02`), split 60-30-10, define roles in OKLCH (`CL-04`, `CL-05`) and
    a contrast table for both themes (`CL-09`). A starter palette for the feel is a starting point, shifted
@@ -325,6 +329,7 @@ why). Send the user one short line per finished pass.
 ### Pass: Type and colour (`TY`, `CL`, `GR`)
 
 - Run `commands/typeset.md` and `commands/colorize.md` over the whole site.
+- Every face from UNCUT.wtf is self-hosted WOFF2, its licence file is in the repository, and the source is in `DECISIONS.md` (`TY-27`).
 - Verify: contrast table for every pair in both themes; 200 % zoom; every shipped language renders.
 
 ### Pass: Layout and structure (`LY`, `PG`, `PL`)
