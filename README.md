@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 766 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 772 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -11,7 +11,7 @@
 ---
 
 ProUI is a skill for Claude Code, Codex and Cursor. It makes the agent work like a designer: questions first,
-research, a direction you choose, a design system, then 20 review passes against 766 rules.
+research, a direction you choose, a design system, then 20 review passes against 772 rules.
 
 > [!NOTE]
 > ProUI is an add-on. Your instructions come first, then your project's own rules, then ProUI.

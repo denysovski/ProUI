@@ -1,11 +1,14 @@
 # Gradients: tools and how to use them
 
-Rules: `rules/gradients/README.md` (`GR`). Code: `recipes/gradients.md`.
+Rules: `rules/gradients/README.md` (`GR`). Code: `recipes/gradients.md`. How to make one: [gradient-making.md](gradient-making.md).
 
 ## Tools
 
 | Tool | URL | Use it for |
 | --- | --- | --- |
+| Gradient Lab (Backgrounds Supply) | https://www.backgrounds.supply/gradient-lab | free animated shader gradients: 70+ looks, about 200 presets, OKLab/OKLCH blend, grain, dither, ACES tone; exports PNG, MP4/WebM up to 4K or a live embed; settings in the URL (`GR-20`) |
+| Backgrounds Supply | https://www.backgrounds.supply | paid library of about 2,500 finished backgrounds in 70 collections (silk, chrome, grain, halftone, aurora, glass, smoke, ASCII, animated); 16:9 PNG about 3K; commercial use, no resale (`GR-21`) |
+| Learn UI gradient generator | https://www.learnui.design/tools/gradient-generator.html | gradients without the grey middle: 8 interpolation spaces, 6 of them perceptual, easing for conic gradients (`GR-18`) |
 | Balsa UI Gradient Studio | https://balsa-ui.com/tools/gradient-studio | building multi-stop and mesh-style gradients and copying the CSS; Balsa UI is an open-code component system for Vue and React built for agents |
 | Pryzm Studio | https://pryzm.design/studio | backgrounds that blend three layers (a gradient, an optional photo, an optional pattern) into one image, exported in high resolution for heroes, decks and OG images |
 | ShaderGradient | https://shadergradient.co | animated 3D mesh gradients as code, GIF or images; for one hero moment only (`PF-21`) |

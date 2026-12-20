@@ -97,8 +97,10 @@ poster, art, 3D). The second half is where the personal taste lives; the first h
 
 1. **Typography is the hero.** Oversized words that run off the edge of the screen, set in heavy
    condensed or wide grotesks, usually uppercase. The headline is often the biggest graphic on the page.
-2. **Two type moods.** A bold grotesk for fashion, streetwear and tech, or an elegant high-contrast serif with
-   italics for architecture, editorial and art. When mixed, the serif is used for one or two words.
+2. **Two type moods.** A bold grotesk for fashion, streetwear and tech, or an elegant high-contrast serif for
+   architecture, editorial and art. When mixed, the serif is used for one or two words. **No italics** (the
+   owner's rule, December 2026): not in headlines, not for the one emphasised word, not in references to copy;
+   emphasis comes from weight, size, colour or a second face.
 3. **Mostly monochrome.** Half of the saved designs have almost no colour: black, white, grey, cream.
 4. **One accent, usually red-orange or blue.** When colour appears it is a single strong red, orange or
    cobalt / electric blue, used on the key word, a sticker or the CTA. Green and purple are rare.

@@ -114,6 +114,42 @@
       "kind": "dont",
       "title": "Animated gradients behind text",
       "text": "Text never sits on a background that moves. Animate gradients only where nothing has to be read."
+    },
+    {
+      "id": "GR-17",
+      "kind": "do",
+      "title": "Pick the source by the job",
+      "text": "A colour wash behind a section is CSS written from the palette (`recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do."
+    },
+    {
+      "id": "GR-18",
+      "kind": "do",
+      "title": "No grey middle",
+      "text": "Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`in oklch`), add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends."
+    },
+    {
+      "id": "GR-19",
+      "kind": "do",
+      "title": "Grain at the size it is seen",
+      "text": "Grain or ordered dither hides banding and makes a flat wash feel printed. Keep it fine (about 2–4 % opacity at 1× on screen), never bake a heavy grain into a PNG that is then scaled, and test it on a phone, where coarse grain reads as dirt."
+    },
+    {
+      "id": "GR-20",
+      "kind": "do",
+      "title": "Animated gradients behave like video",
+      "text": "A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`GR-16`). Slow: one loop of 12–30 s; nothing that pulses."
+    },
+    {
+      "id": "GR-21",
+      "kind": "do",
+      "title": "Art-direct bought backgrounds",
+      "text": "Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`)."
+    },
+    {
+      "id": "GR-22",
+      "kind": "dont",
+      "title": "A gradient for every section",
+      "text": "Seven sections, seven washes. The site gets one signature gradient (`GR-02`) and the other sections live on the plain background, so the gradient still means something when it appears."
     }
   ]
 }

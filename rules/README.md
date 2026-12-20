@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Rulebooks: 28 rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">
 
-[Back to ProUI](../README.md) · 28 rulebooks · 766 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 772 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -30,7 +30,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 | [Design Craft Rulebook](craft/README.md) | `DC` | 29 | Small decisions that separate a considered design from a template. |
 | [Typography Rulebook](typography/README.md) | `TY` | 29 | Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly. |
 | [Colour Rulebook](color/README.md) | `CL` | 24 | Colour strategy, roles, OKLCH, contrast and dark mode. |
-| [Gradients and Backgrounds Rulebook](gradients/README.md) | `GR` | 16 | When a gradient or background pattern has a job, and how to make one that looks intentional. |
+| [Gradients and Backgrounds Rulebook](gradients/README.md) | `GR` | 22 | When a gradient or background pattern has a job, and how to make one that looks intentional. |
 | [Effects and 3D Rulebook](effects/README.md) | `EF` | 24 | Modern effects, shaders and 3D from the effects library, used at the level the user chose and without hurting speed or access. |
 | [Layout and Spacing Rulebook](layout/README.md) | `LY` | 26 | Hierarchy, spacing scale, rhythm, grid and adapting to every screen. |
 | [Page Structure Rulebook](structure/README.md) | `PG` | 30 | Which pages a site needs, which sections a landing page has and in what order, and how pricing, contact and footers are built. |

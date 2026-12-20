@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Gradients and Backgrounds Rulebook: When a gradient or background pattern has a job, and how to make one that looks intentional." width="100%">
 
-[All rulebooks](../README.md) · Prefix `GR` · Design · 16 rules
+[All rulebooks](../README.md) · Prefix `GR` · Design · 22 rules
 
 **When a gradient or background pattern has a job, and how to make one that looks intentional.**
 
@@ -10,7 +10,7 @@ Review this page against GR-01 to GR-05.
 Why does GR-01 matter here?
 ```
 
-## Do · 13
+## Do · 18
 
 What a finished, professional site does.
 
@@ -29,8 +29,13 @@ What a finished, professional site does.
 | `GR-12` | **Patterns from a real system** | Use generated patterns with a clear logic (grid, radial, flow, isometric) from a pattern tool, tuned to the palette, instead of hand-drawn random shapes (`SL-70`). |
 | `GR-13` | **Export the right format** | SVG for patterns and shapes (optimised with SVGO), AVIF/WebP for photo-like gradients and mesh exports, CSS only when the gradient is simple. Animated shader gradients render only while visible and stop for reduced motion (`PF-21`). |
 | `GR-14` | **Dividers with intent** | Wave or angled section dividers only when the style is organic or playful, and the same divider shape across the site. |
+| `GR-17` | **Pick the source by the job** | A colour wash behind a section is CSS written from the palette (`recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do. |
+| `GR-18` | **No grey middle** | Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`in oklch`), add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends. |
+| `GR-19` | **Grain at the size it is seen** | Grain or ordered dither hides banding and makes a flat wash feel printed. Keep it fine (about 2–4 % opacity at 1× on screen), never bake a heavy grain into a PNG that is then scaled, and test it on a phone, where coarse grain reads as dirt. |
+| `GR-20` | **Animated gradients behave like video** | A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`GR-16`). Slow: one loop of 12–30 s; nothing that pulses. |
+| `GR-21` | **Art-direct bought backgrounds** | Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`). |
 
-## Don't · 3
+## Don't · 4
 
 What never ships.
 
@@ -39,6 +44,7 @@ What never ships.
 | `GR-03` | **Gradients in text or as border glows** | No gradient-filled headlines (`SL-28`), no glowing gradient borders around cards (`SL-54`). |
 | `GR-15` | **Gradients on every button** | Buttons are solid colours from the palette. A gradient button is a template tell and loses contrast at one end. |
 | `GR-16` | **Animated gradients behind text** | Text never sits on a background that moves. Animate gradients only where nothing has to be read. |
+| `GR-22` | **A gradient for every section** | Seven sections, seven washes. The site gets one signature gradient (`GR-02`) and the other sections live on the plain background, so the gradient still means something when it appears. |
 
 ## Related anti-slop rules
 

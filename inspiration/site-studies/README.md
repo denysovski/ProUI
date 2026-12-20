@@ -5,6 +5,10 @@
 **Twenty-five live websites, studied in the browser in November 2026.** For each one: its type, colour, navigation, motion, cookie banner and footer, measured from the page itself, and a prompt that rebuilds the *idea* for a different brand. Inspiration, never a copy: no text, logos, images, illustrations or code from these sites go into a build (`SL-43`, `EF-24`).
 
 > [!TIP]
+> **New (December 2026):** [what makes studio-grade sites special](details-so.md): 56 sites from
+> Details.so measured by the moments they are known for (preloader 38 %, fullscreen menu 23 %, 3D only 9 %),
+> ten read live with Thunderbuns as the reference, copy patterns, motion timings and five build prompts.
+>
 > **New:** a full study of [unanim.studio](unanim.md) (type, colour, the dock menu, the receding hero, reveals,
 > the identity outside the website) and [seven reference sites](reference-sites.md) with a pitch-deck reel.
 >
@@ -15,6 +19,7 @@
 
 | Study | Kind of site | The idea worth learning |
 | --- | --- | --- |
+| [Details.so study](details-so.md) | 56 studio-grade sites, Thunderbuns in depth | five moments done with care: intro, first screen, menu, page change, footer |
 | [unanim.studio](unanim.md) | digital studio, Brussels | one font in two weights, a dock menu, a hero that recedes into shade |
 | [Journalist House](reference-sites.md#journalist-house) | residential tower | a chaptered story; the archive photo becomes the new building |
 | [Apekon](reference-sites.md#apekon) | product studio | a WebGL night sky and a wordmark that switches alphabets |

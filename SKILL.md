@@ -50,7 +50,9 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Project context files | `templates/context/PRODUCT.md`, `templates/context/DESIGN.md` |
 | Brief, direction board, decisions record | `templates/workflow/` |
 | Critique and audit report formats | `templates/reports/`, `references/critique-rubric.md` |
-| Inspiration sources and how to analyse them | `inspiration/` (galleries, and `inspiration/site-studies/` with 25 studied sites, build prompts and their animations; `unanim.md` is the deepest study of a brand identity) |
+| Inspiration sources and how to analyse them | `inspiration/` (galleries, and `inspiration/site-studies/` with 25 studied sites, build prompts and their animations; `unanim.md` is the deepest study of a brand identity; `details-so.md`: 56 studio-grade sites by the moments they are known for, copy patterns, timings, prompts) |
+| Which source for which question: whole sites, one section, motion, components, gradients | `inspiration/sources.md` (Details.so, Unsection, Supahero, Backgrounds Supply, Gradient Lab) |
+| Making a gradient: mixing without a grey middle, mesh, grain, library pictures, moving gradients | `toolkit/gradient-making.md`, `GR-17` to `GR-22` |
 | Libraries, gradients, shapes, design tools | `toolkit/` (`toolkit/ui-libraries.md`: Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, used only when asked) |
 | Code for motion, components, gradients, dashboards | `recipes/` |
 | Dropdowns, selects, popovers and tooltips that stay inside the window and on top | `recipes/dropdowns.md` (`IX-29`, `IX-30`) |

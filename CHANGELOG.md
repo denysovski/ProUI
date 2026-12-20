@@ -1,5 +1,27 @@
 # Changelog
 
+## 5.14.0 (2026-12-20)
+
+- **Details.so study** (`inspiration/site-studies/details-so.md`): 56 studio-grade sites measured by the moments
+  Details.so captured them for (hero 62 %, footer 46 %, preloader 38 %, page transition and pinned scroll 25 %,
+  fullscreen menu 23 % against dropdown 16 %, 3D only 9 %), ten read live with Thunderbuns as the reference
+  (Motive, PDA, LORD, Monument, Oblik, Premotio, CRAV, Vaulk, Studio Freight): home page orders, how headlines,
+  navigation, calls to action, contact lines and footers are written, spacing, a motion timing table for
+  preloaders, page transitions, menus and reveals, how they stay fast, type and colour, five build prompts.
+  Sites with italic display type left out.
+- **Sources by job** (`inspiration/sources.md`): which source answers which question: whole sites (Details.so
+  site pages), one section (Unsection, Supahero), one moment of motion (Details.so transitions and scroll),
+  components, gradient pictures (Backgrounds Supply), making gradients (Gradient Lab). Details.so taxonomy and
+  its MCP server, Unsection's 14 section types and 17 styles.
+- **Making gradients** (`toolkit/gradient-making.md`): choosing CSS, a picture or a shader by the job; mixing
+  in OKLCH/OKLab without the grey middle (longer hue, a chroma midpoint); mesh proportions; grain, dither,
+  halftone; using library backgrounds; moving gradients as video; code. Gradient Lab, Backgrounds Supply and
+  the Learn UI generator added to `toolkit/gradients.md`.
+- **Gradient rules** `GR-17` to `GR-22`: pick the source by the job, no grey middle, grain at the size it is seen,
+  animated gradients behave like video, art-direct bought backgrounds, not a gradient for every section.
+  772 rules.
+- **No italics** for the owner's sites (`style/MY-STYLE.md`).
+
 ## 5.13.0 (2026-12-10)
 
 - **UNCUT.wtf in the type choice** (`typography/README.md`): the catalogue of 163 free indie fonts (Sans 66, Serif 27,

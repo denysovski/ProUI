@@ -29,6 +29,9 @@ Then note what you would take (principle) and what you would not (anything that 
 
 ## Galleries
 
+> Which source to open for which question (whole sites, one section, motion, components, gradients):
+> [sources.md](sources.md). Supahero, Backgrounds Supply and Gradient Lab are described there.
+
 ### Dark · dark.design
 
 - **What it is:** a hand-picked gallery of dark-themed websites, "from designers for designers".
