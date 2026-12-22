@@ -55,6 +55,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Making a gradient: mixing without a grey middle, mesh, grain, library pictures, moving gradients | `toolkit/gradient-making.md`, `GR-17` to `GR-22` |
 | Libraries, gradients, shapes, design tools | `toolkit/` (`toolkit/ui-libraries.md`: Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, used only when asked) |
 | Code for motion, components, gradients, dashboards | `recipes/` |
+| Own number arrows, calendar, colour picker, select, suggestions, tooltips and file buttons instead of the browser's | `recipes/own-controls.md` (`IX-33`) |
 | Dropdowns, selects, popovers and tooltips that stay inside the window and on top | `recipes/dropdowns.md` (`IX-29`, `IX-30`) |
 | Style keywords and modifiers named in a prompt | `style/STYLES.md` |
 | "Framer", "Framer Motion", "component page", section IDs `F-01`…`F-80` | `style/framer/` (the FRAMER style, 80 sections with prompts, Framer Motion recipes, a live gallery) |
@@ -126,6 +127,7 @@ When the user asks for a website (or says "use ProUI") without further instructi
   are optimistic, and work survives a lost connection when the app is used on the move (`IN`).
 - No eyebrow labels, no subtext under every label, no cursor glows, no dashes as punctuation (`SL-16`, `SL-79`,
   `SL-34`, `SL-37`).
+- Everything visible is made by hand: no control is left as the browser draws it (`IX-33`, HARD RULE).
 - Heavy visual tools (React Three Fiber, liquid glass, ShaderGradient, liquid chrome logos) and sound only when the
   user chose them in the intake.
 - "Modern web" or "3D effects" means: ask the effect level, pick one kit from `effects/kits.md` and take
@@ -183,6 +185,7 @@ number. Three or four options at most, with a one-line recommendation.
 - Colour: strategy named, contrast passes in both themes, never colour alone (`CL-09`, `CL-10`):
   `node scripts/proui-contrast.mjs` reports no AA failure, run before the type and colour checkpoint and again on the final CSS.
 - Real images with alt text and dimensions; visible navigation; forms people can finish (`IM`, `NV`, `FO`).
+- No browser-drawn controls left: arrows, pickers, lists, tooltips, dialogs and scrollbars are the project's own (`IX-33`).
 - Every state that applies exists (`ST`); every control answers on press, no blank screens, no double submits (`IN`).
 - Keyboard works end to end, focus visible and not obscured, reduced motion respected, 200 % zoom works (`AX`).
 - Line heights show the whole font: descenders and accents fit inside every masked or clipped line (`TY-29`).

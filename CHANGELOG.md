@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.15.0 (2026-12-22)
+
+- **Made by hand** (`IX-33`, HARD RULE): nothing on screen is drawn by the browser. Number arrows, date and colour
+  pickers, select lists, suggestions, tooltips, file buttons, checkboxes, scrollbars and dialogs are the project's own.
+  `IX-02`, `IX-12` and `CQ-03` now say the same; the components pass, the final checklist and the scanner check it.
+- New recipe `recipes/own-controls.md`, built and tested on InvoiceIt. 773 rules.
+
 ## 5.14.0 (2026-12-20)
 
 - **Details.so study** (`inspiration/site-studies/details-so.md`): 56 studio-grade sites measured by the moments

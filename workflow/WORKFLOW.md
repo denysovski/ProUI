@@ -370,7 +370,10 @@ why). Send the user one short line per finished pass.
 
 ### Pass: Components and forms (`IX`, `FO`)
 
-- Every control with every state; standard controls; overlays by the rules; undo over confirm.
+- Every control with every state; overlays by the rules; undo over confirm.
+- Everything is made for this project (`IX-33`): list every native control the pages use (number arrows, date, colour,
+  select, datalist, `title`, file, checkbox, scrollbar, textarea grip, browser dialogs) and replace what the browser
+  draws with the project's own version ([recipes/own-controls.md](../recipes/own-controls.md)).
 - Forms in one column, labels above, autocomplete, validation after leaving a field, guest checkout, full price
   early.
 - Verify: tab through every control; trigger every overlay; fill every form with keyboard and autofill.

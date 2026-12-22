@@ -35,8 +35,8 @@
     {
       "id": "IX-02",
       "kind": "do",
-      "title": "Standard controls stay standard",
-      "text": "Use native `<button>`, `<a>`, `<select>`, `<input>`, `<dialog>`, `<details>` or well-tested accessible components. Do not reinvent scrollbars, selects, checkboxes or date pickers for flavour; restyle them instead."
+      "title": "Standard behaviour, own look",
+      "text": "Start from the right element (`<button>`, `<a>`, `<input>`, `<select>`, `<dialog>`) for its meaning, value and keyboard behaviour, and draw everything the visitor sees yourself (`IX-33`). A control you make works like the standard one: same keys, focus, roles and form value."
     },
     {
       "id": "IX-03",
@@ -96,7 +96,7 @@
       "id": "IX-12",
       "kind": "do",
       "title": "The right input",
-      "text": "`type=\"email\"`, `tel`, `number` only for real numbers, `autocomplete` attributes, `inputmode`, and native pickers where they work well."
+      "text": "`type=\"email\"`, `tel`, `number` only for real numbers, `autocomplete` attributes and `inputmode`, so the right phone keyboard opens. The arrows, calendar and colour picker are your own (`IX-33`)."
     },
     {
       "id": "IX-13",
@@ -219,6 +219,13 @@
       "kind": "dont",
       "title": "Ghost buttons for the main action",
       "text": "No outline-only or text-only button for the one thing the page wants people to do, and no link styled exactly like body text. A softer second action may be an outline button; the primary one is filled. Hiding an option (Refuse, Cancel, Unsubscribe) by making it look like plain text is a dark pattern (`PS` rules)."
+    },
+    {
+      "id": "IX-33",
+      "kind": "dont",
+      "level": "hard",
+      "title": "Browser-drawn controls",
+      "text": "Nothing on screen is drawn by the browser. Number arrows, date and colour pickers, select lists, `<datalist>` suggestions, `title` tooltips, file buttons, checkboxes, scrollbars, the textarea grip, validation bubbles and `alert`/`confirm`/`prompt` are all made for the project, from its own tokens and icons. The original input keeps the value and events. No text cursor and no selectable text in buttons, lists and labels. See [recipes/own-controls.md](../../recipes/own-controls.md)."
     }
   ]
 }

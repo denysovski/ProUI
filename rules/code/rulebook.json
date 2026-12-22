@@ -50,7 +50,7 @@
       "id": "CQ-03",
       "kind": "do",
       "title": "Stop at the first rung that holds",
-      "text": "Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform (a native `<input type=\"date\">`, `<dialog>`, `<details>`, CSS); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code."
+      "text": "Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform for behaviour (`<dialog>`, `<details>`, form elements, CSS), with visible controls drawn by you (`IX-33`); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code."
     },
     {
       "id": "CQ-04",
