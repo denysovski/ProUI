@@ -18,7 +18,7 @@ in the page: it holds the value, sends `input` and `change`, and goes into the f
 | "Choose file" | a label styled as a button, the input hidden inside |
 | checkbox, radio, range | `appearance: none` and your own drawing |
 | textarea grip | `resize: none; field-sizing: content` with a max height |
-| scrollbar | `::-webkit-scrollbar`; `scrollbar-width` only inside `@supports not selector(::-webkit-scrollbar)`, or Chrome brings its arrows back |
+| scrollbar | your own thumb, drawn by script over the content: `::-webkit-scrollbar` does not exist in Firefox, where Windows shows arrows. Hide the native one with `scrollbar-width: none` only after the script has started. It takes no width, so panels never jump when they start to scroll |
 | validation bubbles | `novalidate` and your own messages |
 | `alert`, `confirm`, `prompt` | your dialog |
 
@@ -87,6 +87,12 @@ function stepper(input, up, down) {
 
 Placed by `IX-29`: inside the window, flipped when there is no room, following its field on scroll, closed on Escape,
 outside press and resize, with the focus back on the control.
+
+## Windows (`<dialog>`)
+
+One function opens every window. The close button, Escape and a click beside it all play the same closing animation,
+then `close()` and `remove()`. Lists, calendars and tooltips opened inside a window are appended to that `<dialog>`;
+in `<body>` they would stay underneath it.
 
 ## Check
 
