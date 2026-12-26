@@ -102,7 +102,7 @@ node ~/.claude/skills/proui/scripts/proui-security-scan.mjs ./src  # security
 
 > [!IMPORTANT]
 > ProUI is **not free to use**. The repository is public so you can see what it contains. A licence is sold on
-> [Agensi](https://agensi.io/skills/proui) for $9.99. Copying, sharing or reselling needs the author's written
+> [Agensi](https://agensi.io/skills/proui) for $4.99. Copying, sharing or reselling needs the author's written
 > permission. Terms: [LICENSE.md](LICENSE.md). Third-party parts keep their own licences ([NOTICE](NOTICE)).
 
 ## Credits
