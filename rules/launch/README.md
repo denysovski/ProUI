@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Launch Essentials Rulebook: What every real, launched website has: system pages, legal pages, contact details, monitoring." width="100%">
 
-[All rulebooks](../README.md) · Prefix `PE` · Production · 33 rules
+[All rulebooks](../README.md) · Prefix `PE` · Production · 34 rules
 
 **What every real, launched website has: system pages, legal pages, contact details, monitoring.**
 
@@ -10,7 +10,7 @@ Review this page against PE-01 to PE-05.
 Why does PE-01 matter here?
 ```
 
-## Do · 30
+## Do · 31
 
 What a finished, professional site does.
 
@@ -46,6 +46,7 @@ What a finished, professional site does.
 | `PE-31` | **Production basics before launch, nothing bigger** | Before launch, every site with a back end has the "now" column of `production/CONCEPTS.md`: rate limits, caching, pagination, indexes, timeouts, idempotent payments, health check, monitoring, backups, migrations in Git, budgets. Do not add what a small site does not need (Kubernetes, microservices, sharding, multi-region): every extra part is another place to break. |
 | `PE-32` | **Clean up before handing over** <sub>HARD RULE</sub> | The last pass before handoff removes dead code, unused components, routes, files and packages, merges duplicate logic, simplifies overbuilt code and fixes redundant queries, in small commits with a build and test after each, and records what changed (`production/CLEANUP.md`). |
 | `PE-33` | **Run the break tests before launch** | Try the things real people do that a demo never does: back during checkout, double taps, emoji and very long text, airplane mode, slow data, rotation, foldables, huge text, dark mode, another time zone, right-to-left, denied permissions, two devices. Record each result. See [production/BREAK-TESTS.md](../../production/BREAK-TESTS.md). |
+| `PE-34` | **No finishing with an open gate** <sub>HARD RULE</sub> | A new site or a redesign runs through the gates in order (`scripts/proui-gate.mjs`), and the word "done" is used only after `check` prints that every gate is closed. The last report from `scripts/proui-verify.mjs` covers every page at 360, 390, 768, 1024, 1440 and 1920 px, has no hard finding and was made after the last change. Its screenshots were opened and looked at. A gate that cannot be closed is named to the person, not passed over ([workflow/GATES.md](../../workflow/GATES.md)). |
 
 ## Don't · 3
 

@@ -28,7 +28,32 @@ listening. The same data arrives, with more context and fewer abandoned forms.
 Rules for the words: a verb the visitor would say, a promise that is true, a named person when there is one
 (`CP-01`, `CP-02`). No fake urgency, no invented names or response times (`PS`, `CP-14`).
 
-## The flow (three to four steps)
+## The shortest version: three taps (`FO-19`)
+
+The default for every site. A long form asks for name, email, phone, company and a message; people start, lose interest and leave. Same website, same visitors, less friction (after a video on deleting contact forms, December 2026; the effect is the author's experience, so measure your own):
+
+1. **What do you need help with?** About five large choices to tap: New website, Redesign, A problem, Billing, Something else.
+2. **What matters most?** One more tap or one line. Skippable.
+3. **Where can we reach you?** One field that takes a phone number or an email and recognises which one it got.
+
+Then "Máme to. Ozve se vám Jana do zítřka do 12:00." and the message goes straight to where the owner answers fastest. To WhatsApp: `https://wa.me/420777123456?text=` + the encoded summary opens a prepared message that the visitor sends themselves; sending it for them needs a server and the WhatsApp Business API. Email or a CRM works the same way, with the topic in the subject.
+
+```html
+<form class="ask" data-draft="ask" action="/api/ask" method="post" aria-labelledby="ask-t">
+  <fieldset data-step><legend id="ask-t">What do you need help with?</legend>
+    <label><input type="radio" name="topic" value="New website" required> New website</label>
+    <label><input type="radio" name="topic" value="Problem"> Something is broken</label>
+    <label><input type="radio" name="topic" value="Billing"> Billing</label>
+    <label><input type="radio" name="topic" value="Partnership"> Working together</label>
+    <label><input type="radio" name="topic" value="Other"> Something else</label></fieldset>
+  <fieldset data-step><legend>What is your main goal?</legend><input name="goal" maxlength="200" aria-label="Your goal, in one line"></fieldset>
+  <fieldset data-step><legend>Where can we reach you?</legend><input name="reach" required autocomplete="email" aria-label="Phone or email"><button>Send</button></fieldset>
+</form>
+```
+
+Without JavaScript all three questions stand under each other and the form still works. With it, one shows at a time (`effects/fx/blur-slide/`), a tap moves on by itself, back keeps the answers, and the draft survives a reload ([REAL-LIFE](../production/REAL-LIFE.md)).
+
+## The longer version, for studios and bigger projects
 
 1. **The plan.** One open question, one big text field, no label clutter: "Řekněte nám o svém plánu". A line
    under it says what happens next ("Přečte to člověk, ne robot.").

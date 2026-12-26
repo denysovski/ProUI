@@ -21,7 +21,7 @@
 | Phone (large, tappable)   | Opening hours table                 |
 | Email                     | Address + "Get directions" link      |
 | Map (static image, links to the map app; loads after click)     |
-| Short form: name, email or phone, message                        |
+| One question: what do you need? then phone or email              |
 | Parking, transport, accessibility                               |
 ```
 
@@ -43,44 +43,35 @@ main number and email for anyone who does not fit a route.
 ### Product or SaaS
 
 ```text
-| Talk to sales (form with company size and need) | Get support (help centre, chat, status) |
+| Talk to sales (two taps and a work email)       | Get support (help centre, chat, status) |
 | Other: press, partnerships, security, billing                                         |
 ```
 
 ### Freelancer, studio, portfolio
 
-Email first, availability ("Booking from March"), the two-step form with project types as the topics (New website,
+Email first, availability ("Booking from March"), the one-question start with project types as the topics (New website,
 Redesign, Branding, Other), social links.
 
-## The form (`FO-19`)
+## Instead of a form (`FO-19`)
 
-Ask as little as possible, in two steps:
+No name, email, phone, company and message in one block. One question at a time:
 
 ```text
-Step 1  What is it about?                    Step 2  Bug
-        ┌─────────┐ ┌─────────────┐                  Name   [                    ]
-        │ Product │ │ Partnership │                  Email  [                    ]
-        └─────────┘ └─────────────┘                  What went wrong?
-        ┌─────────┐ ┌─────────┐                      [                           ]
-        │   Bug   │ │  Other  │                      [                           ]
-        └─────────┘ └─────────┘                      [ Send ]        ← Change topic
+What do you need help with?      What is your main goal?      Where can we reach you?
+┌─────────────┐ ┌──────────┐     ┌──────────────────────┐     ┌──────────────────────┐
+│ New website │ │ Problem  │  →  │ One line, or skip    │  →  │ Phone or email       │  →  Máme to. Ozve se vám Jana.
+└─────────────┘ └──────────┘     └──────────────────────┘     └──────────────────────┘
 ```
 
-- **Step 1:** two to six large tap targets with the topics the business really gets (Product, Partnership, Bug,
-  Billing, Press, Other). Picking one opens step 2 at once, no Next button. On a page that already has one
-  topic (a support page, a careers page), skip step 1.
-- **Step 2:** only **name, email and the description**. The description's label and placeholder follow the
-  topic ("What would you like to know about the product?", "What went wrong? What did you expect?"). The topic
-  is shown above the fields with a "Change topic" link and is sent with the message.
-- Nothing else: no phone, company, budget, subject or "how did you hear about us" unless the owner says the
-  answer changes who replies (`FO-14`). One column, labels above fields (`FO-01`, `FO-02`).
-- The topic routes the message (Bug → support inbox, Partnership → the founder) and can prefill the subject of
-  the email the team receives.
-- No CAPTCHA by default; use a honeypot or server-side checks first (`FO-17`, `security/attacks/abuse-and-cost.md`).
-- After sending: a thank-you state that names who answers and when (`PE-07`), and a copy by email if the
-  system can send one.
-- Consent text for the privacy policy where needed, linked, not a pre-ticked box.
-- A plain email address stays on the page for anyone who would rather write directly (`PG-20`).
+- About five large topics the business really gets, the last one "Something else". A tap moves on by itself.
+- The second question is optional and changes with the topic ("What went wrong?" for a problem).
+- One field for the way back; it accepts a phone number or an email.
+- The message goes where the owner answers fastest (WhatsApp, email, CRM), topic in the subject, routed to the right person.
+- No CAPTCHA by default; a honeypot and server-side checks first (`FO-17`, `security/attacks/abuse-and-cost.md`).
+- After sending: who answers and when (`PE-07`). The privacy policy is linked beside the last button, no pre-ticked box.
+- A plain phone number and email address stay on the page for anyone who would rather write directly (`PG-20`).
+
+Markup, WhatsApp link and the longer version for studios: [conversational-contact.md](conversational-contact.md).
 
 ## Avoid
 

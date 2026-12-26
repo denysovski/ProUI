@@ -206,6 +206,12 @@
       "title": "Manipulating people who are vulnerable",
       "text": "Pressure tactics on children, on health, debt or gambling products, or on people in distress. Persuade with clarity and evidence only.",
       "level": "hard"
+    },
+    {
+      "id": "PS-28",
+      "kind": "do",
+      "title": "Nine laws an interface does not break",
+      "text": "Jakob (work like the apps people know), Hick (one main button per screen), Fitts (big targets near the thumb), Von Restorff (one thing looks different), Doherty (something happens within 0.4 s), Miller (long forms split into small groups), goal gradient (progress starts with what is really done), aesthetic-usability (polish makes it feel easier) and peak-end (the last step feels like a win). What each means on a screen and how to check it: [references/ui-laws.md](../../references/ui-laws.md)."
     }
   ]
 }

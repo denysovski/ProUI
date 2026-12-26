@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 773 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 780 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -11,7 +11,7 @@
 ---
 
 ProUI is a skill for Claude Code, Codex and Cursor. It makes the agent work like a designer: questions first,
-research, a direction you choose, a design system, then 20 review passes against 773 rules.
+research, a direction you choose, a design system, then review passes behind locked gates against 780 rules.
 
 > [!NOTE]
 > ProUI is an add-on. Your instructions come first, then your project's own rules, then ProUI.
@@ -22,41 +22,29 @@ research, a direction you choose, a design system, then 20 review passes against
 
 **Start here:** [SKILL.md](SKILL.md) · [Workflow](workflow/README.md) · [Rules](rules/README.md) · [Modern look](references/modern-look.md)
 
-| Plan | Design | Build | Ship |
-| --- | --- | --- | --- |
-| [workflow](workflow/README.md) | [style](style/README.md) | [effects](effects/README.md) | [production](production/README.md) |
-| [blueprints](blueprints/README.md) | [typography](typography/README.md) | [effects/fx](effects/fx/README.md) | [security](security/README.md) |
-| [landing](landing/README.md) | [colors](colors/README.md) | [effects/briefs](effects/briefs/README.md) | [seo](seo/README.md) |
-| [modes](modes/README.md) | [inspiration](inspiration/README.md) | [recipes](recipes/README.md) | [scripts](scripts/README.md) |
-| [psychology](psychology/README.md) | [references](references/README.md) | [toolkit](toolkit/README.md) | [commands](commands/README.md) |
-| | | | [analytics](analytics/README.md) |
-| [templates](templates/README.md) | [rules](rules/README.md) | [sounds](sounds/README.md) | [assets](assets/README.md) |
-
-| Folder | In short |
-| --- | --- |
-| [`rules/`](rules/README.md) | 28 rulebooks, 764 Do and Don't rules with fixed IDs |
-| [`workflow/`](workflow/README.md) | brief to launch, six intake rounds, four checkpoints |
-| [`blueprints/`](blueprints/README.md) | pages, sections, portfolio, service lists, pricing, contact, footers |
-| [`landing/`](landing/README.md) | landing anatomy, 19 heroes, 10 page types |
-| [`style/`](style/README.md) | style keywords such as `MODERN SWISS` |
-| [`typography/`](typography/README.md) | fonts, pairings, specimens |
-| [`colors/`](colors/README.md) | palettes as JSON and CSS variables |
-| [`effects/`](effects/README.md) | levels, kits, 52 plain effects, 63 briefs, catalogues |
-| [`references/`](references/README.md) | modern look, buttons, latest pins, templates, guidelines |
-| [`inspiration/`](inspiration/README.md) | galleries and 25 site studies |
-| [`psychology/`](psychology/README.md) | honest persuasion |
-| [`seo/`](seo/README.md) | being found, domain first |
-| [`analytics/`](analytics/README.md) | what visitors actually do: leads, calls, section time, by device, after consent |
-| [`security/`](security/README.md) | attacks, test levels, the fifty holes, scanner |
-| [`production/`](production/README.md) | code quality, resilience, cleanup |
-| [`recipes/`](recipes/README.md) | tested code: motion, dropdowns, offline, dashboards |
-| [`toolkit/`](toolkit/README.md) | libraries and when each is allowed |
-| [`modes/`](modes/README.md) | persuade, operate, read, experience |
-| [`commands/`](commands/README.md) | 22 short commands |
-| [`templates/`](templates/README.md) | files the agent fills in |
-| [`sounds/`](sounds/README.md) | interface sounds, off unless you say Yes |
-| [`scripts/`](scripts/README.md) | slop and security scanners, builders |
-| [`assets/`](assets/README.md) | banner, covers and their sources |
+- [`rules/`](rules/README.md): 28 rulebooks, 780 Do and Don't rules with fixed IDs
+- [`workflow/`](workflow/README.md): brief to launch behind gates that cannot be skipped, six intake rounds, four checkpoints
+- [`blueprints/`](blueprints/README.md): pages, sections, portfolio, service lists, pricing, contact, footers
+- [`landing/`](landing/README.md): landing anatomy, 19 heroes, 10 page types
+- [`style/`](style/README.md): style keywords such as `MODERN SWISS`
+- [`typography/`](typography/README.md): fonts, pairings, specimens
+- [`colors/`](colors/README.md): palettes as JSON and CSS variables
+- [`effects/`](effects/README.md): levels, kits, 73 plain effects and app navigations, 63 briefs, catalogues
+- [`references/`](references/README.md): modern look, buttons, latest pins, templates, guidelines
+- [`inspiration/`](inspiration/README.md): galleries and 25 site studies
+- [`psychology/`](psychology/README.md): honest persuasion
+- [`seo/`](seo/README.md): being found, domain first
+- [`analytics/`](analytics/README.md): what visitors actually do: leads, calls, section time, by device, after consent
+- [`security/`](security/README.md): attacks, test levels, the fifty holes, scanner
+- [`production/`](production/README.md): code quality, resilience, thirteen real-life interruptions, cleanup
+- [`recipes/`](recipes/README.md): tested code: motion, dropdowns, offline, dashboards
+- [`toolkit/`](toolkit/README.md): libraries and when each is allowed
+- [`modes/`](modes/README.md): persuade, operate, read, experience
+- [`commands/`](commands/README.md): 22 short commands
+- [`templates/`](templates/README.md): files the agent fills in
+- [`sounds/`](sounds/README.md): interface sounds, off unless you say Yes
+- [`scripts/`](scripts/README.md): gates, browser check, slop and security scanners, builders
+- [`assets/`](assets/README.md): banner, covers and their sources
 
 ## How it works
 

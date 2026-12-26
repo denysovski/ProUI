@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Navigation Rulebook: Menus, wayfinding, search, footers and URLs that let people find things and know where they are." width="100%">
 
-[All rulebooks](../README.md) · Prefix `NV` · Interaction · 16 rules
+[All rulebooks](../README.md) · Prefix `NV` · Interaction · 17 rules
 
 **Menus, wayfinding, search, footers and URLs that let people find things and know where they are.**
 
@@ -10,7 +10,7 @@ Review this page against NV-01 to NV-05.
 Why does NV-01 matter here?
 ```
 
-## Do · 11
+## Do · 12
 
 What a finished, professional site does.
 
@@ -27,6 +27,7 @@ What a finished, professional site does.
 | `NV-09` | **URLs for every state worth sharing** | Tabs, filters, search results and opened items that people may share or revisit have their own URL. |
 | `NV-15` | **Every new page opens at its top** <sub>HARD RULE</sub> | A link to another page always lands at the top of that page, also between pages that share a layout (a list and its detail, one project and the next). In the Next.js App Router a root `template.tsx` does not remount when only a deeper segment changes, so run the arrival (scroll to top, reveal) in an effect keyed on the pathname. With Lenis or another smooth scroll, jump it to 0 immediately and repeat for two frames, because the new page can mount a frame later. Back and forward keep their saved position. |
 | `NV-16` | **Hide-on-scroll measures distance, not frame steps** <sub>SOFT</sub> | A header that hides on the way down and returns on the way up compares the position with the point where the direction last changed, not with the previous frame: smooth-scroll libraries split a slow wheel tick into many steps of 1–3 px, and a per-frame threshold never fires. Hide after about 24 px down, show after about 12 px up, and keep it visible near the top, over a full-screen hero and while a menu is open. On phones it may stay visible all the time. |
+| `NV-17` | **App navigation with one idea of its own** | The bottom bar of an app stays where people expect it (`PS-28`), and gets one considered behaviour instead of the default grey row: it shrinks on scroll, floats as a pill, grows into a menu, lets you swipe between tabs, has icons that answer the tap, puts search by the thumb, pushes the screen aside for a drawer, offers shortcuts on a long press, shrinks a big title into the top bar, or goes back with a swipe from anywhere. Pick one, two at most. Every gesture also has a button. Code for all ten: `effects/fx/app-nav/`. |
 
 ## Don't · 5
 

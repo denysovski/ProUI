@@ -226,6 +226,13 @@
       "level": "hard",
       "title": "Browser-drawn controls",
       "text": "Nothing on screen is drawn by the browser. Number arrows, date and colour pickers, select lists, `<datalist>` suggestions, `title` tooltips, file buttons, checkboxes, scrollbars, the textarea grip, validation bubbles and `alert`/`confirm`/`prompt` are all made for the project, from its own tokens and icons. The original input keeps the value and events. No text cursor and no selectable text in buttons, lists and labels. See [recipes/own-controls.md](../../recipes/own-controls.md)."
+    },
+    {
+      "id": "IX-34",
+      "kind": "do",
+      "level": "hard",
+      "title": "Hover lifts, it does not jump",
+      "text": "A card or a photo answers the pointer quietly: at most `scale(1.01)` on the card, `transform .3s cubic-bezier(0,0,.5,1)` in and out, with the shadow going from `2px 4px 12px rgba(0,0,0,.08)` to `2px 4px 16px rgba(0,0,0,.16)`; on dark pages the edge gets lighter instead. A photo inside never zooms on its own; a plain photo gets a border that fades in and out. No `scale(1.03)` and more, no 8 px jumps, no tilt on ordinary cards. The curve makes it feel instant: after one frame it is 10 % there, ease-in-out only 0.6 %. Code: `effects/fx/lift/`."
     }
   ]
 }

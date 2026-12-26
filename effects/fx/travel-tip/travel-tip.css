@@ -1,0 +1,4 @@
+/* ProUI fx: traveling tooltip. One tooltip for the whole group; it slides to the button you are on and changes its words. */
+.xfx-tip { position: fixed; left: 0; top: 0; z-index: 90; margin: 0; padding: 8px 13px; border: 0; border-radius: 11px; background: var(--tip-bg, #fff); color: var(--tip-ink, #111); font-family: inherit; font-weight: 500; font-size: 14px; line-height: 1.25; white-space: nowrap; box-shadow: 0 6px 22px rgba(0,0,0,.14), 0 0 0 1px rgba(0,0,0,.05); pointer-events: none; opacity: 0; transition: opacity .14s; }
+.xfx-tip[data-show] { opacity: 1; } .xfx-tip[data-move] { transition: opacity .14s, transform .3s cubic-bezier(.2,.9,.25,1), width .3s cubic-bezier(.2,.9,.25,1); }
+@media (prefers-reduced-motion: reduce) { .xfx-tip[data-move] { transition: opacity .14s; } }

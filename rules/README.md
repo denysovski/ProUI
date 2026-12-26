@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Rulebooks: 28 rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">
 
-[Back to ProUI](../README.md) · 28 rulebooks · 773 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 780 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -40,12 +40,12 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 | Rulebook | Prefix | Rules | Covers |
 | --- | --- | --- | --- |
-| [Navigation Rulebook](navigation/README.md) | `NV` | 16 | Menus, wayfinding, search, footers and URLs that let people find things and know where they are. |
-| [Components and Interaction Rulebook](components/README.md) | `IX` | 33 | Controls, overlays, feedback and behaviour that feel familiar and trustworthy. |
+| [Navigation Rulebook](navigation/README.md) | `NV` | 17 | Menus, wayfinding, search, footers and URLs that let people find things and know where they are. |
+| [Components and Interaction Rulebook](components/README.md) | `IX` | 34 | Controls, overlays, feedback and behaviour that feel familiar and trustworthy. |
 | [Forms and Checkout Rulebook](forms/README.md) | `FO` | 20 | Forms people can finish: fields, labels, validation, errors and checkout. |
-| [States Rulebook](states/README.md) | `ST` | 21 | Every situation the interface has to handle, not only the happy path. |
+| [States Rulebook](states/README.md) | `ST` | 23 | Every situation the interface has to handle, not only the happy path. |
 | [Instant Feedback Rulebook](instant/README.md) | `IN` | 24 | Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app. |
-| [Motion Rulebook](motion/README.md) | `MO` | 41 | Timing, easing and choreography that make an interface feel fast and physical. |
+| [Motion Rulebook](motion/README.md) | `MO` | 42 | Timing, easing and choreography that make an interface feel fast and physical. |
 | [Accessibility Rulebook](accessibility/README.md) | `AX` | 28 | Usable by everyone, designed in from the start. Target: WCAG 2.2 AA. |
 | [Platform Conventions Rulebook](platform/README.md) | `PL` | 14 | Principles from Apple's Human Interface Guidelines and Microsoft Fluent 2, applied to the web. |
 
@@ -60,7 +60,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 | Rulebook | Prefix | Rules | Covers |
 | --- | --- | --- | --- |
 | [Copy and UX Writing Rulebook](copy/README.md) | `CP` | 22 | Words that sound like the business and help people act: headlines, buttons, errors, claims. |
-| [Persuasion and Psychology Rulebook](psychology/README.md) | `PS` | 27 | How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern. |
+| [Persuasion and Psychology Rulebook](psychology/README.md) | `PS` | 28 | How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern. |
 | [Commerce and Ads Rulebook](commerce/README.md) | `CM` | 15 | How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them. |
 | [Localisation Rulebook](localization/README.md) | `LO` | 10 | Sites in more than one language or market: language, formats, currencies and switching. |
 
@@ -68,7 +68,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 | Rulebook | Prefix | Rules | Covers |
 | --- | --- | --- | --- |
-| [Launch Essentials Rulebook](launch/README.md) | `PE` | 33 | What every real, launched website has: system pages, legal pages, contact details, monitoring. |
+| [Launch Essentials Rulebook](launch/README.md) | `PE` | 34 | What every real, launched website has: system pages, legal pages, contact details, monitoring. |
 | [SEO Rulebook](seo/README.md) | `SEO` | 36 | Being found: technical SEO, content signals, structured data and what search engines penalise. |
 | [Performance Rulebook](performance/README.md) | `PF` | 34 | Fast loading, smooth interaction and stable layout, measured with Core Web Vitals. |
 | [Security Rulebook](security/README.md) | `SEC` | 54 | Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/. |
@@ -95,11 +95,14 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 | `IX-29` | Dropdowns stay inside the window and on top |
 | `IX-30` | Menus that spill out or hide under content |
 | `IX-33` | Browser-drawn controls |
-| `FO-19` | Topic first, then three fields |
+| `IX-34` | Hover lifts, it does not jump |
+| `FO-19` | No contact form, one question at a time |
 | `FO-20` | Lock the button while it sends |
+| `ST-06` | No results is never a dead end |
 | `ST-17` | Every request has a timeout and a way out |
 | `ST-19` | The payment result survives a lost connection |
 | `ST-21` | Deleting is designed, not an afterthought |
+| `ST-22` | Real life interrupts, nothing is lost |
 | `IN-01` | Every press answers within 100 ms |
 | `IN-04` | Screens open with something in them |
 | `IN-08` | Work survives a lost connection |
@@ -120,6 +123,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 | `PE-29` | Remind before a trial turns into a payment |
 | `PE-30` | AI chat answers a crisis safely |
 | `PE-32` | Clean up before handing over |
+| `PE-34` | No finishing with an open gate |
 | `SEO-36` | Spam on other people's sites |
 | `PF-34` | Render 3D on demand |
 | `SEC-27` | Check the owner on every object |

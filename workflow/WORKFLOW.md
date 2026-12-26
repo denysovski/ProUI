@@ -3,6 +3,10 @@
 The order an agent follows when it builds a new website or a larger UI piece with ProUI. It turns a short
 request into a finished site through fixed stages. It **always starts with intake questions** and then **stops at
 four checkpoints** to let the user choose.
+
+> [!IMPORTANT]
+> The stages below are locked doors, not advice. Start with `node scripts/proui-gate.mjs init --hook`; the script says which door is next, refuses to open them out of order and asks for proof. "Done" exists only after `proui-gate.mjs check` says so. How it works: [GATES.md](GATES.md) (`PE-34`, HARD RULE).
+
 The agent never skips a checkpoint by guessing, unless the user explicitly says "decide yourself" or is not
 available (see "When the user is not there").
 
@@ -288,7 +292,8 @@ Goal: get the look right on the most important view before building everything.
    needs them (`toolkit/TOOLKIT.md`).
 2. Build the home page hero and the next section completely: real copy, real or clearly marked placeholder
    images, final type and colour, responsive, with motion.
-3. Take screenshots at desktop (1440 or 1920 wide) and mobile (390 wide), and a short recording if motion
+3. Run `node proui/tools/proui-verify.mjs <url>` and fix everything it calls a must (gate `first-screen`): text readable on the photo or gradient behind it, images loaded and sharp, nothing sideways at 360 to 1920 px.
+4. Take screenshots at desktop (1440 or 1920 wide) and mobile (390 wide), and a short recording if motion
    matters.
 
 ---
@@ -337,7 +342,7 @@ why). Send the user one short line per finished pass.
 - Run `commands/layout.md`: squint test, spacing scale, rhythm, grid, container queries, safe areas.
 - Structure against `PG`: section order, primary action repeated, pricing, contact and footer as planned,
   no section filled with placeholders.
-- Verify: screenshots at 360, 768, 1024, 1440, 1920 with a blurred copy for the squint test.
+- Verify: a clean `proui-verify.mjs` report at 360, 390, 768, 1024, 1440 and 1920 px for every page (gate `responsive`), then open the screenshots yourself, with a blurred copy for the squint test.
 
 ### Pass: Effects (`EF`)
 
@@ -374,6 +379,8 @@ why). Send the user one short line per finished pass.
 - Everything is made for this project (`IX-33`): list every native control the pages use (number arrows, date, colour,
   select, datalist, `title`, file, checkbox, scrollbar, textarea grip, browser dialogs) and replace what the browser
   draws with the project's own version ([recipes/own-controls.md](../recipes/own-controls.md)).
+- Hover is a lift of 1 %, not a jump (`IX-34`, HARD RULE); photos never zoom on their own.
+- The nine laws walked screen by screen (`PS-28`, [references/ui-laws.md](../references/ui-laws.md)). No classic contact form: one question at a time (`FO-19`).
 - Forms in one column, labels above, autocomplete, validation after leaving a field, guest checkout, full price
   early.
 - Verify: tab through every control; trigger every overlay; fill every form with keyboard and autofill.
@@ -387,6 +394,7 @@ why). Send the user one short line per finished pass.
 
 - Empty, loading, error, offline, slow network, zero results, permission denied, session expiry, validation,
   success: build every one that applies to each page and component.
+- Real life (`ST-22`, HARD RULE): the thirteen interruptions of [production/REAL-LIFE.md](../production/REAL-LIFE.md) tried one by one, the result of each written into `DECISIONS.md`. Search without a match and sold-out products follow [blueprints/no-results.md](../blueprints/no-results.md) (`ST-06`, `ST-23`).
 - Verify: trigger each state on purpose (throttled network, offline mode, empty data, bad input) and take a
   screenshot of it.
 - Resilience (`production/RESILIENCE.md`): every request has a timeout and a retry (`ST-17`), HTML instead of
@@ -516,7 +524,7 @@ Never delete files the framework loads by name, config, migrations or anything y
 
 ## Stage: Quality check
 
-A final look at the whole site after all passes:
+A final look at the whole site after all passes. First the gate `final-check`: `proui-verify.mjs` on every page after the last change, no hard finding. Then:
 
 - the final checklist in `SKILL.md`, item by item,
 - `commands/critique.md` (scored heuristics, personas, P0–P3) and `commands/audit.md` (five scored

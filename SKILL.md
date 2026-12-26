@@ -1,6 +1,6 @@
 ---
 name: proui
-description: The playbook for building beautiful websites with ease. Site blueprints (sitemaps, landing page order, pricing, contact, footers), colour and type methods, ready effect kits (Motion Primitives, Aceternity, React Bits, GSAP recipes, plain-JS effects), a step-by-step workflow from brief to launch and quality rulebooks that keep the result looking designed, not generated. Use when building, redesigning, critiquing or auditing a website, landing page or web app, when the user asks for a "modern web", "website with 3D effects", gradients or animations, names a ProUI command (critique, audit, polish, ship…) or rule IDs, or says "XSlop", "no slop" or "make it not look vibecoded".
+description: ProUI, the playbook for beautiful websites. Use it for almost any frontend or visual web task - building, redesigning, styling, fixing, critiquing or auditing a website, landing page, portfolio, e-shop, web app, dashboard, single page or component in HTML, CSS, JS, React, Next.js, Astro, Svelte, Vue or Tailwind; choosing fonts, colours, gradients, buttons, layout, copy or images; adding animations, effects, 3D, scroll or page transitions; SEO, accessibility, speed or security of a site. Also when the user names ProUI, a ProUI command (critique, audit, polish, ship), a rule ID or a style keyword such as MODERN SWISS, or says no slop or make it not look vibecoded. Holds site blueprints, colour and type methods, effect kits, 73 plain effects and app navigations, 63 motion briefs, references, a workflow with locked gates and a browser check and 780 rules.
 ---
 
 # ProUI
@@ -10,6 +10,17 @@ methods for colour and type, ready effect kits, a workflow from brief to launch,
 result looking and behaving like a finished product made by a careful person. Every rule has an ID (`SEO-05`: the SEO Rulebook's
 rule 05). Each rule is a **Do** (what to do) or a **Don't** (what never ships); some are SOFT (allowed
 deliberately and sparingly) or HARD RULE (never switched back on).
+
+## First, before any code: open the gates
+
+This part is not optional and is not replaced by "I followed the workflow" (`PE-34`, HARD RULE).
+
+1. **Several pages, a new site or a redesign:** run `node <this folder>/scripts/proui-gate.mjs init --hook` in the project. **One component, a fix, a restyle:** `init small`.
+2. Do what the script says is next. Read the files it names, then close the gate with `pass <gate> "what was checked and how"`. The gates open in order and want proof; the checkpoints wait for the person (`ask`).
+3. After every larger change, and always at the end, run `node proui/tools/proui-verify.mjs <url>` against the running site and fix every hard finding: sideways overflow, images that are broken, stretched or blurry, text that cannot be read on what is behind it, cut text, tiny targets, jumps, errors. **Then open the screenshots at 390 and 1440 px and look at every page.**
+4. Say "done" only after `proui-gate.mjs check` prints `ALL … GATES CLOSED`, and paste that line into the report. If something could not be checked, say which gate and why, first.
+
+"Decide yourself" from the person removes the questions, never the gates. No shell in this session: keep the same list in the reply and tick it with proof ([workflow/GATES.md](workflow/GATES.md)).
 
 ## ProUI is an add-on layer
 
@@ -33,7 +44,7 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | The list of rulebooks and how IDs work | `rules/README.md` |
 | One rulebook (Do and Don't tables, how to check, sources) | `rules/<rulebook>/README.md` |
 | The questions to ask before anything else | `templates/workflow/INTAKE.md` |
-| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `effects/fx/` with 52 ready effects in plain HTML, CSS and JS: tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass) |
+| Modern effects, 3D, shaders, animated components | `effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `effects/fx/` with 73 ready effects in plain HTML, CSS and JS: tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass) |
 | Sitemaps, landing page order, sections, pricing, contact, footers | `blueprints/` |
 | Landing pages that look like premium templates: anatomy, hero patterns, page types, product pages | `landing/` |
 | Never making people wait: pressed states, skeletons, optimistic actions, offline queue | `rules/instant/README.md`, `recipes/instant.md`, `effects/fx/press/`, `effects/fx/skeleton/` |
@@ -45,6 +56,12 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Cookies, privacy, personal data, uploads, security.txt, status page, footer legal links | `blueprints/legal-and-trust.md` |
 | What the visitor came to do | `modes/` (persuade, operate, read, experience) |
 | A short command (critique, audit, polish, ship…) | `commands/README.md` and the command's file |
+| The gates that cannot be skipped, and the browser check | `workflow/GATES.md`, `scripts/proui-gate.mjs`, `scripts/proui-verify.mjs` (`PE-34`) |
+| Search without a match, sold out | `blueprints/no-results.md` (`ST-06`, `ST-23`) |
+| Calls, dead batteries, Face ID and ten more interruptions | `production/REAL-LIFE.md` (`ST-22`) |
+| Contact without a form, one question at a time | `blueprints/conversational-contact.md` (`FO-19`) |
+| Card hover, ten premium interactions, ten app navigations | `effects/fx/README.md` (Premium set, App navigation set; `IX-34`, `MO-42`, `NV-17`) |
+| Jakob, Hick, Fitts and six more laws on a screen | `references/ui-laws.md` (`PS-28`) |
 | Building a new site step by step | `workflow/WORKFLOW.md` |
 | Putting it on GitHub and deploying | `workflow/GITHUB.md`, `templates/github/` |
 | Project context files | `templates/context/PRODUCT.md`, `templates/context/DESIGN.md` |
@@ -116,6 +133,13 @@ first, then use ProUI to judge and improve, not to restyle it on your own initia
 | Security Rulebook | `SEC` | `rules/security/README.md` |
 | GitHub Workflow Rulebook | `GH` | `rules/github/README.md` |
 
+## Small tasks
+
+ProUI loads for most frontend work, not only new sites. For a small job (one component, a fix, a restyle, a
+section, a question about fonts or colours) skip the intake and the checkpoints and use `init small`: open only the rulebooks and
+references that touch the change, apply them, and name the rule IDs that shaped it in one line, and finish with the browser check. Run the full
+workflow only for a new site, a redesign, or when the user asks for it.
+
 ## Default behaviour
 
 When the user asks for a website (or says "use ProUI") without further instructions:
@@ -175,6 +199,7 @@ number. Three or four options at most, with a one-line recommendation.
 
 ## Final checklist
 
+- `proui-gate.mjs check` prints that all gates are closed; `proui-verify.mjs` has no hard finding after the last change; the screenshots were opened (`PE-34`).
 - No don'ts unless the user kept a soft one; no hard-rule violations. `node scripts/proui-scan.mjs <src>`
   reports no hard findings, and every warning was checked in context.
 - One clear primary action per page and a first screen that says what this is and for whom (`DC-10`, `PE-02`).

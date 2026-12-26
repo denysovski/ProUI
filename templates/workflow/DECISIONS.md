@@ -116,6 +116,12 @@ Tick when every rule of the group is met or marked not applicable (with the reas
 - [ ] GitHub and deploy (`GH`): repo, CI, quality gates, live URL:
 - [ ] `DESIGN.md` written from the build
 
+## Real life (`ST-22`)
+
+The result of each, tried on a phone: call at Pay · message over Pay · Face ID fails · swipe back in sign-up · 2FA code · switching apps in an upload · app closed by the system · time limit · headphones die · alarm in a recording · Low Power Mode · battery dies in a save · back three days later.
+
+- 
+
 ## Not applicable
 
 - 

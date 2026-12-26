@@ -81,6 +81,8 @@ const CHECKS = [
     re: /<input\b[^>]*type=["'](?:number|date|time|month|week|datetime-local|color|range|file)["']|<datalist\b|<select\b/i },
   { id: 'IX-33', level: 'warn', kind: 'script', msg: 'browser dialog (alert, confirm, prompt): use your own dialog',
     re: /(?:^|[^\w.])(?:window\.)?(?:alert|confirm|prompt)\s*\(\s*["'`]/ },
+  { id: 'IX-34', level: 'warn', kind: 'style', msg: 'hover that jumps: cards lift at most scale(1.01), photos never zoom',
+    re: /hover[^{}\n]*\{[^}\n]*(?:scale(?:3d)?\(|scale\s*:\s*)1\.(?:0[2-9]|[1-9])|\b(?:group-)?hover:scale-(?:10[2-9]|1[1-9]\d|\[1\.(?:0[2-9]|[1-9]))/ },
   { id: 'IX-30', level: 'warn', kind: 'style', msg: 'hand-picked huge z-index: use the z-index scale or the top layer (popover, dialog)',
     re: /z-index\s*:\s*(?:[1-9]\d{3,})\b/ },
   { id: 'IN-03', level: 'info', kind: 'markup', msg: 'spinner as the loading state (prefer a skeleton of the real layout)',

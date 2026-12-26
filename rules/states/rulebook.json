@@ -49,8 +49,9 @@
     {
       "id": "ST-06",
       "kind": "do",
-      "title": "Zero search results",
-      "text": "Offer a spelling fix, related results, popular items or a way to clear filters. Never a dead end."
+      "title": "No results is never a dead end",
+      "text": "A search without a match repeats what was typed (\"No results for snaekers\"), offers the likely word as a link (\"Did you mean sneakers?\"), shows the closest matches and the nearest categories to tap, and keeps the search field ready to edit. When one correction is nearly certain, show its results at once and say so. Works for typos, swapped letters, missing accents and other word forms. Blueprint and code: [blueprints/no-results.md](../../blueprints/no-results.md).",
+      "level": "hard"
     },
     {
       "id": "ST-07",
@@ -144,6 +145,19 @@
       "title": "Deleting is designed, not an afterthought",
       "text": "For every thing a user can delete, decide before building what happens to everything that points at it (shares, replies, team members, subscriptions, saved cards, caches, reports), whether it can be undone, and how a large delete runs. Cancel subscriptions before deleting accounts, require a replacement before removing the card in use, soft-delete with undo, run big deletes as resumable background jobs, and make deletes idempotent (`production/RESILIENCE.md`).",
       "level": "hard"
+    },
+    {
+      "id": "ST-22",
+      "kind": "do",
+      "level": "hard",
+      "title": "Real life interrupts, nothing is lost",
+      "text": "A call during payment, a message over the pay button, Face ID that fails, a swipe back in the middle of a sign-up, leaving for the 2FA code, switching apps during an upload, the system closing the app, a time limit, headphones that die, an alarm during a recording, Low Power Mode, a dead battery during a save, and coming back three days later: each one ends with the work kept and one clear next step. Typed values are saved as a draft while typing (never passwords, card numbers or codes) and come back after a reload. All thirteen are tried one by one before launch ([production/REAL-LIFE.md](../../production/REAL-LIFE.md))."
+    },
+    {
+      "id": "ST-23",
+      "kind": "do",
+      "title": "Sold out leads somewhere",
+      "text": "A sold-out product keeps its page and replaces the buy button with \"Notify me when it is back\" (one email field, one purpose, no newsletter tick) and the closest things that are in stock. \"Go back\" is not an answer."
     }
   ]
 }

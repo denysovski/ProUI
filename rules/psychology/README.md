@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Persuasion and Psychology Rulebook: How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern." width="100%">
 
-[All rulebooks](../README.md) · Prefix `PS` · Content · 27 rules
+[All rulebooks](../README.md) · Prefix `PS` · Content · 28 rules
 
 **How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern.**
 
@@ -10,7 +10,7 @@ Review this page against PS-01 to PS-05.
 Why does PS-01 matter here?
 ```
 
-## Do · 21
+## Do · 22
 
 What a finished, professional site does.
 
@@ -37,6 +37,7 @@ What a finished, professional site does.
 | `PS-19` | **Status and social currency** | People share what makes them look good and work to rank higher. Give them something worth sharing (a result, a badge they earned, a beautiful export) and visible progress against their own past, not public shaming. |
 | `PS-20` | **Identity, not just features** | People keep habits that fit who they think they are. Speak to that identity ("for people who cook from scratch") and let them choose it, rather than listing features. |
 | `PS-21` | **Variable rewards, with an end** | Something new or surprising on return (a new recommendation, a seasonal piece, a tip) brings people back harder than the same reward every time. Every feed and loop has a natural stopping point. |
+| `PS-28` | **Nine laws an interface does not break** | Jakob (work like the apps people know), Hick (one main button per screen), Fitts (big targets near the thumb), Von Restorff (one thing looks different), Doherty (something happens within 0.4 s), Miller (long forms split into small groups), goal gradient (progress starts with what is really done), aesthetic-usability (polish makes it feel easier) and peak-end (the last step feels like a win). What each means on a screen and how to check it: [references/ui-laws.md](../../references/ui-laws.md). |
 
 ## Don't · 6
 

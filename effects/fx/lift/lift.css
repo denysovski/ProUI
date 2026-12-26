@@ -1,0 +1,14 @@
+/* ProUI fx: lift (IX-34). The card hover measured on apple.com/store in December 2026 by Manuel Mayrhofer: 1 % and a deeper shadow, no jump.
+   The curve does the work: one frame in it is already 10 % there (ease-in-out: 0.6 %), so it answers at once and lands softly.
+   Photos inside never scale on their own. */
+[data-xfx-lift] { box-shadow: 2px 4px 12px rgba(0,0,0,.08); transition: transform .3s cubic-bezier(0,0,.5,1), box-shadow .3s cubic-bezier(0,0,.5,1); }
+@media (hover: hover) and (pointer: fine) { [data-xfx-lift]:hover { transform: scale(1.01); box-shadow: 2px 4px 16px rgba(0,0,0,.16); } }
+[data-xfx-lift]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+/* dark pages: a shadow is invisible there, so the edge gets lighter instead */
+[data-xfx-lift="dark"] { box-shadow: inset 0 0 0 1px rgba(255,255,255,.08); }
+@media (hover: hover) and (pointer: fine) { [data-xfx-lift="dark"]:hover { box-shadow: inset 0 0 0 1px rgba(255,255,255,.2); } }
+/* a plain photo: a border fades in and out, the photo stays still */
+[data-xfx-edge] { position: relative; display: block; cursor: pointer; }
+[data-xfx-edge]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 2px #fff; opacity: 0; transition: opacity .3s cubic-bezier(0,0,.5,1); pointer-events: none; }
+[data-xfx-edge]:is(:hover, :focus-visible)::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { [data-xfx-lift] { transition: box-shadow .2s; } [data-xfx-lift]:hover { transform: none; } }

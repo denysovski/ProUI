@@ -1,0 +1,4 @@
+/* ProUI fx: gap-opening reorder. The dragged row lifts, the others move out of the way so you see where it lands. */
+[data-xfx-sort] { list-style: none; margin: 0; padding: 0; position: relative; } [data-xfx-sort] > li { position: relative; transition: transform .26s cubic-bezier(.2,.9,.25,1); background: inherit; }
+[data-xfx-sort] > li[data-drag] { z-index: 2; transition: box-shadow .2s; box-shadow: 0 12px 32px rgba(0,0,0,.18); border-radius: 14px; } [data-grip] { touch-action: none; cursor: grab; min-width: 44px; min-height: 44px; border: 0; background: none; color: inherit; } [data-grip]:active { cursor: grabbing; }
+@media (prefers-reduced-motion: reduce) { [data-xfx-sort] > li { transition: none; } }

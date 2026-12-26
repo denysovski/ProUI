@@ -139,8 +139,8 @@
     {
       "id": "FO-19",
       "kind": "do",
-      "title": "Topic first, then three fields",
-      "text": "A contact form asks as little as possible. First the visitor picks what it is about from a few large choices (for example Product, Partnership, Bug, Billing, Other), and only then the form appears with three fields: name, email and a description of the problem or request, its placeholder and label matched to the chosen topic (\"What went wrong?\" for Bug). The topic travels with the message and routes it to the right person. No phone, company, budget or subject fields unless the owner says the answer changes who replies (`FO-14`). After sending, a thank-you that says who answers and when, and a plain email address stays on the page for anyone who prefers it (`PG-20`).",
+      "title": "No contact form, one question at a time",
+      "text": "The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap (\"What do you need help with?\", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [blueprints/conversational-contact.md](../../blueprints/conversational-contact.md).",
       "level": "hard"
     },
     {

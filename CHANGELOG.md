@@ -1,5 +1,17 @@
 # Changelog
 
+## 6.0.0 (2026-12-26)
+
+- **Gates** (`PE-34`, HARD RULE, `workflow/GATES.md`): the workflow is now a row of 24 locked doors. `scripts/proui-gate.mjs` refuses to skip or to close a door without proof, and with `--hook` Claude Code cannot finish while one is open. Small jobs have two.
+- **Browser check** (`scripts/proui-verify.mjs`): every page at six widths; fails on sideways overflow, broken, stretched or blurry images, text that cannot be read over photos and gradients (measured on the pixels), cut text, small targets, layout jumps, content that never appears and errors. An old report stops counting the moment the code changes.
+- **Real life** (`ST-22`, HARD RULE, `production/REAL-LIFE.md`): thirteen interruptions from a call at Pay to a dead battery, with fixes, tests and a draft helper.
+- **No results and sold out** (`ST-06` now a HARD RULE, `ST-23`, `blueprints/no-results.md`): did you mean, closest matches, notify me, and a search that forgives typos.
+- **No contact form** (`FO-19` rewritten): one question at a time, a phone number or email last, straight to WhatsApp or email.
+- **Hover lifts, it does not jump** (`IX-34`, HARD RULE): 1 %, 0.3 s, Apple's curve; photos never zoom on their own.
+- **Ten premium interactions** (`MO-42`) and **ten app navigations** (`NV-17`) as ready code with demos in `effects/fx/`.
+- **Nine laws** (`PS-28`, `references/ui-laws.md`).
+- The README has no tables any more. 780 rules.
+
 ## 5.15.0 (2026-12-22)
 
 - **Made by hand** (`IX-33`, HARD RULE): nothing on screen is drawn by the browser. Number arrows, date and colour

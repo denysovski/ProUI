@@ -1,0 +1,5 @@
+/* ProUI fx: blurred page slide. The next step slides in from the side with a little blur; back goes the other way. */
+[data-xfx-steps] { position: relative; display: grid; overflow: clip; } [data-xfx-steps] > * { grid-area: 1 / 1; } [data-xfx-steps] > [hidden] { display: none; }
+[data-in] { animation: xfx-step-in .34s cubic-bezier(.2,.8,.2,1) both; } [data-out] { animation: xfx-step-out .22s cubic-bezier(.4,0,.6,1) both; pointer-events: none; }
+@keyframes xfx-step-in { from { opacity: 0; filter: blur(8px); transform: translateX(calc(var(--dir, 1) * 28px)); } } @keyframes xfx-step-out { to { opacity: 0; filter: blur(8px); transform: translateX(calc(var(--dir, 1) * -28px)); } }
+@media (prefers-reduced-motion: reduce) { [data-in], [data-out] { animation-duration: .01s; } }

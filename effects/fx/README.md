@@ -1,8 +1,8 @@
-<img src="cover.jpg" alt="ProUI fx: fifty-two small effects in plain HTML, CSS and JavaScript" width="100%">
+<img src="cover.jpg" alt="ProUI fx: seventy-three small effects in plain HTML, CSS and JavaScript" width="100%">
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Fifty-two small effects, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Seventy-three small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 ## The effects
 
@@ -121,3 +121,37 @@ Every effect here counts against the effect budget (`EF-20`) except the theme to
 which are small interface details, and the filter swap, which is the required behaviour of any filter (`MO-29`). All of them belong to the Quiet kit and fit any other kit.
 
 Original ProUI code under the [ProUI licence](../../LICENSE.md): use it in projects you build with a purchased copy of ProUI. No code from Skiper UI or Annnimate.
+
+## Premium set
+
+The ten interactions that make a product feel finished and that an agent leaves out unless asked, after a video by Charles Liu, plus the quiet card hover measured on Apple's store by Manuel Mayrhofer (both December 2026). The code is new. Try them in [premium-demo.html](premium-demo.html). Rules: `MO-42`, `IX-34`.
+
+- [lift](lift/): the hover for every card, 1 % and a deeper shadow in 0.3 s; dark pages get a lighter edge; `data-xfx-edge` is a border for plain photos that fades in and out. Not an effect, the default.
+- [quick-modal](quick-modal/): a `<dialog>` that comes in 240 ms and leaves in 130 ms, page behind it does not scroll. Also a default.
+- [photo-bend](photo-bend/): a photo opens from its own place to full size and bends a little on the way.
+- [blur-slide](blur-slide/): the next step slides in with a little blur, back goes the other way. For short questions and settings.
+- [rim-glow](rim-glow/): a soft light inside the edge of the one main button, slowly changing between two brand colours.
+- [snap-slider](snap-slider/): follows the finger, then glides to the nearest stop; a real range input underneath.
+- [word-stream](word-stream/): answers fade in word by word, also while they are still arriving.
+- [travel-tip](travel-tip/): one tooltip for a group that slides to the button you are on.
+- [dot-loader](dot-loader/): sixteen dots, four orders of light: sweep, spiral, ripple, rain.
+- [gap-reorder](gap-reorder/): a dragged row lifts and the others make room, with arrow keys too.
+- [gravity-dissolve](gravity-dissolve/): a deleted photo breaks into grains that fall faster and faster; offer Undo after it.
+
+Pick two or three from the last nine for one product. Rim glow, gravity dissolve and photo bend count against the budget (`EF-20`); the others are behaviour.
+
+## App navigation set
+
+Ten ways to give an app's navigation one idea of its own while everything stays where people expect it, after a video by Arshan Adili (December 2026). One folder, [app-nav](app-nav/); the markup of each is in [app-nav-demo.html](app-nav-demo.html). Rules: `NV-17`, `PS-28`.
+
+- **Shrinks on scroll** (`data-shrink`): the bar folds to the current tab on the way down and returns on the way up.
+- **Floating pill** (`.xbar`): the base of all of them.
+- **Grows into a menu** (`.xgrow`): the bar itself becomes the panel, for "Add" and "More".
+- **Swipe between tabs** (`.xpager`): the marker follows the finger, not a timer.
+- **Icons that answer** (`data-pop`): the tapped icon hops once.
+- **Search at the bottom** (`.xfind`): by the thumb, above the keyboard, best match closest.
+- **Drawer that pushes** (`.xpush`): the screen moves aside and stays visible.
+- **Hold for shortcuts** (`.xhold`): long press, right click or arrow up.
+- **Title that shrinks** (`.xbig`, `.xtop`): a big heading becomes the small one in the bar.
+- **Swipe back anywhere** (`.xback`): only a clearly sideways drag counts, and there is always a Back button.
+

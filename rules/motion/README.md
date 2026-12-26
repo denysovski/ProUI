@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Motion Rulebook: Timing, easing and choreography that make an interface feel fast and physical." width="100%">
 
-[All rulebooks](../README.md) · Prefix `MO` · Interaction · 41 rules
+[All rulebooks](../README.md) · Prefix `MO` · Interaction · 42 rules
 
 **Timing, easing and choreography that make an interface feel fast and physical.**
 
@@ -10,7 +10,7 @@ Review this page against MO-01 to MO-05.
 Why does MO-01 matter here?
 ```
 
-## Do · 33
+## Do · 34
 
 What a finished, professional site does.
 
@@ -49,6 +49,7 @@ What a finished, professional site does.
 | `MO-39` | **Only the first tooltip waits** | The first tooltip opens after a short delay (about 400–600 ms); while one is open or was just closed, moving to the next control shows its tooltip at once, without the delay or the entrance animation. |
 | `MO-40` | **Hand the release velocity to a spring** | When a dragged or flicked element is let go (a sheet, a card, a carousel), animate it to rest with a spring that starts from the release velocity (for example `animate(y, 0, { type: "spring", duration: 0.5, bounce: 0, velocity })`), not a fixed-duration transition that ignores how hard it was thrown (`MO-14`, `MO-19`). |
 | `MO-41` | **The more often, the less motion** | Motion is inversely proportional to how often something is used: a once-a-session moment can animate, a command used fifty times a day (keyboard shortcuts, list navigation, a frequently opened menu) appears instantly. Respond in under 400 ms either way (`IX-16`). |
+| `MO-42` | **The interactions nobody adds unless asked** | Ten small moves separate a finished product from a generated one: a photo that bends as it opens, a next page that slides in with a little blur, a rim glow on the one main button, a slider that snaps to the nearest stop, a window that closes faster than it opens, an answer that fades in word by word, one tooltip that travels between buttons, dot-matrix loaders, a list that opens a gap while you drag, and a deleted photo that falls apart. The fast-exit window is the default everywhere; from the rest pick two or three that fit the job, never all. Code: `effects/fx/` and `premium-demo.html`. |
 
 ## Don't · 8
 

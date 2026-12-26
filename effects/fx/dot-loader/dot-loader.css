@@ -1,0 +1,3 @@
+/* ProUI fx: dot matrix loaders. One grid of 16 dots, four orders of lighting up. Only for waits with no known length; a known length gets a bar (IN-03). */
+.xfx-dots { display: inline-grid; grid-template-columns: repeat(4, 1fr); gap: 3px; width: 28px; height: 28px; } .xfx-dots i { border-radius: 1.5px; background: currentColor; opacity: .16; animation: xfx-dot 1.2s linear infinite; animation-delay: calc(var(--d) * 1.2s - 1.2s); } @keyframes xfx-dot { 0% { opacity: 1; } 45%, 100% { opacity: .16; } }
+@media (prefers-reduced-motion: reduce) { .xfx-dots i { animation-duration: 3s; animation-delay: 0s; } }

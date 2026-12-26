@@ -4,6 +4,8 @@
 
 **The material the rulebooks are built on.** Guidelines, studied sites, templates and pins, distilled in our own words and mapped to rule IDs. Start with [modern-look.md](modern-look.md).
 
+**[Nine laws an interface does not break](ui-laws.md)**: Jakob, Hick, Fitts, Von Restorff, Doherty, Miller, goal gradient, aesthetic-usability, peak-end; what each means on a screen, how to check it, and how it gets misread (`PS-28`).
+
 ## Documents
 
 | Document | What it is |

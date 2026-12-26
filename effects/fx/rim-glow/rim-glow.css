@@ -1,0 +1,7 @@
+/* ProUI fx: rim glow button. A soft light sits inside the edge and slowly changes colour. One per page, on the main action (GR-01). Set --a and --b to two neighbouring brand colours. */
+@property --xfx-turn { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+[data-xfx-rim] { position: relative; isolation: isolate; overflow: hidden; border: 0; border-radius: 999px; padding: 0 28px; min-height: 52px; background: #fff; color: #111; font-family: inherit; font-weight: 500; font-size: 17px; line-height: 1; box-shadow: 0 1px 2px rgba(0,0,0,.12), 0 0 0 1px rgba(0,0,0,.06); }
+[data-xfx-rim]::before { content: ""; position: absolute; inset: -6px; z-index: -2; background: conic-gradient(from var(--xfx-turn), var(--a, #ffb38a), var(--b, #ffd9c2), #fff, var(--a, #ffb38a)); animation: xfx-rim 9s linear infinite; }
+[data-xfx-rim]::after { content: ""; position: absolute; inset: 5px 7px; z-index: -1; border-radius: inherit; background: #fff; filter: blur(7px); }
+@keyframes xfx-rim { to { --xfx-turn: 360deg; } }
+@media (prefers-reduced-motion: reduce) { [data-xfx-rim]::before { animation: none; } }

@@ -277,6 +277,12 @@
       "kind": "do",
       "title": "The more often, the less motion",
       "text": "Motion is inversely proportional to how often something is used: a once-a-session moment can animate, a command used fifty times a day (keyboard shortcuts, list navigation, a frequently opened menu) appears instantly. Respond in under 400 ms either way (`IX-16`)."
+    },
+    {
+      "id": "MO-42",
+      "kind": "do",
+      "title": "The interactions nobody adds unless asked",
+      "text": "Ten small moves separate a finished product from a generated one: a photo that bends as it opens, a next page that slides in with a little blur, a rim glow on the one main button, a slider that snaps to the nearest stop, a window that closes faster than it opens, an answer that fades in word by word, one tooltip that travels between buttons, dot-matrix loaders, a list that opens a gap while you drag, and a deleted photo that falls apart. The fast-exit window is the default everywhere; from the rest pick two or three that fit the job, never all. Code: `effects/fx/` and `premium-demo.html`."
     }
   ]
 }

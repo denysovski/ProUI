@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="States Rulebook: Every situation the interface has to handle, not only the happy path." width="100%">
 
-[All rulebooks](../README.md) · Prefix `ST` · Interaction · 21 rules
+[All rulebooks](../README.md) · Prefix `ST` · Interaction · 23 rules
 
 **Every situation the interface has to handle, not only the happy path.**
 
@@ -10,7 +10,7 @@ Review this page against ST-01 to ST-05.
 Why does ST-01 matter here?
 ```
 
-## Do · 20
+## Do · 22
 
 What a finished, professional site does.
 
@@ -21,7 +21,7 @@ What a finished, professional site does.
 | `ST-03` | **Error state** | Say what happened in plain words and give a way out: retry, go back, contact support. Never only "Something went wrong". |
 | `ST-04` | **Offline state** | Tell the user they are offline (a small bar), keep already loaded content visible, queue or disable actions that need the network. |
 | `ST-05` | **Slow network** | Show incremental progress and partial content. A spinner that never changes looks frozen; after a few seconds, say that it is still working. |
-| `ST-06` | **Zero search results** | Offer a spelling fix, related results, popular items or a way to clear filters. Never a dead end. |
+| `ST-06` | **No results is never a dead end** <sub>HARD RULE</sub> | A search without a match repeats what was typed ("No results for snaekers"), offers the likely word as a link ("Did you mean sneakers?"), shows the closest matches and the nearest categories to tap, and keeps the search field ready to edit. When one correction is nearly certain, show its results at once and say so. Works for typos, swapped letters, missing accents and other word forms. Blueprint and code: [blueprints/no-results.md](../../blueprints/no-results.md). |
 | `ST-07` | **Permission denied** | Explain why access is blocked and how to get it ("Ask an admin", "Allow camera in browser settings"). |
 | `ST-08` | **Session expiry** | Save drafts and form input before signing the user out, and restore them after they sign back in. |
 | `ST-09` | **Form validation** | Errors appear inline at the exact field, in plain words, after the user leaves the field or submits. Focus moves to the first error. Correct tab order, Enter submits, visible focus rings. |
@@ -36,6 +36,8 @@ What a finished, professional site does.
 | `ST-19` | **The payment result survives a lost connection** <sub>HARD RULE</sub> | After paying, the order status comes from the server (the provider's webhook), not from the browser finishing the redirect. If the connection drops, the success page checks the order again on reconnect and shows the real result. Never show "Payment failed, try again" when the outcome is unknown: say it is being confirmed, so nobody pays twice. |
 | `ST-20` | **Links to deleted things land on a clear page** | Shared links, push notifications, emails, bookmarks and search results can point at something that was deleted. They open a page that says so ("This post was deleted") with a way back, keep replies and threads in place with a placeholder, and never crash on missing data. |
 | `ST-21` | **Deleting is designed, not an afterthought** <sub>HARD RULE</sub> | For every thing a user can delete, decide before building what happens to everything that points at it (shares, replies, team members, subscriptions, saved cards, caches, reports), whether it can be undone, and how a large delete runs. Cancel subscriptions before deleting accounts, require a replacement before removing the card in use, soft-delete with undo, run big deletes as resumable background jobs, and make deletes idempotent (`production/RESILIENCE.md`). |
+| `ST-22` | **Real life interrupts, nothing is lost** <sub>HARD RULE</sub> | A call during payment, a message over the pay button, Face ID that fails, a swipe back in the middle of a sign-up, leaving for the 2FA code, switching apps during an upload, the system closing the app, a time limit, headphones that die, an alarm during a recording, Low Power Mode, a dead battery during a save, and coming back three days later: each one ends with the work kept and one clear next step. Typed values are saved as a draft while typing (never passwords, card numbers or codes) and come back after a reload. All thirteen are tried one by one before launch ([production/REAL-LIFE.md](../../production/REAL-LIFE.md)). |
+| `ST-23` | **Sold out leads somewhere** | A sold-out product keeps its page and replaces the buy button with "Notify me when it is back" (one email field, one purpose, no newsletter tick) and the closest things that are in stock. "Go back" is not an answer. |
 
 ## Don't · 1
 
