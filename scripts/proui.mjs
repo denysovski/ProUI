@@ -62,9 +62,10 @@ if (cmd === 'rules') {
 if (cmd === 'find') {
   const words = [a, ...rest].filter(Boolean).map((w) => w.toLowerCase()); if (!words.length) die('find what?'); const root = home(), hits = [];
   const walk = (d) => { for (const n of readdirSync(d)) { if (/^(\.git|node_modules|assets|dist|CHANGELOG\.md|SKILL\.md|MAP\.md)$/.test(n) || (d === root && n === 'README.md')) continue; const p = join(d, n); if (statSync(p).isDirectory()) { walk(p); continue; } if (!n.endsWith('.md')) continue;
-    let head = ''; const f = relative(root, p), lines = readFileSync(p, 'utf8').split('\n'), all = lines.join('\n').toLowerCase(); if (!words.every((w) => all.includes(w) || f.toLowerCase().includes(w))) continue; let best = null, score = 0;
-    for (const l of lines) { if (/^#+ /.test(l)) head = l.replace(/^#+ /, ''); const low = l.toLowerCase(), k = words.filter((w) => low.includes(w)).length * (/^#/.test(l) ? 5 : 1); if (k > (best?.k || 0)) best = { k, head, l: l.replace(/[*`#]/g, '').trim() }; score += k; }
-    hits.push({ f, best, score: (best?.k || 0) * 4 + Math.min(score, 20) + words.filter((w) => f.toLowerCase().includes(w)).length * 25 }); } };
+    const whole = relative(root, p), parts = readFileSync(p, 'utf8').split(/^(?=## \S+\.\w+$)/m); // a merged README counts as its files
+    for (const part of parts) { const lines = part.split('\n'), sub = part.match(/^## (\S+\.\w+)\n/)?.[1], f = sub ? join(dirname(whole), sub) : whole, low = part.toLowerCase(); let head = '', best = null, score = 0; if (!words.every((w) => low.includes(w) || f.toLowerCase().includes(w))) continue;
+      for (const l of sub ? lines.slice(1) : lines) { if (/^#+ /.test(l)) head = l.replace(/^#+ /, ''); const k = words.filter((w) => l.toLowerCase().includes(w)).length * (/^#/.test(l) ? 5 : 1); if (k > (best?.k || 0)) best = { k, head, l: l.replace(/[*`#]/g, '').trim() }; score += k; }
+      hits.push({ f, best, score: (best?.k || 0) * 4 + Math.min(score, 20) + words.filter((w) => f.toLowerCase().includes(w)).length * 25 }); } } };
   walk(root); hits.sort((x, y) => y.score - x.score); console.log(hits.length ? hits.slice(0, 10).map((h) => `${h.f}${h.best?.head ? `  (${h.best.head})` : ''}\n    ${(h.best?.l || '').slice(0, 150)}`).join('\n') + `\n\nFiles are in ${resolve(root)}` : 'Nothing. Try one simpler English word.'); process.exit(0);
 }
 if (cmd === 'read') {
