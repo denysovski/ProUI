@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP, ScrollTrigger | collections, case studies, timelines |
+- **Modern**: Tools: GSAP, ScrollTrigger · Use in: collections, case studies, timelines
 
 ## Structure
 

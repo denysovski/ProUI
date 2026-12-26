@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | SVG goo filter on a background layer, height animation, buttons with aria-expanded | FAQ, pricing details, specs | annnimate.com |
+- **Modern**: Tools: SVG goo filter on a background layer, height animation, buttons with aria-expanded · Use in: FAQ, pricing details, specs · Seen on: annnimate.com
 
 Ready code: [`effects/fx/goo-accordion`](../fx/goo-accordion/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

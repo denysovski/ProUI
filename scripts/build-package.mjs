@@ -13,23 +13,20 @@ const out = join(root, 'dist', `proui-${version}`);
 const zip = join(root, 'dist', `proui-${version}.zip`);
 
 const PRIVATE = ['style/MY-STYLE.md', 'style/PINS.md'];
-const SKIP = /^(\.github\/|dist\/|scripts\/build-package\.mjs$)|\.(png|jpe?g|gif|webp|mp4|woff2?)$/;
+// Left out: pictures, demos, and the JSON the readable lists are built from. Marketplaces cut packages at about 1 MB,
+// and an agent never needs both versions.
+const SKIP = /^(\.github\/|dist\/|assets\/|typography\/specimens\/|CHANGELOG\.md$|scripts\/build-[a-z]+\.mjs$|rules\/[^/]+\/rulebook\.json$|effects\/catalog\/[^/]+\.json$|effects\/fx\/[^/]+\.html$|references\/pins\.md$|\.gitignore$)|\.(png|jpe?g|gif|webp|mp4|woff2?|wav|mp3)$/;
 
 // [file, exact text, replacement]; every edit must apply, so a changed source file fails loudly.
 const EDITS = [
-  ['SKILL.md', "| Building for the repository owner (denysovski) | `style/MY-STYLE.md`, `style/PINS.md` |\n", ''],
-  ['style/README.md', '| [MY-STYLE.md](MY-STYLE.md) | personal: my taste, measured from my Pinterest board |\n', ''],
-  ['style/README.md', '| [PINS.md](PINS.md) | personal: links to my pins, sorted by theme |\n', ''],
+  ['SKILL.md', ' For the owner of this repository (denysovski), read `style/MY-STYLE.md` as well.', ''],
+  ['MAP.md', '- **Building for the repository owner (denysovski)**: `style/MY-STYLE.md`, `style/PINS.md`\n', ''],
+  ['style/README.md', '- [MY-STYLE.md](MY-STYLE.md): personal: my taste, measured from my Pinterest board\n', ''],
+  ['style/README.md', '- [PINS.md](PINS.md): personal: links to my pins, sorted by theme\n', ''],
   ['style/STYLES.md', 'built from my Pinterest board (`PINS.md`) and my own projects.', 'built from studied references and real projects.'],
-  ['workflow/WORKFLOW.md', 'guidelines) and `style/MY-STYLE.md` when building for the repository owner.', 'guidelines).'],
-  ['workflow/WORKFLOW.md', "Always use at least four, mixing galleries and the user's own board.", 'Always use at least four.'],
-  ['workflow/WORKFLOW.md', "| `style/PINS.md` (the user's Pinterest board) | the user's own taste; always included | pick the themes that match the brief, open 5–10 pins |\n", ''],
-  ['workflow/WORKFLOW.md', 'the brief **and** `style/MY-STYLE.md`,', 'the brief,'],
-  ['workflow/WORKFLOW.md', "different moods, at least one from the user's own board, at least one light", 'different moods, at least one light'],
-  ['style/README.md', "\n## Personal files\n\n| File | What it is |\n| --- | --- |\n", ''],
+  ['inspiration/site-studies/details-so.md', ' (`style/MY-STYLE.md`)', ''],
   ['references/README.md', "- Pinterest board `web-design`: all 878 loadable pins viewed and measured (see `style/MY-STYLE.md`, with links\n  to example pins by theme). The pin images are not copied here because most were made by other designers.\n", ''],
   ['NOTICE', '\nPinterest pins listed in style/PINS.md belong to their authors and are linked only.\n', ''],
-  ['references/pins.md', ' · [All 878 older pins](../style/PINS.md)', ''],
 ];
 
 const files = execSync('git ls-files', { cwd: root, encoding: 'utf8' })

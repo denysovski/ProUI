@@ -5,22 +5,20 @@
 **Fourteen ways to open a landing page, and when each one fits,** plus [five heroes people remember](#five-heroes-people-remember). Pick one. The effect level comes from the intake
 ([levels](../effects/levels.md)); patterns marked Modern or Immersive need that level.
 
-| Pattern | What it looks like | Fits | Level | Build with |
-| --- | --- | --- | --- | --- |
-| Product screen | headline left or centred, a large real product screenshot below or right, tilted slightly or flat | SaaS, dashboards, dev tools | Subtle | a framed screenshot, scroll tilt |
-| Product alone | the physical product on plain white or one colour, big, with the promise beside it | DTC products, cosmetics, drinks | Subtle | [commerce](COMMERCE.md), `CM-01` |
-| Giant wordmark | the brand name across the full width at the bottom, a photo or film above | studios, fashion, portfolios | Modern | [recede hero](../effects/fx/recede-hero/) |
-| Full-bleed film | a short muted loop behind the headline, a scrim for contrast | events, hospitality, sport | Modern | `<video>` with poster, `IN-04` |
-| Split statement | big statement left, small proof and button right, a lot of space | consultancies, B2B | None | the grid |
-| Interactive demo | the product works inside the hero: type a prompt, drag a slider | AI tools, calculators, editors | Modern | the real component |
-| Before and after | a slider comparing the result | photo, renovation, beauty, AI image tools | Subtle | a range input over two images |
-| Orbit of products | products circle the hero, one swaps into the centre | small product ranges, menus | Modern | [orbit swap](../effects/briefs/orbit-swap.md) |
-| Shader gradient | grainy moving gradient in brand colours behind a short headline | app launches, music | Modern | [shader gradient](../effects/briefs/shader-gradient.md) |
-| Liquid glass bar | a photo hero with navigation and controls on liquid glass | lifestyle, travel, Apple-like products | Modern | [liquid glass](../effects/briefs/liquid-glass.md) |
-| Chrome mark | the logo as liquid metal, alone, then the headline | launches, brand reveals | Modern | [liquid metal logo](../effects/briefs/liquid-metal-logo.md) |
-| 3D object | one product or symbol in 3D that turns with scroll | hardware, games, premium tech | Immersive | React Three Fiber, [toolkit](../toolkit/ui-libraries.md) |
-| Fluid image | the hero photo ripples where the pointer moves | athletes, music, fashion | Immersive | [fluid hero](../effects/briefs/fluid-cursor-hero.md) |
-| Tunnel entry | the page flies through the work into the first section | agencies, portfolios | Immersive | [tunnel](../effects/fx/tunnel/), [canvas tunnel](../effects/briefs/canvas-tunnel.md) |
+- **Product screen**: headline left or centred, a large real product screenshot below or right, tilted slightly or flat · Fits: SaaS, dashboards, dev tools · Level: Subtle · Build with: a framed screenshot, scroll tilt
+- **Product alone**: the physical product on plain white or one colour, big, with the promise beside it · Fits: DTC products, cosmetics, drinks · Level: Subtle · Build with: [commerce](COMMERCE.md), `CM-01`
+- **Giant wordmark**: the brand name across the full width at the bottom, a photo or film above · Fits: studios, fashion, portfolios · Level: Modern · Build with: [recede hero](../effects/fx/recede-hero/)
+- **Full-bleed film**: a short muted loop behind the headline, a scrim for contrast · Fits: events, hospitality, sport · Level: Modern · Build with: `<video>` with poster, `IN-04`
+- **Split statement**: big statement left, small proof and button right, a lot of space · Fits: consultancies, B2B · Level: None · Build with: the grid
+- **Interactive demo**: the product works inside the hero: type a prompt, drag a slider · Fits: AI tools, calculators, editors · Level: Modern · Build with: the real component
+- **Before and after**: a slider comparing the result · Fits: photo, renovation, beauty, AI image tools · Level: Subtle · Build with: a range input over two images
+- **Orbit of products**: products circle the hero, one swaps into the centre · Fits: small product ranges, menus · Level: Modern · Build with: [orbit swap](../effects/briefs/orbit-swap.md)
+- **Shader gradient**: grainy moving gradient in brand colours behind a short headline · Fits: app launches, music · Level: Modern · Build with: [shader gradient](../effects/briefs/shader-gradient.md)
+- **Liquid glass bar**: a photo hero with navigation and controls on liquid glass · Fits: lifestyle, travel, Apple-like products · Level: Modern · Build with: [liquid glass](../effects/briefs/liquid-glass.md)
+- **Chrome mark**: the logo as liquid metal, alone, then the headline · Fits: launches, brand reveals · Level: Modern · Build with: [liquid metal logo](../effects/briefs/liquid-metal-logo.md)
+- **3D object**: one product or symbol in 3D that turns with scroll · Fits: hardware, games, premium tech · Level: Immersive · Build with: React Three Fiber, [toolkit](../toolkit/ui-libraries.md)
+- **Fluid image**: the hero photo ripples where the pointer moves · Fits: athletes, music, fashion · Level: Immersive · Build with: [fluid hero](../effects/briefs/fluid-cursor-hero.md)
+- **Tunnel entry**: the page flies through the work into the first section · Fits: agencies, portfolios · Level: Immersive · Build with: [tunnel](../effects/fx/tunnel/), [canvas tunnel](../effects/briefs/canvas-tunnel.md)
 
 ## Five heroes people remember
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | three.js or raw WebGL: one shader draws the video, tiles, frames and lines | tech, AI, science, sports analysis heroes | annnimate.com |
+- **Immersive**: Tools: three.js or raw WebGL: one shader draws the video, tiles, frames and lines · Use in: tech, AI, science, sports analysis heroes · Seen on: annnimate.com
 
 No ready code: build it from this brief.
 

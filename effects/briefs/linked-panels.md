@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | an outline redrawn every frame (SVG path) or an SVG goo filter on a background layer | process steps, pricing tiers, tags, FAQ groups | annnimate.com |
+- **Modern**: Tools: an outline redrawn every frame (SVG path) or an SVG goo filter on a background layer · Use in: process steps, pricing tiers, tags, FAQ groups · Seen on: annnimate.com
 
 Ready code: [`effects/fx/linked-panels`](../fx/linked-panels/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

@@ -1,4 +1,4 @@
-[Workflow](README.md) · [WORKFLOW.md](WORKFLOW.md) · [Critique rubric](../references/critique-rubric.md)
+[The chain](README.md) · [Critique rubric](../references/critique-rubric.md)
 
 # Practice
 

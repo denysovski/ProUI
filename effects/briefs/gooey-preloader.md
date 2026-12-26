@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | SVG goo filter (feGaussianBlur + feColorMatrix), Web Animations or GSAP with CustomEase | studios, launches, portfolios with a heavy first screen | annnimate.com |
+- **Modern**: Tools: SVG goo filter (feGaussianBlur + feColorMatrix), Web Animations or GSAP with CustomEase · Use in: studios, launches, portfolios with a heavy first screen · Seen on: annnimate.com
 
 Ready code: [`effects/fx/gooey-preloader`](../fx/gooey-preloader/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

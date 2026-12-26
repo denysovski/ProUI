@@ -6,21 +6,19 @@
 
 ## The effects
 
-| Effect | What it does | Files | Similar idea in |
-| --- | --- | --- | --- |
-| [Progressive blur](progressive-blur/) | five stacked blur layers with masks, so blur ramps up toward an edge (captions over photos, scroll edges) | CSS | Skiper `skiper41` |
-| [Scroll fade](scroll-fade/) | soft fade at the edges of a scroll area; with scroll-driven animations it only fades where more content exists | CSS | Skiper `skiper87` |
-| [Expanding panels](expand-panels/) | row or column of image panels, the hovered or focused one widens and its title rises; stacks on phones | CSS | Skiper `skiper52`, `skiper53` |
-| [Stack scroll](stack-scroll/) | sticky cards; the covered card shrinks and dims as the next arrives | CSS + 30 lines JS | Skiper `skiper16`, `skiper17` |
-| [Coverflow](coverflow/) | native scroll-snap carousel with a 3D tilt; swipe, keys and buttons | CSS + JS | Skiper `skiper47`, `skiper49` |
-| [Theme toggle](theme-toggle/) | light and dark switch with a circular reveal from the button (View Transitions), remembers the choice | CSS + JS | Skiper `skiper4`, `skiper26` |
-| [Roll link](roll-link/) | link letters roll up one after another on hover and focus | CSS + JS | Skiper `skiper58` |
-| [Gooey](gooey/) | SVG filter that melts shapes together where they meet | CSS + SVG filter | Skiper `skiper64` |
-| [Scroll draw](scroll-draw/) | SVG path draws itself as its section passes | JS | Skiper `skiper19` |
-| [Progress ring](progress-ring/) | reading progress ring with a percentage, back to top on click | CSS + JS | Skiper `skiper89` |
-| [Count up](count-up/) | numbers count up once in view; final values stay in the HTML, formatted for the page language | CSS + JS | Skiper `skiper37` |
-| [Filter swap](filter-swap/) | the only filtering transition (`MO-29`): shown items fade out and drop 14 px, the set swaps after 260 ms, new items rise in 45 ms apart; nothing grows or shuffles | CSS + JS | machacekdesign.cz portfolio |
-| [Petal loader](petal-loader/) | intro loader for a heavy first screen (`MO-30`–`MO-32`): six circles around one fill clockwise in the accent, each from the side of the previous one; no outlines, large on desktop, static with reduced motion | CSS + JS | HMOTA hero |
+- [Progressive blur](progressive-blur/): five stacked blur layers with masks, so blur ramps up toward an edge (captions over photos, scroll edges) · Files: CSS · Similar idea in: Skiper `skiper41`
+- [Scroll fade](scroll-fade/): soft fade at the edges of a scroll area; with scroll-driven animations it only fades where more content exists · Files: CSS · Similar idea in: Skiper `skiper87`
+- [Expanding panels](expand-panels/): row or column of image panels, the hovered or focused one widens and its title rises; stacks on phones · Files: CSS · Similar idea in: Skiper `skiper52`, `skiper53`
+- [Stack scroll](stack-scroll/): sticky cards; the covered card shrinks and dims as the next arrives · Files: CSS + 30 lines JS · Similar idea in: Skiper `skiper16`, `skiper17`
+- [Coverflow](coverflow/): native scroll-snap carousel with a 3D tilt; swipe, keys and buttons · Files: CSS + JS · Similar idea in: Skiper `skiper47`, `skiper49`
+- [Theme toggle](theme-toggle/): light and dark switch with a circular reveal from the button (View Transitions), remembers the choice · Files: CSS + JS · Similar idea in: Skiper `skiper4`, `skiper26`
+- [Roll link](roll-link/): link letters roll up one after another on hover and focus · Files: CSS + JS · Similar idea in: Skiper `skiper58`
+- [Gooey](gooey/): SVG filter that melts shapes together where they meet · Files: CSS + SVG filter · Similar idea in: Skiper `skiper64`
+- [Scroll draw](scroll-draw/): SVG path draws itself as its section passes · Files: JS · Similar idea in: Skiper `skiper19`
+- [Progress ring](progress-ring/): reading progress ring with a percentage, back to top on click · Files: CSS + JS · Similar idea in: Skiper `skiper89`
+- [Count up](count-up/): numbers count up once in view; final values stay in the HTML, formatted for the page language · Files: CSS + JS · Similar idea in: Skiper `skiper37`
+- [Filter swap](filter-swap/): the only filtering transition (`MO-29`): shown items fade out and drop 14 px, the set swaps after 260 ms, new items rise in 45 ms apart; nothing grows or shuffles · Files: CSS + JS · Similar idea in: machacekdesign.cz portfolio
+- [Petal loader](petal-loader/): intro loader for a heavy first screen (`MO-30`–`MO-32`): six circles around one fill clockwise in the accent, each from the side of the previous one; no outlines, large on desktop, static with reduced motion · Files: CSS + JS · Similar idea in: HMOTA hero
 
 ## Unanim set
 
@@ -29,25 +27,23 @@ the [seven reference sites](../../inspiration/site-studies/reference-sites.md), 
 [Annnimate catalogue](../catalog/annnimate.md). Timings are the measured ones; the code is new. Open
 [motion-demo.html](motion-demo.html) to try all of them on one page.
 
-| Effect | What it does | Files | Seen on |
-| --- | --- | --- | --- |
-| [Dock menu](dock-menu/) | dark pill at the bottom centre grows upward into a frosted panel (clip-path, 640 ms sheet curve); links rise 50 ms apart; the page behind recedes to 0.976 under a 35 % veil; Escape and focus trap | CSS + JS | unanim.studio |
-| [Recede hero](recede-hero/) | hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it | CSS + JS | unanim.studio |
-| [Blur lines](blur-lines/) | text appears line by line, each word fades through a 4 px blur and rises .25 em, 60 ms per line; blocks only fade through the blur | CSS + JS | unanim.studio |
-| [Hover members](hover-members/) | row of small portraits over a giant word; the hovered one grows, a round tag follows the pointer, the word swaps letter by letter to the name | CSS + JS | Skiper UI `skiper6` |
-| [Section stack](section-stack/) | each section holds while the next slides over; the covered one scales to 0.94, rounds and dims | CSS + JS | Annnimate Section Stack |
-| [Word split](word-split/) | a small photo between two words grows to fill the screen, pushing the words apart and cutting through photos | CSS + JS | Annnimate Word Split Expand |
-| [Scroll fill](scroll-fill/) | a statement fills from grey to ink word by word with the scroll | CSS + JS | jeppesen.dev, Annnimate Text Fill Wave |
-| [Card expand](card-expand/) | the next section arrives as an inset rounded card and squares off to full width; its headline rises at the end | CSS + JS | Annnimate Card Expand, Image Handoff |
-| [Focus words](focus-words/) | four corner brackets glide from word to word; the rest of the text softens | CSS + JS | Annnimate Focus Text, motiveone.com brackets |
-| [Focus pull](focus-pull/) | hovering a menu word blurs the film behind it like a camera losing focus | CSS | blurred.tv |
-| [Underline swap](underline-swap/) | underline leaves to the right and returns from the left; optional `./` prefix | CSS | unanim.studio |
-| [Hide header](hide-header/) | header hides on the way down, returns on the way up, always shown with focus inside | CSS + JS | most reference sites |
-| [Tunnel](tunnel/) | 3D tunnel vision: the page flies through rings or squares while the section is pinned | Canvas + JS | offbrand.studio, outpacestudios.com |
-| [Image tunnel](image-tunnel/) | project images sit on the four walls of a CSS 3D tunnel and pass the viewer as you scroll; a grid with reduced motion | CSS 3D + JS | Codrops tunnel demos, offbrand.studio |
-| [Genie scroll](genie-scroll/) | the section pinches to a point and slides into it like the macOS genie effect | CSS clip-path + JS | jhey.dev, macOS |
-| [Press](press/) | every button answers on pointer-down; optimistic toggles roll back with a message when the request fails (`IN-01`, `IN-02`, `IN-05`) | CSS + JS | Apple, Emil Kowalski apple-design |
-| [Skeleton](skeleton/) | skeletons drawn inside the real layout, shown only after 150 ms, last data kept while refreshing (`IN-03`, `IN-07`) | CSS + JS | Linear, Vercel dashboard |
+- [Dock menu](dock-menu/): dark pill at the bottom centre grows upward into a frosted panel (clip-path, 640 ms sheet curve); links rise 50 ms apart; the page behind recedes to 0.976 under a 35 % veil; Escape and focus trap · Files: CSS + JS · Seen on: unanim.studio
+- [Recede hero](recede-hero/): hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it · Files: CSS + JS · Seen on: unanim.studio
+- [Blur lines](blur-lines/): text appears line by line, each word fades through a 4 px blur and rises .25 em, 60 ms per line; blocks only fade through the blur · Files: CSS + JS · Seen on: unanim.studio
+- [Hover members](hover-members/): row of small portraits over a giant word; the hovered one grows, a round tag follows the pointer, the word swaps letter by letter to the name · Files: CSS + JS · Seen on: Skiper UI `skiper6`
+- [Section stack](section-stack/): each section holds while the next slides over; the covered one scales to 0.94, rounds and dims · Files: CSS + JS · Seen on: Annnimate Section Stack
+- [Word split](word-split/): a small photo between two words grows to fill the screen, pushing the words apart and cutting through photos · Files: CSS + JS · Seen on: Annnimate Word Split Expand
+- [Scroll fill](scroll-fill/): a statement fills from grey to ink word by word with the scroll · Files: CSS + JS · Seen on: jeppesen.dev, Annnimate Text Fill Wave
+- [Card expand](card-expand/): the next section arrives as an inset rounded card and squares off to full width; its headline rises at the end · Files: CSS + JS · Seen on: Annnimate Card Expand, Image Handoff
+- [Focus words](focus-words/): four corner brackets glide from word to word; the rest of the text softens · Files: CSS + JS · Seen on: Annnimate Focus Text, motiveone.com brackets
+- [Focus pull](focus-pull/): hovering a menu word blurs the film behind it like a camera losing focus · Files: CSS · Seen on: blurred.tv
+- [Underline swap](underline-swap/): underline leaves to the right and returns from the left; optional `./` prefix · Files: CSS · Seen on: unanim.studio
+- [Hide header](hide-header/): header hides on the way down, returns on the way up, always shown with focus inside · Files: CSS + JS · Seen on: most reference sites
+- [Tunnel](tunnel/): 3D tunnel vision: the page flies through rings or squares while the section is pinned · Files: Canvas + JS · Seen on: offbrand.studio, outpacestudios.com
+- [Image tunnel](image-tunnel/): project images sit on the four walls of a CSS 3D tunnel and pass the viewer as you scroll; a grid with reduced motion · Files: CSS 3D + JS · Seen on: Codrops tunnel demos, offbrand.studio
+- [Genie scroll](genie-scroll/): the section pinches to a point and slides into it like the macOS genie effect · Files: CSS clip-path + JS · Seen on: jhey.dev, macOS
+- [Press](press/): every button answers on pointer-down; optimistic toggles roll back with a message when the request fails (`IN-01`, `IN-02`, `IN-05`) · Files: CSS + JS · Seen on: Apple, Emil Kowalski apple-design
+- [Skeleton](skeleton/): skeletons drawn inside the real layout, shown only after 150 ms, last data kept while refreshing (`IN-03`, `IN-07`) · Files: CSS + JS · Seen on: Linear, Vercel dashboard
 
 Budget: the dock menu, underline swap and hide header are navigation details and do not count against
 `EF-20`. The recede hero, word split, section stack and card expand are signature scroll moments: one
@@ -64,30 +60,28 @@ Rebuilt from studying Annnimate component pages in December 2026, written from s
 [studio-demo.html](studio-demo.html) for all of them on one page, and [transitions-demo.html](transitions-demo.html)
 for the seven page transitions. Detailed build prompts for each are in [briefs](../briefs/README.md).
 
-| Effect | What it does | Files | Similar idea in |
-| --- | --- | --- | --- |
-| [Page transitions](page-transitions/) | fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`MO-11`) | CSS + JS | Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns |
-| [Gooey preloader](gooey-preloader/) | blobs swirl and melt into one disc while a counter steps to 100 in four beats, the disc grows over the hero; waits for load and a minimum time, then fires `xfx:loaded` | CSS + JS + SVG filter | Annnimate Gooey Preloader |
-| [Bubble tabs](bubble-tabs/) | each tab is a packed cluster of word and photo circles; shared circles glide on an arc, others pop; deterministic packing, wide on desktop and tall on phones; WAI tabs keys | CSS + JS | Annnimate Bubble Tabs |
-| [Image tabs](image-tabs/) | the frame pulls back to 90 %, hard-cuts at full speed, the next shot drifts in from 110 %; copy rises line by line; clicks mid-way continue from where the frame is | CSS + JS | Annnimate Image Tabs |
-| [Alternating timeline](alternating-timeline/) | only the centre line follows the scroll; each entry plays its own reveal (text rises, photo opens, dot becomes a ring) and reverses faster; one column on phones | CSS + JS | Annnimate Alternating Timeline |
-| [Timeline steps](timeline-steps/) | a sticky photo frame beside the steps; each step wipes its photo in on a diagonal on its own clock, so a photo never stops half covered | CSS + JS | Annnimate Timeline Steps |
-| [Hover index](hover-index/) | a lens follows the pointer down a dark list, rows light up by distance; a fixed card wipes the next photo in from the direction of travel; keyboard moves the lens too | CSS + JS | Annnimate Hover Index |
-| [Floating navbar](floating-navbar/) | full-width header that docks into a centred pill as you scroll; the brand folds to its first letter; optional hide on the way down inside one section | CSS + JS | Annnimate Floating Navbar |
-| [Gooey menu](gooey-menu/) | a floating button fans out its actions on an arc, line, grid or circle while the shapes melt together; icons stay sharp; Escape closes | CSS + JS + SVG filter | Annnimate Gooey Menu, Skiper `skiper46` |
-| [Morphing accordion](goo-accordion/) | the answer pours out of its question pill and settles into a clean panel; real buttons and regions | CSS + JS + SVG filter | Annnimate Morphing Accordion |
-| [Morph](morph/) | shared-element transitions with FLIP: a card morphs into a dialog, a row grows into a detail panel, a bento tile takes the big slot; `xfxFlip()` helper | CSS + JS | Annnimate Morphing Dialog, Morphing List, Bento Focus |
-| [Infinite grid](infinite-grid/) | a gallery that wraps in every direction; drag, swipe, sideways wheel or arrow keys, with momentum; a drag is never a click | CSS + JS | Annnimate Infinite Draggable Grid, Skiper `skiper73` |
-| [Orbit gallery](orbit-gallery/) | a ring of soft photos turns around the headline with scroll and drag; fast turns stretch the shapes while the photos counter-stretch and stay upright | CSS + JS | Annnimate Orbit Gallery |
-| [Zoom through text](zoom-text/) | a giant word grows until the camera flies through the gap between two letters into the next section | CSS + JS | Annnimate Zoom Through Text |
-| [Image handoff](image-handoff/) | a photo card rises under the hero card, fills the frame, then lands in a real empty slot of the next section while its copy arrives from both sides | CSS + JS | Annnimate Image Handoff |
-| [Gradient reveal](gradient-reveal/) | a soft banded hill rises from the page and swells until its dark core fills the screen; plain 2D canvas, leans toward the pointer | Canvas + JS | Annnimate Gradient Reveal |
-| [Horizontal case](horizontal-case/) | vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a counter and hairline show progress; stacks on phones | CSS + JS | Annnimate Horizontal Case Study |
-| [Dial](dial/) | a big ring of photos that clicks round one step per scroll stop with an elastic landing; `year` mode (months, active on the left) and `portrait` mode (active at the top in colour) | CSS + JS | Annnimate Year Dial, Portrait Ring |
-| [Shape stretch](shape-stretch/) | plus, capsule, octagon and diamond shapes stretch tall and open onto photos; the outline is redrawn in pixels so corners stay round | CSS + JS + SVG | Annnimate Shape Stretch |
-| [Linked panels](linked-panels/) | cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck and it grows back | CSS + JS + SVG filter | Annnimate Linked Panels |
-| [Rebus](rebus/) | a headline of words, small photos, icons and one outlined word in centred lines, like a festival poster; pops in once, photos widen on hover | CSS + JS | music and festival posters |
-| [Glass](glass/) | frosted panels that stay readable: blur and saturation behind, tint, hairline border, top highlight; solid fallback and `prefers-reduced-transparency` | CSS | Dribbble glassmorphism, Apple |
+- [Page transitions](page-transitions/): fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`MO-11`) · Files: CSS + JS · Similar idea in: Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns
+- [Gooey preloader](gooey-preloader/): blobs swirl and melt into one disc while a counter steps to 100 in four beats, the disc grows over the hero; waits for load and a minimum time, then fires `xfx:loaded` · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Gooey Preloader
+- [Bubble tabs](bubble-tabs/): each tab is a packed cluster of word and photo circles; shared circles glide on an arc, others pop; deterministic packing, wide on desktop and tall on phones; WAI tabs keys · Files: CSS + JS · Similar idea in: Annnimate Bubble Tabs
+- [Image tabs](image-tabs/): the frame pulls back to 90 %, hard-cuts at full speed, the next shot drifts in from 110 %; copy rises line by line; clicks mid-way continue from where the frame is · Files: CSS + JS · Similar idea in: Annnimate Image Tabs
+- [Alternating timeline](alternating-timeline/): only the centre line follows the scroll; each entry plays its own reveal (text rises, photo opens, dot becomes a ring) and reverses faster; one column on phones · Files: CSS + JS · Similar idea in: Annnimate Alternating Timeline
+- [Timeline steps](timeline-steps/): a sticky photo frame beside the steps; each step wipes its photo in on a diagonal on its own clock, so a photo never stops half covered · Files: CSS + JS · Similar idea in: Annnimate Timeline Steps
+- [Hover index](hover-index/): a lens follows the pointer down a dark list, rows light up by distance; a fixed card wipes the next photo in from the direction of travel; keyboard moves the lens too · Files: CSS + JS · Similar idea in: Annnimate Hover Index
+- [Floating navbar](floating-navbar/): full-width header that docks into a centred pill as you scroll; the brand folds to its first letter; optional hide on the way down inside one section · Files: CSS + JS · Similar idea in: Annnimate Floating Navbar
+- [Gooey menu](gooey-menu/): a floating button fans out its actions on an arc, line, grid or circle while the shapes melt together; icons stay sharp; Escape closes · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Gooey Menu, Skiper `skiper46`
+- [Morphing accordion](goo-accordion/): the answer pours out of its question pill and settles into a clean panel; real buttons and regions · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Morphing Accordion
+- [Morph](morph/): shared-element transitions with FLIP: a card morphs into a dialog, a row grows into a detail panel, a bento tile takes the big slot; `xfxFlip()` helper · Files: CSS + JS · Similar idea in: Annnimate Morphing Dialog, Morphing List, Bento Focus
+- [Infinite grid](infinite-grid/): a gallery that wraps in every direction; drag, swipe, sideways wheel or arrow keys, with momentum; a drag is never a click · Files: CSS + JS · Similar idea in: Annnimate Infinite Draggable Grid, Skiper `skiper73`
+- [Orbit gallery](orbit-gallery/): a ring of soft photos turns around the headline with scroll and drag; fast turns stretch the shapes while the photos counter-stretch and stay upright · Files: CSS + JS · Similar idea in: Annnimate Orbit Gallery
+- [Zoom through text](zoom-text/): a giant word grows until the camera flies through the gap between two letters into the next section · Files: CSS + JS · Similar idea in: Annnimate Zoom Through Text
+- [Image handoff](image-handoff/): a photo card rises under the hero card, fills the frame, then lands in a real empty slot of the next section while its copy arrives from both sides · Files: CSS + JS · Similar idea in: Annnimate Image Handoff
+- [Gradient reveal](gradient-reveal/): a soft banded hill rises from the page and swells until its dark core fills the screen; plain 2D canvas, leans toward the pointer · Files: Canvas + JS · Similar idea in: Annnimate Gradient Reveal
+- [Horizontal case](horizontal-case/): vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a counter and hairline show progress; stacks on phones · Files: CSS + JS · Similar idea in: Annnimate Horizontal Case Study
+- [Dial](dial/): a big ring of photos that clicks round one step per scroll stop with an elastic landing; `year` mode (months, active on the left) and `portrait` mode (active at the top in colour) · Files: CSS + JS · Similar idea in: Annnimate Year Dial, Portrait Ring
+- [Shape stretch](shape-stretch/): plus, capsule, octagon and diamond shapes stretch tall and open onto photos; the outline is redrawn in pixels so corners stay round · Files: CSS + JS + SVG · Similar idea in: Annnimate Shape Stretch
+- [Linked panels](linked-panels/): cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck and it grows back · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Linked Panels
+- [Rebus](rebus/): a headline of words, small photos, icons and one outlined word in centred lines, like a festival poster; pops in once, photos widen on hover · Files: CSS + JS · Similar idea in: music and festival posters
+- [Glass](glass/): frosted panels that stay readable: blur and saturation behind, tint, hairline border, top highlight; solid fallback and `prefers-reduced-transparency` · Files: CSS · Similar idea in: Dribbble glassmorphism, Apple
 
 ## Use one
 

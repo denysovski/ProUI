@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | scroll position for the line only, IntersectionObserver or ScrollTrigger callbacks for entries | company history, process, roadmaps, case-study chapters | annnimate.com |
+- **Subtle**: Tools: scroll position for the line only, IntersectionObserver or ScrollTrigger callbacks for entries · Use in: company history, process, roadmaps, case-study chapters · Seen on: annnimate.com
 
 Ready code: [`effects/fx/alternating-timeline`](../fx/alternating-timeline/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP | SaaS and subscription pricing |
+- **Subtle**: Tools: GSAP · Use in: SaaS and subscription pricing
 
 ## Structure
 

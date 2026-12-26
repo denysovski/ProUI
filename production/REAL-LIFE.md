@@ -74,4 +74,4 @@ A draft on a shared computer is somebody's data: keep it a week at most, clear i
 
 ## Before launch
 
-Go through all thirteen on a real phone, one by one, and write the result of each into `proui/DECISIONS.md` under States. The gate `real-life` stays closed until that list exists.
+Go through all thirteen on a real phone, one by one, and write the result of each into `proui/DECISIONS.md` under States. The step `hands` stays closed until that list exists.

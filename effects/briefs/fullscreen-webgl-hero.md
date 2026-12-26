@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | React Three Fiber, drei, a custom shader or ShaderGradient | design studios, product companies, flagship launches | metalab.com |
+- **Immersive**: Tools: React Three Fiber, drei, a custom shader or ShaderGradient · Use in: design studios, product companies, flagship launches · Seen on: metalab.com
 
 ## Structure
 

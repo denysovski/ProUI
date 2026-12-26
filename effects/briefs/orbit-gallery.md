@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | scroll progress plus Draggable/Inertia (or plain pointer events), springs | portfolios, studios, product collections, events | annnimate.com |
+- **Modern**: Tools: scroll progress plus Draggable/Inertia (or plain pointer events), springs · Use in: portfolios, studios, product collections, events · Seen on: annnimate.com
 
 Ready code: [`effects/fx/orbit-gallery`](../fx/orbit-gallery/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

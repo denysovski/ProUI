@@ -6,21 +6,17 @@
 level includes the ones above it. The agent runs levels 1 to 3 itself; level 4 is people, and the handoff
 says so when it is needed (`SEC-54`).
 
-| Level | Name | Who runs it | What it finds | Time |
-| --- | --- | --- | --- | --- |
-| 1 | Automated scan | the agent, in CI | known bad packages, secrets in code and Git history, dangerous code patterns | minutes |
-| 2 | Code review | the agent, by the checklist | missing owner checks, prices from the browser, unverified webhooks, logic the scanner cannot see | an hour |
-| 3 | Attack your own site | the agent, on local or staging | what really happens when someone changes an ID, replays a request or skips a step | one to three hours |
-| 4 | Professional test | a security company or a bug bounty | chains of small issues, infrastructure, social engineering, anything new | days |
+1. Automated scan · Who runs it: the agent, in CI · What it finds: known bad packages, secrets in code and Git history, dangerous code patterns · Time: minutes
+2. Code review · Who runs it: the agent, by the checklist · What it finds: missing owner checks, prices from the browser, unverified webhooks, logic the scanner cannot see · Time: an hour
+3. Attack your own site · Who runs it: the agent, on local or staging · What it finds: what really happens when someone changes an ID, replays a request or skips a step · Time: one to three hours
+4. Professional test · Who runs it: a security company or a bug bounty · What it finds: chains of small issues, infrastructure, social engineering, anything new · Time: days
 
 ## Which level
 
-| The site has | Level | Checklist |
-| --- | --- | --- |
-| Pages only, maybe a contact form | 1 + 2 | Basic |
-| Accounts, database, uploads, an admin area, an API or an AI feature | 1 + 2 + 3 | Basic + Intermediate |
-| Payments, many personal records, or teams sharing one app (multi-tenant) | 1 + 2 + 3, level 4 recommended before launch | Basic + Intermediate |
-| Health, finance, children's data, money between users | 1 to 4, level 4 required before launch | Basic + Intermediate + professional |
+- **Pages only, maybe a contact form**: Level: 1 + 2 · Checklist: Basic
+- **Accounts, database, uploads, an admin area, an API or an AI feature**: Level: 1 + 2 + 3 · Checklist: Basic + Intermediate
+- **Payments, many personal records, or teams sharing one app (multi-tenant)**: Level: 1 + 2 + 3, level 4 recommended before launch · Checklist: Basic + Intermediate
+- **Health, finance, children's data, money between users**: Level: 1 to 4, level 4 required before launch · Checklist: Basic + Intermediate + professional
 
 ## Level 1: automated scan
 
@@ -60,6 +56,6 @@ Write each probe, the expected answer and the real answer into the report. A pro
 
 ## Level 4: professional test
 
-Book it when the table above says so, before launch and after big changes. Give the testers the report from
+Book it when the list above says so, before launch and after big changes. Give the testers the report from
 levels 1 to 3, the test accounts and the scope in writing. ProUI does not replace this level and never says a
 site is "secure"; it says which levels ran and what they found.

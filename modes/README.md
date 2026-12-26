@@ -4,12 +4,10 @@
 
 **What the visitor came to do decides how far the style may lead.** Before designing anything, the agent names the mode of each surface. The mode changes which rules weigh most, how much the brand may show off, and how motion behaves.
 
-| Mode | The visitor came to | Style may | Examples |
-| --- | --- | --- | --- |
-| [Persuade](persuade.md) | decide and act | lead, with one signature moment | landing page, shop, service business, product site |
-| [Operate](operate.md) | get a job done | step back; speed and clarity first | dashboard, admin, tool, settings, checkout, account |
-| [Read](read.md) | understand | serve the text | docs, blog, article, guide, case study, legal pages |
-| [Experience](experience.md) | explore and feel | lead the whole way | portfolio, campaign, gallery, launch microsite |
+- [Persuade](persuade.md): The visitor came to: decide and act · Style may: lead, with one signature moment · Examples: landing page, shop, service business, product site
+- [Operate](operate.md): The visitor came to: get a job done · Style may: step back; speed and clarity first · Examples: dashboard, admin, tool, settings, checkout, account
+- [Read](read.md): The visitor came to: understand · Style may: serve the text · Examples: docs, blog, article, guide, case study, legal pages
+- [Experience](experience.md): The visitor came to: explore and feel · Style may: lead the whole way · Examples: portfolio, campaign, gallery, launch microsite
 
 ## How it is used
 

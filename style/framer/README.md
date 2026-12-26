@@ -21,26 +21,22 @@ the sections with Framer's own layout and effects, and use a code component only
 
 ## The look
 
-| Part | FRAMER does |
-| --- | --- |
-| Type | one grotesk, 400 and 500 only (Saans, Host Grotesk, Hanken Grotesk). Size makes hierarchy: 12–13 px labels next to 60–96 px headlines and a wordmark at 45 vw |
-| Colour | ink `#0d0d0d`, paper `#fafaf9`, one surface grey `#efeeeb`, one accent used in photography and one block (vermilion `#e8401c` in the demo). The UI itself is black and white |
-| Layout | 12 columns, 26 px margins, blocks hung from columns 4–7, first line of statements indented by a third; asymmetric but aligned |
-| Surfaces | full-bleed sections that touch; media frames with 20 px radius; cards only when they hold real content (`SL-10`, `SL-51`) |
-| Buttons | pills, 44 px high, ink or white; one primary action per screen |
-| Imagery | real photography and video, black and white or graded; people as silhouettes for a studio's own brand |
-| Motion | springs for UI (no overshoot, `MO-13`), expo-out for reveals, one scroll scene per page, reduced-motion versions |
+- **Type**: one grotesk, 400 and 500 only (Saans, Host Grotesk, Hanken Grotesk). Size makes hierarchy: 12–13 px labels next to 60–96 px headlines and a wordmark at 45 vw
+- **Colour**: ink `#0d0d0d`, paper `#fafaf9`, one surface grey `#efeeeb`, one accent used in photography and one block (vermilion `#e8401c` in the demo). The UI itself is black and white
+- **Layout**: 12 columns, 26 px margins, blocks hung from columns 4–7, first line of statements indented by a third; asymmetric but aligned
+- **Surfaces**: full-bleed sections that touch; media frames with 20 px radius; cards only when they hold real content (`SL-10`, `SL-51`)
+- **Buttons**: pills, 44 px high, ink or white; one primary action per screen
+- **Imagery**: real photography and video, black and white or graded; people as silhouettes for a studio's own brand
+- **Motion**: springs for UI (no overshoot, `MO-13`), expo-out for reveals, one scroll scene per page, reduced-motion versions
 
 ## Motion system
 
-| Token | Value | Used for |
-| --- | --- | --- |
-| `ease.out` | `cubic-bezier(.23,1,.32,1)` | hovers and presses (120–200 ms) |
-| `ease.rise` | `cubic-bezier(.16,1,.3,1)` | reveals, rising lines (700–900 ms) |
-| `ease.sheet` | `cubic-bezier(.32,.72,0,1)` | menus and sheets opening (640 ms) |
-| `ease.shut` | `cubic-bezier(.65,0,.35,1)` | closing (260–420 ms, about 35 % faster, `MO-15`) |
-| `spring.ui` | stiffness 320, damping 34 | pills, tabs, islands |
-| `spring.layout` | stiffness 170, damping 26 | shared elements, cards growing into dialogs |
+- `ease.out`: `cubic-bezier(.23,1,.32,1)` · Used for: hovers and presses (120–200 ms)
+- `ease.rise`: `cubic-bezier(.16,1,.3,1)` · Used for: reveals, rising lines (700–900 ms)
+- `ease.sheet`: `cubic-bezier(.32,.72,0,1)` · Used for: menus and sheets opening (640 ms)
+- `ease.shut`: `cubic-bezier(.65,0,.35,1)` · Used for: closing (260–420 ms, about 35 % faster, `MO-15`)
+- `spring.ui`: stiffness 320, damping 34 · Used for: pills, tabs, islands
+- `spring.layout`: stiffness 170, damping 26 · Used for: shared elements, cards growing into dialogs
 
 Signature moments, one per page: recede hero (F-01), word split (F-04), card expand (F-03), section stack
 (F-54), horizontal case study (F-39), stacking cards (F-40). Everything else is quiet.
@@ -63,10 +59,8 @@ the dock, the deck covers).
 
 ## Files
 
-| File | What |
-| --- | --- |
-| [sections.md](sections.md) | the 80 sections with prompts, motion and phone behaviour |
-| [motion.md](motion.md) | Framer Motion recipes: tokens, blur lines, recede hero, dock, hover members, shared elements, tabs, stacks, filter |
-| [gallery/](gallery/index.html) | all 80 sections live in plain HTML, CSS and JS, using the shared [fx](../../effects/fx/README.md) |
+- [sections.md](sections.md): the 80 sections with prompts, motion and phone behaviour
+- [motion.md](motion.md): Framer Motion recipes: tokens, blur lines, recede hero, dock, hover members, shared elements, tabs, stacks, filter
+- [gallery/](gallery/index.html): all 80 sections live in plain HTML, CSS and JS, using the shared [fx](../../effects/fx/README.md)
 
 Optional: [interface sounds](../../sounds/README.md) for hover and click, only when sound is asked for.

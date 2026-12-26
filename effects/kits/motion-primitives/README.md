@@ -6,11 +6,9 @@
 
 ## What's here
 
-| Folder | Contents |
-| --- | --- |
-| `components/` | one `.tsx` file per component |
-| `lib/utils.ts` | the `cn()` helper every component imports from `@/lib/utils` |
-| `hooks/` | `useClickOutside` and `usePreventScroll`, used by dialog, popover and toolbar components |
+- `components/`: one `.tsx` file per component
+- `lib/utils.ts`: the `cn()` helper every component imports from `@/lib/utils`
+- `hooks/`: `useClickOutside` and `usePreventScroll`, used by dialog, popover and toolbar components
 
 ## Use in a project
 

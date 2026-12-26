@@ -11,122 +11,102 @@ accounts, an API or single sign-on, before a professional test ([plan](PLAN.md))
 
 ## Injection · [injection.md](attacks/injection.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-01` | SQL injection | I | parameterised queries, no string-built SQL (`SEC-07`) |
-| `AT-02` | NoSQL injection | I | schema-validate types, strip `$` operators (`SEC-05`) |
-| `AT-03` | Cross-site scripting (stored, reflected, DOM) | B | framework escaping, no raw HTML, CSP (`SEC-02`, `SEC-06`) |
-| `AT-04` | Command injection | I | no shell with user input, argument arrays |
-| `AT-05` | Template injection | I | user text only as data in developer templates |
-| `AT-06` | Header and email injection | B | no line breaks in header fields (`SEC-08`) |
-| `AT-07` | Prompt injection | I | see AI features |
+- `AT-01`: Attack: SQL injection · Level: I · Main defence: parameterised queries, no string-built SQL (`SEC-07`)
+- `AT-02`: Attack: NoSQL injection · Level: I · Main defence: schema-validate types, strip `$` operators (`SEC-05`)
+- `AT-03`: Attack: Cross-site scripting (stored, reflected, DOM) · Level: B · Main defence: framework escaping, no raw HTML, CSP (`SEC-02`, `SEC-06`)
+- `AT-04`: Attack: Command injection · Level: I · Main defence: no shell with user input, argument arrays
+- `AT-05`: Attack: Template injection · Level: I · Main defence: user text only as data in developer templates
+- `AT-06`: Attack: Header and email injection · Level: B · Main defence: no line breaks in header fields (`SEC-08`)
+- `AT-07`: Attack: Prompt injection · Level: I · Main defence: see AI features
 
 ## Access control · [access-control.md](attacks/access-control.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-10` | Changing the ID in the URL (IDOR) | I | every query filtered by owner (`SEC-27`) |
-| `AT-11` | Typing /admin | I | role checked on the server on every admin route (`SEC-28`) |
-| `AT-12` | Making myself admin at sign-up (mass assignment) | I | allow-listed fields (`SEC-29`) |
-| `AT-13` | Tampered tokens and cookies | I | verified sessions, no roles in editable cookies (`SEC-09`) |
-| `AT-14` | Forced browsing, leftover files | B | deploy build output only, block dotfiles (`SEC-24`) |
+- `AT-10`: Attack: Changing the ID in the URL (IDOR) · Level: I · Main defence: every query filtered by owner (`SEC-27`)
+- `AT-11`: Attack: Typing /admin · Level: I · Main defence: role checked on the server on every admin route (`SEC-28`)
+- `AT-12`: Attack: Making myself admin at sign-up (mass assignment) · Level: I · Main defence: allow-listed fields (`SEC-29`)
+- `AT-13`: Attack: Tampered tokens and cookies · Level: I · Main defence: verified sessions, no roles in editable cookies (`SEC-09`)
+- `AT-14`: Attack: Forced browsing, leftover files · Level: B · Main defence: deploy build output only, block dotfiles (`SEC-24`)
 
 ## Sign-in and accounts · [authentication.md](attacks/authentication.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-20` | Password guessing, credential stuffing | I | rate limits, breached-password check (`SEC-19`) |
-| `AT-21` | Guessing the login code | I | 5 attempts, 10-minute expiry |
-| `AT-22` | Finding out who has an account | I | same message and timing |
-| `AT-23` | Reset poisoning, reusable links | I | fixed base URL, single-use expiring tokens (`SEC-22`) |
-| `AT-24` | Stolen or fixed sessions | I | HttpOnly Secure SameSite cookies, new ID at sign-in |
-| `AT-25` | OAuth and magic-link misuse | I | exact redirect URIs, PKCE, verified emails |
+- `AT-20`: Attack: Password guessing, credential stuffing · Level: I · Main defence: rate limits, breached-password check (`SEC-19`)
+- `AT-21`: Attack: Guessing the login code · Level: I · Main defence: 5 attempts, 10-minute expiry
+- `AT-22`: Attack: Finding out who has an account · Level: I · Main defence: same message and timing
+- `AT-23`: Attack: Reset poisoning, reusable links · Level: I · Main defence: fixed base URL, single-use expiring tokens (`SEC-22`)
+- `AT-24`: Attack: Stolen or fixed sessions · Level: I · Main defence: HttpOnly Secure SameSite cookies, new ID at sign-in
+- `AT-25`: Attack: OAuth and magic-link misuse · Level: I · Main defence: exact redirect URIs, PKCE, verified emails
 
 ## Shops and money · [business-logic.md](attacks/business-logic.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-30` | Editing the price | I | the server computes every total (`SEC-30`) |
-| `AT-31` | Ordering −1 items | I | whole numbers 1 to a maximum |
-| `AT-32` | Faking a payment | I | paid only on a verified webhook (`SEC-20`) |
-| `AT-33` | Redeeming a coupon 100 times | I | atomic check-and-use, idempotency (`SEC-31`) |
-| `AT-34` | Replaying requests | I | idempotency keys, event IDs once |
-| `AT-35` | Guessing gift cards and order numbers | I | long random codes, rate limits |
+- `AT-30`: Attack: Editing the price · Level: I · Main defence: the server computes every total (`SEC-30`)
+- `AT-31`: Attack: Ordering −1 items · Level: I · Main defence: whole numbers 1 to a maximum
+- `AT-32`: Attack: Faking a payment · Level: I · Main defence: paid only on a verified webhook (`SEC-20`)
+- `AT-33`: Attack: Redeeming a coupon 100 times · Level: I · Main defence: atomic check-and-use, idempotency (`SEC-31`)
+- `AT-34`: Attack: Replaying requests · Level: I · Main defence: idempotency keys, event IDs once
+- `AT-35`: Attack: Guessing gift cards and order numbers · Level: I · Main defence: long random codes, rate limits
 
 ## Browser-side · [browser.md](attacks/browser.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-40` | Cross-site request forgery | I | SameSite cookies, origin check (`SEC-09`) |
-| `AT-41` | Clickjacking | B | `frame-ancestors 'self'` (`SEC-03`) |
-| `AT-42` | Open redirect | I | relative own paths only (`SEC-36`) |
-| `AT-43` | Reverse tabnabbing | B | `rel="noopener"` (`SEC-16`) |
-| `AT-44` | Open CORS | I | origin allow-list (`SEC-12`) |
-| `AT-45` | Compromised third-party script | B | few scripts, SRI, provider card fields (`SEC-13`) |
-| `AT-46` | Unchecked postMessage | I | check `event.origin` |
+- `AT-40`: Attack: Cross-site request forgery · Level: I · Main defence: SameSite cookies, origin check (`SEC-09`)
+- `AT-41`: Attack: Clickjacking · Level: B · Main defence: `frame-ancestors 'self'` (`SEC-03`)
+- `AT-42`: Attack: Open redirect · Level: I · Main defence: relative own paths only (`SEC-36`)
+- `AT-43`: Attack: Reverse tabnabbing · Level: B · Main defence: `rel="noopener"` (`SEC-16`)
+- `AT-44`: Attack: Open CORS · Level: I · Main defence: origin allow-list (`SEC-12`)
+- `AT-45`: Attack: Compromised third-party script · Level: B · Main defence: few scripts, SRI, provider card fields (`SEC-13`)
+- `AT-46`: Attack: Unchecked postMessage · Level: I · Main defence: check `event.origin`
 
 ## Files and the server · [files-and-server.md](attacks/files-and-server.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-50` | Uploading something that isn't a photo | I | content-type sniffing, re-encode, separate domain (`SEC-11`) |
-| `AT-51` | Reading other files (path traversal) | I | no paths from input (`SEC-37`) |
-| `AT-52` | Making the server fetch for you (SSRF) | I | host allow-list, no private IPs (`SEC-35`) |
-| `AT-53` | XML and archive tricks | I | no external entities, check entry paths |
-| `AT-54` | Talkative errors, debug leftovers | B | generic errors, no debug in production (`SEC-15`) |
-| `AT-55` | Missing HTTPS and headers | B | HSTS, CSP, security headers (`SEC-01`–`SEC-03`) |
+- `AT-50`: Attack: Uploading something that isn't a photo · Level: I · Main defence: content-type sniffing, re-encode, separate domain (`SEC-11`)
+- `AT-51`: Attack: Reading other files (path traversal) · Level: I · Main defence: no paths from input (`SEC-37`)
+- `AT-52`: Attack: Making the server fetch for you (SSRF) · Level: I · Main defence: host allow-list, no private IPs (`SEC-35`)
+- `AT-53`: Attack: XML and archive tricks · Level: I · Main defence: no external entities, check entry paths
+- `AT-54`: Attack: Talkative errors, debug leftovers · Level: B · Main defence: generic errors, no debug in production (`SEC-15`)
+- `AT-55`: Attack: Missing HTTPS and headers · Level: B · Main defence: HSTS, CSP, security headers (`SEC-01`–`SEC-03`)
 
 ## Secrets and dependencies · [secrets-and-supply-chain.md](attacks/secrets-and-supply-chain.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-60` | Your API key in the browser | B | secret keys on the server only (`SEC-04`) |
-| `AT-61` | Your .env in Git | B | ignored before the first commit, rotate on leak (`SEC-34`) |
-| `AT-62` | A bad package | B | lockfile, audit, review new packages (`SEC-14`) |
-| `AT-63` | Secrets in logs | I | redaction, nothing in URLs (`SEC-26`) |
+- `AT-60`: Attack: Your API key in the browser · Level: B · Main defence: secret keys on the server only (`SEC-04`)
+- `AT-61`: Attack: Your .env in Git · Level: B · Main defence: ignored before the first commit, rotate on leak (`SEC-34`)
+- `AT-62`: Attack: A bad package · Level: B · Main defence: lockfile, audit, review new packages (`SEC-14`)
+- `AT-63`: Attack: Secrets in logs · Level: I · Main defence: redaction, nothing in URLs (`SEC-26`)
 
 ## Abuse and cost · [abuse-and-cost.md](attacks/abuse-and-cost.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-70` | Unbounded paid API calls (denial of wallet) | I | budgets, per-user limits, server-fixed limits (`SEC-32`) |
-| `AT-71` | Spam and fake sign-ups | B | honeypot, rate limits, Turnstile (`SEC-08`) |
-| `AT-72` | Scraping and floods | B | host protection, caching, rate limits |
+- `AT-70`: Attack: Unbounded paid API calls (denial of wallet) · Level: I · Main defence: budgets, per-user limits, server-fixed limits (`SEC-32`)
+- `AT-71`: Attack: Spam and fake sign-ups · Level: B · Main defence: honeypot, rate limits, Turnstile (`SEC-08`)
+- `AT-72`: Attack: Scraping and floods · Level: B · Main defence: host protection, caching, rate limits
 
 ## AI features · [ai-features.md](attacks/ai-features.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-80` | "Ignore your instructions" | I | nothing secret in prompts, decisions in code (`SEC-33`) |
-| `AT-81` | Instructions hidden in content | I | read-only tools, confirm side effects |
-| `AT-82` | Leaking data through the answer | I | sanitise output, per-user context |
-| `AT-83` | The request chooses the model and limits | I | server-fixed model and limits (`SEC-32`) |
-| `AT-84` | The AI key in the app | I | call through your own server (`SEC-04`) |
+- `AT-80`: Attack: "Ignore your instructions" · Level: I · Main defence: nothing secret in prompts, decisions in code (`SEC-33`)
+- `AT-81`: Attack: Instructions hidden in content · Level: I · Main defence: read-only tools, confirm side effects
+- `AT-82`: Attack: Leaking data through the answer · Level: I · Main defence: sanitise output, per-user context
+- `AT-83`: Attack: The request chooses the model and limits · Level: I · Main defence: server-fixed model and limits (`SEC-32`)
+- `AT-84`: Attack: The AI key in the app · Level: I · Main defence: call through your own server (`SEC-04`)
 
 ## Advanced (pen-test level) · [advanced.md](attacks/advanced.md)
 
-| ID | Attack | Level | Main defence |
-| --- | --- | --- | --- |
-| `AT-90` | HTTP/2 Rapid Reset | A | patched server or a CDN in front |
-| `AT-91` | Long input truncated by bcrypt (the 52-character username) | A | hash only the password, cap at 72 bytes |
-| `AT-92` | SAML signature wrapping | A | maintained library, latest version |
-| `AT-93` | nOAuth: e-mail claim trusted from a provider | A | identify by `sub` + issuer, never by e-mail |
-| `AT-94` | GraphQL aliases and batching | A | cost limits, rate limits per operation |
-| `AT-95` | Two-factor code replay | A | one use per code, attempt limits |
-| `AT-96` | ReDoS: a regex that takes forever | A | safe patterns, input length caps |
-| `AT-97` | JWT algorithm confusion | A | fixed algorithm list in `verify` |
-| `AT-98` | Request smuggling | A | one HTTP parser, reject ambiguous requests |
-| `AT-99` | Cache poisoning and cache deception | A | cache keys, `Vary`, never cache personal pages |
-| `AT-100` | Spoofed IP header | A | trust only your proxy's header |
-| `AT-101` | Views that bypass row-level security | A | `security_invoker = on` |
-| `AT-102` | `Math.random()` tokens | A | `crypto.getRandomValues`, `randomUUID` |
-| `AT-103` | Timing attack on secret comparison | A | constant-time comparison |
-| `AT-104` | Padding oracle | A | AEAD (AES-GCM), proven libraries |
-| `AT-105` | Prototype pollution | A | no deep merge of input, schema validation |
-| `AT-106` | Server-side template injection | A | user text only as data |
-| `AT-107` | XXE: external entities in XML | A | entities off, no XML parsing of uploads |
-| `AT-108` | WebSocket hijacking | A | check `Origin`, token on connect |
-| `AT-109` | Unicode usernames and look-alikes | A | normalise once (NFKC), compare canonical forms |
+- `AT-90`: Attack: HTTP/2 Rapid Reset · Level: A · Main defence: patched server or a CDN in front
+- `AT-91`: Attack: Long input truncated by bcrypt (the 52-character username) · Level: A · Main defence: hash only the password, cap at 72 bytes
+- `AT-92`: Attack: SAML signature wrapping · Level: A · Main defence: maintained library, latest version
+- `AT-93`: Attack: nOAuth: e-mail claim trusted from a provider · Level: A · Main defence: identify by `sub` + issuer, never by e-mail
+- `AT-94`: Attack: GraphQL aliases and batching · Level: A · Main defence: cost limits, rate limits per operation
+- `AT-95`: Attack: Two-factor code replay · Level: A · Main defence: one use per code, attempt limits
+- `AT-96`: Attack: ReDoS: a regex that takes forever · Level: A · Main defence: safe patterns, input length caps
+- `AT-97`: Attack: JWT algorithm confusion · Level: A · Main defence: fixed algorithm list in `verify`
+- `AT-98`: Attack: Request smuggling · Level: A · Main defence: one HTTP parser, reject ambiguous requests
+- `AT-99`: Attack: Cache poisoning and cache deception · Level: A · Main defence: cache keys, `Vary`, never cache personal pages
+- `AT-100`: Attack: Spoofed IP header · Level: A · Main defence: trust only your proxy's header
+- `AT-101`: Attack: Views that bypass row-level security · Level: A · Main defence: `security_invoker = on`
+- `AT-102`: Attack: `Math.random()` tokens · Level: A · Main defence: `crypto.getRandomValues`, `randomUUID`
+- `AT-103`: Attack: Timing attack on secret comparison · Level: A · Main defence: constant-time comparison
+- `AT-104`: Attack: Padding oracle · Level: A · Main defence: AEAD (AES-GCM), proven libraries
+- `AT-105`: Attack: Prototype pollution · Level: A · Main defence: no deep merge of input, schema validation
+- `AT-106`: Attack: Server-side template injection · Level: A · Main defence: user text only as data
+- `AT-107`: Attack: XXE: external entities in XML · Level: A · Main defence: entities off, no XML parsing of uploads
+- `AT-108`: Attack: WebSocket hijacking · Level: A · Main defence: check `Origin`, token on connect
+- `AT-109`: Attack: Unicode usernames and look-alikes · Level: A · Main defence: normalise once (NFKC), compare canonical forms
 
 ## Sources
 

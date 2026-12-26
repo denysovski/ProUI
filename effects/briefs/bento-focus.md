@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | CSS grid + FLIP | feature grids, galleries, dashboards, product details | annnimate.com |
+- **Subtle**: Tools: CSS grid + FLIP · Use in: feature grids, galleries, dashboards, product details · Seen on: annnimate.com
 
 Ready code: [`effects/fx/morph`](../fx/morph/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

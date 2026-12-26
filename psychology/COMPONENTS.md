@@ -53,13 +53,11 @@ the project tokens like every other component; persuasion that looks pasted on d
 
 Short videos and ads that sell follow the same shape (`CM-03`, `CM-11`):
 
-| Part | Seconds | What it shows | Effect |
-| --- | --- | --- | --- |
-| Hook | 0 to 2 | the result or the promise, never the problem first (`CM-12`) | curiosity gap |
-| Promise | 2 to 6 | what life looks like with the product | identity, verbatim |
-| Proof | 6 to 12 | a real customer, a number, a before and after | social proof, compare to the professional |
-| Offer | 12 to 15 | price, what is included, the guarantee | anchoring, framing |
-| End | last 2 to 3 | the reason to act now: limited drop, a real deadline, the season | scarcity and FOMO (`PS-17`) |
+- **Hook**: Seconds: 0 to 2 · What it shows: the result or the promise, never the problem first (`CM-12`) · Effect: curiosity gap
+- **Promise**: Seconds: 2 to 6 · What it shows: what life looks like with the product · Effect: identity, verbatim
+- **Proof**: Seconds: 6 to 12 · What it shows: a real customer, a number, a before and after · Effect: social proof, compare to the professional
+- **Offer**: Seconds: 12 to 15 · What it shows: price, what is included, the guarantee · Effect: anchoring, framing
+- **End**: Seconds: last 2 to 3 · What it shows: the reason to act now: limited drop, a real deadline, the season · Effect: scarcity and FOMO (`PS-17`)
 
 FOMO belongs at the end, once the viewer already wants it; at the start it reads as pressure. The landing page the
 ad links to repeats the same promise and image in its hero (`CM-11`).

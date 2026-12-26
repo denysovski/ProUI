@@ -1,11 +1,11 @@
 # Decisions
 
-The running record of the ProUI workflow for this project. Newest stage at the bottom. A later session
+The running record of this project, filled in along the chain (`workflow/README.md` in ProUI). A later session
 continues from here with `ProUI continue`.
 
 ## Status
 
-- Current stage:
+- Current step:
 - Waiting for the user: yes / no, and the question
 
 ## Intake
@@ -89,32 +89,16 @@ continues from here with `ProUI continue`.
 - Approved on:
 - Changes requested:
 
-## Passes
+## Checks
 
-Tick when every rule of the group is met or marked not applicable (with the reason).
+What each step found and changed. The script keeps the ticks (`node proui/tools/proui.mjs status`), this keeps the reasons.
 
-- [ ] Anti-slop and craft (`SL`, `DC`), scan clean of hard rules
-- [ ] Type and colour (`TY`, `CL`, `GR`)
-- [ ] Layout and structure (`LY`, `PG`, `PL`)
-- [ ] Effects (`EF`), matching the intake effect level, the kit and the budget
-- [ ] Images and navigation (`IM`, `NV`)
-- [ ] Copy (`CP`)
-- [ ] Psychology and commerce (`PS`, `CM`), selling sites only: every number and review traced to its source
-- [ ] Components and forms (`IX`, `FO`)
-- [ ] Product UI (`DB`), operate surfaces only
-- [ ] States (`ST`)
-- [ ] Instant feedback (`IN`): pressed states, skeletons, optimistic actions, offline if asked
-- [ ] Motion (`MO`, `PF-21`)
-- [ ] Accessibility (`AX`, `DC-15`, `PE-14`)
-- [ ] Localisation (`LO`), multi-language sites only
-- [ ] SEO (`SEO`): own domain, Search Console and Bing, Business Profile if local
-- [ ] Performance (`PF`): Lighthouse mobile scores:
-- [ ] Code (`CQ`): generated code reviewed, tests where the risk is
-- [ ] Security (`SEC`): checklist level, test level reached, the 50 gone through, scanner clean:
-- [ ] Launch and legal (`PE`)
-- [ ] Quality check (final checklist in `SKILL.md`): critique score /40, audit score /20
-- [ ] GitHub and deploy (`GH`): repo, CI, quality gates, live URL:
-- [ ] `DESIGN.md` written from the build
+- Eyes (`SL` `DC` `TY` `CL` `GR` `LY` `PG` `PL` `EF` `IM` `NV`):
+- Words (`CP` `PS` `CM`), every number and review with its source:
+- Hands (`IX` `FO` `DB` `ST` `IN` `MO` `AX`):
+- Ready (`SEO` `LO` `PF` `CQ` `SEC` `PE`), Lighthouse on a phone:
+- Last look, critique score out of 40, audit score out of 20:
+- Live address:
 
 ## Real life (`ST-22`)
 

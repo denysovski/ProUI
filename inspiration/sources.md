@@ -7,14 +7,12 @@ them. Researched in December 2026 from the sources' own pages.
 
 ## The split
 
-| You need | Open | It gives you | Stage |
-| --- | --- | --- | --- |
-| **Whole sites**: what a studio-grade site of this industry looks like | [Details.so](#detailsso) site pages, Awwwards, Curated, Dark | real production sites, filtered by industry and style | Research |
-| **One section**: a better hero, footer, pricing, team or contact | [Unsection](#unsection), [Supahero](#supahero) (heroes only), Details.so categories | single sections from real sites, filtered by type and style | Structure |
-| **One moment of motion**: a preloader, page transition, menu, scroll scene, hover | [Details.so](#detailsso) (Transitions, Scroll, Pointer) | short recordings of the interaction on the live site | Motion pass |
-| **A component**: a button, card, tab, accordion, dropdown | Details.so UI elements and Vault, Bencho, 21st.dev | component-level references, some with code | Build |
-| **A gradient or background picture** | [Backgrounds Supply](#backgrounds-supply) | 2,500 finished backgrounds in 70 collections | Type and colour |
-| **To make a gradient** | [Gradient Lab](#gradient-lab), the tools in `toolkit/gradients.md` | an editor that exports PNG, video or a live embed | Type and colour |
+- **Whole sites**: what a studio-grade site of this industry looks like: Open: [Details.so](#detailsso) site pages, Awwwards, Curated, Dark · It gives you: real production sites, filtered by industry and style · Stage: Research
+- **One section**: a better hero, footer, pricing, team or contact: Open: [Unsection](#unsection), [Supahero](#supahero) (heroes only), Details.so categories · It gives you: single sections from real sites, filtered by type and style · Stage: Structure
+- **One moment of motion**: a preloader, page transition, menu, scroll scene, hover: Open: [Details.so](#detailsso) (Transitions, Scroll, Pointer) · It gives you: short recordings of the interaction on the live site · Stage: Motion pass
+- **A component**: a button, card, tab, accordion, dropdown: Open: Details.so UI elements and Vault, Bencho, 21st.dev · It gives you: component-level references, some with code · Stage: Build
+- **A gradient or background picture**: Open: [Backgrounds Supply](#backgrounds-supply) · It gives you: 2,500 finished backgrounds in 70 collections · Stage: Type and colour
+- **To make a gradient**: Open: [Gradient Lab](#gradient-lab), the tools in `toolkit/gradients.md` · It gives you: an editor that exports PNG, video or a live embed · Stage: Type and colour
 
 Rule of thumb: whole-site galleries teach rhythm and tone, section libraries teach layout options, motion
 libraries teach timing, background libraries supply material. Never take copy, logos, photos or code (`SL-43`).

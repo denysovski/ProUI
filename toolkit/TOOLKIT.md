@@ -183,18 +183,16 @@ General rules for every resource here:
   `https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap`.
 - **Families worth knowing and what they suit:**
 
-  | Family | Style | Good for |
-  | --- | --- | --- |
-  | Satoshi | geometric-modernist sans | product UI, SaaS, clean body text |
-  | General Sans | neutral neo-grotesk, variable | body and UI, a free alternative to premium grotesks |
-  | Switzer | Swiss-style grotesk | editorial, corporate, long reading |
-  | Cabinet Grotesk | characterful display grotesk | headlines with personality |
-  | Clash Display / Clash Grotesk | sharp display | big fashion or tech headlines |
-  | Chillax | soft, rounded display | friendly brands |
-  | Boska | high-contrast serif | editorial, luxury |
-  | Gambetta | text serif | articles, long-form |
-  | Sentient | warm serif | editorial body text |
-  | Erode | sturdy serif | headlines and reading |
+- **Satoshi**: Style: geometric-modernist sans · Good for: product UI, SaaS, clean body text
+- **General Sans**: Style: neutral neo-grotesk, variable · Good for: body and UI, a free alternative to premium grotesks
+- **Switzer**: Style: Swiss-style grotesk · Good for: editorial, corporate, long reading
+- **Cabinet Grotesk**: Style: characterful display grotesk · Good for: headlines with personality
+- **Clash Display / Clash Grotesk**: Style: sharp display · Good for: big fashion or tech headlines
+- **Chillax**: Style: soft, rounded display · Good for: friendly brands
+- **Boska**: Style: high-contrast serif · Good for: editorial, luxury
+- **Gambetta**: Style: text serif · Good for: articles, long-form
+- **Sentient**: Style: warm serif · Good for: editorial body text
+- **Erode**: Style: sturdy serif · Good for: headlines and reading
 
 - **Pairing rule:** one characterful display face over one neutral body face, at most two families plus a
   mono for data (`DC-04`). Avoid the default "AI serif" look (`SL-22`).
@@ -203,18 +201,16 @@ General rules for every resource here:
 
 ## How to choose quickly
 
-| Need | First choice | Alternative |
-| --- | --- | --- |
-| Smooth scroll | Lenis | native scroll with CSS `scroll-behavior` |
-| Scroll scenes, pinning, timelines | GSAP ScrollTrigger | Motion (Framer Motion) for React-only UI |
-| One animated text or card component | React Bits | Made With GSAP recipe |
-| Advanced WebGL / shader effect | Codrops demo + three.js | React Bits background (restyled) |
-| Designed 3D hero object | Spline | three.js with a modelled GLB |
-| Brand / tech logos | SVGL | the brand's own press kit |
-| Hand-drawn accents | SVG Doodles | custom SVG |
-| Free professional fonts | Fontshare | Google Fonts |
-| Real product patterns and flows | Mobbin | Refero, Page Flows |
-| Visual direction | Dark, Recent, Saved | Dribbble (concepts) |
+- **Smooth scroll**: First choice: Lenis · Alternative: native scroll with CSS `scroll-behavior`
+- **Scroll scenes, pinning, timelines**: First choice: GSAP ScrollTrigger · Alternative: Motion (Framer Motion) for React-only UI
+- **One animated text or card component**: First choice: React Bits · Alternative: Made With GSAP recipe
+- **Advanced WebGL / shader effect**: First choice: Codrops demo + three.js · Alternative: React Bits background (restyled)
+- **Designed 3D hero object**: First choice: Spline · Alternative: three.js with a modelled GLB
+- **Brand / tech logos**: First choice: SVGL · Alternative: the brand's own press kit
+- **Hand-drawn accents**: First choice: SVG Doodles · Alternative: custom SVG
+- **Free professional fonts**: First choice: Fontshare · Alternative: Google Fonts
+- **Real product patterns and flows**: First choice: Mobbin · Alternative: Refero, Page Flows
+- **Visual direction**: First choice: Dark, Recent, Saved · Alternative: Dribbble (concepts)
 
 ## Effects library
 

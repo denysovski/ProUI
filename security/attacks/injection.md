@@ -58,11 +58,9 @@ database: a password is a string, never an object. Strip keys starting with `$` 
 **What happens.** Text from a user is shown as HTML, so a script in it runs in other visitors' browsers.
 Three kinds:
 
-| Kind | How it gets in |
-| --- | --- |
-| Stored | a username, comment, review or product name saved in the database and shown to others |
-| Reflected | a search term or error message echoed from the URL |
-| DOM | client code puts `location.hash`, a query parameter or a `postMessage` into `innerHTML` |
+- **Stored**: a username, comment, review or product name saved in the database and shown to others
+- **Reflected**: a search term or error message echoed from the URL
+- **DOM**: client code puts `location.hash`, a query parameter or a `postMessage` into `innerHTML`
 
 **Impact.** Stealing sessions, acting as the victim, defacing pages, card skimming on checkout.
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | View Transitions API, one CSS rule | any site; the safest default | annnimate.com |
+- **Subtle**: Tools: View Transitions API, one CSS rule · Use in: any site; the safest default · Seen on: annnimate.com
 
 Ready code: [`effects/fx/page-transitions`](../fx/page-transitions/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

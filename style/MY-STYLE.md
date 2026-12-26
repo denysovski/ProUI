@@ -62,12 +62,10 @@ looked at and measured. The pin images are not copied here because most were mad
 
 Every pin image was sampled for brightness and colour.
 
-| Measure | All pins | Newest 300 | Oldest 300 |
-| --- | --- | --- | --- |
-| Mostly light (bright background) | 50 % | 56 % | 45 % |
-| Mostly dark | 29 % | 18 % | 38 % |
-| In between (photo-led) | 21 % | 26 % | 17 % |
-| Nearly monochrome (under 4 % saturated pixels) | 52 % | 49 % | 60 % |
+- **Mostly light (bright background)**: All pins: 50 % · Newest 300: 56 % · Oldest 300: 45 %
+- **Mostly dark**: All pins: 29 % · Newest 300: 18 % · Oldest 300: 38 %
+- **In between (photo-led)**: All pins: 21 % · Newest 300: 26 % · Oldest 300: 17 %
+- **Nearly monochrome (under 4 % saturated pixels)**: All pins: 52 % · Newest 300: 49 % · Oldest 300: 60 %
 
 Where colour does appear, it is mostly **red, orange and pink (48 % of all saturated pixels)** and **blue to
 cyan (38 %)**. Green and lime are rare (12 %); purple and magenta almost absent.
@@ -79,16 +77,14 @@ Trend: the older saves are darker and more monochrome (streetwear, black and red
 
 All 878 loaded pins were sorted into themes (full lists with links in `style/PINS.md`):
 
-| Theme | Pins | Share | Typical look |
-| --- | --- | --- | --- |
-| Clean product and app UI | 227 | 26 % | white or very light pages, real UI, phone mockups, fintech and booking flows; saved mostly for UX details |
-| Dark tech and SaaS | 182 | 21 % | near-black pages, product UI at large size, orange or blue light behind the product, code |
-| Fashion, streetwear and creative studios | 154 | 18 % | black and white photos, dark clothing, one red accent, heavy uppercase type, cropped mega headlines; strongest among the older saves |
-| Editorial, architecture and interiors | 133 | 15 % | cream, stone and sage, serif headlines with italics, landscape and building photography; growing in the newer saves |
-| Playful colourful | 77 | 9 % | bright illustration-led pages; occasional |
-| Poster, collage and brutalist | 38 | 4 % | poster grids, torn paper, halftone, stickers, big numbers |
-| Abstract 3D, particles and dither | 35 | 4 % | chrome and glass objects, particle type, dither shapes |
-| Art, gallery and culture | 32 | 4 % | paintings, engravings, museum layouts, dates and statistics |
+- **Clean product and app UI**: Pins: 227 · Share: 26 % · Typical look: white or very light pages, real UI, phone mockups, fintech and booking flows; saved mostly for UX details
+- **Dark tech and SaaS**: Pins: 182 · Share: 21 % · Typical look: near-black pages, product UI at large size, orange or blue light behind the product, code
+- **Fashion, streetwear and creative studios**: Pins: 154 · Share: 18 % · Typical look: black and white photos, dark clothing, one red accent, heavy uppercase type, cropped mega headlines; strongest among the older saves
+- **Editorial, architecture and interiors**: Pins: 133 · Share: 15 % · Typical look: cream, stone and sage, serif headlines with italics, landscape and building photography; growing in the newer saves
+- **Playful colourful**: Pins: 77 · Share: 9 % · Typical look: bright illustration-led pages; occasional
+- **Poster, collage and brutalist**: Pins: 38 · Share: 4 % · Typical look: poster grids, torn paper, halftone, stickers, big numbers
+- **Abstract 3D, particles and dither**: Pins: 35 · Share: 4 % · Typical look: chrome and glass objects, particle type, dither shapes
+- **Art, gallery and culture**: Pins: 32 · Share: 4 % · Typical look: paintings, engravings, museum layouts, dates and statistics
 
 The board is half "how to build it" (product UI, dark SaaS) and half "how it should feel" (fashion, editorial,
 poster, art, 3D). The second half is where the personal taste lives; the first half is reference for UX.

@@ -193,12 +193,10 @@ service area (Google Business Profile, `SEO-32`).
 Pick the most likely answers from the request and the defaults below, write them at the top of
 `proui/DECISIONS.md` under "Assumed", and continue.
 
-| Question | Default |
-| --- | --- |
-| Effect level | Subtle |
-| Screens | phone, tablet, desktop |
-| App feel | instant feedback for anything interactive; offline only for apps people use on the move |
-| Sound | No |
-| Persuasion | Standard |
-| Security | the level the data requires; test levels 1 to 3 for anything with accounts |
-| Prototype or product | product |
+- **Effect level**: Subtle
+- **Screens**: phone, tablet, desktop
+- **App feel**: instant feedback for anything interactive; offline only for apps people use on the move
+- **Sound**: No
+- **Persuasion**: Standard
+- **Security**: the level the data requires; test levels 1 to 3 for anything with accounts
+- **Prototype or product**: product

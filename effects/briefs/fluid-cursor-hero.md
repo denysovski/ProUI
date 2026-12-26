@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | three.js or OGL, a WebGL fluid solver (stable fluids), React Three Fiber optional | athlete, music and fashion heroes, one per site | landonorris.com |
+- **Immersive**: Tools: three.js or OGL, a WebGL fluid solver (stable fluids), React Three Fiber optional · Use in: athlete, music and fashion heroes, one per site · Seen on: landonorris.com
 
 ## Structure
 

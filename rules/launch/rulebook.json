@@ -228,8 +228,8 @@
       "id": "PE-34",
       "kind": "do",
       "level": "hard",
-      "title": "No finishing with an open gate",
-      "text": "A new site or a redesign runs through the gates in order (`scripts/proui-gate.mjs`), and the word \"done\" is used only after `check` prints that every gate is closed. The last report from `scripts/proui-verify.mjs` covers every page at 360, 390, 768, 1024, 1440 and 1920 px, has no hard finding and was made after the last change. Its screenshots were opened and looked at. A gate that cannot be closed is named to the person, not passed over ([workflow/GATES.md](../../workflow/GATES.md))."
+      "title": "No finishing with an open step",
+      "text": "A new site or a redesign goes through the chain in order (`scripts/proui.mjs`), and the word \"done\" is used only after `check` prints that every step is closed. The last report from `scripts/proui-verify.mjs` covers every page at 360, 390, 768, 1024, 1440 and 1920 px, has no hard finding and was made after the last change. Its screenshots were opened and looked at. A step that cannot be closed is named to the person, not passed over ([workflow/README.md](../../workflow/README.md))."
     }
   ]
 }

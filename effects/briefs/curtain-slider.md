@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP | full-screen heroes, chapters, case study openers |
+- **Modern**: Tools: GSAP · Use in: full-screen heroes, chapters, case study openers
 
 ## Structure
 

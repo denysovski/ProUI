@@ -12,15 +12,13 @@ as built. Values are tokens the code uses. -->
 
 ## Colour (OKLCH, by role)
 
-| Role | Light | Dark | Use |
-| --- | --- | --- | --- |
-| bg | | | page ground |
-| surface | | | cards, panels |
-| text | | | body text |
-| text-muted | | | secondary text (checked ≥ 4.5:1) |
-| border | | | dividers, inputs |
-| accent | | | primary action, links, focus |
-| success / warning / danger / info | | | status only |
+- **bg**: Use: page ground
+- **surface**: Use: cards, panels
+- **text**: Use: body text
+- **text-muted**: Use: secondary text (checked ≥ 4.5:1)
+- **border**: Use: dividers, inputs
+- **accent**: Use: primary action, links, focus
+- **success / warning / danger / info**: Use: status only
 
 Signature gradient: <!-- stops, angle, interpolation, where it is used -->
 

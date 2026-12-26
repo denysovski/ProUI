@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP | portfolio and studio work lists |
+- **Modern**: Tools: GSAP · Use in: portfolio and studio work lists
 
 Ready code: [`effects/fx/hover-index`](../fx/hover-index/) (plain JS, no library).
 

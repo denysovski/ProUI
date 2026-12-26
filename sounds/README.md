@@ -39,16 +39,14 @@ Change the volume with `<html data-xsound-volume="0.12">`.
 
 ## The sounds
 
-| Name | Use | File |
-| --- | --- | --- |
-| `tick` | hover on links and menu items | [tick.wav](wav/tick.wav) |
-| `soft` | hover on large cards and images | [soft.wav](wav/soft.wav) |
-| `tap` | click on buttons | [tap.wav](wav/tap.wav) |
-| `toggle-on`, `toggle-off` | switches, sound toggle, theme | [on](wav/toggle-on.wav), [off](wav/toggle-off.wav) |
-| `whoosh` | opening a menu or panel | [whoosh.wav](wav/whoosh.wav) |
-| `pop` | add to cart, like, save | [pop.wav](wav/pop.wav) |
-| `success` | form sent, payment done | [success.wav](wav/success.wav) |
-| `error` | validation failed | [error.wav](wav/error.wav) |
+- `tick`: hover on links and menu items · File: [tick.wav](wav/tick.wav)
+- `soft`: hover on large cards and images · File: [soft.wav](wav/soft.wav)
+- `tap`: click on buttons · File: [tap.wav](wav/tap.wav)
+- `toggle-on`, `toggle-off`: switches, sound toggle, theme · File: [on](wav/toggle-on.wav), [off](wav/toggle-off.wav)
+- `whoosh`: opening a menu or panel · File: [whoosh.wav](wav/whoosh.wav)
+- `pop`: add to cart, like, save · File: [pop.wav](wav/pop.wav)
+- `success`: form sent, payment done · File: [success.wav](wav/success.wav)
+- `error`: validation failed · File: [error.wav](wav/error.wav)
 
 `ui-sounds.js` synthesises them with the Web Audio API, so nothing is downloaded. The WAV files are the
 same sounds rendered by `node sounds/make-wav.mjs`, for frameworks or apps that prefer files (use
@@ -65,4 +63,4 @@ synthesised beeps.
 - **Download from the author** and keep the licence and credit Bencho asks for; do not re-host the packs in ProUI.
 - **The same rules apply:** off until the visitor turns it on, nothing on load or scroll, quiet, short, never the
   only feedback.
-- **Map** Bencho sounds to the names in the table above (`tap`, `toggle-on`, `success`…) so the code stays the same.
+- **Map** Bencho sounds to the names in the list above (`tap`, `toggle-on`, `success`…) so the code stays the same.

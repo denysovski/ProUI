@@ -7,24 +7,20 @@ will open twice.
 
 ## Questions to ask (intake round 5, or when analytics is requested)
 
-| Question | Options | Default |
-| --- | --- | --- |
-| What counts as success on this site? | form sent, call, booking, purchase, sign-up, download | the site's one action from round 2 |
-| Measure at all? | yes, with consent · no analytics | yes, with consent |
-| Which tool? | GA4 · Plausible or Umami · GA4 + Clarity | GA4 (free, ties to Google Ads later); add Clarity when the owner wants to see where people click |
-| Will ads run (Google Ads, Meta)? | yes · not now | not now: ad storage stays denied |
-| Who reads the numbers? | owner, agency, nobody yet | owner: keep reports to the four in REPORTS.md |
+- **What counts as success on this site?**: Options: form sent, call, booking, purchase, sign-up, download · Default: the site's one action from round 2
+- **Measure at all?**: Options: yes, with consent · no analytics · Default: yes, with consent
+- **Which tool?**: Options: GA4 · Plausible or Umami · GA4 + Clarity · Default: GA4 (free, ties to Google Ads later); add Clarity when the owner wants to see where people click
+- **Will ads run (Google Ads, Meta)?**: Options: yes · not now · Default: not now: ad storage stays denied
+- **Who reads the numbers?**: Options: owner, agency, nobody yet · Default: owner: keep reports to the four in REPORTS.md
 
 Write the answers into `proui/DECISIONS.md` under **Analytics**.
 
 ## Picking the tool
 
-| Tool | Good for | Cookies and consent | Cost |
-| --- | --- | --- | --- |
-| Google Analytics 4 | events, funnels, device split, later Google Ads conversions | needs consent in the EU | free |
-| Microsoft Clarity | heatmaps, scroll maps, session recordings: *where* people look and click | needs consent in the EEA, UK and Switzerland (Consent v2) | free |
-| Plausible | one simple dashboard, custom events, no cookies | cookieless; check local law, many EU lawyers still advise a notice | paid or self-hosted |
-| Umami | the same, self-hosted | cookieless | free self-hosted |
+- **Google Analytics 4**: Good for: events, funnels, device split, later Google Ads conversions · Cookies and consent: needs consent in the EU · Cost: free
+- **Microsoft Clarity**: Good for: heatmaps, scroll maps, session recordings: *where* people look and click · Cookies and consent: needs consent in the EEA, UK and Switzerland (Consent v2) · Cost: free
+- **Plausible**: Good for: one simple dashboard, custom events, no cookies · Cookies and consent: cookieless; check local law, many EU lawyers still advise a notice · Cost: paid or self-hosted
+- **Umami**: Good for: the same, self-hosted · Cookies and consent: cookieless · Cost: free self-hosted
 
 GA4 alone answers "how many sent the form, on which device". Clarity answers "where did they get stuck". Small sites
 rarely need more than these two.

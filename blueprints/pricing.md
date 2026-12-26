@@ -6,14 +6,12 @@
 
 ## Which pricing model fits
 
-| The business sells | Show |
-| --- | --- |
-| One product at one price | one price, what is included, a guarantee. No tiers (`SL-11`) |
-| A service in packages (photography, cleaning, web design, coaching, accounting) | **three named packages** built from the real offer, plus add-ons |
-| A service priced per job | "from" prices per service and what changes the price; a quote form |
-| A subscription product (SaaS, membership) | **three tiers** (optionally a free tier and an enterprise tier), billing toggle, comparison table |
-| Custom or enterprise work | the starting price or typical range when possible, a short form, a named contact |
-| A menu or price list (restaurant, salon, clinic) | a clean list or table with every item and price |
+- **One product at one price**: one price, what is included, a guarantee. No tiers (`SL-11`)
+- **A service in packages (photography, cleaning, web design, coaching, accounting)**: **three named packages** built from the real offer, plus add-ons
+- **A service priced per job**: "from" prices per service and what changes the price; a quote form
+- **A subscription product (SaaS, membership)**: **three tiers** (optionally a free tier and an enterprise tier), billing toggle, comparison table
+- **Custom or enterprise work**: the starting price or typical range when possible, a short form, a named contact
+- **A menu or price list (restaurant, salon, clinic)**: a clean list or table with every item and price
 
 Prices always come from the business. When the user has no prices yet, ask; do not invent figures. Mark
 example prices as placeholders in the build and list them as missing content.
@@ -43,15 +41,13 @@ example prices as placeholders in the build and list them as missing content.
 
 ## The pricing page
 
-| Block | Contents |
-| --- | --- |
-| Heading | what the price buys, one sentence |
-| Billing toggle | for subscriptions: monthly / yearly with the saving shown ("2 months free", "save 17 %"); default to the one most customers choose; the layout does not jump when switching |
-| Tier cards | as above; prices with currency and period; VAT stated for business buyers |
-| Comparison table | every feature that differs, grouped by category, the same order as the cards; ticks and dashes have text alternatives; sticky header row with tier names and buttons; on mobile an accordion or one tier at a time |
-| Proof | one or two testimonials or logos close to the decision |
-| FAQ | payment, contract length, cancellation, refunds, upgrades, invoices, data |
-| Custom needs | "Need more? Talk to us" with a named person or a short form |
+- **Heading**: what the price buys, one sentence
+- **Billing toggle**: for subscriptions: monthly / yearly with the saving shown ("2 months free", "save 17 %"); default to the one most customers choose; the layout does not jump when switching
+- **Tier cards**: as above; prices with currency and period; VAT stated for business buyers
+- **Comparison table**: every feature that differs, grouped by category, the same order as the cards; ticks and dashes have text alternatives; sticky header row with tier names and buttons; on mobile an accordion or one tier at a time
+- **Proof**: one or two testimonials or logos close to the decision
+- **FAQ**: payment, contract length, cancellation, refunds, upgrades, invoices, data
+- **Custom needs**: "Need more? Talk to us" with a named person or a short form
 
 ## Mobile
 

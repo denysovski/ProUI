@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | View Transitions API with CSS keyframes | apps, documentation, product sites, any site that wants a calm transition | annnimate.com |
+- **Subtle**: Tools: View Transitions API with CSS keyframes · Use in: apps, documentation, product sites, any site that wants a calm transition · Seen on: annnimate.com
 
 Ready code: [`effects/fx/page-transitions`](../fx/page-transitions/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

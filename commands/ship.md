@@ -1,7 +1,7 @@
 # ProUI ship
 
-Take a finished design to production. Runs the production passes from `workflow/WORKFLOW.md`, then the GitHub
-workflow from `workflow/GITHUB.md`.
+Take a finished design to production. The steps [ready](../workflow/10-ready.md), [last look](../workflow/11-last-look.md) and
+[live](../workflow/12-live.md) of the chain.
 
 - Production and legal pass (`PE`), SEO pass (`SEO`), performance pass (`PF`), security pass (`SEC`).
 - Repository: README, `.gitignore`, `.env.example`, formatter, linter (`GH-01` to `GH-05`).

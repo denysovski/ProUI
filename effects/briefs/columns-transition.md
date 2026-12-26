@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | a cover with column elements, Web Animations or GSAP | fashion, events, portfolios | annnimate.com |
+- **Modern**: Tools: a cover with column elements, Web Animations or GSAP · Use in: fashion, events, portfolios · Seen on: annnimate.com
 
 Ready code: [`effects/fx/page-transitions`](../fx/page-transitions/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

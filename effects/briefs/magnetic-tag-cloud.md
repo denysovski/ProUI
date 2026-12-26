@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP, Draggable | skills, services, topics, playful about pages |
+- **Modern**: Tools: GSAP, Draggable · Use in: skills, services, topics, playful about pages
 
 ## Structure
 

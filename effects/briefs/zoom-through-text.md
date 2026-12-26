@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | pinned section, transform-origin set to a letter gap, scroll scrub | studio intros, launches, chapter openers | annnimate.com |
+- **Immersive**: Tools: pinned section, transform-origin set to a letter gap, scroll scrub · Use in: studio intros, launches, chapter openers · Seen on: annnimate.com
 
 Ready code: [`effects/fx/zoom-text`](../fx/zoom-text/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

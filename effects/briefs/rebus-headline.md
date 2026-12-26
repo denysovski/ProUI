@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | CSS flex-wrap lines, inline images sized in em, optional pop-in | music, events, festivals, playlists, menus, categories, culture sites | festival and playlist posters |
+- **Modern**: Tools: CSS flex-wrap lines, inline images sized in em, optional pop-in · Use in: music, events, festivals, playlists, menus, categories, culture sites · Seen on: festival and playlist posters
 
 Ready code: [`effects/fx/rebus`](../fx/rebus/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

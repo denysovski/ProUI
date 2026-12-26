@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | Web Animations or GSAP, WAI tabs | services, features, rooms, menus | annnimate.com |
+- **Modern**: Tools: Web Animations or GSAP, WAI tabs · Use in: services, features, rooms, menus · Seen on: annnimate.com
 
 Ready code: [`effects/fx/image-tabs`](../fx/image-tabs/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

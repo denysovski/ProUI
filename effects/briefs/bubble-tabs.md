@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | a small packing simulation in JS, Web Animations or GSAP, WAI tabs pattern | services, disciplines, team skills, product categories | annnimate.com |
+- **Modern**: Tools: a small packing simulation in JS, Web Animations or GSAP, WAI tabs pattern · Use in: services, disciplines, team skills, product categories · Seen on: annnimate.com
 
 Ready code: [`effects/fx/bubble-tabs`](../fx/bubble-tabs/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

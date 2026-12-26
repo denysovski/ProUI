@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | View Transitions API (cross-document) with CSS keyframes, or GSAP with SplitText for titles | studios, product sites, case-study navigation | annnimate.com |
+- **Modern**: Tools: View Transitions API (cross-document) with CSS keyframes, or GSAP with SplitText for titles · Use in: studios, product sites, case-study navigation · Seen on: annnimate.com
 
 Ready code: [`effects/fx/page-transitions`](../fx/page-transitions/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

@@ -16,16 +16,14 @@ Load it after the cookie banner's script. Leave an ID empty to switch that tool 
 
 ## Options
 
-| Option | Default | What it is |
-| --- | --- | --- |
-| `ga4` | `''` | GA4 Measurement ID |
-| `clarity` | `''` | Clarity project ID |
-| `consentKey` | `'cookiePreferences'` | localStorage key with `{ "analytics": true }` |
-| `consent` | none | a function returning true or false, instead of `consentKey` |
-| `leadEndpoints` | Formspree, Getform, Web3Forms, `/api/contact` | `fetch` URLs whose OK answer counts as a lead |
-| `sections` | `section[id], [data-track-section], footer` | what `section_time` measures |
-| `cta`, `ctaText` | contact and booking links | which links count as `cta_click` |
-| `banner` | ids `saveCookieBtn`, `allowAllBtn`, `analyticsToggle`, `cookieModalOverlay`, `cookieBtnFixed`, `rejectLabel: 'Reject'` | the banner the kit attaches to |
+- `ga4`: `''` · What it is: GA4 Measurement ID
+- `clarity`: `''` · What it is: Clarity project ID
+- `consentKey`: `'cookiePreferences'` · What it is: localStorage key with `{ "analytics": true }`
+- `consent`: none · What it is: a function returning true or false, instead of `consentKey`
+- `leadEndpoints`: Formspree, Getform, Web3Forms, `/api/contact` · What it is: `fetch` URLs whose OK answer counts as a lead
+- `sections`: `section[id], [data-track-section], footer` · What it is: what `section_time` measures
+- `cta`, `ctaText`: contact and booking links · What it is: which links count as `cta_click`
+- `banner`: ids `saveCookieBtn`, `allowAllBtn`, `analyticsToggle`, `cookieModalOverlay`, `cookieBtnFixed`, `rejectLabel: 'Reject'` · What it is: the banner the kit attaches to
 
 ## In the HTML
 

@@ -10,28 +10,26 @@ for any app with accounts, an API or single sign-on, and always before a profess
 The list follows a post that collected twenty such attacks ([source](#sources)); the explanations, real cases,
 checks and fixes are ProUI's, with the original reports linked.
 
-| ID | Attack | Who is affected | Main defence | Scanner |
-| --- | --- | --- | --- | --- |
-| `AT-90` | HTTP/2 Rapid Reset | anyone serving HTTP/2 themselves | patched server or a CDN in front | no |
-| `AT-91` | Long input truncated by bcrypt (the 52-character username) | bcrypt over more than the password | hash only the password, cap at 72 bytes | yes |
-| `AT-92` | SAML signature wrapping | SAML single sign-on | maintained library, latest version | no |
-| `AT-93` | nOAuth: e-mail claim trusted from a provider | "Log in with Microsoft" and other OAuth | identify by `sub` + issuer, never by e-mail | yes |
-| `AT-94` | GraphQL aliases and batching | GraphQL APIs | cost limits, rate limits per operation | partly |
-| `AT-95` | Two-factor code replay | 2FA with codes | one use per code, attempt limits | no |
-| `AT-96` | ReDoS: a regex that takes forever | regex on user input | safe patterns, input length caps | partly |
-| `AT-97` | JWT algorithm confusion | self-verified JWTs | fixed algorithm list in `verify` | yes |
-| `AT-98` | Request smuggling | own proxies and servers | one HTTP parser, reject ambiguous requests | no |
-| `AT-99` | Cache poisoning and cache deception | sites behind a CDN | cache keys, `Vary`, never cache personal pages | partly |
-| `AT-100` | Spoofed IP header | rate limits, logs, allow-lists | trust only your proxy's header | yes |
-| `AT-101` | Views that bypass row-level security | Supabase and Postgres | `security_invoker = on` | yes |
-| `AT-102` | `Math.random()` tokens | any generated secret | `crypto.getRandomValues`, `randomUUID` | yes |
-| `AT-103` | Timing attack on secret comparison | API keys, webhooks, tokens | constant-time comparison | yes |
-| `AT-104` | Padding oracle | home-made encryption | AEAD (AES-GCM), proven libraries | yes |
-| `AT-105` | Prototype pollution | deep merge of user JSON | no deep merge of input, schema validation | yes |
-| `AT-106` | Server-side template injection | templates built from user text | user text only as data | existing `AT-05` |
-| `AT-107` | XXE: external entities in XML | XML, SVG, DOCX uploads | entities off, no XML parsing of uploads | existing `AT-53` |
-| `AT-108` | WebSocket hijacking | WebSockets with cookie auth | check `Origin`, token on connect | partly |
-| `AT-109` | Unicode usernames and look-alikes | sign-up, usernames, e-mail | normalise once (NFKC), compare canonical forms | partly |
+- `AT-90`: Attack: HTTP/2 Rapid Reset · Who is affected: anyone serving HTTP/2 themselves · Main defence: patched server or a CDN in front · Scanner: no
+- `AT-91`: Attack: Long input truncated by bcrypt (the 52-character username) · Who is affected: bcrypt over more than the password · Main defence: hash only the password, cap at 72 bytes · Scanner: yes
+- `AT-92`: Attack: SAML signature wrapping · Who is affected: SAML single sign-on · Main defence: maintained library, latest version · Scanner: no
+- `AT-93`: Attack: nOAuth: e-mail claim trusted from a provider · Who is affected: "Log in with Microsoft" and other OAuth · Main defence: identify by `sub` + issuer, never by e-mail · Scanner: yes
+- `AT-94`: Attack: GraphQL aliases and batching · Who is affected: GraphQL APIs · Main defence: cost limits, rate limits per operation · Scanner: partly
+- `AT-95`: Attack: Two-factor code replay · Who is affected: 2FA with codes · Main defence: one use per code, attempt limits · Scanner: no
+- `AT-96`: Attack: ReDoS: a regex that takes forever · Who is affected: regex on user input · Main defence: safe patterns, input length caps · Scanner: partly
+- `AT-97`: Attack: JWT algorithm confusion · Who is affected: self-verified JWTs · Main defence: fixed algorithm list in `verify` · Scanner: yes
+- `AT-98`: Attack: Request smuggling · Who is affected: own proxies and servers · Main defence: one HTTP parser, reject ambiguous requests · Scanner: no
+- `AT-99`: Attack: Cache poisoning and cache deception · Who is affected: sites behind a CDN · Main defence: cache keys, `Vary`, never cache personal pages · Scanner: partly
+- `AT-100`: Attack: Spoofed IP header · Who is affected: rate limits, logs, allow-lists · Main defence: trust only your proxy's header · Scanner: yes
+- `AT-101`: Attack: Views that bypass row-level security · Who is affected: Supabase and Postgres · Main defence: `security_invoker = on` · Scanner: yes
+- `AT-102`: Attack: `Math.random()` tokens · Who is affected: any generated secret · Main defence: `crypto.getRandomValues`, `randomUUID` · Scanner: yes
+- `AT-103`: Attack: Timing attack on secret comparison · Who is affected: API keys, webhooks, tokens · Main defence: constant-time comparison · Scanner: yes
+- `AT-104`: Attack: Padding oracle · Who is affected: home-made encryption · Main defence: AEAD (AES-GCM), proven libraries · Scanner: yes
+- `AT-105`: Attack: Prototype pollution · Who is affected: deep merge of user JSON · Main defence: no deep merge of input, schema validation · Scanner: yes
+- `AT-106`: Attack: Server-side template injection · Who is affected: templates built from user text · Main defence: user text only as data · Scanner: existing `AT-05`
+- `AT-107`: Attack: XXE: external entities in XML · Who is affected: XML, SVG, DOCX uploads · Main defence: entities off, no XML parsing of uploads · Scanner: existing `AT-53`
+- `AT-108`: Attack: WebSocket hijacking · Who is affected: WebSockets with cookie auth · Main defence: check `Origin`, token on connect · Scanner: partly
+- `AT-109`: Attack: Unicode usernames and look-alikes · Who is affected: sign-up, usernames, e-mail · Main defence: normalise once (NFKC), compare canonical forms · Scanner: partly
 
 ---
 

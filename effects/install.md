@@ -79,14 +79,12 @@ export function Hero() {
 
 ## Licences
 
-| Source | Licence | What it means |
-| --- | --- | --- |
-| Motion Primitives | MIT | free for any use; the source is saved in `kits/motion-primitives/`; keep the copyright notice |
-| Aceternity UI (free components) | Aceternity licence | free in your own and client projects; do not redistribute or resell the source; Pro blocks need a paid licence |
-| Skiper UI (free components) | Skiper UI terms | free for personal and commercial use with attribution to Skiper UI; Pro components need a licence key |
-| GSAP | GSAP standard licence | free for commercial use, including all plugins, since 3.13 |
-| React Bits | MIT + Commons Clause | free in any website or product, including paid ones; do not sell or redistribute the components themselves |
-| 21st.dev | per component (MIT, Apache-2.0 and others) | check the component page before shipping; keep notices the licence asks for |
+- **Motion Primitives**: Licence: MIT · What it means: free for any use; the source is saved in `kits/motion-primitives/`; keep the copyright notice
+- **Aceternity UI (free components)**: Licence: Aceternity licence · What it means: free in your own and client projects; do not redistribute or resell the source; Pro blocks need a paid licence
+- **Skiper UI (free components)**: Licence: Skiper UI terms · What it means: free for personal and commercial use with attribution to Skiper UI; Pro components need a licence key
+- **GSAP**: Licence: GSAP standard licence · What it means: free for commercial use, including all plugins, since 3.13
+- **React Bits**: Licence: MIT + Commons Clause · What it means: free in any website or product, including paid ones; do not sell or redistribute the components themselves
+- **21st.dev**: Licence: per component (MIT, Apache-2.0 and others) · What it means: check the component page before shipping; keep notices the licence asks for
 
 ## 21st.dev download limits
 

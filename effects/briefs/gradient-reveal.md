@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | 2D canvas (no WebGL), scroll progress | sustainability, wellness, nature brands, a chapter change into a dark section | annnimate.com |
+- **Modern**: Tools: 2D canvas (no WebGL), scroll progress · Use in: sustainability, wellness, nature brands, a chapter change into a dark section · Seen on: annnimate.com
 
 Ready code: [`effects/fx/gradient-reveal`](../fx/gradient-reveal/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Immersive | GSAP, ScrollTrigger | one big word in a campaign or brand page |
+- **Immersive**: Tools: GSAP, ScrollTrigger · Use in: one big word in a campaign or brand page
 
 ## Structure
 

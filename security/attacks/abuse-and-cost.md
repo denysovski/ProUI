@@ -6,18 +6,16 @@ A small app built on paid APIs can be ruined without anyone breaking in: a bot, 
 abusive user runs up the bill. Ten typical ways a vibe-coded app costs thousands, with the cost of the
 example and the fix (after a video by Ryan Naghib, November 2026):
 
-| # | What happens | Example cost | Fix |
-| --- | --- | --- | --- |
-| 1 | The request picks the AI model: `POST /api/chat { model: "gpt-5-pro" }` | 10 000 chats: $45 → $2 700 | the server picks the model, never the request |
-| 2 | A loop or bot loads the paid map: every load past the free tier is billed | 1 000 000 loads: $4 970 | daily quota cap and budget alert at the provider |
-| 3 | "Say hi forever": no limit on how long an AI answer can be | 1 000 long replies: $960 | cap the output tokens of one answer |
-| 4 | Every refresh reads all 20 000 posts from the database | 1.7 billion reads: $518 | paginate (20 at a time) and cache the home page |
-| 5 | "Keep searching until you're 100 % sure": an AI agent calls paid web search in a loop | 1 000 questions × 50 searches: $2 000 | cap tool calls (web searches) per question |
-| 6 | Other sites hotlink your 5 MB hero image from your storage | 5 000 GB egress: $450 | block hotlinking, serve images from a CDN, resize them |
-| 7 | A voice chat left open all night | $23 a night × 30 nights: $691 | cap voice minutes per user per day, idle timeout |
-| 8 | Address autocomplete calls the paid API on every letter | 100 000 bots × 22 letters: $3 033 | wait for 3 letters and debounce, use session tokens |
-| 9 | Your AI endpoint is called from someone else's Discord bot with your key | 150 000 calls a month: $2 025 | check sign-in and origin on every AI call, rate-limit per user |
-| 10 | The same photo is resized on every request | runs forever | resize once, cache the result |
+1. The request picks the AI model: `POST /api/chat { model: "gpt-5-pro" }` · Example cost: 10 000 chats: $45 → $2 700 · Fix: the server picks the model, never the request
+2. A loop or bot loads the paid map: every load past the free tier is billed · Example cost: 1 000 000 loads: $4 970 · Fix: daily quota cap and budget alert at the provider
+3. "Say hi forever": no limit on how long an AI answer can be · Example cost: 1 000 long replies: $960 · Fix: cap the output tokens of one answer
+4. Every refresh reads all 20 000 posts from the database · Example cost: 1.7 billion reads: $518 · Fix: paginate (20 at a time) and cache the home page
+5. "Keep searching until you're 100 % sure": an AI agent calls paid web search in a loop · Example cost: 1 000 questions × 50 searches: $2 000 · Fix: cap tool calls (web searches) per question
+6. Other sites hotlink your 5 MB hero image from your storage · Example cost: 5 000 GB egress: $450 · Fix: block hotlinking, serve images from a CDN, resize them
+7. A voice chat left open all night · Example cost: $23 a night × 30 nights: $691 · Fix: cap voice minutes per user per day, idle timeout
+8. Address autocomplete calls the paid API on every letter · Example cost: 100 000 bots × 22 letters: $3 033 · Fix: wait for 3 letters and debounce, use session tokens
+9. Your AI endpoint is called from someone else's Discord bot with your key · Example cost: 150 000 calls a month: $2 025 · Fix: check sign-in and origin on every AI call, rate-limit per user
+10. The same photo is resized on every request · Example cost: runs forever · Fix: resize once, cache the result
 
 ### AT-70 Unbounded paid API calls
 

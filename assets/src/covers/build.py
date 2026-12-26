@@ -25,7 +25,7 @@ N_BRIEFS = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if
 N_STUDIES = sum(1 for l in open(os.path.join(ROOT, 'inspiration', 'site-studies', 'README.md')) if l.startswith('| ['))
 N_COMMANDS = sum(1 for f in os.listdir(os.path.join(ROOT, 'commands')) if f.endswith('.md') and f != 'README.md')
 N_STYLES = sum(1 for l in open(os.path.join(ROOT, 'style', 'STYLES.md')).read().split('## Modifiers')[0].splitlines() if l.startswith('| `'))
-N_PASSES = sum(1 for l in open(os.path.join(ROOT, 'workflow', 'WORKFLOW.md')) if l.startswith('### Pass:'))
+N_PASSES = sum(1 for f in os.listdir(os.path.join(ROOT, 'workflow')) if f[:2].isdigit())
 
 def ff(name, path, weight='400', extra=''):
     return f"@font-face{{font-family:{name};src:url(file://{NM}/{path}) format('woff2');font-weight:{weight};{extra}}}"
@@ -451,7 +451,7 @@ SKETCH = {
 # (out path, crumb, title, lede, chips, sketch key, frame label)
 COVERS = [
     ('blueprints/cover.jpg', 'blueprints', 'Blueprints', 'How real websites are put together: pages, sections, pricing, contact, footers and legal pages.', ['10 guides', 'Structure', 'Design system'], 'blueprints', 'Landing page · 1440'),
-    ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with six intake rounds and four checkpoints where you decide.', ['6 intake rounds', '4 checkpoints', f'{N_PASSES} passes'], 'workflow', 'Workflow · stages'),
+    ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with six intake rounds and four checkpoints where you decide.', ['6 intake rounds', '4 checkpoints', f'{N_PASSES} steps'], 'workflow', 'Workflow · stages'),
     ('rules/cover.jpg', 'rules', 'Rulebooks', f'{N_BOOKS} rulebooks of Do and Don\'t rules that keep a site looking designed, not generated.', [f'{N_BOOKS} rulebooks', f'{N_RULES} rules', 'IDs you can switch'], 'rules', 'rules / overview'),
     ('effects/cover.jpg', 'effects', 'Effects library', 'Kits, levels and an effect budget, plus catalogues of ready components and motion recipes.', ['4 levels', '7 kits', '133 recipes'], 'effects', 'Motion · kit and budget'),
     ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from page transitions to gooey menus. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),

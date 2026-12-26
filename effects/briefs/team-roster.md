@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | CSS scroll-snap, a filter transition, details or a button-driven overlay | agencies, clubs, schools, companies with teams | annnimate.com |
+- **Subtle**: Tools: CSS scroll-snap, a filter transition, details or a button-driven overlay · Use in: agencies, clubs, schools, companies with teams · Seen on: annnimate.com
 
 No ready code: build it from this brief.
 

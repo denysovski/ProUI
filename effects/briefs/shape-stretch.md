@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | SVG clipPath or clip-path: path() rebuilt per frame, IntersectionObserver or ScrollTrigger | categories, materials, team, product lines | annnimate.com |
+- **Modern**: Tools: SVG clipPath or clip-path: path() rebuilt per frame, IntersectionObserver or ScrollTrigger · Use in: categories, materials, team, product lines · Seen on: annnimate.com
 
 Ready code: [`effects/fx/shape-stretch`](../fx/shape-stretch/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

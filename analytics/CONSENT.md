@@ -12,12 +12,10 @@ a link in the footer to change the choice later.
 
 ## How the kit does it (basic consent mode)
 
-| Moment | What happens |
-| --- | --- |
-| Page loads | `gtag('consent','default')` sets all four types (`ad_storage`, `ad_user_data`, `ad_personalization`, `analytics_storage`) to `denied`. The GA4 and Clarity scripts are **not loaded**. Events are kept in memory only. |
-| Visitor accepts analytics | `analytics_storage` → `granted`, GA4 and Clarity load, `clarity('consentv2', { analytics_Storage: 'granted', ad_Storage: 'denied' })`, events kept on this page are sent. |
-| Visitor rejects | nothing loads, nothing is sent, the memory queue is dropped with the page. |
-| Visitor withdraws later | consent update to `denied`, `ga-disable-<ID>` set, Clarity told `denied`, `_ga*`, `_clck`, `_clsk` cookies removed. |
+- **Page loads**: `gtag('consent','default')` sets all four types (`ad_storage`, `ad_user_data`, `ad_personalization`, `analytics_storage`) to `denied`. The GA4 and Clarity scripts are **not loaded**. Events are kept in memory only.
+- **Visitor accepts analytics**: `analytics_storage` → `granted`, GA4 and Clarity load, `clarity('consentv2', { analytics_Storage: 'granted', ad_Storage: 'denied' })`, events kept on this page are sent.
+- **Visitor rejects**: nothing loads, nothing is sent, the memory queue is dropped with the page.
+- **Visitor withdraws later**: consent update to `denied`, `ga-disable-<ID>` set, Clarity told `denied`, `_ga*`, `_clck`, `_clsk` cookies removed.
 
 **Why basic, not advanced.** In advanced consent mode Google tags load before consent and send cookieless pings so
 GA4 can model the missing visitors. Czech and many EU regulators read "no access to the device before consent"

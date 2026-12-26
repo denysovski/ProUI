@@ -8,33 +8,29 @@ only the analysis is. Use it as the style keyword `MODERN SWISS` at the directio
 
 ## The nine designs
 
-| # | Design | What to learn |
-| --- | --- | --- |
-| 1 | **Sport presentation ("At the speed of ambition", "Discipline. Motion. Result.")** | Thin-weight grotesk headlines set huge and staggered across two lines; one photo split down the middle with half in a cool blue tint; frosted, blurred sport photos as backgrounds; three big words with full stops in a row; tiny paragraphs placed exactly under one column; thin progress marks on the right edge (01, a line, 02); plus-shaped crop marks in the corners. |
-| 2 | **VALTHERA, private wealth** | Uppercase light-weight type in two sizes only: a giant wordmark and medium statements ("SWISS PRECISION. MODERN WEALTH STRATEGY."); a dark mountain world framing a light grey page; one red-orange button; services as ruled accordion rows with a small arrow; investment areas as labels on hairlines beside small photos scattered across the grid. |
-| 3 | **Zenrixa, creative agency** | A dark silhouette cut-out over a pale grey hero, its orange goggles the only colour; the headline fades from black to grey where the figure covers it; a giant wordmark behind the figure with a vertical fade; a glass bar across the bottom with three facts; a sentence in two tones (black, then grey); a row of huge pills spelling "We / Create / → / Future" with one gradient pill; a dotted globe as the only graphic. |
-| 4 | **Sonder House, residences** | Wordmark split in two around the house; uppercase statements staggered across the width ("A PLACE / THAT FEELS / RIGHT" against "/ NOT JUST / A HOUSE" in grey); photos of different sizes scattered on a white grid, each with a two-line uppercase caption; a numbered list where the title is large and the description sits small and right aligned on the same row. |
-| 5 | **SILVA, mountain retreats** | Dark page; a wordmark so large the landscape shows through and around the letters; small white info chips on the photo; centred uppercase chapter titles ("BEYOND REACH"); a three-card carousel with round arrow buttons; a 3D house in the middle of a section with four numbered callout cards around it. |
-| 6 | **Parametric architecture studio** | Pale blue-white page; headlines in two tones (black for the claim, grey for the rest); small outline pill tags on images; big rounded image cards with text on them; a large partnership paragraph instead of a heading; orange used only for one round button and one award mark. |
-| 7 | **Creator portfolio (Framer template)** | A giant cropped word behind a portrait on light grey; the intro is one sentence top left with a white pill and an orange circle button; a small white message card with an avatar on the photo; about text set large with an orange dot label; "78+" as the proof; four cards of work with dates. |
-| 8 | **Elevate, architecture** | Twilight photo with a thin grid overlay; glass navigation pills centred at the top; stats row (50+, 100+, $3.5M) inside the hero; a two-tone statement; a round dark "Learn more" button; logos in grey; three tall cards where the last one is dark and carries the contact action. |
-| 9 | **Nuffo, beach houses** | Huge white lowercase wordmark behind the house, cut by the roof; tiny uppercase meta text in all four corners (place, address, year); a glass caption card on the photo; trusted-by logos; a headline with an inline icon pill; photo cards at staggered heights with thin captions and small numbers. |
+1. **Sport presentation ("At the speed of ambition", "Discipline. Motion. Result.")** · What to learn: Thin-weight grotesk headlines set huge and staggered across two lines; one photo split down the middle with half in a cool blue tint; frosted, blurred sport photos as backgrounds; three big words with full stops in a row; tiny paragraphs placed exactly under one column; thin progress marks on the right edge (01, a line, 02); plus-shaped crop marks in the corners.
+2. **VALTHERA, private wealth** · What to learn: Uppercase light-weight type in two sizes only: a giant wordmark and medium statements ("SWISS PRECISION. MODERN WEALTH STRATEGY."); a dark mountain world framing a light grey page; one red-orange button; services as ruled accordion rows with a small arrow; investment areas as labels on hairlines beside small photos scattered across the grid.
+3. **Zenrixa, creative agency** · What to learn: A dark silhouette cut-out over a pale grey hero, its orange goggles the only colour; the headline fades from black to grey where the figure covers it; a giant wordmark behind the figure with a vertical fade; a glass bar across the bottom with three facts; a sentence in two tones (black, then grey); a row of huge pills spelling "We / Create / → / Future" with one gradient pill; a dotted globe as the only graphic.
+4. **Sonder House, residences** · What to learn: Wordmark split in two around the house; uppercase statements staggered across the width ("A PLACE / THAT FEELS / RIGHT" against "/ NOT JUST / A HOUSE" in grey); photos of different sizes scattered on a white grid, each with a two-line uppercase caption; a numbered list where the title is large and the description sits small and right aligned on the same row.
+5. **SILVA, mountain retreats** · What to learn: Dark page; a wordmark so large the landscape shows through and around the letters; small white info chips on the photo; centred uppercase chapter titles ("BEYOND REACH"); a three-card carousel with round arrow buttons; a 3D house in the middle of a section with four numbered callout cards around it.
+6. **Parametric architecture studio** · What to learn: Pale blue-white page; headlines in two tones (black for the claim, grey for the rest); small outline pill tags on images; big rounded image cards with text on them; a large partnership paragraph instead of a heading; orange used only for one round button and one award mark.
+7. **Creator portfolio (Framer template)** · What to learn: A giant cropped word behind a portrait on light grey; the intro is one sentence top left with a white pill and an orange circle button; a small white message card with an avatar on the photo; about text set large with an orange dot label; "78+" as the proof; four cards of work with dates.
+8. **Elevate, architecture** · What to learn: Twilight photo with a thin grid overlay; glass navigation pills centred at the top; stats row (50+, 100+, $3.5M) inside the hero; a two-tone statement; a round dark "Learn more" button; logos in grey; three tall cards where the last one is dark and carries the contact action.
+9. **Nuffo, beach houses** · What to learn: Huge white lowercase wordmark behind the house, cut by the roof; tiny uppercase meta text in all four corners (place, address, year); a glass caption card on the photo; trusted-by logos; a headline with an inline icon pill; photo cards at staggered heights with thin captions and small numbers.
 
 ## The shared system
 
-| Part | Decision |
-| --- | --- |
-| Type | One grotesk (Inter Tight, Neue Montreal, Helvetica Now, Switzer). Display at weight 300 to 500, never heavy; tracking -0.03 to -0.05 em. Uppercase for statements of up to six words. |
-| Two-tone text | The claim in ink, the continuation in 40 % grey, in the same sentence and size. |
-| Wordmark | One giant word that interacts with the photo: behind the subject, split around it, or with the photo inside it. |
-| Grid | 12 columns, small blocks pinned to columns, lots of empty ground; hairlines, crop marks and tiny meta text show the grid. |
-| Captions | Small uppercase or sentence-case two-line captions under scattered photos, aligned to the photo edge. |
-| Lists | Ruled rows: number, large title, small description right aligned, arrow at the end. |
-| Proof | Big numbers with small labels; avatars with a count; ratings in small glass or white cards on photos. |
-| Buttons | Pills; dark pill with a round arrow chip; round icon buttons for carousels; one warm accent (orange, red-orange) used once. |
-| Colour | Black, white, two greys, the photo, one accent. Dark sections framed by a light page or the reverse. |
-| Surfaces | Glass chips and bars on photos; rounded image cards (16 to 24 px); otherwise flat. |
-| Motion | Slow: words rise, photos settle, wordmarks drift slightly with scroll; carousels slide with ease; nothing bounces. |
+- **Type**: One grotesk (Inter Tight, Neue Montreal, Helvetica Now, Switzer). Display at weight 300 to 500, never heavy; tracking -0.03 to -0.05 em. Uppercase for statements of up to six words.
+- **Two-tone text**: The claim in ink, the continuation in 40 % grey, in the same sentence and size.
+- **Wordmark**: One giant word that interacts with the photo: behind the subject, split around it, or with the photo inside it.
+- **Grid**: 12 columns, small blocks pinned to columns, lots of empty ground; hairlines, crop marks and tiny meta text show the grid.
+- **Captions**: Small uppercase or sentence-case two-line captions under scattered photos, aligned to the photo edge.
+- **Lists**: Ruled rows: number, large title, small description right aligned, arrow at the end.
+- **Proof**: Big numbers with small labels; avatars with a count; ratings in small glass or white cards on photos.
+- **Buttons**: Pills; dark pill with a round arrow chip; round icon buttons for carousels; one warm accent (orange, red-orange) used once.
+- **Colour**: Black, white, two greys, the photo, one accent. Dark sections framed by a light page or the reverse.
+- **Surfaces**: Glass chips and bars on photos; rounded image cards (16 to 24 px); otherwise flat.
+- **Motion**: Slow: words rise, photos settle, wordmarks drift slightly with scroll; carousels slide with ease; nothing bounces.
 
 ## Prompt
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Immersive | GSAP, ScrollTrigger, SplitText | campaign heroes, launches, portfolios with strong photography |
+- **Immersive**: Tools: GSAP, ScrollTrigger, SplitText · Use in: campaign heroes, launches, portfolios with strong photography
 
 ## Structure
 

@@ -18,25 +18,23 @@ lists. Inspiration, never a copy: no text, logos, images or code from these site
 Share of the 56 sites that Details.so captured for each moment. A site is captured for what it does
 unusually well, so this is a map of where these sites put their effort.
 
-| Moment | Share | Reading |
-| --- | --- | --- |
-| Hero | 62 % | the first screen is still the main event |
-| Footer | 46 % | almost half are remembered for the footer: it is designed, not a link dump (`blueprints/footer.md`) |
-| Features / services | 43 % / 18 % | shown as rows, pinned scenes or lists, rarely as three cards |
-| **Preloader** | **38 %** | a short branded intro is normal at this level (`MO-30`) |
-| Portfolio / case study | 29 % / 18 % | work first, big, with little chrome |
-| Pinned scroll | 25 % | one section holds still while its content changes |
-| Page transition | 25 % | moving between pages is a designed moment, not a white flash |
-| Media showcase | 25 % | a photo or video grows, crops or sequences with scroll |
-| Cursor interaction | 23 % | images follow or reveal on hover, mostly on work lists |
-| **Fullscreen navigation** | **23 %** | twice as common as a dropdown (16 %); a drawer 7 % |
-| Card hover | 18 % | one considered hover, not a lift on every card |
-| Parallax / scroll animations | 14 % each | used, but less than people think |
-| Testimonials | 12 % | proof comes from work and numbers, not quote carousels |
-| Stats | 11 % | real numbers, large, few |
-| Stacked scroll | 11 % | cards that stack as you scroll |
-| 3D | 9 % | rare; most of these sites have no 3D at all |
-| Pricing | 5 % | only product sites show it |
+- **Hero**: Share: 62 % · Reading: the first screen is still the main event
+- **Footer**: Share: 46 % · Reading: almost half are remembered for the footer: it is designed, not a link dump (`blueprints/footer.md`)
+- **Features / services**: Share: 43 % / 18 % · Reading: shown as rows, pinned scenes or lists, rarely as three cards
+- **Preloader**: Share: **38 %** · Reading: a short branded intro is normal at this level (`MO-30`)
+- **Portfolio / case study**: Share: 29 % / 18 % · Reading: work first, big, with little chrome
+- **Pinned scroll**: Share: 25 % · Reading: one section holds still while its content changes
+- **Page transition**: Share: 25 % · Reading: moving between pages is a designed moment, not a white flash
+- **Media showcase**: Share: 25 % · Reading: a photo or video grows, crops or sequences with scroll
+- **Cursor interaction**: Share: 23 % · Reading: images follow or reveal on hover, mostly on work lists
+- **Fullscreen navigation**: Share: **23 %** · Reading: twice as common as a dropdown (16 %); a drawer 7 %
+- **Card hover**: Share: 18 % · Reading: one considered hover, not a lift on every card
+- **Parallax / scroll animations**: Share: 14 % each · Reading: used, but less than people think
+- **Testimonials**: Share: 12 % · Reading: proof comes from work and numbers, not quote carousels
+- **Stats**: Share: 11 % · Reading: real numbers, large, few
+- **Stacked scroll**: Share: 11 % · Reading: cards that stack as you scroll
+- **3D**: Share: 9 % · Reading: rare; most of these sites have no 3D at all
+- **Pricing**: Share: 5 % · Reading: only product sites show it
 
 **The lesson:** what sets these sites apart is not effects in every section. It is five moments done with
 care: the **intro**, the **first screen**, the **menu**, the **move between pages** and the **footer**. In
@@ -167,14 +165,12 @@ in three places becomes the brand.
 
 ## 5. Home page orders that work
 
-| Kind | Order |
-| --- | --- |
-| Food brand | order bar → hero (video + one line + order) → who/what/where → menu highlights → full menu → social gallery → jobs → franchise → footer |
-| Studio | (preloader) → hero (3 words + work image) → one mission sentence → selected work (4–6) → reel or approach → contact invitation → designed footer |
-| Architecture | hero slideshow → intro statement → featured projects → expertise → client words → news → contact with office hours → footer with map |
-| Industrial / corporate | hero with progress → 3–4 statements → impact numbers → company facts → timeline → leader quote → partner CTA → big footer |
-| SaaS tool | (preloader) → hero → what you start with → how it works (pinned) → capabilities → AI/integrations → plans → closing CTA → footer |
-| Media / production | percentage loader → reel → clients → story scene → team → press → three named doors (contact, pitch, apply) → footer |
+- **Food brand**: order bar → hero (video + one line + order) → who/what/where → menu highlights → full menu → social gallery → jobs → franchise → footer
+- **Studio**: (preloader) → hero (3 words + work image) → one mission sentence → selected work (4–6) → reel or approach → contact invitation → designed footer
+- **Architecture**: hero slideshow → intro statement → featured projects → expertise → client words → news → contact with office hours → footer with map
+- **Industrial / corporate**: hero with progress → 3–4 statements → impact numbers → company facts → timeline → leader quote → partner CTA → big footer
+- **SaaS tool**: (preloader) → hero → what you start with → how it works (pinned) → capabilities → AI/integrations → plans → closing CTA → footer
+- **Media / production**: percentage loader → reel → clients → story scene → team → press → three named doors (contact, pitch, apply) → footer
 
 ## 6. Spacing and layout
 
@@ -193,17 +189,15 @@ match what the captured moments show, and they agree with `LY-07` and `LY-24`.
 
 ## 7. Motion: timing and how it is staged
 
-| Moment | Duration | Curve | Notes |
-| --- | --- | --- | --- |
-| Preloader | 1.2–2.5 s total, only on the first visit | expo out for the exit | a counter or one line of brand copy; the logo can travel into the header; the page stays usable (`MO-26`, `MO-30`) |
-| Page transition | 0.6–1.0 s (out 0.35–0.5, in 0.45–0.6) | quart in-out `0.77,0,0.175,1` | a colour panel or the clicked image grows into the next page; respect reduced motion (`MO-21`) |
-| Fullscreen menu | open 0.6–0.8 s, links stagger 0.04–0.08 s | expo out `0.19,1,0.22,1` | the panel wipes in like the page transition; links rise from a mask |
-| Headline reveal | 0.8–1.2 s per line, lines stagger 0.06–0.1 s | expo or quint out | mask the line with room for descenders (`TY-29`) |
-| Section reveal | 0.6–0.9 s, once | quart out | opacity plus 16–40 px rise; never repeat on scroll back |
-| Pinned scene | as long as 1–2 screens of scroll | linear to scroll | one pinned section per page is plenty |
-| Hover (rows, cards, cursor image) | 0.25–0.45 s | quint out | image follows the cursor with a lag of about 0.1–0.2 s |
-| Buttons | 0.15–0.25 s | standard `0.4,0,0.2,1` | instant feedback (`IN`) |
-| Smooth scroll | lerp about 0.1 (Lenis) | | never hijack, keep native keys and anchors (`MO-24`) |
+- **Preloader**: Duration: 1.2–2.5 s total, only on the first visit · Curve: expo out for the exit · Notes: a counter or one line of brand copy; the logo can travel into the header; the page stays usable (`MO-26`, `MO-30`)
+- **Page transition**: Duration: 0.6–1.0 s (out 0.35–0.5, in 0.45–0.6) · Curve: quart in-out `0.77,0,0.175,1` · Notes: a colour panel or the clicked image grows into the next page; respect reduced motion (`MO-21`)
+- **Fullscreen menu**: Duration: open 0.6–0.8 s, links stagger 0.04–0.08 s · Curve: expo out `0.19,1,0.22,1` · Notes: the panel wipes in like the page transition; links rise from a mask
+- **Headline reveal**: Duration: 0.8–1.2 s per line, lines stagger 0.06–0.1 s · Curve: expo or quint out · Notes: mask the line with room for descenders (`TY-29`)
+- **Section reveal**: Duration: 0.6–0.9 s, once · Curve: quart out · Notes: opacity plus 16–40 px rise; never repeat on scroll back
+- **Pinned scene**: Duration: as long as 1–2 screens of scroll · Curve: linear to scroll · Notes: one pinned section per page is plenty
+- **Hover (rows, cards, cursor image)**: Duration: 0.25–0.45 s · Curve: quint out · Notes: image follows the cursor with a lag of about 0.1–0.2 s
+- **Buttons**: Duration: 0.15–0.25 s · Curve: standard `0.4,0,0.2,1` · Notes: instant feedback (`IN`)
+- **Smooth scroll**: Duration: lerp about 0.1 (Lenis) · Notes: never hijack, keep native keys and anchors (`MO-24`)
 
 **Staging:** one thing moves at a time. The hero animates first, the header after it, the rest of the page
 only when scrolled to. Loops are limited to a hero video, a ticker or a clock.

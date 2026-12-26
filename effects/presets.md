@@ -6,35 +6,31 @@
 
 ## By style keyword
 
-| Style keyword | Background or hero | Text | Interaction | Level needed |
-| --- | --- | --- | --- | --- |
-| BLACK COAL | React Bits `DarkVeil`, `Silk`, `Threads` | `BlurText`, `SplitText` | `Magnet` on one button (no `SpotlightCard`, `SL-34`) | Modern |
-| LIGHT BEAM | `LightRays`, `Beams`, `LightPillar` | `ShinyText` | `StarBorder` on the primary button | Modern |
-| VOID PARTICLES | `Particles`, `Antigravity`, `Galaxy`; 21st Aether Vortex, Orb Flow Background | `DecryptedText` | `ClickSpark` | Modern or Immersive |
-| CHROME OBJECT | `MetallicPaint`, `LiquidChrome`; 21st Spline Scene, Lycoris Specimen, Liquid Metal | `SplitText` | `TiltedCard`, `GlareHover` | Immersive 3D |
-| DITHER GRAIN | `Dither`, `PixelBlast`, `Grainient`; 21st Dither Helix Carousel, ASCII Turntable | `AsciiText`, `DecryptedText` | `PixelCard` | Modern |
-| SWISS MINIMAL | none | `SplitText` on the headline only | `Magnet` on the main button | Subtle |
-| MEGA TYPE | none or `Noise` | `TextPressure`, `VariableProximity`, `ScrollVelocity` | none | Modern |
-| EDITORIAL CREAM | none | `ScrollReveal`, `GradualBlur` | `FadeContent` | Subtle |
-| GALLERY CLASSIC | none | `BlurText` | `Masonry`, `CircularGallery` | Subtle or Modern |
-| POSTER COLLAGE | `Noise` | `FallingText` | `BounceCards`, `StickerPeel` | Modern |
-| NOIR PORTRAIT | `Noise` | `BlurText` | `ShapeBlur` on images | Subtle |
-| CONCRETE LIME | one scroll-driven R3F scene on the first screen (white clay, `PF-34`), nothing elsewhere | `SplitText` masked line reveals | [Petal loader](fx/petal-loader/), [Filter swap](fx/filter-swap/), magnetic labels | Immersive 3D on the first screen, Subtle below |
-| PRODUCT CLEAN | `SoftAurora` at low intensity | `CountUp` for real numbers | 21st 3D Stacked Website Cards Scroll, `ModelViewer` | Modern |
-| PLAYFUL POP | `Ballpit` | `Shuffle`, `RotatingText` | `BounceCards`, `ClickSpark`, `Dock` | Modern |
-| RED SIGNAL | `ColorBends` in the accent | `GlitchText` sparingly | `ElectricBorder` on one element | Modern |
+- **BLACK COAL**: Background or hero: React Bits `DarkVeil`, `Silk`, `Threads` · Text: `BlurText`, `SplitText` · Interaction: `Magnet` on one button (no `SpotlightCard`, `SL-34`) · Level needed: Modern
+- **LIGHT BEAM**: Background or hero: `LightRays`, `Beams`, `LightPillar` · Text: `ShinyText` · Interaction: `StarBorder` on the primary button · Level needed: Modern
+- **VOID PARTICLES**: Background or hero: `Particles`, `Antigravity`, `Galaxy`; 21st Aether Vortex, Orb Flow Background · Text: `DecryptedText` · Interaction: `ClickSpark` · Level needed: Modern or Immersive
+- **CHROME OBJECT**: Background or hero: `MetallicPaint`, `LiquidChrome`; 21st Spline Scene, Lycoris Specimen, Liquid Metal · Text: `SplitText` · Interaction: `TiltedCard`, `GlareHover` · Level needed: Immersive 3D
+- **DITHER GRAIN**: Background or hero: `Dither`, `PixelBlast`, `Grainient`; 21st Dither Helix Carousel, ASCII Turntable · Text: `AsciiText`, `DecryptedText` · Interaction: `PixelCard` · Level needed: Modern
+- **SWISS MINIMAL**: Background or hero: none · Text: `SplitText` on the headline only · Interaction: `Magnet` on the main button · Level needed: Subtle
+- **MEGA TYPE**: Background or hero: none or `Noise` · Text: `TextPressure`, `VariableProximity`, `ScrollVelocity` · Interaction: none · Level needed: Modern
+- **EDITORIAL CREAM**: Background or hero: none · Text: `ScrollReveal`, `GradualBlur` · Interaction: `FadeContent` · Level needed: Subtle
+- **GALLERY CLASSIC**: Background or hero: none · Text: `BlurText` · Interaction: `Masonry`, `CircularGallery` · Level needed: Subtle or Modern
+- **POSTER COLLAGE**: Background or hero: `Noise` · Text: `FallingText` · Interaction: `BounceCards`, `StickerPeel` · Level needed: Modern
+- **NOIR PORTRAIT**: Background or hero: `Noise` · Text: `BlurText` · Interaction: `ShapeBlur` on images · Level needed: Subtle
+- **CONCRETE LIME**: Background or hero: one scroll-driven R3F scene on the first screen (white clay, `PF-34`), nothing elsewhere · Text: `SplitText` masked line reveals · Interaction: [Petal loader](fx/petal-loader/), [Filter swap](fx/filter-swap/), magnetic labels · Level needed: Immersive 3D on the first screen, Subtle below
+- **PRODUCT CLEAN**: Background or hero: `SoftAurora` at low intensity · Text: `CountUp` for real numbers · Interaction: 21st 3D Stacked Website Cards Scroll, `ModelViewer` · Level needed: Modern
+- **PLAYFUL POP**: Background or hero: `Ballpit` · Text: `Shuffle`, `RotatingText` · Interaction: `BounceCards`, `ClickSpark`, `Dock` · Level needed: Modern
+- **RED SIGNAL**: Background or hero: `ColorBends` in the accent · Text: `GlitchText` sparingly · Interaction: `ElectricBorder` on one element · Level needed: Modern
 
 ## By request
 
-| The user says | Start with |
-| --- | --- |
-| "modern web" | Modern level: one shader background in the hero (`Silk`, `DarkVeil`, `LiquidEther`), an animated headline (`SplitText`), one interactive section (`MagicBento`, `CardSwap` or a 21st 3D carousel) |
-| "web with 3D effects" | Immersive 3D level: a 3D hero (21st Spline Scene, Orbit Delivery Hero, Geometric Orb or React Bits `Orb`, `CrystalizedBall`), one 3D gallery (`DomeGallery`, `InfiniteMenu`, 21st Coverflow Carousel, Formation), a scroll-driven sequence (21st Scroll Stacking Cards, Domino Scroll Image Gallery) |
-| "gradients" | Modern level with a gradient background (`Grainient`, `SoftAurora`, `Aurora`, `GradientWaves`) restyled to the palette, plus the `GR` rules |
-| "globe", "global company" | 21st COBE Globe, Globe CDN, Globe Flights or Country Flags Globe, with real locations only |
-| "AI product", "voice assistant" | React Bits `Orb`; 21st Orb (ElevenLabs), Agentic Factory |
-| "clean, classic, no effects" | None level; no catalogue components |
-| "old-school", "retro", "Y2K" | `FaultyTerminal`, `AsciiText`, `PixelTransition`, `Dither`; keep content readable and fast |
+- **"modern web"**: Modern level: one shader background in the hero (`Silk`, `DarkVeil`, `LiquidEther`), an animated headline (`SplitText`), one interactive section (`MagicBento`, `CardSwap` or a 21st 3D carousel)
+- **"web with 3D effects"**: Immersive 3D level: a 3D hero (21st Spline Scene, Orbit Delivery Hero, Geometric Orb or React Bits `Orb`, `CrystalizedBall`), one 3D gallery (`DomeGallery`, `InfiniteMenu`, 21st Coverflow Carousel, Formation), a scroll-driven sequence (21st Scroll Stacking Cards, Domino Scroll Image Gallery)
+- **"gradients"**: Modern level with a gradient background (`Grainient`, `SoftAurora`, `Aurora`, `GradientWaves`) restyled to the palette, plus the `GR` rules
+- **"globe", "global company"**: 21st COBE Globe, Globe CDN, Globe Flights or Country Flags Globe, with real locations only
+- **"AI product", "voice assistant"**: React Bits `Orb`; 21st Orb (ElevenLabs), Agentic Factory
+- **"clean, classic, no effects"**: None level; no catalogue components
+- **"old-school", "retro", "Y2K"**: `FaultyTerminal`, `AsciiText`, `PixelTransition`, `Dither`; keep content readable and fast
 
 ## Rules for every preset
 

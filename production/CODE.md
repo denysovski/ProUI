@@ -13,13 +13,11 @@ studying five open skill sets for coding agents. They are credited at the end; n
    and pick one, or ask.
 3. **Climb the ladder and stop at the first rung that works** (`CQ-03`):
 
-| Rung | Question |
-| --- | --- |
-| 1 | Does this need to exist at all? |
-| 2 | Does the platform already do it (HTML, CSS, the browser, the framework)? |
-| 3 | Does the project already have it? |
-| 4 | Is there a small, well-kept library? |
-| 5 | Only then: write it, in the fewest lines that stay readable. |
+1. Does this need to exist at all?
+2. Does the platform already do it (HTML, CSS, the browser, the framework)?
+3. Does the project already have it?
+4. Is there a small, well-kept library?
+5. write it, in the fewest lines that stay readable.
 
 ## While writing
 
@@ -49,12 +47,10 @@ The [cleanup pass](CLEANUP.md) then removes what the project collected along the
 
 ## Inspired by
 
-| Skill set | Author | What ProUI took as inspiration |
-| --- | --- | --- |
-| [Ponytail](https://github.com/DietrichGebert/ponytail) | Dietrich Gebert | the ladder: stop at the first rung, cut code in half |
-| [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | Forrest Chang, from Andrej Karpathy's notes | think before coding, simplicity, surgical changes, goal-driven work |
-| [skills](https://github.com/mattpocock/skills) | Matt Pocock | interview before building, vertical slices, tests where they matter |
-| [Impeccable](https://github.com/pbakaus/impeccable) | Paul Bakaus | UI taste: reviewing generated interfaces like a designer |
-| [Condom](https://github.com/murphyaidanbusiness-ux/condom) | murphyaidanbusiness-ux | security review of agent-written code before it ships |
+- [Ponytail](https://github.com/DietrichGebert/ponytail): Author: Dietrich Gebert · What ProUI took as inspiration: the ladder: stop at the first rung, cut code in half
+- [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills): Author: Forrest Chang, from Andrej Karpathy's notes · What ProUI took as inspiration: think before coding, simplicity, surgical changes, goal-driven work
+- [skills](https://github.com/mattpocock/skills): Author: Matt Pocock · What ProUI took as inspiration: interview before building, vertical slices, tests where they matter
+- [Impeccable](https://github.com/pbakaus/impeccable): Author: Paul Bakaus · What ProUI took as inspiration: UI taste: reviewing generated interfaces like a designer
+- [Condom](https://github.com/murphyaidanbusiness-ux/condom): Author: murphyaidanbusiness-ux · What ProUI took as inspiration: security review of agent-written code before it ships
 
 Check each project's licence before reusing anything from it; ProUI links to them and wrote its own rules.

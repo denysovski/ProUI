@@ -10,11 +10,9 @@ it is an account takeover: the classic mistake is finding the user by e-mail (`A
 
 Ask for as little as possible. For a login with a display name, the scopes are **`openid profile`**:
 
-| You get | Claim | Use it for |
-| --- | --- | --- |
-| A stable user ID | `sub` | **the only key** for the account, together with the issuer |
-| The name | `name` (and `given_name`) | a default display name the user can change |
-| A photo | `picture` | optional avatar |
+- **A stable user ID**: Claim: `sub` · Use it for: **the only key** for the account, together with the issuer
+- **The name**: Claim: `name` (and `given_name`) · Use it for: a default display name the user can change
+- **A photo**: Claim: `picture` · Use it for: optional avatar
 
 Google has no nickname. Ask for it once, on the first sign-in, with the Google name pre-filled; the user can change
 it. Leave out the `email` scope unless the site must send e-mails; if you ask for it, it is contact data, never the

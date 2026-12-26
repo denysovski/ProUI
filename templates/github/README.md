@@ -6,20 +6,18 @@
 
 ## The files
 
-| Template | Copy to | Does |
-| --- | --- | --- |
-| `workflows/ci.yml` | `.github/workflows/ci.yml` | install, lint, type-check, test, build on every push and PR (`GH-10`) |
-| `workflows/quality.yml` | `.github/workflows/quality.yml` | Lighthouse CI budgets, axe accessibility check, link check, ProUI scan (`GH-11`) |
-| `workflows/pages.yml` | `.github/workflows/pages.yml` | deploy `dist/` to GitHub Pages from `main` (`GH-13`); skip if the host is Vercel, Netlify or Cloudflare |
-| `lighthouserc.json` | `lighthouserc.json` | score budgets for Lighthouse CI |
-| `dependabot.yml` | `.github/dependabot.yml` | weekly npm and Actions updates (`GH-14`) |
-| `release.yml` | `.github/release.yml` | categories for generated release notes (`GH-15`) |
-| `pull_request_template.md` | `.github/pull_request_template.md` | PR checklist (`GH-08`) |
-| `ISSUE_TEMPLATE/*` | `.github/ISSUE_TEMPLATE/` | bug and feature templates (`GH-16`) |
-| `gitignore.template` | `.gitignore` | `GH-03` |
-| `editorconfig.template` | `.editorconfig` | `GH-05` |
-| `env.example.template` | `.env.example` | `GH-04` |
-| `security.txt.template` | `public/.well-known/security.txt` | `SEC-18` |
+- `workflows/ci.yml`: Copy to: `.github/workflows/ci.yml` · Does: install, lint, type-check, test, build on every push and PR (`GH-10`)
+- `workflows/quality.yml`: Copy to: `.github/workflows/quality.yml` · Does: Lighthouse CI budgets, axe accessibility check, link check, ProUI scan (`GH-11`)
+- `workflows/pages.yml`: Copy to: `.github/workflows/pages.yml` · Does: deploy `dist/` to GitHub Pages from `main` (`GH-13`); skip if the host is Vercel, Netlify or Cloudflare
+- `lighthouserc.json`: Copy to: `lighthouserc.json` · Does: score budgets for Lighthouse CI
+- `dependabot.yml`: Copy to: `.github/dependabot.yml` · Does: weekly npm and Actions updates (`GH-14`)
+- `release.yml`: Copy to: `.github/release.yml` · Does: categories for generated release notes (`GH-15`)
+- `pull_request_template.md`: Copy to: `.github/pull_request_template.md` · Does: PR checklist (`GH-08`)
+- `ISSUE_TEMPLATE/*`: Copy to: `.github/ISSUE_TEMPLATE/` · Does: bug and feature templates (`GH-16`)
+- `gitignore.template`: Copy to: `.gitignore` · Does: `GH-03`
+- `editorconfig.template`: Copy to: `.editorconfig` · Does: `GH-05`
+- `env.example.template`: Copy to: `.env.example` · Does: `GH-04`
+- `security.txt.template`: Copy to: `public/.well-known/security.txt` · Does: `SEC-18`
 
 ## Before you copy
 

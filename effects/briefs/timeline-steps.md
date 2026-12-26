@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | sticky CSS, IntersectionObserver, clip-path transitions | process, how it works, onboarding, product tours | annnimate.com |
+- **Subtle**: Tools: sticky CSS, IntersectionObserver, clip-path transitions · Use in: process, how it works, onboarding, product tours · Seen on: annnimate.com
 
 Ready code: [`effects/fx/timeline-steps`](../fx/timeline-steps/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

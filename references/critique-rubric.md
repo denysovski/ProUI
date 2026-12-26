@@ -45,11 +45,9 @@ Pick two or three that fit, plus one derived from `PRODUCT.md`.
 
 ## Severity
 
-| Level | Meaning | When to fix |
-| --- | --- | --- |
-| P0 | blocks the task | now |
-| P1 | major difficulty or confusion | before release |
-| P2 | annoyance with a workaround | next pass |
-| P3 | polish | when time allows |
+- **P0**: blocks the task · When to fix: now
+- **P1**: major difficulty or confusion · When to fix: before release
+- **P2**: annoyance with a workaround · When to fix: next pass
+- **P3**: polish · When to fix: when time allows
 
 If unsure between two levels: would a user contact support about it? If yes, it is at least P1.

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | native <dialog>, FLIP with shared ids (GSAP Flip, Motion layoutId or plain WAAPI) | product cards, team members, case studies, recipes | annnimate.com |
+- **Subtle**: Tools: native <dialog>, FLIP with shared ids (GSAP Flip, Motion layoutId or plain WAAPI) · Use in: product cards, team members, case studies, recipes · Seen on: annnimate.com
 
 Ready code: [`effects/fx/morph`](../fx/morph/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

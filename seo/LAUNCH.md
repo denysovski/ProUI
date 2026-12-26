@@ -27,18 +27,16 @@ custom domain is what matters.
 
 ## The launch list
 
-| Step | How | Rule |
-| --- | --- | --- |
-| 1. Domain bought and connected | at a registrar (Cloudflare, Porkbun, Namecheap, or a local one like Wedos or Forpsi for `.cz`); DNS to the host | `SEO-30` |
-| 2. HTTPS and one canonical address | `https://` with or without `www`, the other one redirects with 301 | `SEO-14`, `SEO-04` |
-| 3. Staging blocked, production open | remove `noindex` and `Disallow: /` from production; keep previews private (`SEC-42`) | `SEO-03` |
-| 4. Sitemap and robots.txt | `/sitemap.xml` listed in `/robots.txt` | `SEO-01`, `SEO-02` |
-| 5. Google Search Console | add a Domain property (DNS record), submit the sitemap, inspect the home page and request indexing | `SEO-15`, `SEO-31` |
-| 6. Bing Webmaster Tools | import from Search Console in one click, submit the sitemap; Bing also feeds ChatGPT search, DuckDuckGo and Copilot | `SEO-31` |
-| 7. Google Business Profile | for any business with a place or a service area: same name, address and phone as on the site, real photos, categories | `SEO-32`, `SEO-23` |
-| 8. First links | the company's own profiles (LinkedIn, Instagram, GitHub), directories of your field, partners, suppliers, a local chamber or association | `SEO-34` |
-| 9. Analytics without slowing the site | a light, privacy-friendly tool (Plausible, Umami, Fathom) or GA4 with consent | `PE`, `PF` rules |
-| 10. llms.txt | a short summary of the site for AI tools | `SEO-16` |
+- **1. Domain bought and connected**: at a registrar (Cloudflare, Porkbun, Namecheap, or a local one like Wedos or Forpsi for `.cz`); DNS to the host · Rule: `SEO-30`
+- **2. HTTPS and one canonical address**: `https://` with or without `www`, the other one redirects with 301 · Rule: `SEO-14`, `SEO-04`
+- **3. Staging blocked, production open**: remove `noindex` and `Disallow: /` from production; keep previews private (`SEC-42`) · Rule: `SEO-03`
+- **4. Sitemap and robots.txt**: `/sitemap.xml` listed in `/robots.txt` · Rule: `SEO-01`, `SEO-02`
+- **5. Google Search Console**: add a Domain property (DNS record), submit the sitemap, inspect the home page and request indexing · Rule: `SEO-15`, `SEO-31`
+- **6. Bing Webmaster Tools**: import from Search Console in one click, submit the sitemap; Bing also feeds ChatGPT search, DuckDuckGo and Copilot · Rule: `SEO-31`
+- **7. Google Business Profile**: for any business with a place or a service area: same name, address and phone as on the site, real photos, categories · Rule: `SEO-32`, `SEO-23`
+- **8. First links**: the company's own profiles (LinkedIn, Instagram, GitHub), directories of your field, partners, suppliers, a local chamber or association · Rule: `SEO-34`
+- **9. Analytics without slowing the site**: a light, privacy-friendly tool (Plausible, Umami, Fathom) or GA4 with consent · Rule: `PE`, `PF` rules
+- **10. llms.txt**: a short summary of the site for AI tools · Rule: `SEO-16`
 
 ## The first 90 days
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP, ScrollTrigger | hero lines like "We design ___", services, audiences |
+- **Modern**: Tools: GSAP, ScrollTrigger · Use in: hero lines like "We design ___", services, audiences
 
 ## Structure
 

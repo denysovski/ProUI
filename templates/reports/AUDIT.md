@@ -2,14 +2,12 @@
 
 Date: <!-- yyyy-mm-dd --> · Tools: Lighthouse, axe, proui-scan, manual keyboard and zoom checks
 
-| Dimension | Score 0–4 | Key finding |
-| --- | --- | --- |
-| Accessibility | | |
-| Performance | | |
-| Theming | | |
-| Responsive | | |
-| Integrity (slop, drift, placeholders) | | |
-| **Total** | **/20** | **band** |
+- Accessibility: score 0–4: · key finding:
+- Performance: score 0–4: · key finding:
+- Theming: score 0–4: · key finding:
+- Responsive: score 0–4: · key finding:
+- Integrity (slop, drift, placeholders): score 0–4: · key finding:
+- **Total**: Score 0–4: **/20** · Key finding: **band**
 
 ## Integrity verdict
 
@@ -17,9 +15,7 @@ Date: <!-- yyyy-mm-dd --> · Tools: Lighthouse, axe, proui-scan, manual keyboard
 
 ## Production, SEO, security, GitHub
 
-| Rule | Status | Note |
-| --- | --- | --- |
-| PE-01 | pass / fail / n/a | |
+- **PE-01**: Status: pass / fail / n/a
 
 ## Fix list
 

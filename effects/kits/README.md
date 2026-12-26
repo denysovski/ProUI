@@ -4,8 +4,6 @@
 
 **Third-party component code that ProUI ships with its licence.**
 
-| Kit | Licence | Catalogue |
-| --- | --- | --- |
-| [motion-primitives/](motion-primitives/) | MIT, by ibelick | [motion-primitives.md](../catalog/motion-primitives.md) |
+- [motion-primitives/](motion-primitives/): Licence: MIT, by ibelick · Catalogue: [motion-primitives.md](../catalog/motion-primitives.md)
 
 Everything else is linked and installed from its author ([toolkit/ui-libraries.md](../../toolkit/ui-libraries.md)).

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP | launch dates, scores, departures, playful headlines |
+- **Modern**: Tools: GSAP · Use in: launch dates, scores, departures, playful headlines
 
 ## Structure
 

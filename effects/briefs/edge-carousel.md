@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | three.js or OGL: render the row to a texture, a post-process shader bends the edges; GSAP for drift and drag | product ranges, records, flavours, avatars | annnimate.com |
+- **Immersive**: Tools: three.js or OGL: render the row to a texture, a post-process shader bends the edges; GSAP for drift and drag · Use in: product ranges, records, flavours, avatars · Seen on: annnimate.com
 
 No ready code: build it from this brief.
 

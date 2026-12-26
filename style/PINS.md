@@ -2,16 +2,14 @@
 
 All 878 classified pins from my `web-design` board (of the 878 that Pinterest loads), grouped by theme and newest first. Links only: the images belong to their authors and are not copied into this repository.
 
-| Theme | Pins |
-| --- | --- |
-| Clean product and app UI | 227 |
-| Dark tech and SaaS | 182 |
-| Fashion, streetwear and creative studios | 154 |
-| Editorial, architecture and interiors | 133 |
-| Playful colourful | 77 |
-| Poster, collage and brutalist | 38 |
-| Abstract 3D, particles and dither | 35 |
-| Art, gallery and culture | 32 |
+- **Clean product and app UI**: 227
+- **Dark tech and SaaS**: 182
+- **Fashion, streetwear and creative studios**: 154
+- **Editorial, architecture and interiors**: 133
+- **Playful colourful**: 77
+- **Poster, collage and brutalist**: 38
+- **Abstract 3D, particles and dither**: 35
+- **Art, gallery and culture**: 32
 
 ## Clean product and app UI (227)
 

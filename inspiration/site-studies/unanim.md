@@ -21,25 +21,21 @@ is the brand.
 
 ## Type
 
-| What | Value |
-| --- | --- |
-| Family | **Saans** (Displaay Type Foundry), self-hosted woff2 |
-| Weights | 400 Regular and 500 Medium. Nothing heavier anywhere, not even the giant wordmark |
-| Fallback | `sans-serif` |
-| Smoothing | `-webkit-font-smoothing: auto` on small UI text (it keeps small Saans crisp on Mac) |
-| Tracking | slightly negative everywhere: about −0.007 em on UI, −0.0128 em on the 711 px wordmark |
+- **Family**: **Saans** (Displaay Type Foundry), self-hosted woff2
+- **Weights**: 400 Regular and 500 Medium. Nothing heavier anywhere, not even the giant wordmark
+- **Fallback**: `sans-serif`
+- **Smoothing**: `-webkit-font-smoothing: auto` on small UI text (it keeps small Saans crisp on Mac)
+- **Tracking**: slightly negative everywhere: about −0.007 em on UI, −0.0128 em on the 711 px wordmark
 
 The scale, measured at 1440 px:
 
-| Role | Size / line height | Weight | Where |
-| --- | --- | --- | --- |
-| Giant wordmark | 711 px / 726 px | 400 | "US." and "unanim.studio" across the full width, cropped by the viewport |
-| Statement | about 48 px / 1.05 | 400 | "Guided by our unique vision…", first line indented |
-| Menu links | 17 px / 15 px | 500 | inside the dock menu |
-| Body and button | 15.2 px / 22.9 px | 400 | "Book a call" card, paragraphs |
-| Project caption | 14 px / 18.9 px | 500 name, 400 services | under each work tile |
-| Small UI | 13 px / 15 px | 500 | header labels, "Dedicated to Purpose—driven Digital" |
-| Micro | 12 px / 11.3 px | 400 | "1 slot left for Nov.", copyright |
+- **Giant wordmark**: Size / line height: 711 px / 726 px · Weight: 400 · Where: "US." and "unanim.studio" across the full width, cropped by the viewport
+- **Statement**: Size / line height: about 48 px / 1.05 · Weight: 400 · Where: "Guided by our unique vision…", first line indented
+- **Menu links**: Size / line height: 17 px / 15 px · Weight: 500 · Where: inside the dock menu
+- **Body and button**: Size / line height: 15.2 px / 22.9 px · Weight: 400 · Where: "Book a call" card, paragraphs
+- **Project caption**: Size / line height: 14 px / 18.9 px · Weight: 500 name, 400 services · Where: under each work tile
+- **Small UI**: Size / line height: 13 px / 15 px · Weight: 500 · Where: header labels, "Dedicated to Purpose—driven Digital"
+- **Micro**: Size / line height: 12 px / 11.3 px · Weight: 400 · Where: "1 slot left for Nov.", copyright
 
 Lessons:
 
@@ -55,15 +51,13 @@ Saans is a commercial font. Free fonts that give the same feel are listed in
 
 ## Colour
 
-| Token | Value | Use |
-| --- | --- | --- |
-| `--bg` | `#ffffff` | page |
-| `--ink` | `#000000` | text, closing section, footer |
-| `--bar` | `#1e1e1e` | the dock bar, the booking card |
-| `--glass` | `rgba(30,30,30,.30)` + `blur(40px) saturate(1.2)` | the opened menu panel |
-| `--stroke` | `1px solid #ffffff3d` | hairlines on dark |
-| `--veil` | `rgba(0,0,0,.35)` | behind the open menu |
-| red | a warm vermilion, close to `#e8401c` | only in photography and the social identity (US©24, US©26 posters), never as a UI colour |
+- `--bg`: `#ffffff` · Use: page
+- `--ink`: `#000000` · Use: text, closing section, footer
+- `--bar`: `#1e1e1e` · Use: the dock bar, the booking card
+- `--glass`: `rgba(30,30,30,.30)` + `blur(40px) saturate(1.2)` · Use: the opened menu panel
+- `--stroke`: `1px solid #ffffff3d` · Use: hairlines on dark
+- `--veil`: `rgba(0,0,0,.35)` · Use: behind the open menu
+- **red**: a warm vermilion, close to `#e8401c` · Use: only in photography and the social identity (US©24, US©26 posters), never as a UI colour
 
 The site itself is black and white; the colour comes from the photographs. That is why the red works
 so hard when it appears: it is the background of a portrait, not a button.

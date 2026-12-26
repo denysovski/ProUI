@@ -14,16 +14,14 @@ listening. The same data arrives, with more context and fewer abandoned forms.
 
 ## Replace the words
 
-| Generic | Personal (Czech first, adapt to the brand's voice) | Why it works |
-| --- | --- | --- |
-| Kontaktujte nás | **Řekněte nám o svém plánu** | asks about them, not about us |
-| Odeslat | **Pošlete nám první větu** / **Začněme** | the first step, not a submission |
-| Napište nám | **Co máte v plánu?** | an open question a person would ask |
-| Objednat konzultaci | **Zarezervujte si soukromý hovor** | private, named, with a person |
-| Zeptat se na nabídku | **Jak to vidíte vy? Ozveme se do 24 hodin** | a promise with a time |
-| Poptávka | **Co chcete změnit?** | the outcome, not the process |
-| Jméno, e-mail, zpráva | **Jak vám máme říkat?** then **Kam vám odepíšeme?** | one human question per step |
-| Děkujeme za zprávu | **Máme to. Odpoví vám Jana, nejpozději zítra do 12:00.** | a real name and a real time (`CP-02`) |
+- **Kontaktujte nás**: Personal (Czech first, adapt to the brand's voice): **Řekněte nám o svém plánu** · Why it works: asks about them, not about us
+- **Odeslat**: Personal (Czech first, adapt to the brand's voice): **Pošlete nám první větu** / **Začněme** · Why it works: the first step, not a submission
+- **Napište nám**: Personal (Czech first, adapt to the brand's voice): **Co máte v plánu?** · Why it works: an open question a person would ask
+- **Objednat konzultaci**: Personal (Czech first, adapt to the brand's voice): **Zarezervujte si soukromý hovor** · Why it works: private, named, with a person
+- **Zeptat se na nabídku**: Personal (Czech first, adapt to the brand's voice): **Jak to vidíte vy? Ozveme se do 24 hodin** · Why it works: a promise with a time
+- **Poptávka**: Personal (Czech first, adapt to the brand's voice): **Co chcete změnit?** · Why it works: the outcome, not the process
+- **Jméno, e-mail, zpráva**: Personal (Czech first, adapt to the brand's voice): **Jak vám máme říkat?** then **Kam vám odepíšeme?** · Why it works: one human question per step
+- **Děkujeme za zprávu**: Personal (Czech first, adapt to the brand's voice): **Máme to. Odpoví vám Jana, nejpozději zítra do 12:00.** · Why it works: a real name and a real time (`CP-02`)
 
 Rules for the words: a verb the visitor would say, a promise that is true, a named person when there is one
 (`CP-01`, `CP-02`). No fake urgency, no invented names or response times (`PS`, `CP-14`).

@@ -2,7 +2,7 @@
 
 # Cleanup pass
 
-The last pass before handoff (`workflow/WORKFLOW.md`, Pass: Cleanup). Building with an AI agent leaves
+The last pass before handoff ([the step last look](../workflow/11-last-look.md)). Building with an AI agent leaves
 things behind: the first version of a component, a route that was replaced, a helper written twice, a
 package tried once, a feature that was dropped from the brief. They cost build time, bundle size, review
 time and security surface, and they confuse the next person (or agent) who reads the code.
@@ -16,31 +16,27 @@ Run the tools, then read the code they point at. Tools give candidates, not verd
 files used by name (Next.js `page.tsx`, `route.ts`, `middleware.ts`), config files and things used only in
 production can look unused.
 
-| What | Tool | Command |
-| --- | --- | --- |
-| Unused files, exports, dependencies, types | [Knip](https://knip.dev) | `npx knip` |
-| Unused and missing dependencies | depcheck | `npx depcheck` |
-| Files nothing imports (orphans), circular imports | madge | `npx madge --orphans --extensions ts,tsx,js,jsx src` |
-| Duplicated code blocks | jscpd | `npx jscpd src --min-lines 8` |
-| Unused variables and imports | the linter | `npx eslint . --rule '{"no-unused-vars":"error"}'` or `tsc --noUnusedLocals --noUnusedParameters` |
-| Unused CSS | Chrome DevTools → Coverage; PurgeCSS for plain CSS | |
-| What makes the bundle big | the bundle analyser | `ANALYZE=true npm run build` (Next.js `@next/bundle-analyzer`), `npx vite-bundle-visualizer` |
-| Repeated or slow queries | the ORM's query log, the database's slow log | Prisma `log: ['query']`, `EXPLAIN ANALYZE` |
-| Abandoned files | Git history | `git log -1 --format=%cr -- <file>` for files untouched since the first weeks |
-| Leftovers | search | `grep -rnE "TODO|FIXME|console\.log|debugger|lorem|placeholder|test123" src` |
+- **Unused files, exports, dependencies, types**: Tool: [Knip](https://knip.dev) · Command: `npx knip`
+- **Unused and missing dependencies**: Tool: depcheck · Command: `npx depcheck`
+- **Files nothing imports (orphans), circular imports**: Tool: madge · Command: `npx madge --orphans --extensions ts,tsx,js,jsx src`
+- **Duplicated code blocks**: Tool: jscpd · Command: `npx jscpd src --min-lines 8`
+- **Unused variables and imports**: Tool: the linter · Command: `npx eslint . --rule '{"no-unused-vars":"error"}'` or `tsc --noUnusedLocals --noUnusedParameters`
+- **Unused CSS**: Tool: Chrome DevTools → Coverage; PurgeCSS for plain CSS
+- **What makes the bundle big**: Tool: the bundle analyser · Command: `ANALYZE=true npm run build` (Next.js `@next/bundle-analyzer`), `npx vite-bundle-visualizer`
+- **Repeated or slow queries**: Tool: the ORM's query log, the database's slow log · Command: Prisma `log: ['query']`, `EXPLAIN ANALYZE`
+- **Abandoned files**: Tool: Git history · Command: `git log -1 --format=%cr -- <file>` for files untouched since the first weeks
+- **Leftovers**: Tool: search · Command: `grep -rnE "TODO
 
 ## 2. The eight things to look for
 
-| # | Look for | Typical examples | Action |
-| --- | --- | --- | --- |
-| 1 | Dead code | unused functions, files, components, routes, API endpoints, variables, imports, packages | delete; uninstall packages |
-| 2 | Duplicate logic | two date formatters, three fetch wrappers, price calculation in two places | keep one, import it everywhere |
-| 3 | Unused UI components | `ButtonOld`, a modal from an abandoned flow, five card variants where two are used | delete, or merge into the design system's component |
-| 4 | Overly complex code | a state library for two values, an abstraction with one user, a custom hook wrapping one line | replace with the plain version |
-| 5 | Legacy code | the old API version, a migration shim, a feature flag that is 100 % on, a polyfill no browser needs | remove the flag and the old branch |
-| 6 | Redundant queries and calls | the same data fetched in layout and page, N+1 queries, a request in a loop, refetch on every render | fetch once and pass down, batch, cache (`PF-12`) |
-| 7 | Abandoned files | `test.tsx`, `page-copy.tsx`, `old/`, `backup/`, scratch scripts, sample data, unused images in `public/` | delete; images in `public/` checked with `grep` |
-| 8 | Technical debt | `any` types, ignored lint rules, `@ts-ignore`, copy-pasted config, missing error states | fix the cheap ones now, list the rest in the handoff |
+1. Dead code · Typical examples: unused functions, files, components, routes, API endpoints, variables, imports, packages · Action: delete; uninstall packages
+2. Duplicate logic · Typical examples: two date formatters, three fetch wrappers, price calculation in two places · Action: keep one, import it everywhere
+3. Unused UI components · Typical examples: `ButtonOld`, a modal from an abandoned flow, five card variants where two are used · Action: delete, or merge into the design system's component
+4. Overly complex code · Typical examples: a state library for two values, an abstraction with one user, a custom hook wrapping one line · Action: replace with the plain version
+5. Legacy code · Typical examples: the old API version, a migration shim, a feature flag that is 100 % on, a polyfill no browser needs · Action: remove the flag and the old branch
+6. Redundant queries and calls · Typical examples: the same data fetched in layout and page, N+1 queries, a request in a loop, refetch on every render · Action: fetch once and pass down, batch, cache (`PF-12`)
+7. Abandoned files · Typical examples: `test.tsx`, `page-copy.tsx`, `old/`, `backup/`, scratch scripts, sample data, unused images in `public/` · Action: delete; images in `public/` checked with `grep`
+8. Technical debt · Typical examples: `any` types, ignored lint rules, `@ts-ignore`, copy-pasted config, missing error states · Action: fix the cheap ones now, list the rest in the handoff
 
 Also remove: console logs and debug code, commented-out blocks (Git remembers them), unused environment
 variables in `.env.example`, unused fonts and font weights (`TY`), unused icons and images, stale

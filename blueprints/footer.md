@@ -6,11 +6,9 @@
 
 ## Pick the size from the amount of information
 
-| Footer | When | Contents |
-| --- | --- | --- |
-| **Slim** | one-page sites, portfolios, apps | name or logo, contact email, two or three legal links, copyright line, social links |
-| **Standard** | small business, service, small shop (up to about 15 pages) | brand column with a sentence and contact; two or three link columns; legal row |
-| **Fat** | companies, SaaS, shops and anything with many pages or audiences | everything below, grouped into four to six columns |
+- **Slim**: When: one-page sites, portfolios, apps · Contents: name or logo, contact email, two or three legal links, copyright line, social links
+- **Standard**: When: small business, service, small shop (up to about 15 pages) · Contents: brand column with a sentence and contact; two or three link columns; legal row
+- **Fat**: When: companies, SaaS, shops and anything with many pages or audiences · Contents: everything below, grouped into four to six columns
 
 ## Fat footer anatomy
 
@@ -50,14 +48,12 @@
 A footer can have a point of view and still be navigation. Pick **one** idea, keep the legal row plain, and
 never let the idea hide a link (`NV-07`, `DC-10`, `EF-20`). Patterns seen on current studio and product sites:
 
-| Pattern | What it is | Fits | Watch out |
-| --- | --- | --- |
-| **Giant wordmark** | the brand name set across the full width at 25 to 50 vw, weight 400 to 500, tight tracking, sitting under a small link row | studios, portfolios, agencies | never clip the letters (`TY-28`, `TY-29`); one line, `nowrap` only with a size that fits |
-| **Footer reveal** | the page slides up and the footer is already underneath, sticky for one screen | one-page sites, brands with few links | keep it complete at rest and without motion (`MO`); no scroll hijacking |
-| **Two-tone** | a hard colour change from page to footer, ink to paper or the reverse, one accent | any, especially in `BLACK COAL` or `EDITORIAL CREAM` | text contrast on both grounds (`CL-09`) |
-| **Ruled rows** | links in rows between hairlines, label left and value right, like a spec sheet | services, B2B, editorial | enough row height for 44 px taps (`NV`) |
-| **Crop marks and tiny meta** | small corner marks, a coordinate, a version, a live local time in 11 to 12 px | studios, print-minded brands | the time is real and updates; meta text is not the only place for contact |
-| **Sentence invitation** | one big sentence is the call to action, see [conversational-contact.md](conversational-contact.md) | services sold by conversation | a real person and a true answer time |
+- **Giant wordmark**: the brand name set across the full width at 25 to 50 vw, weight 400 to 500, tight tracking, sitting under a small link row · Fits: studios, portfolios, agencies · Watch out: never clip the letters (`TY-28`, `TY-29`); one line, `nowrap` only with a size that fits
+- **Footer reveal**: the page slides up and the footer is already underneath, sticky for one screen · Fits: one-page sites, brands with few links · Watch out: keep it complete at rest and without motion (`MO`); no scroll hijacking
+- **Two-tone**: a hard colour change from page to footer, ink to paper or the reverse, one accent · Fits: any, especially in `BLACK COAL` or `EDITORIAL CREAM` · Watch out: text contrast on both grounds (`CL-09`)
+- **Ruled rows**: links in rows between hairlines, label left and value right, like a spec sheet · Fits: services, B2B, editorial · Watch out: enough row height for 44 px taps (`NV`)
+- **Crop marks and tiny meta**: small corner marks, a coordinate, a version, a live local time in 11 to 12 px · Fits: studios, print-minded brands · Watch out: the time is real and updates; meta text is not the only place for contact
+- **Sentence invitation**: one big sentence is the call to action, see [conversational-contact.md](conversational-contact.md) · Fits: services sold by conversation · Watch out: a real person and a true answer time
 
 How to write a footer prompt so it is not generic:
 

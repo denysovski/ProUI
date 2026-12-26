@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | GSAP ScrollTrigger, CSS clip-path or a WebGL plane for the true curve (see `effects/fx/genie-scroll/`) | chapter changes, product reveals, the end of a story section | joshpuckett.me, jhey.dev |
+- **Modern**: Tools: GSAP ScrollTrigger, CSS clip-path or a WebGL plane for the true curve (see `effects/fx/genie-scroll/`) · Use in: chapter changes, product reveals, the end of a story section · Seen on: joshpuckett.me, jhey.dev
 
 ## Structure
 

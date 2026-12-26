@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | three.js (Points, GPU buffers), GSAP ScrollTrigger, React Three Fiber optional | launches, tech and product reveals, music | igloo.inc |
+- **Immersive**: Tools: three.js (Points, GPU buffers), GSAP ScrollTrigger, React Three Fiber optional · Use in: launches, tech and product reveals, music · Seen on: igloo.inc
 
 ## Structure
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | liquidGL (naughtyduk/liquidGL), liquid-glass-js (dashersw), liquid-glass-react (rdev) or an SVG displacement filter | floating navigation, media controls, one hero card over a photo | apple.com (iOS 26 design language) |
+- **Modern**: Tools: liquidGL (naughtyduk/liquidGL), liquid-glass-js (dashersw), liquid-glass-react (rdev) or an SVG displacement filter · Use in: floating navigation, media controls, one hero card over a photo · Seen on: apple.com (iOS 26 design language)
 
 ## Structure
 

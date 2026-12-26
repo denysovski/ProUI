@@ -8,26 +8,22 @@
 
 ## Files
 
-| File | What it is |
-| --- | --- |
-| `palettes.json` | the source: replacements and palettes, each colour named by its role |
-| `palettes.css` | generated; every palette as `[data-palette="id"]` with `--role` variables |
-| `index.html` | generated swatch sheet with the contrast between the darkest and lightest colour |
-| `contrast.md` | the contrast check to run before choosing a palette and fonts, with `scripts/proui-contrast.mjs` |
-| `contrast.example.json` | a palette file with named pairs in light and dark, failing on purpose in three places |
-| `build.mjs` | `node colors/build.mjs` rebuilds the CSS and the sheet |
+- `palettes.json`: the source: replacements and palettes, each colour named by its role
+- `palettes.css`: generated; every palette as `[data-palette="id"]` with `--role` variables
+- `index.html`: generated swatch sheet with the contrast between the darkest and lightest colour
+- `contrast.md`: the contrast check to run before choosing a palette and fonts, with `scripts/proui-contrast.mjs`
+- `contrast.example.json`: a palette file with named pairs in light and dark, failing on purpose in three places
+- `build.mjs`: `node colors/build.mjs` rebuilds the CSS and the sheet
 
 ## Never the true colour
 
 Pure `#000000`, `#FFFFFF`, `#808080`, `#0000FF` and `#FF0000` look like defaults. Use a tuned value instead:
 
-| Instead of | Use | When |
-| --- | --- | --- |
-| `#000000` | `#131212` · `#1D252C` | warm off-black for print and packaging, blue-slate black for apps |
-| `#FFFFFF` | `#FBF8F3` · `#F7F7F5` | warm paper, neutral studio white |
-| `#808080` | `#9EA9AE` · `#DBDCE2` | blue-grey next to photos, cool light grey for surfaces |
-| `#0000FF` | `#0044C2` · `#0C01C4` | trustworthy cobalt, electric ultramarine for one loud moment |
-| `#FF0000` | `#E7002A` · `#FF3300` | crimson that prints well, vermilion-orange |
+- `#000000`: `#131212` · `#1D252C` · When: warm off-black for print and packaging, blue-slate black for apps
+- `#FFFFFF`: `#FBF8F3` · `#F7F7F5` · When: warm paper, neutral studio white
+- `#808080`: `#9EA9AE` · `#DBDCE2` · When: blue-grey next to photos, cool light grey for surfaces
+- `#0000FF`: `#0044C2` · `#0C01C4` · When: trustworthy cobalt, electric ultramarine for one loud moment
+- `#FF0000`: `#E7002A` · `#FF3300` · When: crimson that prints well, vermilion-orange
 
 The idea and these values come from the carousel "I hate true colors" by lay.the.designer on Instagram.
 

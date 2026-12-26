@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Subtle | a cover element with Web Animations or GSAP; View Transitions API for same-document routers | agencies, portfolios, any multi-page site with one transition style | annnimate.com |
+- **Subtle**: Tools: a cover element with Web Animations or GSAP; View Transitions API for same-document routers · Use in: agencies, portfolios, any multi-page site with one transition style · Seen on: annnimate.com
 
 Ready code: [`effects/fx/page-transitions`](../fx/page-transitions/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

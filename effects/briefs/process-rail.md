@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP, ScrollTrigger, MotionPathPlugin, DrawSVGPlugin | how it works, onboarding, service process |
+- **Modern**: Tools: GSAP, ScrollTrigger, MotionPathPlugin, DrawSVGPlugin · Use in: how it works, onboarding, service process
 
 ## Structure
 

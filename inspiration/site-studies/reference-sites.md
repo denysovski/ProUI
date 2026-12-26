@@ -10,16 +10,14 @@ What they share: GSAP and Lenis smooth scrolling on six of seven, a preloader on
 pair of families, black or near-black on four, very long pages that are paced like a film, and almost no
 decoration that is not a photograph, a video or type.
 
-| Site | Kind | Stack | Fonts | The idea worth learning |
-| --- | --- | --- | --- | --- |
-| [Journalist House](#journalist-house) | luxury residential tower | Webflow, GSAP, ScrollTrigger, Flip, Lenis | Canela Deck 100/300, PP Neue Montreal 400/600, Futura Demi | a 42 000 px story in chapters; archive photo becomes the new building |
-| [Apekon](#apekon) | product and engineering studio | three.js, GSAP, Lenis | Montserrat Z 400/700 | a WebGL night sky and a wordmark that switches alphabets |
-| [Jeppesen](#jeppesen) | one-person brand studio | GSAP, three.js | Author, Clash Grotesk | warm paper grain, a giant wordmark with the logo as a letter |
-| [Motive](#motive) | industrial energy | GSAP, ScrollTrigger, Lenis | Articulat CF, IBM Plex Mono | light trails behind glass stat tiles, corner brackets |
-| [Blurred](#blurred) | production company | three.js, GSAP, Lenis | Frama 400/500 | one screen, one video, the menu blurs the film |
-| [InterNest](#internest) | real estate | GSAP, Lenis, Swiper | Montserrat, Poppins | the logo flies from the loader into the header |
-| [Focus Industries](#focus-industries) | autonomous drones | GSAP, Lenis | General Sans 400–700 | spec-sheet typography, letter-spaced labels, an inset grey page |
-| [Pitch deck reel](#pitch-deck-reel) | a Figma deck system (Akoya) | video | a neo-grotesk | ten screen types that become website sections |
+- [Journalist House](#journalist-house): Kind: luxury residential tower · Stack: Webflow, GSAP, ScrollTrigger, Flip, Lenis · Fonts: Canela Deck 100/300, PP Neue Montreal 400/600, Futura Demi · The idea worth learning: a 42 000 px story in chapters; archive photo becomes the new building
+- [Apekon](#apekon): Kind: product and engineering studio · Stack: three.js, GSAP, Lenis · Fonts: Montserrat Z 400/700 · The idea worth learning: a WebGL night sky and a wordmark that switches alphabets
+- [Jeppesen](#jeppesen): Kind: one-person brand studio · Stack: GSAP, three.js · Fonts: Author, Clash Grotesk · The idea worth learning: warm paper grain, a giant wordmark with the logo as a letter
+- [Motive](#motive): Kind: industrial energy · Stack: GSAP, ScrollTrigger, Lenis · Fonts: Articulat CF, IBM Plex Mono · The idea worth learning: light trails behind glass stat tiles, corner brackets
+- [Blurred](#blurred): Kind: production company · Stack: three.js, GSAP, Lenis · Fonts: Frama 400/500 · The idea worth learning: one screen, one video, the menu blurs the film
+- [InterNest](#internest): Kind: real estate · Stack: GSAP, Lenis, Swiper · Fonts: Montserrat, Poppins · The idea worth learning: the logo flies from the loader into the header
+- [Focus Industries](#focus-industries): Kind: autonomous drones · Stack: GSAP, Lenis · Fonts: General Sans 400–700 · The idea worth learning: spec-sheet typography, letter-spaced labels, an inset grey page
+- [Pitch deck reel](#pitch-deck-reel): Kind: a Figma deck system (Akoya) · Stack: video · Fonts: a neo-grotesk · The idea worth learning: ten screen types that become website sections
 
 ## Journalist House
 

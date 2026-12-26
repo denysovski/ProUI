@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | pointer events with momentum (or GSAP Draggable + Inertia), modulo positioning | galleries, product walls, archives, moodboards | annnimate.com |
+- **Modern**: Tools: pointer events with momentum (or GSAP Draggable + Inertia), modulo positioning · Use in: galleries, product walls, archives, moodboards · Seen on: annnimate.com
 
 Ready code: [`effects/fx/infinite-grid`](../fx/infinite-grid/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

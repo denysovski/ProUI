@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP, ScrollTrigger, SplitText | hero headlines, section titles, statements |
+- **Subtle**: Tools: GSAP, ScrollTrigger, SplitText · Use in: hero headlines, section titles, statements
 
 ## Structure
 

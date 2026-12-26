@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | sticky section, clip-path inset with round, scroll progress (ScrollTrigger or plain JS) | architecture, hospitality, product stories | annnimate.com |
+- **Modern**: Tools: sticky section, clip-path inset with round, scroll progress (ScrollTrigger or plain JS) · Use in: architecture, hospitality, product stories · Seen on: annnimate.com
 
 Ready code: [`effects/fx/image-handoff`](../fx/image-handoff/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

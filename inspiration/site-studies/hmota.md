@@ -22,13 +22,11 @@ shown raw, nothing is decorated) and maximal only in scale (type up to 220 px, o
 
 ## Stack
 
-| Part | Choice | Why |
-| --- | --- | --- |
-| Framework | Next.js 16 App Router, static export (`output: "export"`, `basePath` for GitHub Pages) | free hosting, every page prerendered for SEO |
-| 3D | React Three Fiber 9, three 0.187, drei | the hero and the map |
-| Motion | GSAP 3 (ScrollTrigger, SplitText), Lenis 1.3 driven by the GSAP ticker | one clock for scroll and animation |
-| Fonts | Fontsource variable: Instrument Sans (headlines), Hedvig Letters Serif (statements), Geist (labels, data) | self-hosted, no layout shift |
-| Data | typed content files validated with zod; the map relief baked to static geometry at build time | no runtime fetches |
+- **Framework**: Choice: Next.js 16 App Router, static export (`output: "export"`, `basePath` for GitHub Pages) · Why: free hosting, every page prerendered for SEO
+- **3D**: Choice: React Three Fiber 9, three 0.187, drei · Why: the hero and the map
+- **Motion**: Choice: GSAP 3 (ScrollTrigger, SplitText), Lenis 1.3 driven by the GSAP ticker · Why: one clock for scroll and animation
+- **Fonts**: Choice: Fontsource variable: Instrument Sans (headlines), Hedvig Letters Serif (statements), Geist (labels, data) · Why: self-hosted, no layout shift
+- **Data**: Choice: typed content files validated with zod; the map relief baked to static geometry at build time · Why: no runtime fetches
 
 ## Tokens
 
@@ -54,30 +52,26 @@ grey 4.6:1, ink on lime 16.8:1. Lime on white is 1.1:1, so lime never carries te
 
 ## Spacing: the rules that make it feel expensive
 
-| Where | Value |
-| --- | --- |
-| Between sections | `clamp(96px, 14vw, 240px)`; a tight section `clamp(64px, 8vw, 140px)` |
-| Side padding | `clamp(14px, 1.5vw, 28px)`, the same as the header, so the wordmark and the content share an edge |
-| Grid | 12 columns, `clamp(12px, 1.4vw, 24px)` gap; text blocks start on a column, never centred in the page except the first headline |
-| A headline and its first content | `clamp(28px, 3vw, 48px)` |
-| A block after a statement | `clamp(80px, 10vw, 160px)` |
-| Footer from the last section | `clamp(96px, 12vw, 200px)` |
-| Phones (`LY-24`) | the section rhythm stays; blocks inside get 40–56 px between them, label/value rows 14 px, table rows 16 px, body text 15 px with 1.55 line height; every title-block column spans the full width |
-| Tables | hairline rows, 18 px vertical padding; on phones each row stacks: title on its own line, project and year under it |
+- **Between sections**: `clamp(96px, 14vw, 240px)`; a tight section `clamp(64px, 8vw, 140px)`
+- **Side padding**: `clamp(14px, 1.5vw, 28px)`, the same as the header, so the wordmark and the content share an edge
+- **Grid**: 12 columns, `clamp(12px, 1.4vw, 24px)` gap; text blocks start on a column, never centred in the page except the first headline
+- **A headline and its first content**: `clamp(28px, 3vw, 48px)`
+- **A block after a statement**: `clamp(80px, 10vw, 160px)`
+- **Footer from the last section**: `clamp(96px, 12vw, 200px)`
+- **Phones (`LY-24`)**: the section rhythm stays; blocks inside get 40–56 px between them, label/value rows 14 px, table rows 16 px, body text 15 px with 1.55 line height; every title-block column spans the full width
+- **Tables**: hairline rows, 18 px vertical padding; on phones each row stacks: title on its own line, project and year under it
 
 Two habits matter more than the numbers: space is added before text is made smaller, and nothing on a
 phone is the desktop layout shrunk (`LY-23`).
 
 ## Pages
 
-| Page | What is on it |
-| --- | --- |
-| Index | the 3D story, an intro statement with services, selected work (scattered grid, two columns on phones), process, awards table, a map teaser, then the page turns to ink for the studio teaser and a giant footer |
-| Projekty | filter chips with the filter swap (`MO-29`), grid and list views; in the list view a drawing of the hovered project follows the cursor |
-| Project | title block (place, year, area, status, team), statement, drawings and images, "Další projekt" link at the end |
-| Mapa | full-screen 3D relief of the Czech Republic with pins; only the side list scrolls; no footer |
-| Studio | statement, approach table, people, social icons scattered at four sizes, a hiring block with an SVG envelope |
-| Kontakt | form with per-field lime underline focus, auto-growing textarea, errors that fade in, a promised reply time |
+- **Index**: the 3D story, an intro statement with services, selected work (scattered grid, two columns on phones), process, awards table, a map teaser, then the page turns to ink for the studio teaser and a giant footer
+- **Projekty**: filter chips with the filter swap (`MO-29`), grid and list views; in the list view a drawing of the hovered project follows the cursor
+- **Project**: title block (place, year, area, status, team), statement, drawings and images, "Další projekt" link at the end
+- **Mapa**: full-screen 3D relief of the Czech Republic with pins; only the side list scrolls; no footer
+- **Studio**: statement, approach table, people, social icons scattered at four sizes, a hiring block with an SVG envelope
+- **Kontakt**: form with per-field lime underline focus, auto-growing textarea, errors that fade in, a promised reply time
 
 ![HMOTA map: a grey 3D relief of the country with lime pins and the list of buildings by region](../../assets/showcase/hmota-map.jpg)
 
@@ -86,15 +80,13 @@ phone is the desktop layout shrunk (`LY-23`).
 Everything moves on one clock: Lenis (`lerp: 0.1`, smooth wheel only, off with reduced motion) is driven by
 the GSAP ticker, and ScrollTrigger reads Lenis.
 
-| Moment | How it moves |
-| --- | --- |
-| Headlines and statements | SplitText into masked lines, each rises from `yPercent: 112`, 1.05 s, `expo.out`, 85 ms apart, once, when the block reaches 88 % of the viewport. Text stays real HTML; screen readers get it unsplit |
-| Leaving a page | content fades out and lifts 14 px, a white veil comes over it (380 ms) and a thin lime line grows across the top while the next page loads; navigation fires after 420 ms |
-| Arriving | the page is pinned to the top before it paints (`NV-15`), then fades in rising 32 px over 900 ms |
-| Filtering | the filter swap (`MO-29`): fade out and drop 14 px, swap after 260 ms, rise in 45 ms apart |
-| Header | transparent over the 3D hero (decided by an inline script before first paint, so there is no flash), white with a soft shadow below it; slides away on the way down, returns on the way up (`NV-16`); always visible on phones |
-| Hover | links get a 1 px ink underline that becomes 2 px; the current page keeps its lime underline while another link is hovered; arrows sit in a lime circle and do not move |
-| Labels in 3D | magnetic: the label is pulled toward the cursor (32 % of the distance, at most 16 px) with a spring, and the hairline to the building follows it |
+- **Headlines and statements**: SplitText into masked lines, each rises from `yPercent: 112`, 1.05 s, `expo.out`, 85 ms apart, once, when the block reaches 88 % of the viewport. Text stays real HTML; screen readers get it unsplit
+- **Leaving a page**: content fades out and lifts 14 px, a white veil comes over it (380 ms) and a thin lime line grows across the top while the next page loads; navigation fires after 420 ms
+- **Arriving**: the page is pinned to the top before it paints (`NV-15`), then fades in rising 32 px over 900 ms
+- **Filtering**: the filter swap (`MO-29`): fade out and drop 14 px, swap after 260 ms, rise in 45 ms apart
+- **Header**: transparent over the 3D hero (decided by an inline script before first paint, so there is no flash), white with a soft shadow below it; slides away on the way down, returns on the way up (`NV-16`); always visible on phones
+- **Hover**: links get a 1 px ink underline that becomes 2 px; the current page keeps its lime underline while another link is hovered; arrows sit in a lime circle and do not move
+- **Labels in 3D**: magnetic: the label is pulled toward the cursor (32 % of the distance, at most 16 px) with a spring, and the hairline to the building follows it
 
 Never in this style: bouncing, scaling cards on hover, parallax on text, endless decorative loops (the
 loader is the only loop, and only while loading).
@@ -104,13 +96,11 @@ loader is the only loop, and only while loading).
 A pinned section about two and a half screens tall; scroll progress `p` from 0 to 1 drives every stage
 directly (no timeline that runs on its own, so scrolling back plays it backwards):
 
-| Stage | Scroll range | What happens |
-| --- | --- | --- |
-| Plan | intro 0.5 s, then 0.02–0.2 | streets and neighbouring footprints fade in first, the plot last; under the line "Jeden dům od půdorysu po světlo." the plan stays a faint backdrop (28 %) |
-| Section and mass | 0.22–0.44 | the volumes rise from the footprint, labelled with magnetic callouts |
-| Fill | 0.44–0.6 | the wireframes fill with white clay; neighbours stay translucent ghosts |
-| Material | 0.6–0.86 | clay turns to board-marked concrete and glass; the labels hand over to one material callout |
-| Light | 0.62–1 | the sun travels from 7:00 to 19:00 and the clock in the corner follows; trees, people and shadows fade in on the way |
+- **Plan**: Scroll range: intro 0.5 s, then 0.02–0.2 · What happens: streets and neighbouring footprints fade in first, the plot last; under the line "Jeden dům od půdorysu po světlo." the plan stays a faint backdrop (28 %)
+- **Section and mass**: Scroll range: 0.22–0.44 · What happens: the volumes rise from the footprint, labelled with magnetic callouts
+- **Fill**: Scroll range: 0.44–0.6 · What happens: the wireframes fill with white clay; neighbours stay translucent ghosts
+- **Material**: Scroll range: 0.6–0.86 · What happens: clay turns to board-marked concrete and glass; the labels hand over to one material callout
+- **Light**: Scroll range: 0.62–1 · What happens: the sun travels from 7:00 to 19:00 and the clock in the corner follows; trees, people and shadows fade in on the way
 
 A lime progress ring above the title and a row of stage pills show where the visitor is.
 
@@ -173,17 +163,15 @@ subject (petals, a house filling with colour) is what made it feel designed.
 
 ## Bugs worth knowing before the next build
 
-| Symptom | Cause | Fix |
-| --- | --- | --- |
-| A project opened halfway down, at the old scroll position | the App Router's root `template.tsx` does not remount when only a deeper segment changes (`/projekty` → `/projekty/x`) | run the arrival in an effect keyed on `pathname`, pin Lenis to 0 for two frames (`NV-15`) |
-| The header never hid on slow scrolls | Lenis splits a slow wheel tick into 1–3 px steps; the 6 px per-frame threshold never fired | measure from the point where the direction changed: hide after 24 px, show after 12 px (`NV-16`) |
-| White gaps between houses and their shadows | the shadow map stopped redrawing one frame too early | keep redrawing for 24 frames after the last change (`PF-34`) |
-| Shadows visible inside translucent buildings, white patches behind them | the ground received shadows under the footprints; bright ghost walls lightened the shade behind them | discard the ground inside footprints, ghosts do not receive, cap their brightness (`DC-26`) |
-| The lime fill of the loader escaped its circle | a composited CSS transform inside an SVG `clipPath` is drawn outside the clip in Chrome | clip with an HTML element, `overflow: hidden` and `border-radius` (`MO-33`) |
-| The transparent header flashed white on refresh | the state was set after hydration | an inline script in `<head>` sets `data-hero-intro` before the first paint |
-| That inline script silently did nothing | a regular expression lost its escaping on the way into the template string (`/\/$/` became a comment) | avoid regular expressions in inline scripts, use `slice` |
-| Filter results disappeared instantly instead of fading out | removing a CSS animation does not animate anything | use transitions in phases: out, swap, a frame without transitions, in (`MO-29`) |
-| A green flicker at the foot of the building | the footprint line and the wall foot fought for the same pixels | fade the footprint line out as the walls fill |
+- **A project opened halfway down, at the old scroll position**: Cause: the App Router's root `template.tsx` does not remount when only a deeper segment changes (`/projekty` → `/projekty/x`) · Fix: run the arrival in an effect keyed on `pathname`, pin Lenis to 0 for two frames (`NV-15`)
+- **The header never hid on slow scrolls**: Cause: Lenis splits a slow wheel tick into 1–3 px steps; the 6 px per-frame threshold never fired · Fix: measure from the point where the direction changed: hide after 24 px, show after 12 px (`NV-16`)
+- **White gaps between houses and their shadows**: Cause: the shadow map stopped redrawing one frame too early · Fix: keep redrawing for 24 frames after the last change (`PF-34`)
+- **Shadows visible inside translucent buildings, white patches behind them**: Cause: the ground received shadows under the footprints; bright ghost walls lightened the shade behind them · Fix: discard the ground inside footprints, ghosts do not receive, cap their brightness (`DC-26`)
+- **The lime fill of the loader escaped its circle**: Cause: a composited CSS transform inside an SVG `clipPath` is drawn outside the clip in Chrome · Fix: clip with an HTML element, `overflow: hidden` and `border-radius` (`MO-33`)
+- **The transparent header flashed white on refresh**: Cause: the state was set after hydration · Fix: an inline script in `<head>` sets `data-hero-intro` before the first paint
+- **That inline script silently did nothing**: Cause: a regular expression lost its escaping on the way into the template string (`/\/$/` became a comment) · Fix: avoid regular expressions in inline scripts, use `slice`
+- **Filter results disappeared instantly instead of fading out**: Cause: removing a CSS animation does not animate anything · Fix: use transitions in phases: out, swap, a frame without transitions, in (`MO-29`)
+- **A green flicker at the foot of the building**: Cause: the footprint line and the wall foot fought for the same pixels · Fix: fade the footprint line out as the walls fill
 
 ## Build prompt
 

@@ -7,15 +7,13 @@
 
 ## The frame
 
-| Part | Desktop | Phone | Why |
-| --- | --- | --- | --- |
-| Content width | 1200 to 1280 px, 12 columns, 24 px gutters | full width, 20 px side padding | one edge everything aligns to |
-| Section spacing | 120 to 160 px between sections | 72 to 96 px | space is what makes it feel calm and costly |
-| Inside a section | heading block, 48 to 64 px, then content | 32 to 40 px | heading and content read as one unit |
-| Type scale | hero 64 to 96 px, section headings 40 to 56 px, body 17 to 18 px | hero 40 to 48 px, headings 30 to 36 px, body 16 to 17 px | two sizes do most of the work |
-| Line length | 50 to 70 characters for body | full width | readable paragraphs |
-| Radius | one value for cards (12 to 20 px), one for buttons | the same | consistency reads as quality |
-| Colours | one background, one surface, one ink, one accent | the same | the accent marks only what to press |
+- **Content width**: Desktop: 1200 to 1280 px, 12 columns, 24 px gutters · Phone: full width, 20 px side padding · Why: one edge everything aligns to
+- **Section spacing**: Desktop: 120 to 160 px between sections · Phone: 72 to 96 px · Why: space is what makes it feel calm and costly
+- **Inside a section**: Desktop: heading block, 48 to 64 px, then content · Phone: 32 to 40 px · Why: heading and content read as one unit
+- **Type scale**: Desktop: hero 64 to 96 px, section headings 40 to 56 px, body 17 to 18 px · Phone: hero 40 to 48 px, headings 30 to 36 px, body 16 to 17 px · Why: two sizes do most of the work
+- **Line length**: Desktop: 50 to 70 characters for body · Phone: full width · Why: readable paragraphs
+- **Radius**: Desktop: one value for cards (12 to 20 px), one for buttons · Phone: the same · Why: consistency reads as quality
+- **Colours**: Desktop: one background, one surface, one ink, one accent · Phone: the same · Why: the accent marks only what to press
 
 ## The sections, in order
 

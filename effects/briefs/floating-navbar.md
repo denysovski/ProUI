@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP, ScrollTrigger | most marketing sites at Subtle level and above |
+- **Subtle**: Tools: GSAP, ScrollTrigger · Use in: most marketing sites at Subtle level and above
 
 Ready code: [`effects/fx/floating-navbar`](../fx/floating-navbar/) (plain JS, no library).
 

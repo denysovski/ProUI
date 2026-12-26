@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Modern | GSAP, Draggable, InertiaPlugin | collections, lookbooks, project galleries |
+- **Modern**: Tools: GSAP, Draggable, InertiaPlugin · Use in: collections, lookbooks, project galleries
 
 ## Structure
 

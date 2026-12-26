@@ -17,51 +17,47 @@
 
 ## The sites
 
-| Study | Kind of site | The idea worth learning |
-| --- | --- | --- |
-| [Details.so study](details-so.md) | 56 studio-grade sites, Thunderbuns in depth | five moments done with care: intro, first screen, menu, page change, footer |
-| [unanim.studio](unanim.md) | digital studio, Brussels | one font in two weights, a dock menu, a hero that recedes into shade |
-| [Journalist House](reference-sites.md#journalist-house) | residential tower | a chaptered story; the archive photo becomes the new building |
-| [Apekon](reference-sites.md#apekon) | product studio | a WebGL night sky and a wordmark that switches alphabets |
-| [Jeppesen](reference-sites.md#jeppesen) | brand studio | warm grain paper, the logo inside the wordmark |
-| [Motive](reference-sites.md#motive) | industrial energy | light trails behind glass stats, corner brackets |
-| [Blurred](reference-sites.md#blurred) | production company | one film on one screen; the menu pulls focus |
-| [InterNest](reference-sites.md#internest) | real estate | the logo flies from the loader into the header |
-| [Focus Industries](reference-sites.md#focus-industries) | autonomous drones | spec-sheet typography and an inset grey page |
-| [Mintlify](#mintlify) | documentation platform | serif headline on a dark technical page, live status in the footer |
-| [Cloudflare](#cloudflare) | infrastructure | one warm grotesk, one orange, a fat footer that maps the whole company |
-| [Jack & Jill](#jack--jill) | AI recruiting | two audiences side by side from the first screen |
-| [Fruitful](#fruitful) | personal finance | a prompt field as the hero, deep green on white |
-| [Rox](#rox) | enterprise AI | a real customer on video behind the headline |
-| [Shopify Editions](#shopify-editions) | release archive | the archive as a record shelf, invisible UI |
-| [Town](#town) | AI assistant for small business | headline broken around a portrait, a mascot, a handwriting voice |
-| [TypeSafe](#typesafe) | AI model | early-Mac nostalgia with modern numbers |
-| [Taxi Studio](#taxi-studio) | brand agency | condensed capitals over a 3D video, results before clients |
-| [Agentcard](#agentcard) | fintech for AI agents | one saturated blue field full of 3D objects |
-| [Mobbin](#mobbin) | design library | images inserted between the words of the headline |
-| [Cosmos](#cosmos) | visual discovery | a rotating noun and a cloud of floating images |
-| [Heron](#heron) | AI underwriting | the brand animal drawn from data bars, brown ink on ivory |
-| [xAI](#xai) | AI lab | a dark bento of products under a two-tone headline |
-| [X Money](#x-money) | consumer finance | an app-like sidebar on a marketing page, the card as the hero |
-| [Brik](#brik) | AI design tool | every category has its own colour; a giant prompt box |
-| [Ramp design](#ramp-design) | design team site | the team's work printed on the product (cards) |
+- [Details.so study](details-so.md): Kind of site: 56 studio-grade sites, Thunderbuns in depth · The idea worth learning: five moments done with care: intro, first screen, menu, page change, footer
+- [unanim.studio](unanim.md): Kind of site: digital studio, Brussels · The idea worth learning: one font in two weights, a dock menu, a hero that recedes into shade
+- [Journalist House](reference-sites.md#journalist-house): Kind of site: residential tower · The idea worth learning: a chaptered story; the archive photo becomes the new building
+- [Apekon](reference-sites.md#apekon): Kind of site: product studio · The idea worth learning: a WebGL night sky and a wordmark that switches alphabets
+- [Jeppesen](reference-sites.md#jeppesen): Kind of site: brand studio · The idea worth learning: warm grain paper, the logo inside the wordmark
+- [Motive](reference-sites.md#motive): Kind of site: industrial energy · The idea worth learning: light trails behind glass stats, corner brackets
+- [Blurred](reference-sites.md#blurred): Kind of site: production company · The idea worth learning: one film on one screen; the menu pulls focus
+- [InterNest](reference-sites.md#internest): Kind of site: real estate · The idea worth learning: the logo flies from the loader into the header
+- [Focus Industries](reference-sites.md#focus-industries): Kind of site: autonomous drones · The idea worth learning: spec-sheet typography and an inset grey page
+- [Mintlify](#mintlify): Kind of site: documentation platform · The idea worth learning: serif headline on a dark technical page, live status in the footer
+- [Cloudflare](#cloudflare): Kind of site: infrastructure · The idea worth learning: one warm grotesk, one orange, a fat footer that maps the whole company
+- [Jack & Jill](#jack--jill): Kind of site: AI recruiting · The idea worth learning: two audiences side by side from the first screen
+- [Fruitful](#fruitful): Kind of site: personal finance · The idea worth learning: a prompt field as the hero, deep green on white
+- [Rox](#rox): Kind of site: enterprise AI · The idea worth learning: a real customer on video behind the headline
+- [Shopify Editions](#shopify-editions): Kind of site: release archive · The idea worth learning: the archive as a record shelf, invisible UI
+- [Town](#town): Kind of site: AI assistant for small business · The idea worth learning: headline broken around a portrait, a mascot, a handwriting voice
+- [TypeSafe](#typesafe): Kind of site: AI model · The idea worth learning: early-Mac nostalgia with modern numbers
+- [Taxi Studio](#taxi-studio): Kind of site: brand agency · The idea worth learning: condensed capitals over a 3D video, results before clients
+- [Agentcard](#agentcard): Kind of site: fintech for AI agents · The idea worth learning: one saturated blue field full of 3D objects
+- [Mobbin](#mobbin): Kind of site: design library · The idea worth learning: images inserted between the words of the headline
+- [Cosmos](#cosmos): Kind of site: visual discovery · The idea worth learning: a rotating noun and a cloud of floating images
+- [Heron](#heron): Kind of site: AI underwriting · The idea worth learning: the brand animal drawn from data bars, brown ink on ivory
+- [xAI](#xai): Kind of site: AI lab · The idea worth learning: a dark bento of products under a two-tone headline
+- [X Money](#x-money): Kind of site: consumer finance · The idea worth learning: an app-like sidebar on a marketing page, the card as the hero
+- [Brik](#brik): Kind of site: AI design tool · The idea worth learning: every category has its own colour; a giant prompt box
+- [Ramp design](#ramp-design): Kind of site: design team site · The idea worth learning: the team's work printed on the product (cards)
 
 Six links from the original list (Metic, Graphical, Altitude, Atlas, Creative Intelligence Company, The Performance Lab) could not be matched to a live site from their names; they are left out rather than guessed.
 
 ## Patterns across all seventeen
 
-| Topic | What the sites do |
-| --- | --- |
-| **Background** | warm, never pure: off-white `rgb(247,246,244)`, paper `rgb(242,241,236)`, cream `rgb(250,244,235)`, ivory `rgb(249,250,240)`; dark sites use warm near-black `rgb(21,20,20)` or `rgb(10,10,10)` |
-| **Text colour** | warm black `rgb(16,15,15)`, `rgb(12,10,8)`, or a deep brand hue (Heron's brown `rgb(74,24,9)`); secondary text is the same colour at 55–66 % opacity |
-| **Accent** | exactly one: Cloudflare orange `rgb(255,94,31)`, Fruitful green `rgb(11,116,67)`, Agentcard blue `rgb(0,0,255)`, Heron coral `rgb(255,131,94)`, Ramp design lime; or none at all (black and white pills) |
-| **Buttons** | pills (`border-radius: 9999px`) on 9 sites, square or 2 px corners on 5 (Rox, TypeSafe, Brik, Heron, Mintlify); primary = filled ink or accent, secondary = translucent or outline |
-| **Navigation** | 4–7 links, transparent and fixed over the hero, primary action at the right; Agentcard moves it to a floating bottom pill, X Money to a left sidebar |
-| **Hero** | product or people, never abstract blobs: a customer video (Rox), the product UI (Mintlify, xAI), the physical card (X Money, Ramp design), a prompt field (Fruitful, Brik, Cosmos) |
-| **Proof** | logo marquee right under the hero on 8 sites; numbers in big type (TypeSafe, Taxi, X Money) |
-| **Motion** | CSS transitions 0.15–0.4 s for UI, 0.5–1 s for reveals; expo-out and quint-out curves; one hero animation, everything else quiet. Details in [animations.md](animations.md) |
-| **Cookies** | every EU-facing site offers Reject next to Accept with the same size and weight on the first layer |
-| **Footer** | grouped by audience or job, legal row last, Status and Trust Center links on every product company |
+- **Background**: warm, never pure: off-white `rgb(247,246,244)`, paper `rgb(242,241,236)`, cream `rgb(250,244,235)`, ivory `rgb(249,250,240)`; dark sites use warm near-black `rgb(21,20,20)` or `rgb(10,10,10)`
+- **Text colour**: warm black `rgb(16,15,15)`, `rgb(12,10,8)`, or a deep brand hue (Heron's brown `rgb(74,24,9)`); secondary text is the same colour at 55–66 % opacity
+- **Accent**: exactly one: Cloudflare orange `rgb(255,94,31)`, Fruitful green `rgb(11,116,67)`, Agentcard blue `rgb(0,0,255)`, Heron coral `rgb(255,131,94)`, Ramp design lime; or none at all (black and white pills)
+- **Buttons**: pills (`border-radius: 9999px`) on 9 sites, square or 2 px corners on 5 (Rox, TypeSafe, Brik, Heron, Mintlify); primary = filled ink or accent, secondary = translucent or outline
+- **Navigation**: 4–7 links, transparent and fixed over the hero, primary action at the right; Agentcard moves it to a floating bottom pill, X Money to a left sidebar
+- **Hero**: product or people, never abstract blobs: a customer video (Rox), the product UI (Mintlify, xAI), the physical card (X Money, Ramp design), a prompt field (Fruitful, Brik, Cosmos)
+- **Proof**: logo marquee right under the hero on 8 sites; numbers in big type (TypeSafe, Taxi, X Money)
+- **Motion**: CSS transitions 0.15–0.4 s for UI, 0.5–1 s for reveals; expo-out and quint-out curves; one hero animation, everything else quiet. Details in [animations.md](animations.md)
+- **Cookies**: every EU-facing site offers Reject next to Accept with the same size and weight on the first layer
+- **Footer**: grouped by audience or job, legal row last, Status and Trust Center links on every product company
 
 ---
 

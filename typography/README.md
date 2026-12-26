@@ -36,18 +36,16 @@ overused-font look (`SL-59`). Use **one** of them for headlines or a wordmark an
 text. Before building, buy the licence that covers web use, check that Czech accents are included
 (`TY-20`, `TY-27`), test it on a specimen next to the text font (`TY-26`), and never ship the free "demo" files, which are for personal use only.
 
-| Font | Price | Character | Use it for | Style keyword | Free stand-in for drafts |
-| --- | --- | --- | --- | --- | --- |
-| **Magnuvo** (Limitype) | 31 USD | heavy geometric display with sharp angular cuts | posters, events, streetwear, packaging | `POSTER COLLAGE`, `RED SIGNAL` | Unbounded 800, Syne 800 |
-| **Xipta Sans** | 23 USD | neutral neo-grotesk in three weights | product sites, UI, editorial text | `PRODUCT CLEAN`, `SWISS MINIMAL` | Inter Tight, Schibsted Grotesk |
-| **Hook** | 14 USD | bold condensed headline sans, 16 styles | sport, surf, outdoor, sales headlines | `MEGA TYPE`, `BLACK COAL` | Anton, Bebas Neue |
-| **Forten Crush** | 30 USD | retro sans with softly rounded corners | food, drinks, vintage brands, merch | `PLAYFUL POP` | Rubik 800, Bowlby One |
-| **GC Skywrath** (Onyx Studio) | 54 USD | variable sans, eight weights, ink traps | tech brands, studios, identities that need one family from UI to headline | `CONCRETE LIME`, `BLACK COAL` | Familjen Grotesk, Bricolage Grotesque |
-| **Artocle** | 31 USD | sharp condensed display, tall narrow letters | huge one-line headlines, posters, music | `MEGA TYPE`, `POSTER COLLAGE` | Big Shoulders Display, Antonio |
-| **Zunero Club** | 30 USD | playful geometric that breaks the rules | kids, games, community, festivals | `PLAYFUL POP` | Rubik Mono One, Righteous |
-| **Oklean** | 35 USD | thin, wide, elegant sans for logos | fashion, beauty, hotels, wordmarks | `NOIR PORTRAIT`, `EDITORIAL CREAM` | Jost 300, Tenor Sans |
-| **Nuvorqa** | 10 USD | rounded unicase in five weights | tech and kids brands, short labels and logos, never paragraphs | `PLAYFUL POP`, `LIGHT BEAM` | Unica One |
-| **Vyreliq** | 10 USD | calm contemporary sans for identities and editorial | studios, magazines, brand guidelines | `EDITORIAL CREAM`, `SWISS MINIMAL` | Host Grotesk, Geologica |
+- **Magnuvo** (Limitype): Price: 31 USD · Character: heavy geometric display with sharp angular cuts · Use it for: posters, events, streetwear, packaging · Style keyword: `POSTER COLLAGE`, `RED SIGNAL` · Free stand-in for drafts: Unbounded 800, Syne 800
+- **Xipta Sans**: Price: 23 USD · Character: neutral neo-grotesk in three weights · Use it for: product sites, UI, editorial text · Style keyword: `PRODUCT CLEAN`, `SWISS MINIMAL` · Free stand-in for drafts: Inter Tight, Schibsted Grotesk
+- **Hook**: Price: 14 USD · Character: bold condensed headline sans, 16 styles · Use it for: sport, surf, outdoor, sales headlines · Style keyword: `MEGA TYPE`, `BLACK COAL` · Free stand-in for drafts: Anton, Bebas Neue
+- **Forten Crush**: Price: 30 USD · Character: retro sans with softly rounded corners · Use it for: food, drinks, vintage brands, merch · Style keyword: `PLAYFUL POP` · Free stand-in for drafts: Rubik 800, Bowlby One
+- **GC Skywrath** (Onyx Studio): Price: 54 USD · Character: variable sans, eight weights, ink traps · Use it for: tech brands, studios, identities that need one family from UI to headline · Style keyword: `CONCRETE LIME`, `BLACK COAL` · Free stand-in for drafts: Familjen Grotesk, Bricolage Grotesque
+- **Artocle**: Price: 31 USD · Character: sharp condensed display, tall narrow letters · Use it for: huge one-line headlines, posters, music · Style keyword: `MEGA TYPE`, `POSTER COLLAGE` · Free stand-in for drafts: Big Shoulders Display, Antonio
+- **Zunero Club**: Price: 30 USD · Character: playful geometric that breaks the rules · Use it for: kids, games, community, festivals · Style keyword: `PLAYFUL POP` · Free stand-in for drafts: Rubik Mono One, Righteous
+- **Oklean**: Price: 35 USD · Character: thin, wide, elegant sans for logos · Use it for: fashion, beauty, hotels, wordmarks · Style keyword: `NOIR PORTRAIT`, `EDITORIAL CREAM` · Free stand-in for drafts: Jost 300, Tenor Sans
+- **Nuvorqa**: Price: 10 USD · Character: rounded unicase in five weights · Use it for: tech and kids brands, short labels and logos, never paragraphs · Style keyword: `PLAYFUL POP`, `LIGHT BEAM` · Free stand-in for drafts: Unica One
+- **Vyreliq**: Price: 10 USD · Character: calm contemporary sans for identities and editorial · Use it for: studios, magazines, brand guidelines · Style keyword: `EDITORIAL CREAM`, `SWISS MINIMAL` · Free stand-in for drafts: Host Grotesk, Geologica
 
 The best value here: **GC Skywrath** when one family has to do everything, **Hook** or **Artocle** for a
 single huge headline, **Oklean** for a luxury wordmark. The display-only faces (Magnuvo, Forten Crush,
@@ -73,13 +71,11 @@ What the catalogue is, and what it is not:
 
 Fonts confirmed on UNCUT.wtf (open the site for the full 163; the list below is a starting point, not the catalogue):
 
-| Font | Style | Source | Character | Use it for | Check |
-| --- | --- | --- | --- | --- | --- |
-| **Uncut Sans** | Sans | Kasper Nordkvist, OFL | slightly quirky geometric grotesk, the site's own face; Regular to Bold with italics, variable file | product pages, studios, text and headlines | 58 languages listed; check Czech accents |
-| **Sprat** | Display serif | Ethan Nakache, Collletttivo | Eric Gill meets 80s movie posters, variable, 18 styles | statements, posters, a wordmark | headline sizes only |
-| **Ortica** | Serif | Benedetta Bovani, Collletttivo | warm editorial serif in several weights | editorial, food, culture, long statements | test Czech |
-| **Vercetti** | Sans | listed on UNCUT.wtf with its own download and licence page | grotesk for headings | big headings, portfolios | read the licence on its page first |
-| **FreeMono** | Mono | Primož Peterlin and Steve White | plain typewriter mono | prices, labels, code | one mono per site |
+- **Uncut Sans**: Style: Sans · Source: Kasper Nordkvist, OFL · Character: slightly quirky geometric grotesk, the site's own face; Regular to Bold with italics, variable file · Use it for: product pages, studios, text and headlines · Check: 58 languages listed; check Czech accents
+- **Sprat**: Style: Display serif · Source: Ethan Nakache, Collletttivo · Character: Eric Gill meets 80s movie posters, variable, 18 styles · Use it for: statements, posters, a wordmark · Check: headline sizes only
+- **Ortica**: Style: Serif · Source: Benedetta Bovani, Collletttivo · Character: warm editorial serif in several weights · Use it for: editorial, food, culture, long statements · Check: test Czech
+- **Vercetti**: Style: Sans · Source: listed on UNCUT.wtf with its own download and licence page · Character: grotesk for headings · Use it for: big headings, portfolios · Check: read the licence on its page first
+- **FreeMono**: Style: Mono · Source: Primož Peterlin and Steve White · Character: plain typewriter mono · Use it for: prices, labels, code · Check: one mono per site
 
 More Collletttivo families (Messapia, Halibut Serif, Mazius Display, Apfel Grotezk, Coconat, Ribes, Mattone, Porpora,
 Sinistre) are in the same open-foundry circle. Confirm each on uncut.wtf and on the designer's page before using it.
@@ -92,15 +88,13 @@ Sinistre) are in the same open-foundry circle. Confirm each on uncut.wtf and on 
 4. **Run the four checks**, in this order: Czech test line (`TY-20`), licence file (`TY-27`), weights you need, how it reads at 16 px (`TY-06`). A font that fails one is out.
 5. **Specimen against a safe text face.** Put each survivor next to a quiet Google Fonts or Fontshare text face (`TY-26`). Show the user the specimens named by what they are, not by number.
 6. **Build with the real file.** Download from the designer, convert to WOFF2, subset to the languages you ship, `font-display: swap`, a metric-matched fallback (`TY-19`, `TY-21`).
-7. **Artifacts and live previews** that only allow Google Fonts or cdnjs: draft with a free stand-in from the table below, name the UNCUT face in the prompt, and swap it in for the real build.
+7. **Artifacts and live previews** that only allow Google Fonts or cdnjs: draft with a free stand-in from the list below, name the UNCUT face in the prompt, and swap it in for the real build.
 
-| UNCUT face | Draft stand-in from Google Fonts |
-| --- | --- |
-| Uncut Sans | Host Grotesk, Hanken Grotesk |
-| Sprat | Bricolage Grotesque 800, Young Serif |
-| Ortica | Literata, Source Serif 4 |
-| Vercetti | Schibsted Grotesk, Archivo |
-| FreeMono | JetBrains Mono, IBM Plex Mono |
+- **Uncut Sans**: Host Grotesk, Hanken Grotesk
+- **Sprat**: Bricolage Grotesque 800, Young Serif
+- **Ortica**: Literata, Source Serif 4
+- **Vercetti**: Schibsted Grotesk, Archivo
+- **FreeMono**: JetBrains Mono, IBM Plex Mono
 
 ## Saans and the Unanim type system
 
@@ -112,12 +106,10 @@ half the screen tall.
 Saans is a commercial font: buy a licence from Displaay before using it in a build (`TY-27`); trial files
 are for testing only. These free fonts give the same feel, shown below in the same system (Inter, Geist and Instrument Sans would also work but are overused, `SL-59`):
 
-| Font | Closeness | Notes |
-| --- | --- | --- |
-| **Host Grotesk** | closest | similar open shapes and rounded terminals; 400 and 500 cover everything |
-| **Hanken Grotesk** | neutral | safest for small UI, slightly colder |
-| **Albert Sans** | warmer | softer curves, good for long indented statements |
-| **Onest** | technical | when the studio also ships product UI; good Cyrillic |
+- **Host Grotesk**: Closeness: closest · Notes: similar open shapes and rounded terminals; 400 and 500 cover everything
+- **Hanken Grotesk**: Closeness: neutral · Notes: safest for small UI, slightly colder
+- **Albert Sans**: Closeness: warmer · Notes: softer curves, good for long indented statements
+- **Onest**: Closeness: technical · Notes: when the studio also ships product UI; good Cyrillic
 
 The system, whichever font you use:
 

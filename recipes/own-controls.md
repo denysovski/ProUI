@@ -7,20 +7,18 @@ in the page: it holds the value, sends `input` and `change`, and goes into the f
 
 ## What to replace
 
-| The browser draws | Make instead |
-| --- | --- |
-| arrows in `type="number"` | two buttons with your chevron |
-| calendar of `type="date"` | a text field and your calendar |
-| `type="color"` | shade field, hue bar, hex field, ready colours |
-| open `<select>` | a listbox; a search line above 24 options |
-| `<datalist>` | a listbox under the field |
-| `title="…"` | `data-tip` and one shared bubble |
-| "Choose file" | a label styled as a button, the input hidden inside |
-| checkbox, radio, range | `appearance: none` and your own drawing |
-| textarea grip | `resize: none; field-sizing: content` with a max height |
-| scrollbar | your own thumb, drawn by script over the content: `::-webkit-scrollbar` does not exist in Firefox, where Windows shows arrows. Hide the native one with `scrollbar-width: none` only after the script has started. It takes no width, so panels never jump when they start to scroll |
-| validation bubbles | `novalidate` and your own messages |
-| `alert`, `confirm`, `prompt` | your dialog |
+- **arrows in `type="number"`**: two buttons with your chevron
+- **calendar of `type="date"`**: a text field and your calendar
+- `type="color"`: shade field, hue bar, hex field, ready colours
+- **open `<select>`**: a listbox; a search line above 24 options
+- `<datalist>`: a listbox under the field
+- `title="…"`: `data-tip` and one shared bubble
+- **"Choose file"**: a label styled as a button, the input hidden inside
+- **checkbox, radio, range**: `appearance: none` and your own drawing
+- **textarea grip**: `resize: none; field-sizing: content` with a max height
+- **scrollbar**: your own thumb, drawn by script over the content: `::-webkit-scrollbar` does not exist in Firefox, where Windows shows arrows. Hide the native one with `scrollbar-width: none` only after the script has started. It takes no width, so panels never jump when they start to scroll
+- **validation bubbles**: `novalidate` and your own messages
+- `alert`, `confirm`, `prompt`: your dialog
 
 ## No text cursor where nothing can be typed
 

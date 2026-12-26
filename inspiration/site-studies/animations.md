@@ -6,34 +6,30 @@
 
 ## Timing the sites use
 
-| Curve | `cubic-bezier` | Duration | Used for | Seen on |
-| --- | --- | --- | --- | --- |
-| Expo out | `0.19, 1, 0.22, 1` | 0.2 s UI, 1–2 s reveals | everything that should feel instant and then settle | Cloudflare, Mobbin |
-| Quint out | `0.22, 1, 0.36, 1` | 0.16 s, 0.38 s | hovers, panel opens | Agentcard |
-| Quart out | `0.165, 0.84, 0.44, 1` | 0.3 s | buttons, cards | Fruitful |
-| Quart in-out | `0.77, 0, 0.175, 1` | 0.6 s | section transitions | Fruitful |
-| Sheet (iOS-like) | `0.32, 0.72, 0, 1` | 0.5 s | panels, cards rising | X Money |
-| Standard | `0.4, 0, 0.2, 1` | 0.15–0.5 s | default for UI | xAI, Shopify Editions, Cosmos, Brik |
-| Steps | `steps(4)` | 0.3 s | playful, hand-made feel | Town |
+- **Expo out**: cubic-bezier: `0.19, 1, 0.22, 1` · Duration: 0.2 s UI, 1–2 s reveals · Used for: everything that should feel instant and then settle · Seen on: Cloudflare, Mobbin
+- **Quint out**: cubic-bezier: `0.22, 1, 0.36, 1` · Duration: 0.16 s, 0.38 s · Used for: hovers, panel opens · Seen on: Agentcard
+- **Quart out**: cubic-bezier: `0.165, 0.84, 0.44, 1` · Duration: 0.3 s · Used for: buttons, cards · Seen on: Fruitful
+- **Quart in-out**: cubic-bezier: `0.77, 0, 0.175, 1` · Duration: 0.6 s · Used for: section transitions · Seen on: Fruitful
+- **Sheet (iOS-like)**: cubic-bezier: `0.32, 0.72, 0, 1` · Duration: 0.5 s · Used for: panels, cards rising · Seen on: X Money
+- **Standard**: cubic-bezier: `0.4, 0, 0.2, 1` · Duration: 0.15–0.5 s · Used for: default for UI · Seen on: xAI, Shopify Editions, Cosmos, Brik
+- **Steps**: cubic-bezier: `steps(4)` · Duration: 0.3 s · Used for: playful, hand-made feel · Seen on: Town
 
 Rules of thumb from the sample: UI feedback 150–200 ms, hovers 200–400 ms, reveals 500–1000 ms, nothing on a loop except marquees, background video and a status pulse. Only Fruitful and Heron load GSAP; the rest do everything with CSS transitions and keyframes.
 
 ## Patterns and prompts
 
-| Pattern | Seen on | What it says about the site |
-| --- | --- | --- |
-| Letter-by-letter headline with a caret | Jack & Jill | "we are a conversation", AI that types |
-| Words rise one by one | X Money, Brik | a confident launch, one idea per word |
-| Images open inside the headline | Mobbin, Brik, Town | the product is visual; show it in the sentence |
-| Rotating noun | Cosmos | the catalogue is endless |
-| Floating objects in depth | Agentcard, Cosmos | many things, one place |
-| Data art that drifts | Heron, Mintlify | the brand is made of data |
-| Text fills on scroll | Town | read this, it matters |
-| Speed bars | TypeSafe | the claim is measurable |
-| Logo marquee | Cloudflare, Heron, Agentcard, Cosmos | trust, quickly |
-| Video hero with a pause button | Cloudflare, Rox, Taxi, X Money | real footage instead of illustration |
-| Status pulse | Mintlify footer | the service is alive |
-| Stepped transitions | Town | playful, analogue |
+- **Letter-by-letter headline with a caret**: Seen on: Jack & Jill · What it says about the site: "we are a conversation", AI that types
+- **Words rise one by one**: Seen on: X Money, Brik · What it says about the site: a confident launch, one idea per word
+- **Images open inside the headline**: Seen on: Mobbin, Brik, Town · What it says about the site: the product is visual; show it in the sentence
+- **Rotating noun**: Seen on: Cosmos · What it says about the site: the catalogue is endless
+- **Floating objects in depth**: Seen on: Agentcard, Cosmos · What it says about the site: many things, one place
+- **Data art that drifts**: Seen on: Heron, Mintlify · What it says about the site: the brand is made of data
+- **Text fills on scroll**: Seen on: Town · What it says about the site: read this, it matters
+- **Speed bars**: Seen on: TypeSafe · What it says about the site: the claim is measurable
+- **Logo marquee**: Seen on: Cloudflare, Heron, Agentcard, Cosmos · What it says about the site: trust, quickly
+- **Video hero with a pause button**: Seen on: Cloudflare, Rox, Taxi, X Money · What it says about the site: real footage instead of illustration
+- **Status pulse**: Seen on: Mintlify footer · What it says about the site: the service is alive
+- **Stepped transitions**: Seen on: Town · What it says about the site: playful, analogue
 
 ### Letter-by-letter headline with a caret
 
@@ -135,15 +131,13 @@ layout or scroll.
 
 ## What the colours, icons and motion say
 
-| Signal | Reads as | Example |
-| --- | --- | --- |
-| Warm near-black and cream instead of #000 and #fff | crafted, premium, printed | Cloudflare, Taxi, Jack & Jill |
-| One saturated accent used only for the main action | decisive, clear | Cloudflare orange, Heron coral |
-| A full saturated field once (hero only) | bold launch, consumer energy | Agentcard blue |
-| Brand ink instead of black | warmth, personality without colour noise | Heron brown |
-| Small coloured squares beside menu items or chips | organised, a system | Heron nav, Brik categories |
-| Mono labels in uppercase | engineered, precise | Mintlify, Cloudflare, Ramp design |
-| Square corners | serious, editorial, tool-like | Rox, TypeSafe, Brik |
-| Pills | friendly, modern product | Cloudflare, X Money, Cosmos |
-| Slow, few animations | confidence | Rox, Ramp design |
-| Many small playful animations | approachable, consumer | Town, Agentcard |
+- **Warm near-black and cream instead of #000 and #fff**: Reads as: crafted, premium, printed · Example: Cloudflare, Taxi, Jack & Jill
+- **One saturated accent used only for the main action**: Reads as: decisive, clear · Example: Cloudflare orange, Heron coral
+- **A full saturated field once (hero only)**: Reads as: bold launch, consumer energy · Example: Agentcard blue
+- **Brand ink instead of black**: Reads as: warmth, personality without colour noise · Example: Heron brown
+- **Small coloured squares beside menu items or chips**: Reads as: organised, a system · Example: Heron nav, Brik categories
+- **Mono labels in uppercase**: Reads as: engineered, precise · Example: Mintlify, Cloudflare, Ramp design
+- **Square corners**: Reads as: serious, editorial, tool-like · Example: Rox, TypeSafe, Brik
+- **Pills**: Reads as: friendly, modern product · Example: Cloudflare, X Money, Cosmos
+- **Slow, few animations**: Reads as: confidence · Example: Rox, Ramp design
+- **Many small playful animations**: Reads as: approachable, consumer · Example: Town, Agentcard

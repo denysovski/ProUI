@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP, SplitText | FAQ, product details, specs |
+- **Subtle**: Tools: GSAP, SplitText · Use in: FAQ, product details, specs
 
 ## Structure
 

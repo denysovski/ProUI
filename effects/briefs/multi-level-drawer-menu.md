@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP | shops, sports, editorial sites with deep categories |
+- **Subtle**: Tools: GSAP · Use in: shops, sports, editorial sites with deep categories
 
 ## Structure
 

@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | paper-design liquid-logo (open source), Paper Shaders, or a custom WebGL shader | brand reveals, launch pages, loaders, one hero mark | paper.design, Framer "Liquid Metal Logo" |
+- **Modern**: Tools: paper-design liquid-logo (open source), Paper Shaders, or a custom WebGL shader · Use in: brand reveals, launch pages, loaders, one hero mark · Seen on: paper.design, Framer "Liquid Metal Logo"
 
 ## Structure
 

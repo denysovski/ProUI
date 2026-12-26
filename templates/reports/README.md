@@ -4,7 +4,5 @@
 
 **Report templates for reviews.**
 
-| File | Filled in by |
-| --- | --- |
-| [CRITIQUE.md](CRITIQUE.md) | `ProUI critique`: scored design review |
-| [AUDIT.md](AUDIT.md) | `ProUI audit`: accessibility, performance, theming, responsive |
+- [CRITIQUE.md](CRITIQUE.md): `ProUI critique`: scored design review
+- [AUDIT.md](AUDIT.md): `ProUI audit`: accessibility, performance, theming, responsive

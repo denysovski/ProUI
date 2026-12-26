@@ -33,13 +33,11 @@ small cards. Buttons are pills. Motion is slow, eased and rare. Nothing exists o
 Most gradients in good designs are not "gradients": they are light. Use them for one of these jobs only
 ([Gradients Rulebook](../rules/gradients/README.md)):
 
-| Job | How | Where |
-| --- | --- | --- |
-| Sky and atmosphere | the photo's own sky continues into the page: a vertical fade from the photo colour to the page background over 30 to 40 % of the hero | under hero photos, behind headlines on landscapes |
-| Legibility | a dark scrim from 0 % to 55 % black over the bottom third of a photo, never a flat overlay on the whole image | text on photos |
-| A soft light field | two or three large radial gradients in close hues, blurred, on a dark or light ground (`GR-07`) | one hero or one closing section |
-| Depth on surfaces | a top highlight on glass and cards: white 22 % to 0 over the top 40 % | glass panels, buttons on photos |
-| Transition | a banded hill or sky that carries the eye into the next section ([gradient reveal](../effects/fx/gradient-reveal/)) | one chapter change |
+- **Sky and atmosphere**: the photo's own sky continues into the page: a vertical fade from the photo colour to the page background over 30 to 40 % of the hero · Where: under hero photos, behind headlines on landscapes
+- **Legibility**: a dark scrim from 0 % to 55 % black over the bottom third of a photo, never a flat overlay on the whole image · Where: text on photos
+- **A soft light field**: two or three large radial gradients in close hues, blurred, on a dark or light ground (`GR-07`) · Where: one hero or one closing section
+- **Depth on surfaces**: a top highlight on glass and cards: white 22 % to 0 over the top 40 % · Where: glass panels, buttons on photos
+- **Transition**: a banded hill or sky that carries the eye into the next section ([gradient reveal](../effects/fx/gradient-reveal/)) · Where: one chapter change
 
 Make them better:
 
@@ -78,14 +76,12 @@ and states is [buttons.md](buttons.md); open [buttons.html](buttons.html) to see
 
 ## How much text
 
-| Place | Words |
-| --- | --- |
-| Hero headline | 3 to 8 |
-| Hero support | one sentence, 12 to 25 |
-| Section headline | 2 to 7 |
-| Section body | 25 to 60, or a list of 3 to 5 facts |
-| Card | a title and one line |
-| Whole landing page | 400 to 900 words; long-form pages (services, case studies, guides) can run 1 000 to 2 500 for SEO |
+- **Hero headline**: 3 to 8
+- **Hero support**: one sentence, 12 to 25
+- **Section headline**: 2 to 7
+- **Section body**: 25 to 60, or a list of 3 to 5 facts
+- **Card**: a title and one line
+- **Whole landing page**: 400 to 900 words; long-form pages (services, case studies, guides) can run 1 000 to 2 500 for SEO
 
 Cut every sentence that repeats the headline, every adjective that could describe any company, and every
 label that the layout already makes clear (`SL-79`, `SL-80`).

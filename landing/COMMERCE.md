@@ -5,12 +5,10 @@
 **Findings from a study of 48 direct-to-consumer brands, shared as a short video in November 2026, turned into rules.**
 The numbers are the study's, not ProUI's; treat them as patterns that worked for those brands, then test on your own.
 
-| Finding | Share of brands | What ProUI does | Rule |
-| --- | --- | --- | --- |
-| The first product image is the product alone on plain white | 75 % | first gallery image on white or one flat colour, no props, no text; lifestyle photos come after | `CM-01`, `CM-13` |
-| Ads sell the promise, not the problem | 96 % never open on the problem | ad hooks and heroes open with the result people want | `CM-03`, `CM-12` |
-| The price is compared to the professional alternative | common in beauty, health, home | "A salon whitening costs 400 EUR; this costs 39 EUR", with a source | `CM-04`, `PS-04` |
-| Prices are whole numbers | 94 % | 49 EUR, not 49.99 EUR, for anything premium; one format everywhere | `CM-05`, `CM-06` |
+- **The first product image is the product alone on plain white**: Share of brands: 75 % · What ProUI does: first gallery image on white or one flat colour, no props, no text; lifestyle photos come after · Rule: `CM-01`, `CM-13`
+- **Ads sell the promise, not the problem**: Share of brands: 96 % never open on the problem · What ProUI does: ad hooks and heroes open with the result people want · Rule: `CM-03`, `CM-12`
+- **The price is compared to the professional alternative**: Share of brands: common in beauty, health, home · What ProUI does: "A salon whitening costs 400 EUR; this costs 39 EUR", with a source · Rule: `CM-04`, `PS-04`
+- **Prices are whole numbers**: Share of brands: 94 % · What ProUI does: 49 EUR, not 49.99 EUR, for anything premium; one format everywhere · Rule: `CM-05`, `CM-06`
 
 ## Why each one works
 

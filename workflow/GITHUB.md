@@ -27,15 +27,13 @@ licence that allows it.
 
 ## Scaffold the repository files
 
-| File | From | Rule |
-| --- | --- | --- |
-| `README.md` | written for the project: what, live URL, install, run, build, deploy, where to edit content, stack, credits | `GH-02` |
-| `.gitignore` | `templates/github/gitignore.template` | `GH-03` |
-| `.env.example` | `templates/github/env.example.template` | `GH-04`, `SEC-04` |
-| `.editorconfig` | `templates/github/editorconfig.template` | `GH-05` |
-| formatter and linter config | Prettier + ESLint (or the stack's own), with `lint` and `format` scripts | `GH-05` |
-| `PRODUCT.md`, `DESIGN.md`, `proui/DECISIONS.md` | ProUI | design memory for later sessions |
-| `public/.well-known/security.txt` | `templates/github/security.txt.template` | `SEC-18` |
+- `README.md`: From: written for the project: what, live URL, install, run, build, deploy, where to edit content, stack, credits · Rule: `GH-02`
+- `.gitignore`: From: `templates/github/gitignore.template` · Rule: `GH-03`
+- `.env.example`: From: `templates/github/env.example.template` · Rule: `GH-04`, `SEC-04`
+- `.editorconfig`: From: `templates/github/editorconfig.template` · Rule: `GH-05`
+- **formatter and linter config**: From: Prettier + ESLint (or the stack's own), with `lint` and `format` scripts · Rule: `GH-05`
+- `PRODUCT.md`, `DESIGN.md`, `proui/DECISIONS.md`: From: ProUI · Rule: design memory for later sessions
+- `public/.well-known/security.txt`: From: `templates/github/security.txt.template` · Rule: `SEC-18`
 
 `package.json` scripts the rest of the pipeline expects: `dev`, `build`, `preview`, `lint`, `typecheck` (if
 TypeScript), `test` (if any).
@@ -87,12 +85,10 @@ changes repository settings, so the agent asks first.
 
 Pick one host and keep its config in the repository (`GH-13`):
 
-| Host | Setup | Preview per PR (`GH-12`) |
-| --- | --- | --- |
-| GitHub Pages | `templates/github/workflows/pages.yml`; Settings → Pages → Source: GitHub Actions | no (use a separate preview host if needed) |
-| Vercel | import the repo; `vercel.json` for headers and redirects | yes |
-| Netlify | import the repo; `netlify.toml` with build command, publish dir, headers | yes |
-| Cloudflare Pages | connect the repo; `_headers` and `_redirects` files or `wrangler.toml` | yes |
+- **GitHub Pages**: Setup: `templates/github/workflows/pages.yml`; Settings → Pages → Source: GitHub Actions · Preview per PR (GH-12): no (use a separate preview host if needed)
+- **Vercel**: Setup: import the repo; `vercel.json` for headers and redirects · Preview per PR (GH-12): yes
+- **Netlify**: Setup: import the repo; `netlify.toml` with build command, publish dir, headers · Preview per PR (GH-12): yes
+- **Cloudflare Pages**: Setup: connect the repo; `_headers` and `_redirects` files or `wrangler.toml` · Preview per PR (GH-12): yes
 
 Security headers (`SEC-01` to `SEC-03`) go in the host's config file, not only in a meta tag. Custom domain:
 DNS at the registrar, HTTPS enforced on the host (`SEO-14`).

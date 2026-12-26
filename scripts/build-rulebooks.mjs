@@ -2,7 +2,7 @@
 // Builds the rulebook READMEs from their data files.
 //
 //   rules/<rulebook>/rulebook.json   the source of truth for one rulebook (edit this)
-//   rules/<rulebook>/README.md       generated: the readable rulebook with Do and Don't tables
+//   rules/<rulebook>/README.md       generated: the readable rulebook with Do and Don't lists
 //   rules/README.md                  generated: the index of every rulebook
 //
 // Usage:
@@ -56,9 +56,8 @@ function scanRefs(dir) {
 scanRefs('.');
 
 // ---------- rendering ----------
-const esc = (s) => s.replace(/\|/g, '\\|');
 const label = (r) => (r.level === 'hard' ? ' <sub>HARD RULE</sub>' : r.level === 'soft' ? ' <sub>SOFT</sub>' : '');
-const row = (r) => `| \`${r.id}\` | **${esc(r.title)}**${label(r)} | ${esc(r.text)} |`;
+const row = (r) => `- \`${r.id}\` **${r.title}.**${label(r)} ${r.text}`;
 const NOTE = '<sub>Generated from `rulebook.json` by `scripts/build-rulebooks.mjs`. To change a rule, edit the JSON and run the script.</sub>';
 
 function renderBook(b) {
@@ -79,14 +78,14 @@ function renderBook(b) {
   const last = b.rules[Math.min(4, b.rules.length - 1)].id;
   out.push('```text', `Apply the ${b.name} (${b.prefix}) to this page.`, `Review this page against ${b.rules[0].id} to ${last}.`, `Why does ${ex} matter here?`, '```', '');
   if (dos.length) {
-    out.push(`## Do · ${dos.length}`, '', 'What a finished, professional site does.', '', '| ID | Rule | Details |', '| --- | --- | --- |', ...dos.map(row), '');
+    out.push(`## Do · ${dos.length}`, '', 'What a finished, professional site does.', '', ...dos.map(row), '');
   }
   if (donts.length) {
-    out.push(`## Don't · ${donts.length}`, '', 'What never ships.', '', '| ID | Avoid | Details |', '| --- | --- | --- |', ...donts.map(row), '');
+    out.push(`## Don't · ${donts.length}`, '', 'What never ships.', '', ...donts.map(row), '');
   }
   if (b.related?.length) {
     out.push('## Related anti-slop rules', '', 'Don\'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this subject.', '',
-      '| ID | Avoid |', '| --- | --- |', ...b.related.map((id) => `| \`${id}\` | ${esc(allIds.get(id)?.title || '')} |`), '');
+      ...b.related.map((id) => `- \`${id}\` ${allIds.get(id)?.title || ''}`), '');
   }
   if (b.check?.length) out.push('## How to check', '', ...b.check.map((c) => `- ${c}`), '');
   if (b.sources?.length) out.push('## Sources', '', ...b.sources.map((s) => `- [${s.title}](${s.url})`), '');
@@ -108,21 +107,20 @@ function renderIndex() {
     '└──── prefix: the rulebook (SEO = SEO Rulebook, ST = States Rulebook, SL = Anti-Slop)',
     '```', '');
   out.push('Each rule is either a **Do** (positive: what to do) or a **Don\'t** (negative: what never ships). Some carry a label:', '',
-    '| Label | Meaning |', '| --- | --- |',
-    '| SOFT | allowed only as a deliberate, sparing part of a brand or a chosen style |',
-    '| HARD RULE | can never be switched back on, whatever the prompt says |', '');
+    '- **SOFT**: allowed only as a deliberate, sparing part of a brand or a chosen style',
+    '- **HARD RULE**: can never be switched back on, whatever the prompt says', '');
   for (const c of cats) {
-    out.push(`## ${c}`, '', '| Rulebook | Prefix | Rules | Covers |', '| --- | --- | --- | --- |');
-    for (const b of books.filter((x) => x.category === c)) out.push(`| [${b.name}](${b.folder}/README.md) | \`${b.prefix}\` | ${b.rules.length} | ${esc(b.summary)} |`);
+    out.push(`## ${c}`, '');
+    for (const b of books.filter((x) => x.category === c)) out.push(`- [${b.name}](${b.folder}/README.md) \`${b.prefix}\`, ${b.rules.length} rules: ${b.summary}`);
     out.push('');
   }
   const hard = [...allIds.values()].filter((r) => r.level === 'hard');
-  out.push('## Hard rules', '', '| ID | Never |', '| --- | --- |', ...hard.map((r) => `| \`${r.id}\` | ${esc(r.title)} |`), '');
-  out.push('## Which rulebooks lead in each mode', '', '| Mode | Lead with | Then |', '| --- | --- | --- |',
-    '| [Persuade](../modes/persuade.md) | Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce | everything else |',
-    '| [Operate](../modes/operate.md) | Dashboards, Components, Forms, States, Instant Feedback, Accessibility | everything else; Gradients rarely apply |',
-    '| [Read](../modes/read.md) | Typography, Layout, Navigation, Accessibility, SEO | everything else |',
-    '| [Experience](../modes/experience.md) | Anti-Slop, Effects, Motion, Images, Performance, Accessibility | everything else |', '');
+  out.push('## Hard rules', '', ...hard.map((r) => `- \`${r.id}\` ${r.title}`), '');
+  out.push('## Which rulebooks lead in each mode', '',
+    '- [Persuade](../modes/persuade.md): Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce. Then everything else.',
+    '- [Operate](../modes/operate.md): Dashboards, Components, Forms, States, Instant Feedback, Accessibility. Then everything else; Gradients rarely apply.',
+    '- [Read](../modes/read.md): Typography, Layout, Navigation, Accessibility, SEO. Then everything else.',
+    '- [Experience](../modes/experience.md): Anti-Slop, Effects, Motion, Images, Performance, Accessibility. Then everything else.', '');
   out.push('## Adding or changing a rule', '', '```bash',
     '# 1. edit the rulebook data',
     'rules/<rulebook>/rulebook.json   # add an object to "rules" with the next free id',

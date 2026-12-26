@@ -11,24 +11,22 @@ ProUI workflow, direction BLACK COAL, ACCENT cobalt: portfolio for a photographe
 
 ## Keywords
 
-| Keyword | Feels like | Good for |
-| --- | --- | --- |
-| `BLACK COAL` | near-black monochrome, one hot accent | streetwear, studios, nightlife, bold tech |
-| `RED SIGNAL` | black, white and one saturated red in blocks | posters, events, statements |
-| `EDITORIAL CREAM` | warm, quiet, expensive | architecture, interiors, hospitality, culture |
-| `GALLERY CLASSIC` | museum feel, archive material in modern layout | art, heritage, publishing |
-| `POSTER COLLAGE` | collage, torn paper, halftone, overlapping type | music, events, fashion drops |
-| `SWISS MINIMAL` | strict grid, white space, small precise type | studios, portfolios, consultancies |
-| `MODERN SWISS` | photo in an inset card, giant wordmark, two-tone statements, glass proof, pill buttons | real estate, architecture, energy, travel, sport, studios |
-| `MEGA TYPE` | the headline is the image | combines with any palette |
-| `LIGHT BEAM` | product in a beam of brand-coloured light | dark tech and SaaS |
-| `VOID PARTICLES` | point-cloud typography on black | AI, music, generative brands |
-| `CHROME OBJECT` | one glossy 3D centrepiece | launches, hardware, premium tech |
-| `DITHER GRAIN` | dither, halftone, noise, ASCII textures | digital craft, developer brands |
-| `NOIR PORTRAIT` | large moody portraits, minimal type | fashion, personal brands |
-| `CONCRETE LIME` | drawing sheet: paper, ink, hairlines, one acid lime, white-clay 3D | architecture, engineering, real estate, studios |
-| `PRODUCT CLEAN` | light, precise product UI | fintech, booking, apps |
-| `PLAYFUL POP` | bright, illustrated, friendly | kids, food, pets, community |
+- `BLACK COAL`: Feels like: near-black monochrome, one hot accent · Good for: streetwear, studios, nightlife, bold tech
+- `RED SIGNAL`: Feels like: black, white and one saturated red in blocks · Good for: posters, events, statements
+- `EDITORIAL CREAM`: Feels like: warm, quiet, expensive · Good for: architecture, interiors, hospitality, culture
+- `GALLERY CLASSIC`: Feels like: museum feel, archive material in modern layout · Good for: art, heritage, publishing
+- `POSTER COLLAGE`: Feels like: collage, torn paper, halftone, overlapping type · Good for: music, events, fashion drops
+- `SWISS MINIMAL`: Feels like: strict grid, white space, small precise type · Good for: studios, portfolios, consultancies
+- `MODERN SWISS`: Feels like: photo in an inset card, giant wordmark, two-tone statements, glass proof, pill buttons · Good for: real estate, architecture, energy, travel, sport, studios
+- `MEGA TYPE`: Feels like: the headline is the image · Good for: combines with any palette
+- `LIGHT BEAM`: Feels like: product in a beam of brand-coloured light · Good for: dark tech and SaaS
+- `VOID PARTICLES`: Feels like: point-cloud typography on black · Good for: AI, music, generative brands
+- `CHROME OBJECT`: Feels like: one glossy 3D centrepiece · Good for: launches, hardware, premium tech
+- `DITHER GRAIN`: Feels like: dither, halftone, noise, ASCII textures · Good for: digital craft, developer brands
+- `NOIR PORTRAIT`: Feels like: large moody portraits, minimal type · Good for: fashion, personal brands
+- `CONCRETE LIME`: Feels like: drawing sheet: paper, ink, hairlines, one acid lime, white-clay 3D · Good for: architecture, engineering, real estate, studios
+- `PRODUCT CLEAN`: Feels like: light, precise product UI · Good for: fintech, booking, apps
+- `PLAYFUL POP`: Feels like: bright, illustrated, friendly · Good for: kids, food, pets, community
 
 ## Modifiers
 
@@ -38,7 +36,5 @@ Each keyword's palette, type, layout, imagery, motion and example pins are in [S
 
 ## Personal files
 
-| File | What it is |
-| --- | --- |
-| [MY-STYLE.md](MY-STYLE.md) | personal: my taste, measured from my Pinterest board |
-| [PINS.md](PINS.md) | personal: links to my pins, sorted by theme |
+- [MY-STYLE.md](MY-STYLE.md): personal: my taste, measured from my Pinterest board
+- [PINS.md](PINS.md): personal: links to my pins, sorted by theme

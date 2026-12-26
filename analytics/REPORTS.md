@@ -23,12 +23,10 @@
 
 ## The four reports to open
 
-| Question | Where |
-| --- | --- |
-| How many leads and calls, phone vs computer? | Reports → Engagement → Events → `generate_lead`, `click_phone`; add comparison *Device category* |
-| Where do people give up on the form? | Explore → Free form: event `form_abandon`, rows `last_field`, columns `device_type` |
-| Which sections hold attention? | Explore → Free form: event `section_time`, rows `section`, values `seconds` (sum and average), columns `device_type` |
-| How far do people read? | Explore → event `scroll_depth`, rows `percent`, columns `device_type`; in Clarity the scroll map shows the same per page |
+- **How many leads and calls, phone vs computer?**: Reports → Engagement → Events → `generate_lead`, `click_phone`; add comparison *Device category*
+- **Where do people give up on the form?**: Explore → Free form: event `form_abandon`, rows `last_field`, columns `device_type`
+- **Which sections hold attention?**: Explore → Free form: event `section_time`, rows `section`, values `seconds` (sum and average), columns `device_type`
+- **How far do people read?**: Explore → event `scroll_depth`, rows `percent`, columns `device_type`; in Clarity the scroll map shows the same per page
 
 A lead rate worth tracking is `generate_lead` ÷ sessions, per device and per landing page.
 

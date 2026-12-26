@@ -6,10 +6,8 @@
 compare against the first number they saw, and remember a feeling more than a sentence. A designer uses those
 shortcuts on purpose and honestly. ProUI does the same, one or two per screen, and never invents the proof.
 
-| Guide | What it covers |
-| --- | --- |
-| [EFFECTS.md](EFFECTS.md) | 27 effects in plain words: what it is, where it belongs on a site, and the honest version |
-| [COMPONENTS.md](COMPONENTS.md) | the components that carry them (pricing table, review strip, progress bar, comparison, stock note, end card of a video) with markup notes |
+- [EFFECTS.md](EFFECTS.md): 27 effects in plain words: what it is, where it belongs on a site, and the honest version
+- [COMPONENTS.md](COMPONENTS.md): the components that carry them (pricing table, review strip, progress bar, comparison, stock note, end card of a video) with markup notes
 
 ## The three rules
 

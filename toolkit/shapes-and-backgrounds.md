@@ -2,16 +2,14 @@
 
 Rules: `GR-11` to `GR-14`, `SL-56`, `SL-70`.
 
-| Tool | URL | Use it for |
-| --- | --- | --- |
-| Book of Shapes | https://bookofshapes.com | free, generative, customisable SVG patterns by Nikolaj Sokolowski, in grid, radial, flow, noise, isometric, distortion, organic and physics families; tune live, download SVG or paste into Figma; free for commercial use (check the licence page) |
-| Pryzm Studio | https://pryzm.design/studio | layering a pattern over a gradient or photo into one background image |
-| SVG Doodles | https://svgdoodles.com | hand-drawn accents (underlines, arrows, scribbles), already in `TOOLKIT.md` |
-| Hero Patterns | https://heropatterns.com | repeatable SVG background patterns with CSS |
-| Get Waves | https://getwaves.io | SVG wave section dividers (`GR-14`) |
-| Blobmaker | https://www.blobmaker.app | one organic SVG shape when an organic style asks for it |
-| SVGOMG | https://jakearchibald.github.io/svgomg/ | optimising every SVG before it ships (`GR-13`) |
-| minitools.design backgrounds filter | https://minitools.design | Dot Grid Builder, Durves (dot matrix, wave and grid patterns), Sinwaver, Tabbied, Marbler, Weaver, Cutting Mat Generator, Shape Divider App, Light Stroke Tails |
+- **Book of Shapes**: URL: https://bookofshapes.com · Use it for: free, generative, customisable SVG patterns by Nikolaj Sokolowski, in grid, radial, flow, noise, isometric, distortion, organic and physics families; tune live, download SVG or paste into Figma; free for commercial use (check the licence page)
+- **Pryzm Studio**: URL: https://pryzm.design/studio · Use it for: layering a pattern over a gradient or photo into one background image
+- **SVG Doodles**: URL: https://svgdoodles.com · Use it for: hand-drawn accents (underlines, arrows, scribbles), already in `TOOLKIT.md`
+- **Hero Patterns**: URL: https://heropatterns.com · Use it for: repeatable SVG background patterns with CSS
+- **Get Waves**: URL: https://getwaves.io · Use it for: SVG wave section dividers (`GR-14`)
+- **Blobmaker**: URL: https://www.blobmaker.app · Use it for: one organic SVG shape when an organic style asks for it
+- **SVGOMG**: URL: https://jakearchibald.github.io/svgomg/ · Use it for: optimising every SVG before it ships (`GR-13`)
+- **minitools.design backgrounds filter**: URL: https://minitools.design · Use it for: Dot Grid Builder, Durves (dot matrix, wave and grid patterns), Sinwaver, Tabbied, Marbler, Weaver, Cutting Mat Generator, Shape Divider App, Light Stroke Tails
 
 ## How to use them well
 

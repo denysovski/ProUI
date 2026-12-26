@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | sticky section, clip-path inset with round mapped 1:1 to scroll | chapter changes, dark feature sections, footers | annnimate.com |
+- **Modern**: Tools: sticky section, clip-path inset with round mapped 1:1 to scroll · Use in: chapter changes, dark feature sections, footers · Seen on: annnimate.com
 
 Ready code: [`effects/fx/card-expand`](../fx/card-expand/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

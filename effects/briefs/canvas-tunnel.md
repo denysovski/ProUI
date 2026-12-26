@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | Canvas 2D (see `effects/fx/tunnel/`) or three.js for textured walls, GSAP ScrollTrigger | agencies, portfolios, launches, chapter openers | offbrand.studio, outpacestudios.com |
+- **Immersive**: Tools: Canvas 2D (see `effects/fx/tunnel/`) or three.js for textured walls, GSAP ScrollTrigger · Use in: agencies, portfolios, launches, chapter openers · Seen on: offbrand.studio, outpacestudios.com
 
 ## Structure
 

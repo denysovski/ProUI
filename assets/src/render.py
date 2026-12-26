@@ -16,7 +16,7 @@ for f in os.listdir(os.path.join(ROOT, 'rules')):
     if os.path.exists(j): books += 1; rules += len(json.load(open(j))['rules'])
 fx = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path.isdir(os.path.join(ROOT, 'effects', 'fx', d)))
 briefs = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if f.endswith('.md') and f != 'README.md')
-passes = sum(1 for l in open(os.path.join(ROOT, 'workflow', 'WORKFLOW.md')) if l.startswith('### Pass:'))
+passes = sum(1 for f in os.listdir(os.path.join(ROOT, 'workflow')) if f[:2].isdigit())
 VALS = {'{{BOOKS}}': str(books), '{{RULES}}': str(rules), '{{FX}}': str(fx), '{{BRIEFS}}': str(briefs), '{{PASSES}}': str(passes)}
 JOBS = [('proui-cover.html', 'proui-cover.png', 2000, 1250, 'png'), ('workflow.html', 'workflow-v2.jpg', 1600, 1100, 'jpeg')]
 async def main():

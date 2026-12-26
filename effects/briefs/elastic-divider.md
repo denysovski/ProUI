@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP | between sections on playful or editorial sites |
+- **Subtle**: Tools: GSAP · Use in: between sections on playful or editorial sites
 
 ## Structure
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 7.0.0 (2026-12-26)
+
+- **One chain instead of a manual.** `workflow/` is now twelve short pages, from a wish to a live site. Each says what it starts from, what to read, what to do, how to close it and what the next one takes over. They replace the 37 KB `WORKFLOW.md`, `GATES.md` and the 24 gates.
+- **One script that leads.** `scripts/proui.mjs` prints the current step, refuses the next one without proof, and opens the right file: `find <word>`, `rules <PREFIX>`, `read <file>`. It replaces `proui-gate.mjs`. A check step has to say what each of its rulebooks changed.
+- **`SKILL.md` is a quarter of its old length.** It starts the script and holds only what is true in every step. The long list moved to [MAP.md](MAP.md).
+- **No tables.** 469 of them became lists in every guide, rulebook and catalogue.
+- A small job has its own page, `workflow/small.md`.
+
 ## 6.0.0 (2026-12-26)
 
 - **Gates** (`PE-34`, HARD RULE, `workflow/GATES.md`): the workflow is now a row of 24 locked doors. `scripts/proui-gate.mjs` refuses to skip or to close a door without proof, and with `--hook` Claude Code cannot finish while one is open. Small jobs have two.

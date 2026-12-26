@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | ShaderGradient (ruucm/shadergradient) for React or Framer, or a hand-written fragment shader | product launches, apps, music, one hero per site | shadergradient.co |
+- **Modern**: Tools: ShaderGradient (ruucm/shadergradient) for React or Framer, or a hand-written fragment shader · Use in: product launches, apps, music, one hero per site · Seen on: shadergradient.co
 
 ## Structure
 

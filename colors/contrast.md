@@ -21,7 +21,7 @@ palettes that already work (`CL-09`, `AX-05`).
 4. **Fix the failures by moving lightness, not hue.** Keep the brand hue and chroma, move OKLCH lightness until the
    pair passes; the checker suggests the nearest passing value. Never fix contrast by making text bigger alone, or
    by adding a shadow behind it.
-5. **Write the table into `proui/DECISIONS.md`** with every pair, its ratio and the result, then show only passing
+5. **Write the list into `proui/DECISIONS.md`** with every pair, its ratio and the result, then show only passing
    palettes at the checkpoint.
 6. **Check text on images separately.** Measure the text against the lightest and the darkest part of the image
    area it sits on; if either fails, add a scrim or move the text (`IM` rules).

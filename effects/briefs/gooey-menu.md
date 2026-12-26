@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | SVG goo filter on a background layer, CSS transitions | mobile-first sites, contact shortcuts, share menus | annnimate.com |
+- **Modern**: Tools: SVG goo filter on a background layer, CSS transitions · Use in: mobile-first sites, contact shortcuts, share menus · Seen on: annnimate.com
 
 Ready code: [`effects/fx/gooey-menu`](../fx/gooey-menu/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

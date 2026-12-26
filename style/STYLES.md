@@ -13,38 +13,34 @@ palette, type, layout, imagery and motion, built from my Pinterest board (`PINS.
 
 ## Overview
 
-| Keyword | In one line |
-| --- | --- |
-| `BLACK COAL` | Near-black monochrome with one hot accent. Streetwear, studios, nightlife, tech brands with attitude. |
-| `RED SIGNAL` | BLACK COAL with red as a second voice: black, white and one saturated red used in blocks, not just details. |
-| `EDITORIAL CREAM` | Warm, quiet and expensive. Architecture, interiors, hospitality, wellness, culture. |
-| `GALLERY CLASSIC` | Museum and art-world feel: classical paintings, engravings, archive material treated with modern layout. |
-| `POSTER COLLAGE` | Maximalist print energy: collage, torn paper, stickers, halftone, overlapping type. Events, music, fashion drops, youth brands. |
-| `SWISS MINIMAL` | Strict grid, lots of white, small precise type. Studios, portfolios, architecture offices, consultancies. |
-| `FRAMER` | The look of the best Framer and studio sites: one grotesk in two weights, full-bleed photos, springs and layout animations, 80 ready sections. Also triggered by "Framer Motion" or "component page". See [framer/](framer/README.md). |
-| `MODERN SWISS` | The current premium look: real photography in inset rounded cards, one giant wordmark interacting with the subject, two-tone statements, glass proof chips, pill buttons with an arrow chip, a strict grid with lots of air. Real estate, architecture, energy, travel, sport, studios. See [references/swiss-modern.md](../references/swiss-modern.md). |
-| `MEGA TYPE` | The headline is the image: one or two words so big they run off the edges. Can be combined with any palette. |
-| `LIGHT BEAM` | Dark tech and SaaS where the product sits in a beam or glow of light in the brand colour. |
-| `VOID PARTICLES` | Particle and point-cloud typography on black: generative, techy, music or AI brands. |
-| `CHROME OBJECT` | One glossy 3D centrepiece: chrome, glass or iridescent material on a dark or neutral stage. |
-| `DITHER GRAIN` | Pixel dither, halftone, noise and ASCII textures on images and type. Digital-craft, music, culture, developer brands. |
-| `NOIR PORTRAIT` | Photo-led fashion and personal brands: large moody portraits, black and white or cold-graded, minimal type. |
-| `CONCRETE LIME` | Architectural brutalism with maximal type: white paper, ink, hairlines, one acid lime, a 3D white-clay model. Architecture, engineering, real estate, design studios. |
-| `PRODUCT CLEAN` | Light, precise product and app UI: dashboards, fintech, booking, mobile apps. |
-| `PLAYFUL POP` | Bright, illustrated and friendly. Kids, food, pets, community products. |
+- `BLACK COAL`: Near-black monochrome with one hot accent. Streetwear, studios, nightlife, tech brands with attitude.
+- `RED SIGNAL`: BLACK COAL with red as a second voice: black, white and one saturated red used in blocks, not just details.
+- `EDITORIAL CREAM`: Warm, quiet and expensive. Architecture, interiors, hospitality, wellness, culture.
+- `GALLERY CLASSIC`: Museum and art-world feel: classical paintings, engravings, archive material treated with modern layout.
+- `POSTER COLLAGE`: Maximalist print energy: collage, torn paper, stickers, halftone, overlapping type. Events, music, fashion drops, youth brands.
+- `SWISS MINIMAL`: Strict grid, lots of white, small precise type. Studios, portfolios, architecture offices, consultancies.
+- `FRAMER`: The look of the best Framer and studio sites: one grotesk in two weights, full-bleed photos, springs and layout animations, 80 ready sections. Also triggered by "Framer Motion" or "component page". See [framer/](framer/README.md).
+- `MODERN SWISS`: The current premium look: real photography in inset rounded cards, one giant wordmark interacting with the subject, two-tone statements, glass proof chips, pill buttons with an arrow chip, a strict grid with lots of air. Real estate, architecture, energy, travel, sport, studios. See [references/swiss-modern.md](../references/swiss-modern.md).
+- `MEGA TYPE`: The headline is the image: one or two words so big they run off the edges. Can be combined with any palette.
+- `LIGHT BEAM`: Dark tech and SaaS where the product sits in a beam or glow of light in the brand colour.
+- `VOID PARTICLES`: Particle and point-cloud typography on black: generative, techy, music or AI brands.
+- `CHROME OBJECT`: One glossy 3D centrepiece: chrome, glass or iridescent material on a dark or neutral stage.
+- `DITHER GRAIN`: Pixel dither, halftone, noise and ASCII textures on images and type. Digital-craft, music, culture, developer brands.
+- `NOIR PORTRAIT`: Photo-led fashion and personal brands: large moody portraits, black and white or cold-graded, minimal type.
+- `CONCRETE LIME`: Architectural brutalism with maximal type: white paper, ink, hairlines, one acid lime, a 3D white-clay model. Architecture, engineering, real estate, design studios.
+- `PRODUCT CLEAN`: Light, precise product and app UI: dashboards, fintech, booking, mobile apps.
+- `PLAYFUL POP`: Bright, illustrated and friendly. Kids, food, pets, community products.
 
 ## Modifiers
 
-| Modifier | Effect |
-| --- | --- |
-| `MAXIMAL` | more layers, bigger type, denser grids, collage and texture allowed, more motion moments |
-| `MINIMAL` | fewer elements, more white space, one image per screen, motion reduced to fades |
-| `DARK` / `LIGHT` | forces the base style into a dark or warm-light palette |
-| `WARM` / `COLD` | shifts neutrals to cream and stone, or to blue-grey and steel |
-| `STILL` / `CALM` / `KINETIC` | motion level: none, slow and subtle, or scroll-driven and expressive |
-| `MONO` | removes the accent colour completely |
-| `REBUS` | adds one rebus headline (words, inline photos, icons, an outlined word) as the page's signature moment; built from `effects/fx/rebus/` |
-| `ACCENT <colour>` | replaces the default accent, for example `ACCENT cobalt` |
+- `MAXIMAL`: more layers, bigger type, denser grids, collage and texture allowed, more motion moments
+- `MINIMAL`: fewer elements, more white space, one image per screen, motion reduced to fades
+- `DARK` / `LIGHT`: forces the base style into a dark or warm-light palette
+- `WARM` / `COLD`: shifts neutrals to cream and stone, or to blue-grey and steel
+- `STILL` / `CALM` / `KINETIC`: motion level: none, slow and subtle, or scroll-driven and expressive
+- `MONO`: removes the accent colour completely
+- `REBUS`: adds one rebus headline (words, inline photos, icons, an outlined word) as the page's signature moment; built from `effects/fx/rebus/`
+- `ACCENT <colour>`: replaces the default accent, for example `ACCENT cobalt`
 
 ## MODERN SWISS
 

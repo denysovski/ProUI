@@ -48,13 +48,11 @@ uses is illegal in the EU, and this blueprint replaces it with the legal version
 In the Hours cart, free gifts at spend thresholds moved order value and conversion more than a discounted
 checkout or free shipping did, and they keep the full price of the products. Set it up like this:
 
-| Step | How |
-| --- | --- |
-| Find the average order | from the shop's data; the first threshold sits just above it |
-| Space the tiers | about 50–100 USD (1 000–2 000 Kč) apart, two to four tiers |
-| Choose the gifts | low cost to make, low weight to ship, high perceived value: a cap, socks, a tote, a sample |
-| Show progress | one progress line and one sentence with the amount still missing |
-| Reached gift | added as a cart line priced "Free", removable if the person does not want it |
+- **Find the average order**: from the shop's data; the first threshold sits just above it
+- **Space the tiers**: about 50–100 USD (1 000–2 000 Kč) apart, two to four tiers
+- **Choose the gifts**: low cost to make, low weight to ship, high perceived value: a cap, socks, a tote, a sample
+- **Show progress**: one progress line and one sentence with the amount still missing
+- **Reached gift**: added as a cart line priced "Free", removable if the person does not want it
 
 Free shipping can be one of the tiers. Test the ladder on your own shop (`PG-28`).
 
@@ -71,12 +69,10 @@ Free shipping can be one of the tiers. Test the ladder on your own shop (`PG-28`
 Shipping protection, order insurance and free-returns plans (often apps such as Checkout+ or Route) can
 be offered, but only as a choice the person makes:
 
-| Do | Do not |
-| --- | --- |
-| A switch or checkbox with the name, the price and one line on what it covers, right above the button | put the extra into the price of the main checkout button |
-| Off by default | pre-tick it or add it automatically |
-| The checkout button shows the total of what was chosen | make "continue without" a weaker secondary button |
-| Explain the cover in a link or a small popover | hide what it costs until the checkout page |
+- **A switch or checkbox with the name, the price and one line on what it covers, right above the button**: put the extra into the price of the main checkout button
+- **Off by default**: pre-tick it or add it automatically
+- **The checkout button shows the total of what was chosen**: make "continue without" a weaker secondary button
+- **Explain the cover in a link or a small popover**: hide what it costs until the checkout page
 
 The pre-selected version is popular in US fashion shops because it raises the order value by a few
 dollars per order. In the EU it breaks article 22 of the Consumer Rights Directive (an extra payment needs

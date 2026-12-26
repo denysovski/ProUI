@@ -9,13 +9,11 @@ its Gradient Lab, Learn UI Design's gradient and mesh tools, and the gradients o
 
 ## 1. Decide what the gradient is for
 
-| Job | Kind | Made with | Example |
-| --- | --- | --- | --- |
-| Separate a section, warm up a plain page | a CSS wash: one or two radial gradients from the palette | CSS (`recipes/gradients.md`) | a soft orange light behind a product shot |
-| Carry the brand across hero, one feature and the OG image | one signature gradient, reused (`GR-02`) | CSS mesh of layered radials, or one exported image | the same blue-to-ink field in three places |
-| A painterly or photographic surface: silk, smoke, chrome, aurora, glass, halftone | a picture | a library (Backgrounds Supply) or a generator (Gradient Lab, ShaderGradient), exported once | a silk background behind a pricing card |
-| A living background for one moment | an animated shader or a video | Gradient Lab embed or MP4/WebM, ShaderGradient | a slow mesh behind a launch headline |
-| Text or a border that glows | usually nothing | (`GR-03`) | |
+- **Separate a section, warm up a plain page**: Kind: a CSS wash: one or two radial gradients from the palette · Made with: CSS (`recipes/gradients.md`) · Example: a soft orange light behind a product shot
+- **Carry the brand across hero, one feature and the OG image**: Kind: one signature gradient, reused (`GR-02`) · Made with: CSS mesh of layered radials, or one exported image · Example: the same blue-to-ink field in three places
+- **A painterly or photographic surface: silk, smoke, chrome, aurora, glass, halftone**: Kind: a picture · Made with: a library (Backgrounds Supply) or a generator (Gradient Lab, ShaderGradient), exported once · Example: a silk background behind a pricing card
+- **A living background for one moment**: Kind: an animated shader or a video · Made with: Gradient Lab embed or MP4/WebM, ShaderGradient · Example: a slow mesh behind a launch headline
+- **Text or a border that glows**: Kind: usually nothing · Made with: (`GR-03`)
 
 If none of the jobs fits, use the plain background (`GR-01`, `GR-22`).
 

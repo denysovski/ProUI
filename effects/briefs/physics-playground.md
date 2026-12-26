@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Immersive | Matter.js or Rapier, three.js for 3D, React Three Fiber optional | studios, playful brands, about pages, 404 pages | lusion.co |
+- **Immersive**: Tools: Matter.js or Rapier, three.js for 3D, React Three Fiber optional · Use in: studios, playful brands, about pages, 404 pages · Seen on: lusion.co
 
 ## Structure
 

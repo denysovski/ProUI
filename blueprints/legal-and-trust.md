@@ -6,19 +6,17 @@
 
 ## Which pages each kind of site needs
 
-| Page or item | Every site | Collects personal data (forms, newsletter, analytics) | Shop | SaaS or app | Company with many audiences |
-| --- | --- | --- | --- | --- | --- |
-| Company details (legal name, ID / IČO, address, contact) | **yes** | yes | yes | yes | yes |
-| Privacy policy | if any data or analytics | **yes** | yes | yes | yes |
-| Cookie banner and cookie policy | if any non-essential cookies | **yes** | yes | yes | yes |
-| Cookie settings link in the footer | with a banner | yes | yes | yes | yes |
-| Terms of use / service | | | **terms of sale, returns, complaints (reklamace)** | **yes** | yes |
-| Accessibility statement | recommended | recommended | **required for most EU shops** | yes | yes |
-| Security contact (`security.txt`, "Report security issues") | recommended | yes | yes | **yes** | yes |
-| Status page | | | if downtime costs sales | **yes** | yes |
-| Trust Center (security, compliance, subprocessors, DPA) | | | | **yes for B2B** | yes |
-| Data subject requests (DSR / DSAR) form or address | | **yes** | yes | yes | yes |
-| Imprint for press (press kit, brand assets) | | | | optional | **yes** |
+- **Company details (legal name, ID / IČO, address, contact)**: Every site: **yes** · Collects personal data (forms, newsletter, analytics): yes · Shop: yes · SaaS or app: yes · Company with many audiences: yes
+- **Privacy policy**: Every site: if any data or analytics · Collects personal data (forms, newsletter, analytics): **yes** · Shop: yes · SaaS or app: yes · Company with many audiences: yes
+- **Cookie banner and cookie policy**: Every site: if any non-essential cookies · Collects personal data (forms, newsletter, analytics): **yes** · Shop: yes · SaaS or app: yes · Company with many audiences: yes
+- **Cookie settings link in the footer**: Every site: with a banner · Collects personal data (forms, newsletter, analytics): yes · Shop: yes · SaaS or app: yes · Company with many audiences: yes
+- **Terms of use / service**: Shop: **terms of sale, returns, complaints (reklamace)** · SaaS or app: **yes** · Company with many audiences: yes
+- **Accessibility statement**: Every site: recommended · Collects personal data (forms, newsletter, analytics): recommended · Shop: **required for most EU shops** · SaaS or app: yes · Company with many audiences: yes
+- **Security contact (`security.txt`, "Report security issues")**: Every site: recommended · Collects personal data (forms, newsletter, analytics): yes · Shop: yes · SaaS or app: **yes** · Company with many audiences: yes
+- **Status page**: Shop: if downtime costs sales · SaaS or app: **yes** · Company with many audiences: yes
+- **Trust Center (security, compliance, subprocessors, DPA)**: SaaS or app: **yes for B2B** · Company with many audiences: yes
+- **Data subject requests (DSR / DSAR) form or address**: Collects personal data (forms, newsletter, analytics): **yes** · Shop: yes · SaaS or app: yes · Company with many audiences: yes
+- **Imprint for press (press kit, brand assets)**: SaaS or app: optional · Company with many audiences: **yes**
 
 ## Cookie consent
 
@@ -46,27 +44,23 @@ Lighter alternative: analytics that set no cookies and collect no personal data 
 
 ## Personal data on the site
 
-| Situation | What to do |
-| --- | --- |
-| Contact form | ask only for what the reply needs (name, email, message); say what happens with the data next to the button and link the privacy policy; no pre-ticked newsletter box |
-| Newsletter | separate, unticked consent; double opt-in; one-click unsubscribe in every email |
-| Analytics | cookieless, or behind consent; IP anonymisation; no session replay on pages with forms |
-| Embedded maps, videos, fonts | load after consent or use privacy modes (click to load map, `youtube-nocookie`); self-host fonts instead of loading them from a third party |
-| Accounts | passwords hashed by the platform, passkeys or magic links where possible, account deletion in settings |
-| Data requests | an address or form for access, correction, deletion and export requests, answered within one month |
-| Subprocessors | list every service that receives personal data (hosting, email, analytics, CRM) in the privacy policy or a subprocessor page |
+- **Contact form**: ask only for what the reply needs (name, email, message); say what happens with the data next to the button and link the privacy policy; no pre-ticked newsletter box
+- **Newsletter**: separate, unticked consent; double opt-in; one-click unsubscribe in every email
+- **Analytics**: cookieless, or behind consent; IP anonymisation; no session replay on pages with forms
+- **Embedded maps, videos, fonts**: load after consent or use privacy modes (click to load map, `youtube-nocookie`); self-host fonts instead of loading them from a third party
+- **Accounts**: passwords hashed by the platform, passkeys or magic links where possible, account deletion in settings
+- **Data requests**: an address or form for access, correction, deletion and export requests, answered within one month
+- **Subprocessors**: list every service that receives personal data (hosting, email, analytics, CRM) in the privacy policy or a subprocessor page
 
 ## Files uploaded by users
 
-| Rule | Why |
-| --- | --- |
-| Limit type and size on the server, not only in the browser (for example images up to 10 MB, PDF up to 20 MB) | browsers can be bypassed |
-| Store uploads outside the web root or in private object storage; serve them through signed, expiring links | uploaded files are personal data and can be malicious |
-| Rename files on upload and strip metadata (EXIF location from photos) | privacy and safety |
-| Scan for malware when files are shared with other people | protects staff and users |
-| Never execute or render uploaded HTML or SVG on your own domain | stored cross-site scripting |
-| Delete after the purpose ends (for example CVs after the hiring round) and say so in the privacy policy | storage limitation |
-| Show progress, size limits and allowed formats before upload; let the user remove a file | UX (`FO`) |
+- **Limit type and size on the server, not only in the browser (for example images up to 10 MB, PDF up to 20 MB)**: browsers can be bypassed
+- **Store uploads outside the web root or in private object storage; serve them through signed, expiring links**: uploaded files are personal data and can be malicious
+- **Rename files on upload and strip metadata (EXIF location from photos)**: privacy and safety
+- **Scan for malware when files are shared with other people**: protects staff and users
+- **Never execute or render uploaded HTML or SVG on your own domain**: stored cross-site scripting
+- **Delete after the purpose ends (for example CVs after the hiring round) and say so in the privacy policy**: storage limitation
+- **Show progress, size limits and allowed formats before upload; let the user remove a file**: UX (`FO`)
 
 ## Accessibility
 
@@ -88,26 +82,22 @@ Policy: https://example.com/security
 
 Products that people log in to, pay through or integrate with need a public status page on a separate host (so it stays up when the site is down), linked from the footer and the help centre. Mintlify shows a live "All systems normal" line in its footer; Cloudflare, Rox and xAI link "Status" from theirs.
 
-| Status page shows | Notes |
-| --- | --- |
-| current state of each component (website, app, API, payments, email) | green / degraded / outage, in words, not colour only |
-| incident history with times and updates | builds trust after an outage |
-| scheduled maintenance | announced in advance |
-| subscribe by email or RSS | |
+- **current state of each component (website, app, API, payments, email)**: green / degraded / outage, in words, not colour only
+- **incident history with times and updates**: builds trust after an outage
+- **scheduled maintenance**: announced in advance
+- subscribe by email or RSS:
 
 Hosted status tools or a static page updated by the monitoring service both work; the monitoring itself is `PE-19`.
 
 ## Footer checklist from the studied sites
 
-| Group | Links that appear again and again | Seen on |
-| --- | --- | --- |
-| Product | features, pricing, changelog, integrations, download, docs | all product sites |
-| Company | about, careers, press, press kit, investors, contact, blog, events | Cloudflare, xAI, Town, Brik |
-| Resources / help | help center, support, guides, FAQ, community, status | Cloudflare, Rox, Brik, Mintlify |
-| Trust | security, Trust Center, compliance, subprocessors, responsible disclosure, transparency report | Cloudflare, Rox, Heron, xAI, Agentcard |
-| Legal | privacy policy, terms, cookie policy, cookie settings, accessibility statement, trademark, product-specific terms | every site |
-| Company identity | legal name, registered address, phone, ID numbers, © year | Rox, Heron, Jack & Jill |
-| Social and language | social links, language switcher | Town (9 languages), Jack & Jill |
+- **Product**: Links that appear again and again: features, pricing, changelog, integrations, download, docs · Seen on: all product sites
+- **Company**: Links that appear again and again: about, careers, press, press kit, investors, contact, blog, events · Seen on: Cloudflare, xAI, Town, Brik
+- **Resources / help**: Links that appear again and again: help center, support, guides, FAQ, community, status · Seen on: Cloudflare, Rox, Brik, Mintlify
+- **Trust**: Links that appear again and again: security, Trust Center, compliance, subprocessors, responsible disclosure, transparency report · Seen on: Cloudflare, Rox, Heron, xAI, Agentcard
+- **Legal**: Links that appear again and again: privacy policy, terms, cookie policy, cookie settings, accessibility statement, trademark, product-specific terms · Seen on: every site
+- **Company identity**: Links that appear again and again: legal name, registered address, phone, ID numbers, © year · Seen on: Rox, Heron, Jack & Jill
+- **Social and language**: Links that appear again and again: social links, language switcher · Seen on: Town (9 languages), Jack & Jill
 
 Footer links help visitors who scroll to the end looking for contact or legal details, and give search engines a consistent path to every important page. Keep them to real pages; never a block of keywords (`PG-21`).
 

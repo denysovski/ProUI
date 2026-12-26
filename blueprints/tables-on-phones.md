@@ -11,14 +11,12 @@ video by Design Motion (September 2026).
 
 ## The six moves
 
-| # | Move | What to do | Example |
-| --- | --- | --- | --- |
-| 1 | **Rank** by use, not position | sort the columns into **identity** (who or what), **value** (the number people act on) and **state** (status); everything else is secondary | Customer · Amount · Status |
-| 2 | **Stack** two lines per row | name on the left, value on the right on the first line; state and one detail below | `Ada Lindqvist ……… $1,204.00` / `● Paid · Due Mar 4` |
-| 3 | **Slot** one place for the value | the value keeps one right-aligned slot with tabular numbers, so the rows still read as a column of numbers (`DC-18`) | |
-| 4 | **Label** the ambiguous | values that could mean several things get a word ("Due Mar 4", "Issued Feb 2"); obvious ones do not (a price needs no "Amount:") | |
-| 5 | **Reveal** what is hidden | the secondary columns are one tap away: the row expands in place, or a bottom sheet opens with all fields and the actions. Hidden is not deleted, and it is never a new page | tap → number, method, issued, actions |
-| 6 | **Breakpoint** owned by the table | the table switches layout by its own width with a container query, not the screen's, so it also works in a narrow sidebar or a split view on desktop | `@container (max-width: 700px)` |
+1. **Rank** by use, not position: sort the columns into **identity** (who or what), **value** (the number people act on) and **state** (status); everything else is secondary · Example: Customer · Amount · Status
+2. **Stack** two lines per row: name on the left, value on the right on the first line; state and one detail below · Example: `Ada Lindqvist ……… $1,204.00` / `● Paid · Due Mar 4`
+3. **Slot** one place for the value: the value keeps one right-aligned slot with tabular numbers, so the rows still read as a column of numbers (`DC-18`)
+4. **Label** the ambiguous: values that could mean several things get a word ("Due Mar 4", "Issued Feb 2"); obvious ones do not (a price needs no "Amount:")
+5. **Reveal** what is hidden: the secondary columns are one tap away: the row expands in place, or a bottom sheet opens with all fields and the actions. Hidden is not deleted, and it is never a new page · Example: tap → number, method, issued, actions
+6. **Breakpoint** owned by the table: the table switches layout by its own width with a container query, not the screen's, so it also works in a narrow sidebar or a split view on desktop · Example: `@container (max-width: 700px)`
 
 Sorting and filtering stay available above the list (a sort select and filter chips), and the first column's
 identity becomes the row's accessible name.

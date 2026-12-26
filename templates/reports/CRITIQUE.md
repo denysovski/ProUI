@@ -8,19 +8,17 @@ Date: <!-- yyyy-mm-dd --> · Viewports: 1440, 390 · Mode: <!-- persuade / opera
 
 ## Heuristics
 
-| Heuristic | Score 0–4 | Note |
-| --- | --- | --- |
-| Visibility of status | | |
-| Match with the real world | | |
-| User control and freedom | | |
-| Consistency and standards | | |
-| Error prevention | | |
-| Recognition over recall | | |
-| Flexibility and efficiency | | |
-| Aesthetic and minimalist design | | |
-| Error recovery | | |
-| Help and documentation | | |
-| **Total** | **/40** | |
+- Visibility of status: score 0–4: · note:
+- Match with the real world: score 0–4: · note:
+- User control and freedom: score 0–4: · note:
+- Consistency and standards: score 0–4: · note:
+- Error prevention: score 0–4: · note:
+- Recognition over recall: score 0–4: · note:
+- Flexibility and efficiency: score 0–4: · note:
+- Aesthetic and minimalist design: score 0–4: · note:
+- Error recovery: score 0–4: · note:
+- Help and documentation: score 0–4: · note:
+- **Total**: Score 0–4: **/40**
 
 ## Personas
 
@@ -32,9 +30,7 @@ Date: <!-- yyyy-mm-dd --> · Viewports: 1440, 390 · Mode: <!-- persuade / opera
 
 ## Issues
 
-| Severity | Where | Rule | Problem | Fix |
-| --- | --- | --- | --- | --- |
-| P0 | | | | |
+- P0: where: · rule: · problem: · fix:
 
 ## Keep
 

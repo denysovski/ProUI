@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | CSS backdrop-filter; liquid-glass libraries only when asked (see the liquid glass brief) | floating navigation, booking widgets over photos, stat cards on heroes, app-like widgets, media controls | Dribbble glassmorphism tag, Apple |
+- **Modern**: Tools: CSS backdrop-filter; liquid-glass libraries only when asked (see the liquid glass brief) · Use in: floating navigation, booking widgets over photos, stat cards on heroes, app-like widgets, media controls · Seen on: Dribbble glassmorphism tag, Apple
 
 Ready code: [`effects/fx/glass`](../fx/glass/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

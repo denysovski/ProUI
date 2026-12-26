@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | GSAP, Flip plugin, or Motion layout animations | drinks, cosmetics, small product ranges, menus | manayerbamate.com |
+- **Modern**: Tools: GSAP, Flip plugin, or Motion layout animations · Use in: drinks, cosmetics, small product ranges, menus · Seen on: manayerbamate.com
 
 ## Structure
 

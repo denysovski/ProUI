@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
-| Level | Tools | Use in |
-| --- | --- | --- |
-| Subtle | GSAP | feature details, product quick view, "learn more" without leaving the page |
+- **Subtle**: Tools: GSAP · Use in: feature details, product quick view, "learn more" without leaving the page
 
 ## Structure
 

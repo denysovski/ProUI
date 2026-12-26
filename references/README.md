@@ -8,22 +8,20 @@
 
 ## Documents
 
-| Document | What it is |
-| --- | --- |
-| [apple-hig.md](apple-hig.md) | Apple Human Interface Guidelines distilled for the web, mapped to ProUI rules |
-| [fluent-2.md](fluent-2.md) | Microsoft Fluent 2 distilled: spacing, type ramp, tokens, elevation, motion |
-| [impeccable.md](impeccable.md) | what ProUI adopted from Impeccable and what it does differently |
-| [opendesign.md](opendesign.md) | OpenDesign and the idea of one `DESIGN.md` per brand |
-| [critique-rubric.md](critique-rubric.md) | heuristics scored 0–4, cognitive load, personas, P0–P3 severity |
-| [source-checklists.md](source-checklists.md) | the screenshot checklists ProUI started from, mapped to rule IDs |
-| [modern-look.md](modern-look.md) | the current look in decisions: layout, gradients, fonts, text, how much text, UX, motion, glass, speed |
-| [quiet-components.md](quiet-components.md) | the clean studio look as components (inset hero, statement, service cards, stat rows, editorial intro, captioned grid, feature cards, process on glass) with [components.css](components.css) and a live [components.html](components.html); style `QUIET STUDIO` |
-| [clickability.md](clickability.md) | why flat controls slow people down (22% in NN/g's eyetracking) and the three fixes: fill the main button, underline links, mark where people are |
-| [buttons.md](buttons.md) | one button system with states, sizes and words; live demo in [buttons.html](buttons.html) |
-| [swiss-modern.md](swiss-modern.md) | nine chosen reference designs analysed, the shared MODERN SWISS system and a build prompt |
-| [pins.md](pins.md) | the latest 150 Pinterest pins with links and what each shows |
-| [lexington.md](lexington.md) | all 58 Lexington Themes templates reduced to reusable patterns |
-| [Skiper UI index](../effects/catalog/skiper-ui.md#full-index) | all 106 Skiper UI components by category, free and pro, with ProUI equivalents |
+- [apple-hig.md](apple-hig.md): Apple Human Interface Guidelines distilled for the web, mapped to ProUI rules
+- [fluent-2.md](fluent-2.md): Microsoft Fluent 2 distilled: spacing, type ramp, tokens, elevation, motion
+- [impeccable.md](impeccable.md): what ProUI adopted from Impeccable and what it does differently
+- [opendesign.md](opendesign.md): OpenDesign and the idea of one `DESIGN.md` per brand
+- [critique-rubric.md](critique-rubric.md): heuristics scored 0–4, cognitive load, personas, P0–P3 severity
+- [source-checklists.md](source-checklists.md): the screenshot checklists ProUI started from, mapped to rule IDs
+- [modern-look.md](modern-look.md): the current look in decisions: layout, gradients, fonts, text, how much text, UX, motion, glass, speed
+- [quiet-components.md](quiet-components.md): the clean studio look as components (inset hero, statement, service cards, stat rows, editorial intro, captioned grid, feature cards, process on glass) with [components.css](components.css) and a live [components.html](components.html); style `QUIET STUDIO`
+- [clickability.md](clickability.md): why flat controls slow people down (22% in NN/g's eyetracking) and the three fixes: fill the main button, underline links, mark where people are
+- [buttons.md](buttons.md): one button system with states, sizes and words; live demo in [buttons.html](buttons.html)
+- [swiss-modern.md](swiss-modern.md): nine chosen reference designs analysed, the shared MODERN SWISS system and a build prompt
+- [pins.md](pins.md): the latest 150 Pinterest pins with links and what each shows
+- [lexington.md](lexington.md): all 58 Lexington Themes templates reduced to reusable patterns
+- [Skiper UI index](../effects/catalog/skiper-ui.md#full-index): all 106 Skiper UI components by category, free and pro, with ProUI equivalents
 
 ## Screenshots
 
@@ -35,20 +33,18 @@ description of the brand).
 
 ## Captured
 
-| File | Source | What to learn |
-| --- | --- | --- |
-| `screens/dark-home.jpg` | dark.design | a gallery that lets the work lead: big uppercase headline, category chips, large dark thumbnails |
-| `screens/dark-grid.jpg` | dark.design | how dark sites differ by one accent and one hero image while the chrome stays neutral |
-| `screens/recent-feed.jpg` | recent.design | masonry feed of brand, motion and interface work; filters by discipline |
-| `screens/saved-home.jpg` | saved.design | current interface and brand work: AI products, editorial type, node tools, shader visuals |
-| `screens/saved-grid.jpg` | saved.design | 3D UI elements, gift cards, overlays: tactile details as standalone pieces |
-| `screens/designeer-home.jpg` | designeer.xyz | catalogue of interface craft, motion and 3D with colour filters |
-| `screens/dribbble-3d-scroll.jpg` | dribbble.com | 3D scroll concepts: product heroes, isometric scenes, landscapes |
-| `screens/21st-3d.jpg` | 21st.dev | 3D React components: curved carousels, card spheres, book carousels, tilted grids |
-| `screens/codrops-hub.jpg` | tympanus.net/codrops | experimental WebGL, WebGPU and shader demos with tags |
-| `screens/svgl-home.jpg` | svgl.app | logo library with categories, copy and download actions |
-| `screens/svgdoodles-shapes.jpg` | svgdoodles.com | chrome and line doodles: shapes, arrows, spirals, 3D bars |
-| `screens/fontshare-home.jpg` | fontshare.com | type specimens at large size, filters by category and personality |
+- `screens/dark-home.jpg`: Source: dark.design · What to learn: a gallery that lets the work lead: big uppercase headline, category chips, large dark thumbnails
+- `screens/dark-grid.jpg`: Source: dark.design · What to learn: how dark sites differ by one accent and one hero image while the chrome stays neutral
+- `screens/recent-feed.jpg`: Source: recent.design · What to learn: masonry feed of brand, motion and interface work; filters by discipline
+- `screens/saved-home.jpg`: Source: saved.design · What to learn: current interface and brand work: AI products, editorial type, node tools, shader visuals
+- `screens/saved-grid.jpg`: Source: saved.design · What to learn: 3D UI elements, gift cards, overlays: tactile details as standalone pieces
+- `screens/designeer-home.jpg`: Source: designeer.xyz · What to learn: catalogue of interface craft, motion and 3D with colour filters
+- `screens/dribbble-3d-scroll.jpg`: Source: dribbble.com · What to learn: 3D scroll concepts: product heroes, isometric scenes, landscapes
+- `screens/21st-3d.jpg`: Source: 21st.dev · What to learn: 3D React components: curved carousels, card spheres, book carousels, tilted grids
+- `screens/codrops-hub.jpg`: Source: tympanus.net/codrops · What to learn: experimental WebGL, WebGPU and shader demos with tags
+- `screens/svgl-home.jpg`: Source: svgl.app · What to learn: logo library with categories, copy and download actions
+- `screens/svgdoodles-shapes.jpg`: Source: svgdoodles.com · What to learn: chrome and line doodles: shapes, arrows, spirals, 3D bars
+- `screens/fontshare-home.jpg`: Source: fontshare.com · What to learn: type specimens at large size, filters by category and personality
 
 ## Not captured
 

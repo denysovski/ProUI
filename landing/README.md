@@ -7,12 +7,10 @@ expensive for a few repeatable reasons: one strong hero idea, a strict grid, gen
 small set of section patterns used well, and motion that supports the story. This folder writes those patterns
 down so ProUI can use them without copying any template.
 
-| Guide | What it covers |
-| --- | --- |
-| [ANATOMY.md](ANATOMY.md) | the grid, spacing, type scale and section rhythm of a premium landing page, section by section |
-| [HEROES.md](HEROES.md) | fourteen hero patterns, when each fits, and the effect or brief that builds it |
-| [TEMPLATES.md](TEMPLATES.md) | ten landing page types (SaaS, app, AI product, studio, product launch, shop, event, course, local business, waitlist) with section order, effect level and proof |
-| [COMMERCE.md](COMMERCE.md) | what 48 direct-to-consumer brands do on product pages and in ads: the product alone on white, selling the promise, comparing to the professional, whole-number prices |
+- [ANATOMY.md](ANATOMY.md): the grid, spacing, type scale and section rhythm of a premium landing page, section by section
+- [HEROES.md](HEROES.md): fourteen hero patterns, when each fits, and the effect or brief that builds it
+- [TEMPLATES.md](TEMPLATES.md): ten landing page types (SaaS, app, AI product, studio, product launch, shop, event, course, local business, waitlist) with section order, effect level and proof
+- [COMMERCE.md](COMMERCE.md): what 48 direct-to-consumer brands do on product pages and in ads: the product alone on white, selling the promise, comparing to the professional, whole-number prices
 
 ## How the workflow uses it
 

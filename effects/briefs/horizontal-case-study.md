@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | pinned section, scroll-scrubbed translateX, clip-path wipes, SplitText or line spans | case studies, campaigns, product stories | annnimate.com |
+- **Modern**: Tools: pinned section, scroll-scrubbed translateX, clip-path wipes, SplitText or line spans · Use in: case studies, campaigns, product stories · Seen on: annnimate.com
 
 Ready code: [`effects/fx/horizontal-case`](../fx/horizontal-case/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 

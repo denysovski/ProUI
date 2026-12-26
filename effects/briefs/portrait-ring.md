@@ -4,9 +4,7 @@
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md) · [Levels](../levels.md)
 
-| Level | Tools | Use in | Seen on |
-| --- | --- | --- | --- |
-| Modern | pinned section, stepped scroll, CSS transitions | team pages, athletes, speakers, artists | annnimate.com |
+- **Modern**: Tools: pinned section, stepped scroll, CSS transitions · Use in: team pages, athletes, speakers, artists · Seen on: annnimate.com
 
 Ready code: [`effects/fx/dial`](../fx/dial/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 
