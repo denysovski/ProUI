@@ -1,5 +1,11 @@
 # Changelog
 
+## 7.1.1 (2026-12-26)
+
+- **The CI template downloads nothing.** `quality.yml` runs the two scanners from the project's own `proui/tools/`. `proui.mjs start` now puts them there together with the other tools.
+- The scanners skip `proui/tools/`, so they no longer report themselves.
+- The package no longer mentions build scripts that are not in it.
+
 ## 7.1.0 (2026-12-26)
 
 - **No change to your settings without your yes.** `start` only makes a `proui/` folder. The Claude Code hook is now a separate, optional `guard`: it shows the exact change first and writes it only after you agreed. `guard off` removes it.

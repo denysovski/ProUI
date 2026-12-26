@@ -22,3 +22,6 @@
 ## Before you copy
 
 The project's `package.json` should have `lint`, `typecheck` (if TypeScript), `test` (if any) and `build` scripts.
+
+`quality.yml` runs the two scanners from `proui/tools/`. `proui.mjs start` puts them there; if the project never ran it,
+copy `scripts/proui-scan.mjs` and `scripts/proui-security-scan.mjs` into `proui/tools/`. Commit the folder. Nothing is downloaded.

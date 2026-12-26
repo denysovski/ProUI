@@ -68,7 +68,7 @@ The PR uses `templates/github/pull_request_template.md` (`GH-08`): what changed,
 Copy into `.github/workflows/`:
 
 - `ci.yml`: install with the lockfile, lint, type-check, test, build (`GH-10`).
-- `quality.yml`: ProUI scan (hard rules fail the build), Lighthouse CI with budgets from `lighthouserc.json`
+- `quality.yml`: ProUI scan from the project's own `proui/tools/` (commit that folder; hard rules fail the build), Lighthouse CI with budgets from `lighthouserc.json`
   (performance 0.9, accessibility, best practices and SEO 0.95, CLS under 0.1), axe accessibility check on the
   built site, link check (`GH-11`).
 

@@ -131,6 +131,7 @@ function walk(dir) {
   try { entries = readdirSync(dir); } catch { return; }
   for (const name of entries) {
     if (IGNORE_DIRS.has(name)) continue;
+    if (name === 'tools' && basename(dir) === 'proui') continue; // ProUI's own scripts in the project
     const p = join(dir, name);
     let st;
     try { st = statSync(p); } catch { continue; }

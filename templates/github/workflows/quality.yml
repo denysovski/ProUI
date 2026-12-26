@@ -20,15 +20,12 @@ jobs:
       - run: npm ci
       - run: npm run build
 
+      # Both scanners are files of this project: `proui.mjs start` puts them in proui/tools. Commit that folder.
       - name: ProUI scan (hard rules fail the build)
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/afb22a921f935f0d137065bfc7ae3ded38d18b89/scripts/proui-scan.mjs -o "$RUNNER_TEMP/proui-scan.mjs"
-          node "$RUNNER_TEMP/proui-scan.mjs" src --ci
+        run: node proui/tools/proui-scan.mjs src --ci
 
       - name: ProUI security scan (hard findings fail the build)
-        run: |
-          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/afb22a921f935f0d137065bfc7ae3ded38d18b89/scripts/proui-security-scan.mjs -o "$RUNNER_TEMP/proui-security-scan.mjs"
-          node "$RUNNER_TEMP/proui-security-scan.mjs" . --build dist --ci
+        run: node proui/tools/proui-security-scan.mjs . --build dist --ci
 
       - name: Dependency audit
         run: npm audit --audit-level=high

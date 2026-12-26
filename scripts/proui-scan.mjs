@@ -7,7 +7,7 @@
 // Findings are evidence to check in context, not verdicts. No dependencies; Node 18+.
 
 import { readdirSync, readFileSync, statSync } from 'node:fs';
-import { join, extname, relative } from 'node:path';
+import { join, extname, relative, basename } from 'node:path';
 
 const args = process.argv.slice(2);
 const asJson = args.includes('--json');
@@ -115,6 +115,7 @@ function walk(dir) {
   try { entries = readdirSync(dir); } catch { return; }
   for (const name of entries) {
     if (IGNORE_DIRS.has(name)) continue;
+    if (name === 'tools' && basename(dir) === 'proui') continue; // ProUI's own scripts in the project
     const p = join(dir, name);
     let st;
     try { st = statSync(p); } catch { continue; }

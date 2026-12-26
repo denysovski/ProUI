@@ -48,7 +48,7 @@ if (!cmd || cmd === 'help') { console.log(readFileSync(fileURLToPath(import.meta
 if (cmd === 'start') {
   if (st && !process.argv.includes('--again')) { console.log(`Already started (${st.mode}); --again begins anew.\n\n${now(st)}`); process.exit(0); }
   const tools = join(DIR, 'tools'); mkdirSync(join(tools, 'steps'), { recursive: true });
-  for (const f of ['proui.mjs', 'proui-verify.mjs', 'proui-cut-text.js']) if (resolve(HERE, f) !== resolve(tools, f)) copyFileSync(join(HERE, f), join(tools, f));
+  for (const f of ['proui.mjs', 'proui-verify.mjs', 'proui-cut-text.js', 'proui-scan.mjs', 'proui-security-scan.mjs']) if (resolve(HERE, f) !== resolve(tools, f)) copyFileSync(join(HERE, f), join(tools, f));
   const w = join(HERE, '..', 'workflow'); if (existsSync(w)) for (const f of readdirSync(w).filter((x) => /^(\d\d-.*|small)\.md$/.test(x))) copyFileSync(join(w, f), join(tools, 'steps', f));
   const s = { mode: a === 'small' ? 'small' : 'full', home: existsSync(join(HERE, '..', 'SKILL.md')) ? resolve(HERE, '..') : st?.home, started: new Date().toISOString(), done: {}, waiting: null, nudges: 0 }; save(s);
   const tpl = join(HERE, '..', 'templates', 'workflow'); for (const f of s.mode === 'full' ? ['DECISIONS.md', 'BRIEF.md'] : []) if (existsSync(join(tpl, f)) && !existsSync(join(DIR, f))) { copyFileSync(join(tpl, f), join(DIR, f)); console.log(`Empty ${DIR}/${f} is ready to fill in.`); }
