@@ -1,23 +1,15 @@
 # React Bits catalogue
 
-> Every component in [React Bits](https://reactbits.dev/get-started/index), an open-source library of animated React components, with what it renders with and how to install it.
+> Every component in [React Bits](https://reactbits.dev/get-started/index), an open-source library of animated React components, with what it renders with.
 
 [Effects library](../README.md) · [21st.dev 3D catalogue](21st-3d.md) · [Install guide](../install.md)
 
 > [!IMPORTANT]
-> React Bits is MIT with a Commons Clause: components may be used in any website or product, including paid ones, but must not be sold or redistributed on their own or in a bundle. ProUI therefore lists them and installs them into each project from the official registry; it does not copy their source into this repository.
+> React Bits is MIT with a Commons Clause: components may be used in any website or product, including paid ones, but must not be sold or redistributed on their own or in a bundle. ProUI therefore lists them and sends you to the official page; it does not copy their source into this repository.
 
-## Install
+## Adding one
 
-```bash
-# one component (TypeScript + Tailwind flavour; also JS-CSS, JS-TW, TS-CSS)
-npx shadcn@latest add @react-bits/<Name>-TS-TW
-
-# or with jsrepo
-npx jsrepo@latest add https://reactbits.dev/r/<Name>-TS-TW
-```
-
-Add the registry once to `components.json`: `"registries": { "@react-bits": "https://reactbits.dev/r/{name}.json" }`.
+Open the component's page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).
 
 **Rendering:** `WebGL` needs a GPU canvas (heaviest, lazy-load it), `Canvas` is 2D canvas, `JS animation` uses GSAP or Motion, `CSS / DOM` is the lightest.
 

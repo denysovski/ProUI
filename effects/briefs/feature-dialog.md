@@ -34,7 +34,7 @@ Sheet becomes almost full-screen, scrollable inside.
 
 ```text
 Build the "Feature dialog rising from a tile" effect for <section> of <site>, following effects/briefs/feature-dialog.md.
-Use GSAP (npm i gsap @gsap/react). Write it from this description; do not copy library code.
+Use GSAP (npm i gsap@3.15.1 @gsap/react@2.1.2). Write it from this description; do not copy library code.
 Content: <real content>. Use the design tokens for colour, type, radius and spacing.
 Wrap motion in gsap.matchMedia() with a reduced-motion branch that shows the final state.
 Clean up on unmount (useGSAP in React). Count it against the effect budget.

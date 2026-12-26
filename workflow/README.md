@@ -5,7 +5,7 @@
 **Twelve short steps. Each one starts from what the step before left behind.** An agent doesn't read a repository by itself: it sees `SKILL.md` and then only what something sends it to. So one script leads it, prints the step it is on, and doesn't hand out the next one before this one is proven.
 
 ```bash
-node <proui>/scripts/proui.mjs start --hook    # a new site or a redesign
+node <proui>/scripts/proui.mjs start          # a new site or a redesign
 node <proui>/scripts/proui.mjs start small     # one component, a fix, a restyle
 ```
 
@@ -45,11 +45,13 @@ A small job has [its own page](small.md).
 - `ask <step> "question"`: waits for the person. The only way to stop early
 - `status`: where the work is · `check`: the only way to say it is finished
 
-`start` puts the script and the steps into `proui/tools/` of the project, so a later session can go on without looking for ProUI. `--hook` adds a Stop hook to `.claude/settings.json`: Claude Code can't finish while a step is open. Tell the person it was added; they can delete it there. In a chat the hook doesn't exist, only the script and your word.
+`start` makes a `proui/` folder in the project: the brief, the decisions, and a copy of the script and the steps, so a later session can go on without looking for ProUI. It touches nothing else.
+
+**Optional guard, only in Claude Code.** `guard` shows a Stop hook that keeps Claude Code from finishing while a step is open. It changes `.claude/settings.json`, so it writes nothing by itself: show the person the change, and only after their yes run `guard --agreed`. `guard off` removes it. Never suggest it twice.
 
 ## The browser check
 
-`node proui/tools/proui-verify.mjs <url>` opens every page at 360, 390, 768, 1024, 1440 and 1920 px and fails on: sideways scroll, broken, stretched or blurry pictures, layout that jumps, text that can't be read on what is behind it, cut text, small targets, content that never appears, errors. It remembers the code it saw. Change a line and the old report doesn't count.
+`node <proui>/scripts/proui-verify.mjs <url>` opens every page at 360, 390, 768, 1024, 1440 and 1920 px and fails on: sideways scroll, broken, stretched or blurry pictures, layout that jumps, text that can't be read on what is behind it, cut text, small targets, content that never appears, errors. It remembers the code it saw. Change a line and the old report doesn't count.
 
 A script finds a broken page, not an ugly one, so the screenshots are opened every time. It doesn't see pages behind a sign-in, closed menus or a real phone. If a finding is intended, mark the element with `data-proui-ok="contrast"` (or `images`, `touch`, `reveal`) and write why into `DECISIONS.md`.
 

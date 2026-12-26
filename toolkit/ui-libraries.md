@@ -9,10 +9,10 @@ used only when the user asks for them in the intake (round 4 of [INTAKE.md](../t
 
 ## Motion and components
 
-- [Motion](https://motion.dev) (formerly Framer Motion): layout animations, shared-element transitions, springs, gestures, exit animations, scroll-linked values in React, Vue or plain JS · Install: `npm i motion` · Licence: MIT
-- [Kokonut UI](https://kokonutui.com) by Dorian Baffier: animated cards, AI chat inputs, buttons and small interactive blocks built with Tailwind, shadcn/ui and Motion · Install: `npx shadcn@latest add @kokonutui/<name>` · Licence: MIT
-- [Bklit UI](https://ui.bklit.com): composable React charts (line, area, bar, pie, radar, maps) that animate in and read well; good for dashboards and stat sections · Install: `npx shadcn@latest add @bklit/line-chart` · Licence: charts MIT; Bklit Studio is proprietary
-- [Motion Primitives](https://motion-primitives.com): text effects, morphing dialogs, transitions; already used in the ProUI catalog · Install: shadcn registry · Licence: MIT
+- [Motion](https://motion.dev) (formerly Framer Motion): layout animations, shared-element transitions, springs, gestures, exit animations, scroll-linked values in React, Vue or plain JS · Install: `npm i motion@15.0.3` · Licence: MIT
+- [Kokonut UI](https://kokonutui.com) by Dorian Baffier: animated cards, AI chat inputs, buttons and small interactive blocks built with Tailwind, shadcn/ui and Motion · Adding one: from its page ([install guide](../effects/install.md)) · Licence: MIT
+- [Bklit UI](https://ui.bklit.com): composable React charts (line, area, bar, pie, radar, maps) that animate in and read well; good for dashboards and stat sections · Adding one: from its page ([install guide](../effects/install.md)) · Licence: charts MIT; Bklit Studio is proprietary
+- [Motion Primitives](https://motion-primitives.com): text effects, morphing dialogs, transitions; already used in the ProUI catalog · Adding one: from its page ([install guide](../effects/install.md)) · Licence: MIT
 
 How ProUI uses Motion: springs for anything the finger moves (`IN-12`, `IN-13`), `layout` and `layoutId` for
 shared-element transitions (the [orbit swap brief](../effects/briefs/orbit-swap.md)), `AnimatePresence` for exits,
@@ -25,9 +25,9 @@ the tokens. A Kokonut card or a Bklit chart in its demo colours is a tell (`SL-1
 
 ## 3D and WebGL (only when asked)
 
-- [React Three Fiber](https://github.com/pmndrs/react-three-fiber) with [drei](https://github.com/pmndrs/drei): 3D scenes as React components: product viewers, particle morphs, physics, full-screen interfaces · Install: `npm i three @react-three/fiber @react-three/drei` · Licence: MIT
-- [Rapier](https://rapier.rs) / [Matter.js](https://brm.io/matter-js/): physics playgrounds in 3D or 2D · Install: `npm i @react-three/rapier` or `npm i matter-js` · Licence: Apache-2.0 / MIT
-- [ShaderGradient](https://github.com/ruucm/shadergradient): grainy 3D gradients from brand colours, tuned in the editor at shadergradient.co · Install: `npm i @shadergradient/react` · Licence: MIT
+- [React Three Fiber](https://github.com/pmndrs/react-three-fiber) with [drei](https://github.com/pmndrs/drei): 3D scenes as React components: product viewers, particle morphs, physics, full-screen interfaces · Install: `npm i three@0.188.0 @react-three/fiber@9.8.2 @react-three/drei@10.7.9` · Licence: MIT
+- [Rapier](https://rapier.rs) / [Matter.js](https://brm.io/matter-js/): physics playgrounds in 3D or 2D · Install: `npm i @react-three/rapier@2.2.0` or `npm i matter-js@0.20.0` · Licence: Apache-2.0 / MIT
+- [ShaderGradient](https://github.com/ruucm/shadergradient): grainy 3D gradients from brand colours, tuned in the editor at shadergradient.co · Install: `npm i @shadergradient/react@2.4.25` · Licence: MIT
 
 Briefs: [fluid simulation hero](../effects/briefs/fluid-cursor-hero.md), [physics playground](../effects/briefs/physics-playground.md),
 [particle morph](../effects/briefs/particle-morph.md), [3D tunnel](../effects/briefs/canvas-tunnel.md),
@@ -35,7 +35,7 @@ Briefs: [fluid simulation hero](../effects/briefs/fluid-cursor-hero.md), [physic
 
 ## Liquid glass and liquid metal (only when asked)
 
-- [liquidGL](https://github.com/naughtyduk/liquidGL) by NaughtyDuk: turns a fixed-position element into a refracting WebGL glass pane; `npm i liquid-gl` · Licence: check the repo
+- [liquidGL](https://github.com/naughtyduk/liquidGL) by NaughtyDuk: turns a fixed-position element into a refracting WebGL glass pane; `npm i liquid-gl@3.0.0` · Licence: check the repo
 - [liquid-glass-js](https://github.com/dashersw/liquid-glass-js) by Armağan Amcalar: plain-JavaScript liquid glass panels and buttons · Licence: check the repo
 - [liquid-glass-react](https://github.com/rdev/liquid-glass-react): the same idea as a React component · Licence: MIT
 - [shuding/liquid-glass](https://github.com/shuding/liquid-glass): the SVG-filter version, small and dependency free · Licence: check the repo

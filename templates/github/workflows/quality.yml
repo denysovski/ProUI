@@ -22,29 +22,29 @@ jobs:
 
       - name: ProUI scan (hard rules fail the build)
         run: |
-          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/main/scripts/proui-scan.mjs -o "$RUNNER_TEMP/proui-scan.mjs"
+          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/afb22a921f935f0d137065bfc7ae3ded38d18b89/scripts/proui-scan.mjs -o "$RUNNER_TEMP/proui-scan.mjs"
           node "$RUNNER_TEMP/proui-scan.mjs" src --ci
 
       - name: ProUI security scan (hard findings fail the build)
         run: |
-          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/main/scripts/proui-security-scan.mjs -o "$RUNNER_TEMP/proui-security-scan.mjs"
+          curl -fsSL https://raw.githubusercontent.com/denysovski/ProUI/afb22a921f935f0d137065bfc7ae3ded38d18b89/scripts/proui-security-scan.mjs -o "$RUNNER_TEMP/proui-security-scan.mjs"
           node "$RUNNER_TEMP/proui-security-scan.mjs" . --build dist --ci
 
       - name: Dependency audit
         run: npm audit --audit-level=high
 
       - name: Lighthouse CI
-        run: npx --yes @lhci/cli@0.14.x autorun
+        run: npx --yes @lhci/cli@0.18.0 autorun
         env:
           LHCI_GITHUB_APP_TOKEN: ${{ secrets.LHCI_GITHUB_APP_TOKEN }}
 
       - name: Serve build
         run: |
-          npx --yes http-server dist -p 8080 -s &
-          npx --yes wait-on http://localhost:8080
+          npx --yes http-server@14.1.1 dist -p 8080 -s &
+          npx --yes wait-on@9.5.1 http://localhost:8080
 
       - name: Accessibility (axe)
-        run: npx --yes @axe-core/cli http://localhost:8080 --exit
+        run: npx --yes @axe-core/cli@4.14.1 http://localhost:8080 --exit
 
       - name: Link check
         uses: lycheeverse/lychee-action@v2

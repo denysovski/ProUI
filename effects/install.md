@@ -4,48 +4,26 @@
 
 [Effects library](README.md)
 
-## React projects (Next.js, Vite, Astro with React)
+ProUI lists components from other libraries and links them. It doesn't contain their code and it never installs anything on its own.
+
+## A component from another library
+
+1. **Choose one** in the [catalogues](catalog/README.md) and open its page. The link is in the list.
+2. **Read it there:** the source, the licence, what it depends on, when it was last changed.
+3. **Tell the person** what would be added to the project: which component, from whom, which packages, how big. Wait for a yes.
+4. **Follow the instructions on that page.** Use an exact version of every tool and package, never "latest", so that the same thing is installed tomorrow.
+5. **Read the files that appeared** before you run them. From now on they are the project's own code: commit them on their own.
+
+Often it is quicker and lighter to build the effect from its description: [briefs](briefs/README.md), [plain effects](fx/README.md), [motion recipes](catalog/motion-recipes.md).
+
+## Packages from npm
+
+Versions checked on 26 December 2026. Newer ones are fine after you read what changed; write the exact number.
 
 ```bash
-# once: shadcn setup (creates components.json, lib/utils, Tailwind wiring)
-npx shadcn@latest init
+npm i motion@15.0.3 clsx@2.1.1 tailwind-merge@3.7.3
+npm i gsap@3.15.1 @gsap/react@2.1.2      # every plugin is free since 3.13
 ```
-
-Add the React Bits registry to `components.json`:
-
-```json
-{
-  "registries": {
-    "@react-bits": "https://reactbits.dev/r/{name}.json"
-  }
-}
-```
-
-```bash
-# React Bits: <Name>-<JS|TS>-<CSS|TW>
-npx shadcn@latest add @react-bits/SplitText-TS-TW
-npx shadcn@latest add @react-bits/DarkVeil-TS-TW
-
-# Motion Primitives: from the official registry, or copy from effects/kits/motion-primitives/
-npx motion-primitives@latest add text-effect
-npx shadcn@latest add "https://motion-primitives.com/c/accordion.json"
-
-# Aceternity UI (free components): registry name from effects/catalog/aceternity.md
-npm i motion clsx tailwind-merge
-npx shadcn@latest add @aceternity/spotlight-new
-npx shadcn@latest add @aceternity/bento-grid
-
-# Skiper UI (free components; credit Skiper UI on the site)
-npx shadcn@latest add @skiper-ui/skiper16
-
-# GSAP for the motion recipes (every plugin is free since 3.13)
-npm i gsap @gsap/react
-
-# 21st.dev: needs a free 21st.dev account (sign in, or use the Magic MCP / copy-prompt button)
-npx shadcn@latest add https://21st.dev/r/shuding/cobe-globe
-```
-
-The CLI installs the npm dependencies the component needs (`three`, `ogl`, `gsap`, `motion`…). Commit the generated files; they are now the project's own code.
 
 ## After installing
 
@@ -79,7 +57,7 @@ export function Hero() {
 
 ## Licences
 
-- **Motion Primitives**: Licence: MIT · What it means: free for any use; the source is saved in `kits/motion-primitives/`; keep the copyright notice
+- **Motion Primitives**: Licence: MIT · What it means: free for any use; keep the copyright notice
 - **Aceternity UI (free components)**: Licence: Aceternity licence · What it means: free in your own and client projects; do not redistribute or resell the source; Pro blocks need a paid licence
 - **Skiper UI (free components)**: Licence: Skiper UI terms · What it means: free for personal and commercial use with attribution to Skiper UI; Pro components need a licence key
 - **GSAP**: Licence: GSAP standard licence · What it means: free for commercial use, including all plugins, since 3.13

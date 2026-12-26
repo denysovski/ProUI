@@ -32,6 +32,5 @@ For permission, contact the author through GitHub: https://github.com/denysovski
 
 Some files contain or link to work by others, which keeps its own licence and is not covered by the terms above:
 
-- `effects/kits/motion-primitives/`: Motion Primitives by ibelick, MIT licence (see the `LICENSE.md` in that folder);
-- Aceternity UI, Skiper UI, React Bits, 21st.dev, GSAP and other tools are only linked and described; they are
+- Motion Primitives, Aceternity UI, Skiper UI, React Bits, 21st.dev, GSAP and other tools are only linked and described; they are
   installed from their own sources under their own terms. See `NOTICE`.

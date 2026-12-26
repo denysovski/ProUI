@@ -1,5 +1,12 @@
 # Changelog
 
+## 7.1.0 (2026-12-26)
+
+- **No change to your settings without your yes.** `start` only makes a `proui/` folder. The Claude Code hook is now a separate, optional `guard`: it shows the exact change first and writes it only after you agreed. `guard off` removes it.
+- **No copied code from other libraries.** The 33 Motion Primitives files are gone; the catalogue links to the original project.
+- **Nothing installed from "latest" or from a remote address.** Commands that pulled components from registries were removed; the install guide says how to add one safely. Every npm package that is still named has an exact version, also in the CI template.
+- Every path in the guides points to a file that is in the package.
+
 ## 7.0.0 (2026-12-26)
 
 - **One chain instead of a manual.** `workflow/` is now twelve short pages, from a wish to a live site. Each says what it starts from, what to read, what to do, how to close it and what the next one takes over. They replace the 37 KB `WORKFLOW.md`, `GATES.md` and the 24 gates.

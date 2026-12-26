@@ -13,7 +13,7 @@
 //   jumps        layout shift over 0.1, content that never appears after its scroll animation
 //   errors       console errors and failed requests
 // Writes report.json, report.md and a screenshot of every page and width. Exit code 1 when a hard problem is left.
-// Needs Playwright:  npm i -D playwright && npx playwright install chromium   (many agent workspaces have it already)
+// Needs Playwright:  playwright@1.66.1 from npm, with its Chromium. Ask the person before you install it; many agent workspaces have it already.
 import { createHash } from 'node:crypto';
 import { execSync } from 'node:child_process';
 import { createRequire } from 'node:module';
@@ -35,7 +35,7 @@ export function fingerprint(root = '.') {
 async function playwright() {
   const tries = [process.cwd(), HERE]; try { tries.push(join(execSync('npm root -g', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim(), 'x')); } catch { /* no npm */ }
   for (const t of tries) for (const m of ['playwright', 'playwright-core', '@playwright/test']) { try { const lib = await import(pathToFileURL(createRequire(join(t, 'x.js')).resolve(m)).href); return lib.chromium || lib.default.chromium; } catch { /* next */ } }
-  console.error('Playwright is missing. Run:  npm i -D playwright && npx playwright install chromium'); process.exit(3);
+  console.error('Playwright is missing. It is Microsoft\'s free browser tool (npm package playwright, checked with 1.66.1). Ask the person before installing it, then see https://playwright.dev/docs/intro. Without it, open the pages by hand at 360, 390, 768, 1024, 1440 and 1920 px and say that you did.'); process.exit(3);
 }
 
 // ---- runs inside the page ----

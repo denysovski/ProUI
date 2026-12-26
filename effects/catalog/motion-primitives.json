@@ -7,7 +7,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-effect.tsx",
   "docs": "https://motion-primitives.com/docs/text-effect"
  },
  {
@@ -18,7 +17,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-loop.tsx",
   "docs": "https://motion-primitives.com/docs/text-loop"
  },
  {
@@ -29,7 +27,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-morph.tsx",
   "docs": "https://motion-primitives.com/docs/text-morph"
  },
  {
@@ -40,7 +37,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-roll.tsx",
   "docs": "https://motion-primitives.com/docs/text-roll"
  },
  {
@@ -51,7 +47,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-scramble.tsx",
   "docs": "https://motion-primitives.com/docs/text-scramble"
  },
  {
@@ -62,7 +57,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-shimmer.tsx",
   "docs": "https://motion-primitives.com/docs/text-shimmer"
  },
  {
@@ -73,7 +67,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/text-shimmer-wave.tsx",
   "docs": "https://motion-primitives.com/docs/text-shimmer-wave"
  },
  {
@@ -84,7 +77,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/spinning-text.tsx",
   "docs": "https://motion-primitives.com/docs/spinning-text"
  },
  {
@@ -95,7 +87,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/animated-number.tsx",
   "docs": "https://motion-primitives.com/docs/animated-number"
  },
  {
@@ -107,7 +98,6 @@
    "motion",
    "react-use-measure"
   ],
-  "file": "kits/motion-primitives/components/sliding-number.tsx",
   "docs": "https://motion-primitives.com/docs/sliding-number"
  },
  {
@@ -118,7 +108,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/in-view.tsx",
   "docs": "https://motion-primitives.com/docs/in-view"
  },
  {
@@ -129,7 +118,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/animated-group.tsx",
   "docs": "https://motion-primitives.com/docs/animated-group"
  },
  {
@@ -140,7 +128,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/scroll-progress.tsx",
   "docs": "https://motion-primitives.com/docs/scroll-progress"
  },
  {
@@ -151,7 +138,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/progressive-blur.tsx",
   "docs": "https://motion-primitives.com/docs/progressive-blur"
  },
  {
@@ -163,7 +149,6 @@
    "motion",
    "react-use-measure"
   ],
-  "file": "kits/motion-primitives/components/infinite-slider.tsx",
   "docs": "https://motion-primitives.com/docs/infinite-slider"
  },
  {
@@ -174,7 +159,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/spotlight.tsx",
   "docs": "https://motion-primitives.com/docs/spotlight"
  },
  {
@@ -185,7 +169,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/glow-effect.tsx",
   "docs": "https://motion-primitives.com/docs/glow-effect"
  },
  {
@@ -196,7 +179,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/border-trail.tsx",
   "docs": "https://motion-primitives.com/docs/border-trail"
  },
  {
@@ -207,7 +189,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/tilt.tsx",
   "docs": "https://motion-primitives.com/docs/tilt"
  },
  {
@@ -218,7 +199,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/magnetic.tsx",
   "docs": "https://motion-primitives.com/docs/magnetic"
  },
  {
@@ -229,7 +209,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/cursor.tsx",
   "docs": "https://motion-primitives.com/docs/cursor"
  },
  {
@@ -240,7 +219,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/accordion.tsx",
   "docs": "https://motion-primitives.com/docs/accordion"
  },
  {
@@ -251,7 +229,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/disclosure.tsx",
   "docs": "https://motion-primitives.com/docs/disclosure"
  },
  {
@@ -262,7 +239,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/animated-background.tsx",
   "docs": "https://motion-primitives.com/docs/animated-background"
  },
  {
@@ -273,7 +249,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/transition-panel.tsx",
   "docs": "https://motion-primitives.com/docs/transition-panel"
  },
  {
@@ -285,7 +260,6 @@
    "motion",
    "lucide-react"
   ],
-  "file": "kits/motion-primitives/components/carousel.tsx",
   "docs": "https://motion-primitives.com/docs/carousel"
  },
  {
@@ -296,7 +270,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/image-comparison.tsx",
   "docs": "https://motion-primitives.com/docs/image-comparison"
  },
  {
@@ -307,7 +280,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/dock.tsx",
   "docs": "https://motion-primitives.com/docs/dock"
  },
  {
@@ -319,7 +291,6 @@
    "motion",
    "lucide-react"
   ],
-  "file": "kits/motion-primitives/components/toolbar-dynamic.tsx",
   "docs": "https://motion-primitives.com/docs/toolbar-dynamic"
  },
  {
@@ -332,7 +303,6 @@
    "lucide-react",
    "react-use-measure"
   ],
-  "file": "kits/motion-primitives/components/toolbar-expandable.tsx",
   "docs": "https://motion-primitives.com/docs/toolbar-expandable"
  },
  {
@@ -345,7 +315,6 @@
    "lucide-react",
    "react-dom"
   ],
-  "file": "kits/motion-primitives/components/dialog.tsx",
   "docs": "https://motion-primitives.com/docs/dialog"
  },
  {
@@ -358,7 +327,6 @@
    "lucide-react",
    "react-dom"
   ],
-  "file": "kits/motion-primitives/components/morphing-dialog.tsx",
   "docs": "https://motion-primitives.com/docs/morphing-dialog"
  },
  {
@@ -369,7 +337,6 @@
   "deps": [
    "motion"
   ],
-  "file": "kits/motion-primitives/components/morphing-popover.tsx",
   "docs": "https://motion-primitives.com/docs/morphing-popover"
  }
 ]

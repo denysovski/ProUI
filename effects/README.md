@@ -20,7 +20,6 @@
 
 - [fx/](fx/README.md): 52 small effects in plain HTML, CSS and JavaScript, no library, with demo pages: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more
 - [briefs/](briefs/README.md): 63 detailed build briefs with prompts, from page transitions and morphing UI to fluid heroes, particle morphs, liquid glass and chrome logos
-- [kits/motion-primitives/](kits/motion-primitives/README.md): the source of all 33 Motion Primitives components, saved under their MIT licence
 
 ## Catalogues
 
@@ -53,4 +52,4 @@ Each catalogue is generated from its `.json` file by `scripts/build-effects.mjs`
 - Everything works with reduced motion, and content works without JavaScript.
 
 > [!IMPORTANT]
-> Only Motion Primitives (MIT) is saved in this repository. Aceternity, React Bits, Skiper UI and 21st.dev components are installed into each project from their official registries; their source is not copied here.
+> The code in `fx/` is ProUI's own. Motion Primitives, Aceternity, React Bits, Skiper UI and 21st.dev are listed and linked; their source is not copied here.

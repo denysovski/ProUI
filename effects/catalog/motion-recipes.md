@@ -27,7 +27,7 @@ Count it against the effect budget in proui/DECISIONS.md.
 Shared setup:
 
 ```bash
-npm i gsap @gsap/react
+npm i gsap@3.15.1 @gsap/react@2.1.2
 ```
 
 ```js

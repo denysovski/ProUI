@@ -39,7 +39,7 @@ General rules for every resource here:
 - **What it is:** a lightweight (under 5 kB) smooth-scroll library by darkroom.engineering, MIT licensed. Works
   with plain JS, React and Vue; supports horizontal, nested and infinite scroll, and snapping via
   `lenis/snap`.
-- **Install:** `npm i lenis`, then import the recommended CSS `lenis/dist/lenis.css`.
+- **Install:** `npm i lenis@1.3.32`, then import the recommended CSS `lenis/dist/lenis.css`.
 - **Basic setup:**
 
   ```js
@@ -81,12 +81,7 @@ General rules for every resource here:
 - **Licence:** MIT + Commons Clause according to the repository README (free for personal and commercial
   use; you may not sell the components themselves). A separate paid library, React Bits Pro, has page blocks,
   templates and a commercial licence.
-- **Install:** each component page shows a CLI command, via shadcn or jsrepo, for example:
-
-  ```bash
-  npx shadcn@latest add @react-bits/BlurText-TS-TW
-  npx jsrepo add https://reactbits.dev/r/ComponentName-JS-TW
-  ```
+- **Adding one:** from the component's own page, after the person agreed ([install guide](../effects/install.md)).
 
 - **Dependencies:** vary per component (for example gsap, motion, three, ogl). Check before installing.
 - **Use it for:** text reveals (split, blur, scramble), magnetic or tilted cards, infinite marquees,
@@ -100,8 +95,7 @@ General rules for every resource here:
 - **What it is:** a community marketplace of React + Tailwind components: marketing blocks (heroes,
   features, pricing, testimonials) and UI components (buttons, cards, forms, dropdowns), with themed
   categories such as 3D (carousels, curved galleries, 3D calendars, wheel pickers).
-- **Install:** copy the TSX, run `npx shadcn@latest add <component registry URL>`, or pull components through
-  the 21st Magic MCP in an AI editor.
+- **Adding one:** from the component's own page, after the person agreed ([install guide](../effects/install.md)).
 - **Licence:** set per component by its author. Check the component page before reuse.
 - **Use it for:** a starting point for a specific interaction. Then restyle it fully (`SL-19`). Be careful
   with marketing blocks: they are where the generic three-cards / three-tier-pricing / fake-testimonial
@@ -125,7 +119,7 @@ General rules for every resource here:
 - **What it is:** a browser-based 3D design tool ("Figma for 3D"): objects, materials, states, events,
   physics, export to the web.
 - **Embed options:**
-  - React / Next.js: `npm i @splinetool/react-spline @splinetool/runtime`, then
+  - React / Next.js: `npm i @splinetool/react-spline@4.2.0 @splinetool/runtime@2.0.259`, then
     `<Spline scene="https://prod.spline.design/<id>/scene.splinecode" />`.
   - Vanilla: `@splinetool/runtime` or the `<spline-viewer>` web component.
   - No-code: an iframe of the public scene URL.
@@ -152,8 +146,7 @@ General rules for every resource here:
   MIT-licensed code. Logos stay the trademarks of their owners.
 - **API (free, no auth):** `https://api.svgl.app`, `?search=stripe`, `?limit=10`,
   `/category/software`, `/categories`, raw SVG at `/svg/<name>.svg`.
-- **shadcn registry:** add `"@svgl": "https://svgl.app/r/{name}.json"` to `components.json` registries, then
-  `npx shadcn@latest add @svgl/github`.
+- **In a project:** save the SVG files you use, so the site doesn't depend on somebody else's server.
 - **Use it for:** "works with" rows, integration lists, tech stack sections, footers, OAuth buttons.
 - **Guardrails:** use logos only to name real integrations or partners, follow each brand's guidelines, and
   never imply an endorsement that does not exist (`SL-42`).

@@ -4,7 +4,7 @@
 
 The same motion system as the [plain-JS effects](../../effects/fx/README.md#unanim-set), written for React with
 `motion` (the package formerly called `framer-motion`, import from `motion/react`). Use these when the stack is
-React or Next.js, or when a Framer site gets a code component. Install: `npm i motion`.
+React or Next.js, or when a Framer site gets a code component. Install: `npm i motion@15.0.3`.
 
 ## Tokens
 

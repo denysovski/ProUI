@@ -4,7 +4,7 @@
 
 [Blueprints](README.md) · [Landing page](landing-page.md) · [Effect kits](../effects/kits.md) · [Effect levels](../effects/levels.md)
 
-**Sources:** `MP` Motion Primitives (saved in [effects/kits/motion-primitives](../effects/kits/motion-primitives/)),
+**Sources:** `MP` Motion Primitives ([catalogue](../effects/catalog/motion-primitives.md)),
 `ACE` Aceternity UI (install `@aceternity/<name>`), `RB` React Bits (install `@react-bits/<Name>-TS-TW`),
 `21st` 21st.dev, `SK` Skiper UI (free, credit required). For the Studio kit, every section is built from a
 GSAP [motion recipe](../effects/catalog/motion-recipes.md) instead. "Plain" means HTML and CSS only: no library.

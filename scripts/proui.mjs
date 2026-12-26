@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // ProUI, step by step. It prints the step the work is on, and gives out the next one only when this one is proven.
 //
-//   node proui.mjs start [small] [--hook]    begin; --hook also stops Claude Code from finishing early
+//   node proui.mjs start [small]             begin: makes a proui/ folder in the project, touches nothing else
 //   node proui.mjs next                      print the current step
 //   node proui.mjs rules SL TY               print rulebooks by prefix
 //   node proui.mjs find <words>              which file in ProUI knows about it
@@ -9,6 +9,7 @@
 //   node proui.mjs done <step> "what was checked and how"
 //   node proui.mjs ask <step> "question"     wait for the person (the only way to stop early)
 //   node proui.mjs status | check            where the work is | exit 0 only when everything is closed and the report fits the code
+//   node proui.mjs guard                     optional: shows a Claude Code hook that stops it from finishing early; written only with --agreed
 //
 // State lives in proui/steps.json of the project. Never edit it by hand.
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
@@ -43,16 +44,22 @@ const home = () => [join(HERE, '..'), st?.home].find((d) => d && existsSync(join
 const page = (s, [id, f]) => { const p = [join(HERE, '..', 'workflow', f + '.md'), join(HERE, 'steps', f + '.md')].find(existsSync), i = list(s).findIndex((x) => x[0] === id) + 1; const h = existsSync(join(HERE, '..', 'SKILL.md')) ? resolve(HERE, '..') : s.home; return `──── step ${i} of ${list(s).length}: ${id} ────\n\n${p ? readFileSync(p, 'utf8').trim() : 'workflow/' + f + '.md'}\n\n────\nProUI files are in ${h}; print one with:  ${ME} read <file>\nClose this step with:  ${ME} done ${id} "…"`; };
 const now = (s) => { const o = open(s); return o ? page(s, o) : `Every step is closed. Now run:  ${ME} check`; };
 
-if (!cmd || cmd === 'help') { console.log(readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 14).map((l) => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(0); }
+if (!cmd || cmd === 'help') { console.log(readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 15).map((l) => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(0); }
 if (cmd === 'start') {
   if (st && !process.argv.includes('--again')) { console.log(`Already started (${st.mode}); --again begins anew.\n\n${now(st)}`); process.exit(0); }
   const tools = join(DIR, 'tools'); mkdirSync(join(tools, 'steps'), { recursive: true });
   for (const f of ['proui.mjs', 'proui-verify.mjs', 'proui-cut-text.js']) if (resolve(HERE, f) !== resolve(tools, f)) copyFileSync(join(HERE, f), join(tools, f));
   const w = join(HERE, '..', 'workflow'); if (existsSync(w)) for (const f of readdirSync(w).filter((x) => /^(\d\d-.*|small)\.md$/.test(x))) copyFileSync(join(w, f), join(tools, 'steps', f));
   const s = { mode: a === 'small' ? 'small' : 'full', home: existsSync(join(HERE, '..', 'SKILL.md')) ? resolve(HERE, '..') : st?.home, started: new Date().toISOString(), done: {}, waiting: null, nudges: 0 }; save(s);
-  if (process.argv.includes('--hook')) { mkdirSync('.claude', { recursive: true }); const f = '.claude/settings.json', c = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}; c.hooks ??= {}; c.hooks.Stop ??= []; if (!JSON.stringify(c.hooks.Stop).includes('tools/proui.mjs')) c.hooks.Stop.push({ hooks: [{ type: 'command', command: 'node "$CLAUDE_PROJECT_DIR/proui/tools/proui.mjs" hook' }] }); writeFileSync(f, JSON.stringify(c, null, 2)); console.log('Hook added to .claude/settings.json: the session cannot finish while a step is open.\n'); }
   const tpl = join(HERE, '..', 'templates', 'workflow'); for (const f of s.mode === 'full' ? ['DECISIONS.md', 'BRIEF.md'] : []) if (existsSync(join(tpl, f)) && !existsSync(join(DIR, f))) { copyFileSync(join(tpl, f), join(DIR, f)); console.log(`Empty ${DIR}/${f} is ready to fill in.`); }
   console.log(now(s)); process.exit(0);
+}
+if (cmd === 'guard') { // optional, Claude Code only. It changes the person's settings, so it shows the change and writes only after their yes
+  const f = '.claude/settings.json', had = existsSync(f) ? readFileSync(f, 'utf8') : '', c = had ? JSON.parse(had) : {}, mine = (h) => JSON.stringify(h).includes('tools/proui.mjs'), on = (c.hooks?.Stop || []).some(mine), yes = process.argv.includes('--agreed');
+  if (a === 'off') { if (!on) die('The guard is not on.', 0); c.hooks.Stop = c.hooks.Stop.filter((h) => !mine(h)); if (!c.hooks.Stop.length) delete c.hooks.Stop; if (!Object.keys(c.hooks).length) delete c.hooks; writeFileSync(f, JSON.stringify(c, null, 2)); console.log(`Guard removed from ${f}.`); process.exit(0); }
+  if (on) die('The guard is already on. Remove it with: guard off', 0); const add = { hooks: [{ type: 'command', command: 'node "$CLAUDE_PROJECT_DIR/proui/tools/proui.mjs" hook' }] };
+  if (!yes) { console.log(`Nothing was changed. The guard would add this Stop hook to ${f}${had ? '' : ' (a new file)'}:\n\n${JSON.stringify({ hooks: { Stop: [add] } }, null, 2)}\n\nWhat it does: when Claude Code wants to finish while a step is open, it is sent back, four times at most.\nShow this to the person and ask. Only after their yes:  ${ME} guard --agreed      Later:  ${ME} guard off`); process.exit(0); }
+  if (!st) die('Run start first.'); mkdirSync('.claude', { recursive: true }); c.hooks ??= {}; c.hooks.Stop ??= []; c.hooks.Stop.push(add); writeFileSync(f, JSON.stringify(c, null, 2)); console.log(`Guard added to ${f}. Remove it with:  ${ME} guard off`); process.exit(0);
 }
 if (cmd === 'rules') {
   const want = [a, ...rest].filter(Boolean).map((x) => x.toUpperCase()), root = join(home(), 'rules'), books = readdirSync(root).filter((d) => existsSync(join(root, d, 'README.md'))).map((d) => ({ d, t: readFileSync(join(root, d, 'README.md'), 'utf8') })).map((b) => ({ ...b, p: b.t.match(/Prefix `([A-Z]+)`/)?.[1], n: b.t.match(/^# (.*)$/m)?.[1] || b.d }));

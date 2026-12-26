@@ -37,7 +37,7 @@ Static, wrapped rows.
 
 ```text
 Build the "Magnetic tag cloud" effect for <section> of <site>, following effects/briefs/magnetic-tag-cloud.md.
-Use GSAP, Draggable (npm i gsap @gsap/react). Write it from this description; do not copy library code.
+Use GSAP, Draggable (npm i gsap@3.15.1 @gsap/react@2.1.2). Write it from this description; do not copy library code.
 Content: <real content>. Use the design tokens for colour, type, radius and spacing.
 Wrap motion in gsap.matchMedia() with a reduced-motion branch that shows the final state.
 Clean up on unmount (useGSAP in React). Count it against the effect budget.

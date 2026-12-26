@@ -15,7 +15,7 @@
    - **Words on a picture.** Measured on the brightest spot behind them, at every width.
    - **Pictures that jump or pop in.** Width and height set, the first one loaded early, the rest lazy, nothing hidden that waits for a script.
    - **Phones.** 360 px wide, no sideways scroll, no button under another one.
-4. Run `node proui/tools/proui-verify.mjs <url>` and fix everything it calls a must.
+4. Run `node <proui>/scripts/proui-verify.mjs <url>` and fix everything it calls a must.
 5. Open the screenshots at 390 and 1440 px and look.
 
 ## Stop and ask

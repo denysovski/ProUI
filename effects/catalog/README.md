@@ -6,7 +6,7 @@
 
 - [annnimate.md](annnimate.md): all 168 Annnimate animations, described in our words
 - [skiper-ui.md](skiper-ui.md): all 106 Skiper UI components, the 37 free ones in detail
-- [motion-primitives.md](motion-primitives.md): Motion Primitives (MIT, included in [kits](../kits/))
+- [motion-primitives.md](motion-primitives.md): Motion Primitives (MIT)
 - [aceternity.md](aceternity.md): Aceternity UI components
 - [react-bits.md](react-bits.md): React Bits components
 - [21st-3d.md](21st-3d.md): 3D components from 21st.dev

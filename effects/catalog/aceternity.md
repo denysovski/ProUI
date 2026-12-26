@@ -5,16 +5,13 @@
 [Effects library](../README.md) · [Kits](../kits.md) · [Motion Primitives catalogue](motion-primitives.md) · [Install guide](../install.md)
 
 > [!IMPORTANT]
-> Aceternity components are free to use in your own projects, but the licence does not allow redistributing their source. ProUI keeps this index and installs each component into the project from the official registry. Pro blocks and templates are not included.
+> Aceternity components are free to use in your own projects, but the licence does not allow redistributing their source. ProUI keeps this index and links the official page of each component. Pro blocks and templates are not included.
 
-## Install
+## Adding one
 
-```bash
-npm i motion clsx tailwind-merge
-npx shadcn@latest add @aceternity/<registry-name>
-```
+Open the component's page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).
 
-The registry name is in the Install column. "Copy from page" means the component has no registry entry; copy its code from the linked page.
+The name at the end of a line is the component's name in the Aceternity registry. "Copy from page" means it has none.
 
 **Renders with:** `CSS` and `Motion` are light, `SVG filter`, `Canvas` and `tsParticles` are medium, `WebGL` and `Three.js` are heavy (lazy-load them).
 

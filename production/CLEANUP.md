@@ -16,13 +16,13 @@ Run the tools, then read the code they point at. Tools give candidates, not verd
 files used by name (Next.js `page.tsx`, `route.ts`, `middleware.ts`), config files and things used only in
 production can look unused.
 
-- **Unused files, exports, dependencies, types**: Tool: [Knip](https://knip.dev) · Command: `npx knip`
-- **Unused and missing dependencies**: Tool: depcheck · Command: `npx depcheck`
-- **Files nothing imports (orphans), circular imports**: Tool: madge · Command: `npx madge --orphans --extensions ts,tsx,js,jsx src`
-- **Duplicated code blocks**: Tool: jscpd · Command: `npx jscpd src --min-lines 8`
-- **Unused variables and imports**: Tool: the linter · Command: `npx eslint . --rule '{"no-unused-vars":"error"}'` or `tsc --noUnusedLocals --noUnusedParameters`
+- **Unused files, exports, dependencies, types**: Tool: [Knip](https://knip.dev) · Command: `npx knip@6.58.0`
+- **Unused and missing dependencies**: Tool: depcheck · Command: `npx depcheck@1.4.7`
+- **Files nothing imports (orphans), circular imports**: Tool: madge · Command: `npx madge@8.0.0 --orphans --extensions ts,tsx,js,jsx src`
+- **Duplicated code blocks**: Tool: jscpd · Command: `npx jscpd@5.4.4 src --min-lines 8`
+- **Unused variables and imports**: Tool: the linter · Command: `npx eslint@10.17.0 . --rule '{"no-unused-vars":"error"}'` or `tsc --noUnusedLocals --noUnusedParameters`
 - **Unused CSS**: Tool: Chrome DevTools → Coverage; PurgeCSS for plain CSS
-- **What makes the bundle big**: Tool: the bundle analyser · Command: `ANALYZE=true npm run build` (Next.js `@next/bundle-analyzer`), `npx vite-bundle-visualizer`
+- **What makes the bundle big**: Tool: the bundle analyser · Command: `ANALYZE=true npm run build` (Next.js `@next/bundle-analyzer`), `npx vite-bundle-visualizer@1.2.1`
 - **Repeated or slow queries**: Tool: the ORM's query log, the database's slow log · Command: Prisma `log: ['query']`, `EXPLAIN ANALYZE`
 - **Abandoned files**: Tool: Git history · Command: `git log -1 --format=%cr -- <file>` for files untouched since the first weeks
 - **Leftovers**: Tool: search · Command: `grep -rnE "TODO

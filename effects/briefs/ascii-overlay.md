@@ -38,7 +38,7 @@ Larger cells; consider a static image instead.
 
 ```text
 Build the "ASCII overlay on media" effect for <section> of <site>, following effects/briefs/ascii-overlay.md.
-Use GSAP, three.js, ScrollTrigger (npm i gsap @gsap/react). Write it from this description; do not copy library code.
+Use GSAP, three.js, ScrollTrigger (npm i gsap@3.15.1 @gsap/react@2.1.2). Write it from this description; do not copy library code.
 Content: <real content>. Use the design tokens for colour, type, radius and spacing.
 Wrap motion in gsap.matchMedia() with a reduced-motion branch that shows the final state.
 Clean up on unmount (useGSAP in React). Count it against the effect budget.

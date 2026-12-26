@@ -4,7 +4,7 @@
 **Leaves behind:** a site that looks made by a person, at every width.
 
 ## Read
-`node proui/tools/proui.mjs rules SL DC TY CL GR LY PG PL EF IM NV`, two or three rulebooks at a time. Go through a rulebook, fix the site, take the next one.
+`node <proui>/scripts/proui.mjs rules SL DC TY CL GR LY PG PL EF IM NV`, two or three rulebooks at a time. Go through a rulebook, fix the site, take the next one.
 
 ## Do
 1. **Made by a person** (`SL`, `DC`): run `node <proui>/scripts/proui-scan.mjs <src>` and open every finding. No counting labels, no eyebrows, no three equal cards, no invented reviews.

@@ -12,7 +12,7 @@ ProUI makes you work like a careful designer: ask, look, decide with the person,
 A new site, several pages or a redesign, in the project's folder:
 
 ```bash
-node <this folder>/scripts/proui.mjs start --hook
+node <this folder>/scripts/proui.mjs start
 ```
 
 One component, a fix, a restyle, one section:
@@ -53,14 +53,14 @@ A brand may use something ProUI advises against; keep it and use it well. Two li
 
 ## Always, in every step
 
-- **Look at it.** After every larger change run `node proui/tools/proui-verify.mjs <url>`, fix what it calls a must, and open the screenshots at 390 and 1440 px.
+- **Look at it.** After every larger change run `node <this folder>/scripts/proui-verify.mjs <url>`, fix what it calls a must, and open the screenshots at 390 and 1440 px.
 - **Nothing invented.** Missing content is asked for or marked, never made up.
 - **Readable on every picture, still while loading, whole on every phone.** These three go wrong most.
 - **Nothing generated-looking.** No eyebrow above every heading, no text under every label, no glow following the cursor, no long dashes as decoration (`SL-16`, `SL-79`, `SL-34`, `SL-37`), no control left as the browser draws it (`IX-33`).
 - **Effects are chosen, not sprinkled.** One kit, never more than the person allowed. 3D, liquid glass, shaders and sound only when they said yes.
 - **Every control answers at once**, and nothing typed is ever lost.
 - **Show pictures, then ask.** Three or four options, called by what they are, with the one you would take and why.
-- **Ask before** publishing, paying, deleting, creating accounts or repositories.
+- **Ask before** installing anything, changing settings outside the project's `proui/` folder, publishing, paying, deleting, creating accounts or repositories.
 
 ## Finding things
 

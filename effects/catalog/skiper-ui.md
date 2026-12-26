@@ -7,12 +7,9 @@
 > [!IMPORTANT]
 > Free Skiper UI components may be used and changed in personal and commercial projects, **with attribution to Skiper UI** (for example a credit in the footer or the colophon). Their source is not copied into ProUI. Pro components need a paid licence key; they appear only in the full index, as ideas.
 
-## Install
+## Adding one
 
-```bash
-npm i framer-motion clsx tailwind-merge lucide-react
-npx shadcn@latest add @skiper-ui/skiper40
-```
+Open the component's page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).
 
 Components land in `components/v1/skiperNN.tsx`. Rename the file and the export to what it does in the project.
 

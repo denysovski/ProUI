@@ -91,7 +91,7 @@ continues from here with `ProUI continue`.
 
 ## Checks
 
-What each step found and changed. The script keeps the ticks (`node proui/tools/proui.mjs status`), this keeps the reasons.
+What each step found and changed. The script keeps the ticks (`node <proui>/scripts/proui.mjs status`), this keeps the reasons.
 
 - Eyes (`SL` `DC` `TY` `CL` `GR` `LY` `PG` `PL` `EF` `IM` `NV`):
 - Words (`CP` `PS` `CM`), every number and review with its source:

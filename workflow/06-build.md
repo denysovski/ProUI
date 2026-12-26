@@ -9,7 +9,7 @@
 - a form or contact: `rules FO`
 - a dashboard: `recipes/dashboard.md`
 - search or a shop: `blueprints/no-results.md`
-- anything else: `node proui/tools/proui.mjs find <word>`
+- anything else: `node <proui>/scripts/proui.mjs find <word>`
 
 ## Do
 1. Page by page, in the order of the outline. Reuse the parts of the first screen; two nearly equal cards are one card.

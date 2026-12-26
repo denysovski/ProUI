@@ -94,7 +94,7 @@ wrong tries and alert the user; bind the code to the session that asked for it (
 string. One request blocks the Node event loop and the whole server stops answering.
 **Defend.** Avoid nested quantifiers on input; cap input length before matching; use a safe engine (RE2) for
 user-supplied patterns; prefer a library validator for e-mails and URLs.
-**Test.** `npx recheck` or `safe-regex` over the code; time the regex with a 50 000-character input.
+**Test.** `npx recheck@4.6.2` or `safe-regex` over the code; time the regex with a 50 000-character input.
 
 ### AT-97 JWT algorithm confusion
 

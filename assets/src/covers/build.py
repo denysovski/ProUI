@@ -320,18 +320,6 @@ def sk_studies():
         s += f'<div class="a" style="left:{30+i*222}px;top:264px;width:210px;height:110px;border-radius:10px;border:1px solid var(--wire)"><svg style="position:absolute;left:14px;top:12px" width="80" height="80"><path d="M0 80 C{float(c.split(",")[0])*80} {80-float(c.split(",")[1])*80} {float(c.split(",")[2])*80} {80-float(c.split(",")[3])*80} 80 0" fill="none" stroke="#3b6dff" stroke-width="2.5"/></svg><div class="mono" style="position:absolute;left:104px;top:24px;font-size:13px">{n}</div><div class="mono" style="position:absolute;left:104px;top:50px;font-size:11px;color:#7f8698;white-space:nowrap">{c}</div></div>'
     return s
 
-def sk_primitives():
-    return sk_code('effects/kits/motion-primitives/components', [
-        (0, pl('text-effect.tsx') + cm('          animated headline')),
-        (0, pl('in-view.tsx') + cm('              reveal on scroll')),
-        (0, pl('spotlight.tsx') + cm('            cursor light on cards')),
-        (0, pl('tilt.tsx') + cm('                 3D tilt on hover')),
-        (0, pl('morphing-dialog.tsx') + cm('      card that opens in place')),
-        (0, pl('accordion.tsx') + cm('            smooth disclosure')),
-        (0, pl('animated-number.tsx') + cm('      counting values')),
-        (0, cm('… 33 components · MIT · ibelick')),
-    ], (560, 120))
-
 def sk_assets():
     s = box(30, 30, 330, 186, 'background:linear-gradient(135deg,#0b0d12,#161b2a)') + txt(54, 90, 'Pro<span style="color:#3b6dff">UI</span>', 54, 'font-family:Bricolage;font-weight:750;letter-spacing:-.04em')
     s += box(380, 30, 186, 186) + '<svg class="a" style="left:420px;top:66px" width="110" height="110" viewBox="0 0 24 24"><path d="M3 2l17 9-7.5 1.8L9 20z" fill="#3b6dff" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>'
@@ -443,7 +431,7 @@ SKETCH = {
     'blueprints': sk_blueprints, 'workflow': sk_workflow, 'rules': sk_rules, 'effects': sk_effects, 'fx': sk_fx, 'briefs': sk_briefs,
     'commands': sk_commands, 'modes': sk_modes, 'inspiration': sk_inspiration, 'typography': sk_typography, 'recipes': sk_recipes,
     'scripts': sk_scripts, 'style': sk_style, 'templates': sk_templates, 'github': sk_github, 'toolkit': sk_toolkit,
-    'references': sk_references, 'site-studies': sk_studies, 'motion-primitives': sk_primitives, 'assets': sk_assets,
+    'references': sk_references, 'site-studies': sk_studies, 'assets': sk_assets,
     'landing': sk_landing, 'psychology': sk_psychology, 'seo': sk_seo, 'security': sk_security, 'production': sk_production,
     'sounds': sk_sounds, 'colors': sk_colors, 'analytics': sk_analytics,
 }
@@ -456,7 +444,6 @@ COVERS = [
     ('effects/cover.jpg', 'effects', 'Effects library', 'Kits, levels and an effect budget, plus catalogues of ready components and motion recipes.', ['4 levels', '7 kits', '133 recipes'], 'effects', 'Motion · kit and budget'),
     ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from page transitions to gooey menus. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
     ('effects/briefs/cover.jpg', 'effects / briefs', 'Motion briefs', f'{N_BRIEFS} detailed briefs for signature motion, from stacking cards to liquid glass and chrome logos.', [f'{N_BRIEFS} briefs', 'GSAP and WebGL', 'own words'], 'briefs', 'briefs / stacking-cards.md'),
-    ('effects/kits/motion-primitives/cover.jpg', 'effects / kits', 'Motion Primitives', 'All 33 Motion Primitives components by ibelick, saved here under their MIT licence.', ['33 components', 'MIT', 'Quiet kit'], 'motion-primitives', 'motion-primitives / components'),
     ('commands/cover.jpg', 'commands', 'Commands', 'Short commands for the agent: build, review, polish, ship and continue.', [f'{N_COMMANDS} commands', 'combine with rule IDs'], 'commands', 'agent'),
     ('modes/cover.jpg', 'modes', 'Modes', 'What the visitor came to do decides how far the style may lead.', ['persuade', 'operate', 'read', 'experience'], 'modes', 'modes / four surfaces'),
     ('inspiration/cover.jpg', 'inspiration', 'Inspiration', 'Where to look before designing, and what good sites have in common.', ['galleries', f'{N_STUDIES} site studies', 'palettes'], 'inspiration', 'palettes measured on real sites'),

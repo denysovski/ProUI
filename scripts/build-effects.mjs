@@ -28,16 +28,11 @@ const outputs = new Map();
   };
   const flavour = (v) => (v.includes('TS-TW') ? 'TS-TW' : v[0]);
   const out = ['# React Bits catalogue', '',
-    '> Every component in [React Bits](https://reactbits.dev/get-started/index), an open-source library of animated React components, with what it renders with and how to install it.', '',
+    '> Every component in [React Bits](https://reactbits.dev/get-started/index), an open-source library of animated React components, with what it renders with.', '',
     '[Effects library](../README.md) · [21st.dev 3D catalogue](21st-3d.md) · [Install guide](../install.md)', '',
     '> [!IMPORTANT]',
-    '> React Bits is MIT with a Commons Clause: components may be used in any website or product, including paid ones, but must not be sold or redistributed on their own or in a bundle. ProUI therefore lists them and installs them into each project from the official registry; it does not copy their source into this repository.', '',
-    '## Install', '', '```bash',
-    '# one component (TypeScript + Tailwind flavour; also JS-CSS, JS-TW, TS-CSS)',
-    'npx shadcn@latest add @react-bits/<Name>-TS-TW', '',
-    '# or with jsrepo',
-    'npx jsrepo@latest add https://reactbits.dev/r/<Name>-TS-TW', '```', '',
-    'Add the registry once to `components.json`: `"registries": { "@react-bits": "https://reactbits.dev/r/{name}.json" }`.', '',
+    '> React Bits is MIT with a Commons Clause: components may be used in any website or product, including paid ones, but must not be sold or redistributed on their own or in a bundle. ProUI therefore lists them and sends you to the official page; it does not copy their source into this repository.', '',
+    '## Adding one', '', 'Open the component\'s page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).', '',
     '**Rendering:** `WebGL` needs a GPU canvas (heaviest, lazy-load it), `Canvas` is 2D canvas, `JS animation` uses GSAP or Motion, `CSS / DOM` is the lightest.', ''];
   out.push('## Contents', '', ...order.map((c) => `- [${c}](#${c.toLowerCase().replace(/ /g, '-')})`), '');
   for (const cat of order) {
@@ -63,11 +58,8 @@ const outputs = new Map();
     `> Every component in the [21st.dev 3D collection](https://21st.dev/community/components/s/3d) (${data.length} components, read from the collection page), sorted by what it is for.`, '',
     '[Effects library](../README.md) · [React Bits catalogue](react-bits.md) · [Install guide](../install.md)', '',
     '> [!NOTE]',
-    '> 21st.dev is a community registry: every component has its own author and licence. Downloading source needs a 21st.dev account, and a free account is limited to two component downloads per day; more needs a paid marketplace membership. ProUI keeps this index and installs only the components a project really uses. Check the licence column before shipping; "no licence" means ask the author first.', '',
-    '## Install', '', '```bash',
-    '# signed in to 21st.dev (or with the 21st.dev Magic MCP / "copy prompt" button)',
-    'npx shadcn@latest add https://21st.dev/r/<author>/<component>', '```', '',
-    'The `<author>/<component>` pair is the end of each link below.', '',
+    '> 21st.dev is a community registry: every component has its own author and licence. Downloading source needs a 21st.dev account, and a free account is limited to two component downloads per day; more needs a paid marketplace membership. ProUI keeps this index and never downloads anything itself. Check the licence column before shipping; "no licence" means ask the author first.', '',
+    '## Adding one', '', 'Open the component\'s page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).', '',
     '**Renders with:** `CSS 3D / SVG` (lightest), `Motion` or `GSAP` (JS animation), `Canvas`, `WebGL`, `WebGL (cobe)`, `Three.js`, `Three.js (R3F)`, `Spline` (heaviest).', ''];
   out.push('## Contents', '', ...order.map((c) => `- [${c}](#${anchor(c)})`), '');
   for (const cat of order) {
@@ -80,30 +72,25 @@ const outputs = new Map();
   outputs.set('effects/catalog/21st-3d.md', out.join('\n'));
 }
 
-// ---------- Motion Primitives (vendored, MIT) ----------
+// ---------- Motion Primitives (MIT, catalogue only) ----------
 {
   const data = JSON.parse(readFileSync('effects/catalog/motion-primitives.json', 'utf8'));
   const order = ['Text', 'Reveal and scroll', 'Surfaces and light', 'Interactive UI', 'Overlays'];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const out = ['# Motion Primitives catalogue', '',
-    `> All ${data.length} components of [Motion Primitives](https://motion-primitives.com) by ibelick: small, quiet Motion components for text, reveals, light and interactive UI. Their source is saved in this repository under [kits/motion-primitives](../kits/motion-primitives/).`, '',
+    `> All ${data.length} components of [Motion Primitives](https://motion-primitives.com) by ibelick: small, quiet Motion components for text, reveals, light and interactive UI. ProUI only lists them; the code is at [github.com/ibelick/motion-primitives](https://github.com/ibelick/motion-primitives).`, '',
     '[Effects library](../README.md) · [Kits](../kits.md) · [Aceternity catalogue](aceternity.md) · [Install guide](../install.md)', '',
     '> [!NOTE]',
-    '> Motion Primitives is MIT licensed (Copyright (c) 2024 ibelick). The copy in `kits/motion-primitives/` keeps its licence file; keep that notice when a component is copied into a project.', '',
-    '## Install', '', '```bash',
-    '# from the vendored copy: copy components/<name>.tsx, lib/utils.ts and any hook it imports',
-    'npm i motion clsx tailwind-merge', '',
-    '# or from the official registry',
-    'npx motion-primitives@latest add <name>',
-    'npx shadcn@latest add "https://motion-primitives.com/c/<name>.json"', '```', '',
-    'Every component imports `cn` from `@/lib/utils`. A few also need `lucide-react`, `react-use-measure` or a hook from `hooks/`.', ''];
+    '> Motion Primitives is MIT licensed (Copyright (c) 2024 ibelick). Its source is not copied into ProUI.', '',
+    '## Adding one', '', 'Open the component\'s page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).', '',
+    'Keep the copyright notice of the MIT licence in the project. Some components also need `lucide-react` or `react-use-measure`; the list says which.', ''];
   out.push('## Contents', '', ...order.map((c) => `- [${c}](#${anchor(c)})`), '');
   for (const cat of order) {
     const items = data.filter((d) => d.category === cat);
     out.push(`## ${cat}`, '');
     for (const c of items) {
       const extra = c.deps.filter((d) => d !== 'motion');
-      out.push(`- [${c.name}](${c.docs}): ${esc(c.use)}${extra.length ? ` · needs ${extra.join(', ')}` : ''} · [${c.name}.tsx](../${c.file})`);
+      out.push(`- [${c.name}](${c.docs}): ${esc(c.use)}${extra.length ? ` · needs ${extra.join(', ')}` : ''}`);
     }
     out.push('');
   }
@@ -120,11 +107,9 @@ const outputs = new Map();
     `> The ${data.length} free components of [Aceternity UI](https://ui.aceternity.com/components), read from the component pages, with their registry names. Bolder than Motion Primitives: beams, spotlights, 3D cards, globes, parallax heroes.`, '',
     '[Effects library](../README.md) · [Kits](../kits.md) · [Motion Primitives catalogue](motion-primitives.md) · [Install guide](../install.md)', '',
     '> [!IMPORTANT]',
-    '> Aceternity components are free to use in your own projects, but the licence does not allow redistributing their source. ProUI keeps this index and installs each component into the project from the official registry. Pro blocks and templates are not included.', '',
-    '## Install', '', '```bash',
-    'npm i motion clsx tailwind-merge',
-    'npx shadcn@latest add @aceternity/<registry-name>', '```', '',
-    'The registry name is in the Install column. "Copy from page" means the component has no registry entry; copy its code from the linked page.', '',
+    '> Aceternity components are free to use in your own projects, but the licence does not allow redistributing their source. ProUI keeps this index and links the official page of each component. Pro blocks and templates are not included.', '',
+    '## Adding one', '', 'Open the component\'s page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).', '',
+    'The name at the end of a line is the component\'s name in the Aceternity registry. "Copy from page" means it has none.', '',
     '**Renders with:** `CSS` and `Motion` are light, `SVG filter`, `Canvas` and `tsParticles` are medium, `WebGL` and `Three.js` are heavy (lazy-load them).', ''];
   out.push('## Contents', '', ...order.map((c) => `- [${c}](#${anchor(c)})`), '');
   for (const cat of order) {
@@ -148,9 +133,7 @@ const outputs = new Map();
     '[Effects library](../README.md) · [Kits](../kits.md) · [Motion recipes](motion-recipes.md) · [Install guide](../install.md)', '',
     '> [!IMPORTANT]',
     '> Free Skiper UI components may be used and changed in personal and commercial projects, **with attribution to Skiper UI** (for example a credit in the footer or the colophon). Their source is not copied into ProUI. Pro components need a paid licence key; they appear only in the full index, as ideas.', '',
-    '## Install', '', '```bash',
-    'npm i framer-motion clsx tailwind-merge lucide-react',
-    'npx shadcn@latest add @skiper-ui/skiper40', '```', '',
+    '## Adding one', '', 'Open the component\'s page, read its source, licence and dependencies there, tell the person what would be added, and after their yes follow the instructions on that page. The steps are in the [install guide](../install.md).', '',
     'Components land in `components/v1/skiperNN.tsx`. Rename the file and the export to what it does in the project.', ''];
   out.push('## Contents', '', ...order.map((c) => `- [${c}](#${anchor(c)})`), '');
   for (const cat of order) {
@@ -194,7 +177,7 @@ const outputs = new Map();
     'ScrollTrigger reveals run once unless the recipe is scrubbed; pinned sections get a skip link and must not trap',
     'keyboard focus; pointer effects are off on touch; three.js recipes lazy-load, pause off screen and cap DPR at 1.5.',
     'Count it against the effect budget in proui/DECISIONS.md.', '```', '',
-    'Shared setup:', '', '```bash', 'npm i gsap @gsap/react', '```', '',
+    'Shared setup:', '', '```bash', 'npm i gsap@3.15.1 @gsap/react@2.1.2', '```', '',
     '```js',
     "import gsap from 'gsap';",
     "import { ScrollTrigger } from 'gsap/ScrollTrigger';",
