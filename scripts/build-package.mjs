@@ -57,7 +57,7 @@ for (const [file, from, to] of EDITS) {
 
 // Building notes: every generated page has one at its end, three pages explain the build.
 const NOTES = [/\n+---\n+<sub>Generated [^\n]*<\/sub>\n*(?=\n|$)/g, /<sub>Generated [^\n]*build-[a-z]+\.mjs[^\n]*<\/sub>\n*/g, /\n*Each catalogue is generated from its `\.json` file by `scripts\/build-effects\.mjs`\.\n/g,
-  /\n*The `\.json` files are the source; `node scripts\/build-effects\.mjs` writes the `\.md` pages\.\n/g, /\n## Adding or changing a rule\n[\s\S]*?IDs are never reused or renumbered\.\n/g];
+  /\n*The `\.json` files are the source; `node scripts\/build-effects\.mjs` writes the `\.md` pages\.\n/g, /\n## Adding or changing a rule\n[\s\S]*?IDs are never reused or renumbered\.\n(?:\nBefore adding one,[^\n]*\n)?/g];
 for (const f of files.filter((n) => n.endsWith('.md'))) {
   const p = join(out, f), text = readFileSync(p, 'utf8'); let t = text; for (const n of NOTES) t = t.replace(n, '\n');
   if (t !== text) writeFileSync(p, t.trimEnd() + '\n');

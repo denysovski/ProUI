@@ -66,7 +66,7 @@ Code for the `DB` rules. Plain HTML/CSS; adapt to the project's framework and co
 
 Sortable headers use `<th aria-sort="ascending">` with a button inside; the visible arrow matches.
 
-## Skeleton (DB-11, ST-02)
+## Skeleton (IN-03, ST-02)
 
 ```css
 .skeleton { background: var(--surface-muted); border-radius: var(--radius-sm); position: relative; overflow: hidden; }
@@ -81,7 +81,7 @@ Sortable headers use `<th aria-sort="ascending">` with a button inside; the visi
 
 Mark the loading region with `aria-busy="true"` and announce completion with a polite live region (`AX-15`).
 
-## Widget error with retry (DB-13)
+## Widget error with retry (ST-12)
 
 ```html
 <div class="widget-error" role="alert">

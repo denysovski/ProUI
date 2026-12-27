@@ -1,6 +1,6 @@
 # Dropdowns that always fit
 
-[Recipes](README.md) · [Components Rulebook](../rules/components/README.md) · `IX-09` · `IX-29` · `IX-30`
+[Recipes](README.md) · [Components Rulebook](../rules/components/README.md) · `IX-29`
 
 **Every menu opens fully inside the window and above everything else, on every screen.** Three layers of
 safety: the top layer, a position that flips, and a size that never exceeds the window.

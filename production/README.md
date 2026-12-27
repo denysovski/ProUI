@@ -16,7 +16,7 @@ tried and threw away. This folder covers what happens after the design is done.
 
 ## Where it plugs into the workflow
 
-- **Pass: States** checks the resilience cases (`ST-17` to `ST-21`, `FO-20`).
+- **The hands step** checks the resilience cases (`ST-17` to `ST-21`, `IN-23`).
 - **Pass: Launch and legal** checks the **now** column of the concepts (`PE-31`).
 - **Pass: Code** reviews generated code with [CODE.md](CODE.md) (`CQ` rules) before the security pass.
 - **Stage: Quality check** runs the cut-text check on every page and width (`TY-28`).

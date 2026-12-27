@@ -21,7 +21,7 @@ studying five open skill sets for coding agents. They are credited at the end; n
 
 ## While writing
 
-- **Simple first** (`CQ-04`): no abstraction until the third copy, no options nobody asked for (`CQ-14`).
+- **Simple first** (`CQ-04`): no abstraction until the third copy, no options nobody asked for (`CQ-04`).
 - **Surgical changes** (`CQ-05`): touch only what the task needs; leave unrelated code as it was.
 - **Goal-driven** (`CQ-06`): define how you will know it works before you build it, then check it.
 - **Vertical slices** (`CQ-08`): one thin path that works end to end (data, API, screen), then widen it.
@@ -40,7 +40,7 @@ Read every line the agent wrote before it ships, in this order:
    check to make code shorter (`CQ-12`).
 2. **Does it do what was asked**, and nothing else?
 3. **Can it be half as long?** Remove dead branches, duplicated helpers (`CQ-15`), wrappers around the
-   platform (`CQ-13`) and code for cases that cannot happen.
+   platform (`CQ-03`) and code for cases that cannot happen.
 4. **Taste**: does the interface follow the design rules, or did the agent ship its first idea (`SL-80`)?
 
 The [cleanup pass](CLEANUP.md) then removes what the project collected along the way.

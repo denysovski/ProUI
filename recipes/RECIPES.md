@@ -149,7 +149,7 @@ Pair with the press state:
 
 ```css
 .btn { transition: transform var(--dur-fast) var(--ease-out); }
-.btn:active { transform: scale(0.97); }            /* MO-04 */
+.btn:active { transform: scale(0.97); }            /* IN-02 */
 ```
 
 ---
@@ -176,7 +176,7 @@ Use for a single strip of short facts or logos. Pause on hover; stop for reduced
 
 ## Popover / dropdown that grows from its trigger
 
-Implements MO-02, MO-10, MO-11, MO-12, MO-15.
+Implements MO-02, MO-34, MO-11, MO-15.
 
 ```css
 .pop {
@@ -250,7 +250,7 @@ Use for one signature object. Checklist from real tuning work:
 ## Reservation countdown (e-commerce scarcity, honest version)
 
 Show a hold timer only when stock is actually reserved. Start on add-to-bag, show minutes:seconds with
-tabular numbers (`DC-18`), turn red under 2 minutes, warn once with a toast, release the items when it ends,
+tabular numbers (`TY-18`), turn red under 2 minutes, warn once with a toast, release the items when it ends,
 and tell the user what happened in the bag with an option to add them back.
 
 ---

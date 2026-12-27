@@ -2,7 +2,7 @@
 
 > Three footer sizes and when each fits. Visitors scroll to the footer on purpose to find contact details, company information and links they missed, so it is navigation, not decoration.
 
-[Blueprints](README.md) · [Navigation Rulebook](../rules/navigation/README.md) (`NV-07`)
+[Blueprints](README.md) · [Navigation Rulebook](../rules/navigation/README.md) (`PG-23`)
 
 ## Pick the size from the amount of information
 
@@ -27,7 +27,7 @@
   Show first- and second-level pages only; the full list goes into a sitemap page linked from the footer.
 - **Contact** in its own column or the brand column: real phone, email, address, hours.
 - **Legal row** last: legal name, registration and VAT numbers where required, privacy, terms, cookie settings,
-  accessibility statement, "Report security issues" (`PE-08`, `PE-09`, `PE-15`, `PE-16`, `PE-24`).
+  accessibility statement, "Report security issues" (`PE-08`, `PE-09`, `AX-24`, `PE-16`, `PE-24`).
 - **Status and trust** for products: Status, Security or Trust Center, subprocessors (`PG-23`). The full
   checklist by site type, with the groups seen on Cloudflare, Rox, Heron and xAI, is in
   [legal-and-trust.md](legal-and-trust.md#footer-checklist-from-the-studied-sites).
@@ -46,7 +46,7 @@
 ## Designed footers
 
 A footer can have a point of view and still be navigation. Pick **one** idea, keep the legal row plain, and
-never let the idea hide a link (`NV-07`, `DC-10`, `EF-20`). Patterns seen on current studio and product sites:
+never let the idea hide a link (`PG-23`, `DC-10`, `EF-20`). Patterns seen on current studio and product sites:
 
 - **Giant wordmark**: the brand name set across the full width at 25 to 50 vw, weight 400 to 500, tight tracking, sitting under a small link row · Fits: studios, portfolios, agencies · Watch out: never clip the letters (`TY-28`, `TY-29`); one line, `nowrap` only with a size that fits
 - **Footer reveal**: the page slides up and the footer is already underneath, sticky for one screen · Fits: one-page sites, brands with few links · Watch out: keep it complete at rest and without motion (`MO`); no scroll hijacking

@@ -58,5 +58,5 @@ example prices as placeholders in the build and list them as missing content.
 
 ## Rules this page applies
 
-`SL-11` generic tiers, `SL-17` no decorative counting (prices and quantities are data and stay), `FO-09` full
+`SL-11` generic tiers, `SL-17` no decorative counting (prices and quantities are data and stay), `CM-09` full
 price early, `CP` action labels, `TY-18` tabular numerals for prices, `PG-08` to `PG-11`.

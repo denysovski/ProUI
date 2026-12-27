@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Dashboards and Product UI Rulebook: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states." width="100%">
 
-[All rulebooks](../README.md) · Prefix `DB` · Product · 26 rules
+[All rulebooks](../README.md) · Prefix `DB` · Product · 22 rules
 
 **Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.**
 
@@ -10,7 +10,7 @@ Review this page against DB-01 to DB-05.
 Why does DB-01 matter here?
 ```
 
-## Do · 22
+## Do · 18
 
 What a finished, professional site does.
 
@@ -22,14 +22,10 @@ What a finished, professional site does.
 - `DB-06` **Numbers with context.** Every headline number shows its unit, its period and a comparison (vs last period, vs target) and, when it changes over time, a small trend line with the change marked.
 - `DB-07` **Charts that fit the question.** Line for change over time, bar for comparison, stacked bar for parts of a whole over time, table for exact values. No pie charts with more than about five slices, no 3D charts, no dual axes without labels.
 - `DB-08` **Honest charts.** Bar charts start at zero, axes are labelled with units, series are labelled directly where possible, and colour is never the only key (`CL-10`). Follow `dataviz` guidance for palettes.
-- `DB-09` **Real tables.** Sticky header, sortable columns with a visible sort state, right-aligned tabular numbers (`DC-18`), left-aligned text, row hover, selection with bulk actions, pagination or virtualisation for long lists (`PF-10`).
+- `DB-09` **Real tables.** Sticky header, sortable columns with a visible sort state, right-aligned tabular numbers (`TY-18`), left-aligned text, row hover, selection with bulk actions, pagination or virtualisation for long lists (`PF-10`).
 - `DB-10` **Filters over what they filter.** Filters sit above or beside the data they scope, show what is active, and can be cleared in one action. The URL keeps filter state so views can be shared.
-- `DB-11` **Skeletons, not spinners in content.** Loading tables and charts show their own shape (`ST-02`).
 - `DB-12` **Empty states teach.** A new account's empty dashboard explains what will appear and offers the first action, with sample data clearly labelled as sample if shown (`ST-01`).
-- `DB-13` **Partial failure.** One failed widget shows its own error and retry; the rest of the dashboard keeps working.
 - `DB-14` **Status colours only for status.** Red for critical, amber for warning, green for success, blue for information, each with an icon or label. Inactive items are not shown in full-saturation colours.
-- `DB-15` **Fast transitions.** 150–250 ms for UI changes, no page-load choreography, no decorative motion (`MO-02`).
-- `DB-16` **Inline over modal.** Edit in place or in a side panel; keep context. Modals only for short focused tasks (`IX-07`).
 - `DB-17` **Respect power users.** Keyboard navigation in tables, shortcuts for frequent actions, bulk operations, saved views.
 - `DB-18` **Realistic demo data.** Mockups and empty-account demos use plausible names, values and units, with one interesting state visible (an alert, a degraded service), never tiles of random numbers (`SL-20`).
 - `DB-19` **Data freshness and time zone.** Every dashboard shows when the data was last updated and which time zone it uses.
@@ -51,7 +47,16 @@ What never ships.
 Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this subject.
 
 - `SL-20` Over-the-top detailed UI mockups
-- `SL-57` Icon tile stack
+- `SL-73` Icons and pictures on content cards
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `DB-11` → `IN-03` Skeletons in the real layout
+- `DB-13` → `ST-12` Partial content
+- `DB-15` → `MO-41` The more often, the less motion
+- `DB-16` → `IX-07` Modal is the last choice
 
 ## How to check
 

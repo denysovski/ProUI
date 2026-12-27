@@ -32,14 +32,7 @@
     "SL-09",
     "SL-11",
     "SL-17",
-    "SL-43",
-    "SL-45",
-    "NV-07",
-    "PE-02",
-    "PE-03",
-    "PE-16",
-    "FO-09",
-    "DC-10"
+    "SL-43"
   ],
   "rules": [
     {
@@ -70,7 +63,7 @@
       "id": "PG-05",
       "kind": "do",
       "title": "The primary action repeats",
-      "text": "The same primary action appears in the header, the hero, after the offer, after pricing and in the final CTA, and as a sticky bar on mobile once the hero button has scrolled away."
+      "text": "The same primary action appears in the header, the hero, after the offer, after pricing and in the final CTA, and as a bar on phones (`PE-03`)."
     },
     {
       "id": "PG-06",
@@ -112,7 +105,7 @@
       "id": "PG-12",
       "kind": "do",
       "title": "Contact is easy to find",
-      "text": "A page or section labelled Contact, linked from the header and the footer, with phone, email, address and hours as real text, response time, and a short form (`blueprints/contact.md`)."
+      "text": "A page or section labelled Contact, linked from the header and the footer, with phone, email, address and hours as real text, response time, and a short way to write (`FO-19`) (`blueprints/contact.md`)."
     },
     {
       "id": "PG-13",
@@ -125,12 +118,6 @@
       "kind": "do",
       "title": "Footer size matches the site",
       "text": "Slim for one-page sites, standard for small businesses, fat with four to six labelled columns, contact, newsletter and a legal row for companies, SaaS and shops (`blueprints/footer.md`)."
-    },
-    {
-      "id": "PG-15",
-      "kind": "do",
-      "title": "Legal row in the footer",
-      "text": "Legal name, registration and VAT numbers where required, privacy, terms, cookie settings and the accessibility statement sit in the last row of the footer."
     },
     {
       "id": "PG-16",
@@ -177,8 +164,8 @@
     {
       "id": "PG-23",
       "kind": "do",
-      "title": "Footer groups by what people look for",
-      "text": "Group footer links by job: product, company (about, careers, press), resources (help, status, blog), trust (security, compliance), legal. The last row carries ©, privacy, terms, cookie settings and the security contact. Size the footer to the site (`PG-14`); a small site needs only the legal row and contact."
+      "title": "A footer grouped by what people look for",
+      "text": "Group footer links by job: product, company (about, careers, press), resources (help, status, blog), trust (security, compliance), social profiles, plus contact and opening hours or support. The last row carries the legal name, registration and VAT numbers where required, privacy, terms, cookie settings, the accessibility statement and the security contact. Size the footer to the site (`PG-14`); a small site needs only the legal row and contact."
     },
     {
       "id": "PG-24",
@@ -227,5 +214,8 @@
       "title": "Shop the look on every look",
       "text": "Every lookbook image lists the products the model wears, each with image, name, price and an add button, in a small sheet at the bottom of the look. Several items can be added from one look without leaving it (`PG-26`)."
     }
-  ]
+  ],
+  "merged": {
+    "PG-15": "PG-23"
+  }
 }

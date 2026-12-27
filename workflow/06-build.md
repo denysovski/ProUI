@@ -5,7 +5,7 @@
 
 ## Read, when you get to it
 - a menu, select or tooltip: `recipes/dropdowns.md`, `recipes/own-controls.md`
-- movement: `effects/fx/README.md` (ready plain effects), `recipes/RECIPES.md`
+- movement: `effects/fx/README.md` (ready plain effects) with a prompt for each in `effects/fx/PROMPTS.md`, `recipes/RECIPES.md`
 - a form or contact: `rules FO`
 - a dashboard: `recipes/dashboard.md`
 - search or a shop: `blueprints/no-results.md`

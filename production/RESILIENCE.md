@@ -14,9 +14,9 @@ November 2026).
 3. Hotel Wi-Fi with a sign-in page answers your API with HTML · What breaks: `Unexpected token '<' … is not valid JSON` crashes the screen · Fix: check status and `content-type` before parsing; say "Your network is asking you to sign in" · Rule: `ST-18`
 4. The API takes 30 seconds · What breaks: the screen hangs with no end · Fix: a timeout (10–15 s), then an error with retry; say it is still working after 3 s · Rule: `ST-17`
 5. The AI provider is down · What breaks: `503 Service Unavailable` shown raw, or nothing · Fix: a friendly message, a retry, a fallback model or queue where it matters · Rule: `ST-03`, `ST-17`
-6. The same request hits twice (double tap, retry after timeout) · What breaks: two orders, charged twice · Fix: button locked while sending; idempotency key on the server · Rule: `FO-20`, `SEC-31`
+6. The same request hits twice (double tap, retry after timeout) · What breaks: two orders, charged twice · Fix: button locked while sending; idempotency key on the server · Rule: `IN-23`, `SEC-31`
 7. The sign-in expires while the user works · What breaks: the next save fails, work lost · Fix: keep drafts, sign in again inline, then finish the action · Rule: `ST-08`
-8. An image never loads · What breaks: an empty box or a spinner forever · Fix: reserved space, a placeholder colour, alt text, a timeout · Rule: `IM-05`, `ST-12`
+8. An image never loads · What breaks: an empty box or a spinner forever · Fix: reserved space, a placeholder colour, alt text, a timeout · Rule: `LY-17`, `ST-12`
 9. The API says error · What breaks: a blank screen · Fix: an error state for every request, with what happened and a retry · Rule: `ST-03`, `ST-16`
 10. A push notification opens a post that was deleted · What breaks: `TypeError: Cannot read properties of undefined` · Fix: a "This post was deleted" page with a way back · Rule: `ST-20`
 11. No signal right after paying · What breaks: "Payment failed, try again" while the money is already taken · Fix: the order status comes from the server; on reconnect show the real result, never invite a second payment · Rule: `ST-19`
@@ -83,7 +83,7 @@ For every thing a user can delete, write down before building:
 
 1. **Who else points at it?** Other users, shares, embeds, notifications, search index, emails, caches, analytics.
 2. **What happens to them?** Cascade, keep with a tombstone, reassign, or block the delete until they are handled.
-3. **Is it reversible?** Reversible → act at once with Undo (`IX-15`). Irreversible → confirm by name (`IX-20`).
+3. **Is it reversible?** Reversible → act at once with Undo (`IX-15`). Irreversible → confirm by name (`IX-15`).
 4. **Does money depend on it?** Subscriptions, saved cards, open orders: settle them first.
 5. **Is it big?** More than a few hundred records → a background job with progress.
 6. **Is it personal data?** Delete it everywhere it was copied (uploads, backups after their retention,

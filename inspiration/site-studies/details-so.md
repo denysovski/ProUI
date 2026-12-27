@@ -6,7 +6,7 @@
 site was captured for), and ten of them read as live pages (structure, navigation, headlines, calls to action,
 contact, footer, stack): Thunderbuns, Motive, PDA, LORD, Monument, Oblik, Premotio, CRAV, Vaulk and Studio
 Freight. The full index of about 600 sites is in the Details.so sitemap; the sample covers every industry it
-lists. Inspiration, never a copy: no text, logos, images or code from these sites go into a build (`SL-43`,
+lists. Inspiration, never a copy: no text, logos, images or code from these sites go into a build (`IM-09`,
 `EF-24`). Example lines below are written in the same pattern, not taken from the sites.
 
 > [!IMPORTANT]
@@ -210,7 +210,7 @@ only when scrolled to. Loops are limited to a hero video, a ticker or a clock.
   size, portrait crops for phones.
 - A preloader that hides the first image decode, not a slow site: under 2.5 s, skipped on later visits.
 - Few fonts: one family, two or three weights, self-hosted WOFF2.
-- Motion on `transform` and `opacity` only (`MO-25`); WebGL only where it is the signature (3D on 9 %).
+- Motion on `transform` and `opacity` only (`MO-23`); WebGL only where it is the signature (3D on 9 %).
 
 ## 9. Type and colour
 

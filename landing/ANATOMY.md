@@ -28,7 +28,7 @@
    Optional for products people already understand.
 5. **How it works.** Three steps or a short product tour with real screenshots, not illustrations of laptops.
 6. **Features.** A bento grid of four to six cells of different sizes; the largest cell holds the main feature with a
-   real UI crop. Each cell: a short heading and one line, no icon soup (`SL-06`).
+   real UI crop. Each cell: a short heading and one line, no icon soup (`SL-73`).
 7. **Deep feature sections.** Two or three alternating text and image rows for the features that sell. Each image is a
    real screen, cropped tight, with a little motion on scroll.
 8. **Proof in depth.** Testimonials with names and faces, a case study with a number, or a wall of short quotes.
@@ -55,7 +55,7 @@ Not every page needs all twelve. A waitlist page is hero, proof, three features 
 
 - a different radius, shadow or spacing on every card
 - three accent colours and gradients on every section (`SL-01`, `SL-02`)
-- icons in coloured circles above every feature (`SL-06`)
+- icons in coloured circles above every feature (`SL-73`)
 - a label above every heading and a line of grey text under it (`SL-16`, `SL-79`)
 - stock photos of people pointing at laptops
 - every section centred, every section the same height

@@ -52,7 +52,7 @@ sound only when the user answers "Yes" to the sound question; the default is sil
 
 ## Before installing anything
 
-1. Is the effect in the brief or the intake answer? If not, do not install it (`CQ-13`).
+1. Is the effect in the brief or the intake answer? If not, do not install it (`CQ-03`).
 2. Does the platform or plain CSS already do it? Prefer that (`CQ-03`).
 3. Check bundle size, licence, last commit and open security issues.
 4. Restyle to tokens, add the reduced-motion version, test on a mid-range phone.

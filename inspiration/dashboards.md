@@ -26,7 +26,7 @@ Plausible, Notion, Raycast, Attio, Height, Mercury.
 ## Patterns that recur in professional business websites
 
 - **A headline that names the outcome** for a specific customer, and the product shown working right under it
-  (real UI, not an illustration) (`DC-06`, `DC-09`).
+  (real UI, not an illustration) (`DC-06`, `CP-02`).
 - **Proof close to claims**: a customer logo row only with real customers, a short case with a number, a named
   quote with a role and company (`CP-14`).
 - **Pricing that matches the business**, with what is included in plain words and an FAQ under it (`SL-11`).

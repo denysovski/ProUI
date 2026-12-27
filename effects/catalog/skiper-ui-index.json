@@ -445,7 +445,7 @@
   "name": "Card stack scroll",
   "free": true,
   "what": "cards stack on each other as you scroll",
-  "proui": "section-stack"
+  "proui": "stack-scroll"
  },
  {
   "id": 17,

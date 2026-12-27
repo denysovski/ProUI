@@ -191,7 +191,7 @@ Every component on the site in December 2026 (106: 37 free, 69 Pro), in our own 
 
 ### Scroll effects
 
-- [Card stack scroll](https://skiper-ui.com/v1/skiper16) (free): cards stack on each other as you scroll · in ProUI: [section-stack](../fx/section-stack/)
+- [Card stack scroll](https://skiper-ui.com/v1/skiper16) (free): cards stack on each other as you scroll · in ProUI: [stack-scroll](../fx/stack-scroll/)
 - [Card stack with rotation](https://skiper-ui.com/v1/skiper17) (free): stacking cards with a slight turn, built with GSAP · in ProUI: [stack-scroll](../fx/stack-scroll/)
 - [SVG follows scroll](https://skiper-ui.com/v1/skiper19) (free): line drawn along a path with scroll · in ProUI: [scroll-draw](../fx/scroll-draw/)
 - [3D perspective text](https://skiper-ui.com/v1/skiper28) (free): headline tilting in perspective with scroll

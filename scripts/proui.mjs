@@ -3,7 +3,7 @@
 //
 //   node proui.mjs start [small]             begin: makes a proui/ folder in the project, touches nothing else
 //   node proui.mjs next                      print the current step
-//   node proui.mjs rules SL TY               print rulebooks by prefix
+//   node proui.mjs rules SL TY               print rulebooks by prefix, or single rules: rules SL-17
 //   node proui.mjs find <words>              which file in ProUI knows about it
 //   node proui.mjs read <file>               print a ProUI file, also one that was merged into its folder's README.md
 //   node proui.mjs done <step> "what was checked and how"
@@ -64,7 +64,10 @@ if (cmd === 'guard') { // optional, Claude Code only. It changes the person's se
 if (cmd === 'rules') {
   const want = [a, ...rest].filter(Boolean).map((x) => x.toUpperCase()), root = join(home(), 'rules'), books = readdirSync(root).filter((d) => existsSync(join(root, d, 'README.md'))).map((d) => ({ d, t: readFileSync(join(root, d, 'README.md'), 'utf8') })).map((b) => ({ ...b, p: b.t.match(/Prefix `([A-Z]+)`/)?.[1], n: b.t.match(/^# (.*)$/m)?.[1] || b.d }));
   if (!want.length) { console.log(books.map((b) => `${(b.p || '').padEnd(4)} ${b.d}`).join('\n')); process.exit(0); }
-  for (const p of want) { const b = books.find((x) => x.p === p); if (!b) die(`No rulebook ${p}. Without a prefix the command lists them all.`); console.log(`──── ${p}: rules/${b.d}/README.md ────\n${b.t.replace(/<img[^>]*>|<sub>Generated[\s\S]*$/g, '').replace(/^---[\s\S]*$/m, '').trim()}\n`); } process.exit(0);
+  for (const p of want) {
+    if (/-\d+$/.test(p)) { // one rule by its number; a merged number leads to the rule that took it over
+      const line = (id) => books.map((b) => b.t.match(new RegExp(`^- \\\`${id}\\\` (\\*\\*|→ ).*$`, 'm'))?.[0]).find(Boolean); let l = line(p); if (!l) die(`No rule ${p}.`); console.log(l); const to = l.match(/→ `([A-Z]+-\d+)`/)?.[1]; if (to) console.log(line(to)); continue; }
+    const b = books.find((x) => x.p === p); if (!b) die(`No rulebook ${p}. Without a prefix the command lists them all.`); console.log(`──── ${p}: rules/${b.d}/README.md ────\n${b.t.replace(/<img[^>]*>|<sub>Generated[\s\S]*$/g, '').replace(/^---[\s\S]*$/m, '').trim()}\n`); } process.exit(0);
 }
 if (cmd === 'find') {
   const words = [a, ...rest].filter(Boolean).map((w) => w.toLowerCase()); if (!words.length) die('find what?'); const root = home(), hits = [];

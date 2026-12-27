@@ -30,7 +30,7 @@
       "id": "SEC-01",
       "kind": "do",
       "title": "HTTPS only",
-      "text": "The site is served only over HTTPS, with HSTS (`Strict-Transport-Security: max-age=31536000; includeSubDomains`) once HTTPS is confirmed working."
+      "text": "The site is served only over HTTPS, with HSTS (`Strict-Transport-Security: max-age=31536000; includeSubDomains`) once HTTPS is confirmed working. Every http address redirects permanently to https."
     },
     {
       "id": "SEC-02",
@@ -90,7 +90,7 @@
       "id": "SEC-11",
       "kind": "do",
       "title": "Safe uploads",
-      "text": "When the site accepts files: check type and size on the server, rename files, store them outside the web root or in object storage, and never execute them."
+      "text": "User uploads are checked for type and size on the server, renamed, stripped of metadata, stored privately (object storage, outside the web root) and served through expiring links, never executed or rendered as HTML or SVG on the main domain, and deleted when their purpose ends, as the privacy policy says."
     },
     {
       "id": "SEC-12",
@@ -127,12 +127,6 @@
       "kind": "do",
       "title": "Collect only what is needed",
       "text": "Minimal personal data, stored securely, with a retention period and a way to delete it; matches the privacy policy (`PE-08`)."
-    },
-    {
-      "id": "SEC-18",
-      "kind": "do",
-      "title": "Security contact",
-      "text": "`/.well-known/security.txt` with a contact address for reporting issues."
     },
     {
       "id": "SEC-19",
@@ -273,7 +267,7 @@
       "id": "SEC-40",
       "kind": "dont",
       "title": "Public storage buckets",
-      "text": "Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `PE-25`).",
+      "text": "Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `SEC-11`).",
       "level": "hard"
     },
     {
@@ -339,13 +333,13 @@
       "id": "SEC-50",
       "kind": "do",
       "title": "Monitoring and alerts",
-      "text": "Errors, sudden traffic, failed sign-in spikes, provider spend and uptime are watched, and someone gets a message when they cross a limit (`SEC-32`)."
+      "text": "Uptime, front-end and server errors, sudden traffic, failed sign-in spikes and provider spend are watched, and a real person gets a message when they cross a limit (`SEC-32`)."
     },
     {
       "id": "SEC-51",
       "kind": "do",
       "title": "Backups you have restored",
-      "text": "Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan."
+      "text": "Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan. Content counts too, not only the database."
     },
     {
       "id": "SEC-52",
@@ -365,5 +359,8 @@
       "title": "Pick a test level and run it",
       "text": "Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data."
     }
-  ]
+  ],
+  "merged": {
+    "SEC-18": "PE-24"
+  }
 }

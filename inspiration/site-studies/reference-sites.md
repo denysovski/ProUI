@@ -4,7 +4,7 @@
 
 **Studied in the browser in November 2026 at 1440 × 900.** For each site: the stack read from the page,
 the fonts actually loaded, the moves that make it feel expensive, and a prompt that rebuilds the idea for
-another brand. Inspiration, never a copy (`SL-43`, `EF-24`).
+another brand. Inspiration, never a copy (`IM-09`, `EF-24`).
 
 What they share: GSAP and Lenis smooth scrolling on six of seven, a preloader on four, one family or one
 pair of families, black or near-black on four, very long pages that are paced like a film, and almost no

@@ -17,7 +17,7 @@
 - `gitignore.template`: Copy to: `.gitignore` · Does: `GH-03`
 - `editorconfig.template`: Copy to: `.editorconfig` · Does: `GH-05`
 - `env.example.template`: Copy to: `.env.example` · Does: `GH-04`
-- `security.txt.template`: Copy to: `public/.well-known/security.txt` · Does: `SEC-18`
+- `security.txt.template`: Copy to: `public/.well-known/security.txt` · Does: `PE-24`
 
 ## Before you copy
 

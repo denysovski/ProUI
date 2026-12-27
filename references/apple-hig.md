@@ -27,7 +27,7 @@ detail), **Delight** (make it human, and don't mistake delight for decoration). 
 - Don't rely on colour alone; consider cultural meaning of colours (`CL-10`, `CL-16`).
 - Contrast at least 4.5:1, aim for 7:1 for small custom text (`CL-09`).
 - Dark mode colours are not simple inversions; dark interfaces use dimmer bases and brighter elevated layers;
-  soften white areas in images (`CL-12`, `CL-14`).
+  soften white areas in images (`CL-12`).
 - Follow the system appearance instead of offering an app-only switch (`CL-13`).
 - Wide colour (P3) can enrich visuals, but gradients in P3 can clip on sRGB screens: check both (`GR-10`).
 

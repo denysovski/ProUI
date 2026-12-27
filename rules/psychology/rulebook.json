@@ -63,7 +63,7 @@
       "id": "PS-04",
       "kind": "do",
       "title": "Compare to the professional",
-      "text": "Set the product beside what it replaces: a salon visit, an agency, a lawyer, a full-time hire. When the alternative costs 10 or 20 times more, the price looks small next to it. The comparison must be fair and checkable."
+      "text": "Set the product beside what it replaces: a salon visit, an agency, a lawyer, a mechanic, a full-time hire. When the alternative costs 10 or 20 times more, the price looks small next to it. The comparison must be fair and checkable."
     },
     {
       "id": "PS-05",
@@ -105,7 +105,7 @@
       "id": "PS-11",
       "kind": "do",
       "title": "Endowed progress",
-      "text": "Start progress bars and checklists with a step already done (\"Account created, 1 of 4\") and show how close the goal is. A head start makes people more likely to finish."
+      "text": "Start progress bars and checklists with a step already done (\"Account created\" is already ticked) and show how close the goal is. A head start makes people more likely to finish."
     },
     {
       "id": "PS-12",
@@ -175,24 +175,10 @@
       "level": "hard"
     },
     {
-      "id": "PS-23",
-      "kind": "dont",
-      "title": "Invented numbers and crowds",
-      "text": "Made-up user counts, ratings or \"trusted by\" logos. Social proof only works because people believe it is real (`SL-43`).",
-      "level": "hard"
-    },
-    {
       "id": "PS-24",
       "kind": "dont",
       "title": "Confirmshaming and guilt",
       "text": "\"No thanks, I like paying more\" on a decline button, guilt-trip pop-ups, sad mascots. Decline options are neutral and as easy to press as accept."
-    },
-    {
-      "id": "PS-25",
-      "kind": "dont",
-      "title": "Sunk-cost and roach-motel traps",
-      "text": "Easy to start, hard to leave: hidden cancel buttons, cancellation only by phone, progress held hostage. Leaving is as easy as joining, and data can be exported (`PE-28`, `PE-27`).",
-      "level": "hard"
     },
     {
       "id": "PS-26",
@@ -213,5 +199,9 @@
       "title": "Nine laws an interface does not break",
       "text": "Jakob (work like the apps people know), Hick (one main button per screen), Fitts (big targets near the thumb), Von Restorff (one thing looks different), Doherty (something happens within 0.4 s), Miller (long forms split into small groups), goal gradient (progress starts with what is really done), aesthetic-usability (polish makes it feel easier) and peak-end (the last step feels like a win). What each means on a screen and how to check it: [references/ui-laws.md](../../references/ui-laws.md)."
     }
-  ]
+  ],
+  "merged": {
+    "PS-23": "CP-14",
+    "PS-25": "PE-28"
+  }
 }

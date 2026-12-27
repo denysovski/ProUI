@@ -3,7 +3,7 @@
 <img src="preview.jpg" alt="Seventeen pages of the brand guidelines template: cover, contents, section divider, purpose, personality sliders, voice, logo, construction, usage, colour, typography, type in use, full-bleed imagery, photography, social media, applications, back page; the last tile shows the dark version" width="100%">
 
 A 17-page brand book at 16:9 in one HTML file, written for ProUI. Use it when a client needs their brand
-written down at the end of a project, or when the Design system stage produces a brand worth handing over.
+written down at the end of a project, or when the system step produces a brand worth handing over.
 
 - **1 Cover**: name, one line, version, date, owner
 - **2 Contents**: six sections with page numbers

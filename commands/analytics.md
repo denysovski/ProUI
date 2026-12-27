@@ -11,7 +11,7 @@ ProUI analytics, check                verify an existing setup only
 ```
 
 Reads: [`analytics/`](../analytics/README.md) (PLAN, EVENTS, CONSENT, REPORTS, kit), `rules/launch` (`PE-08`,
-`PE-10`, `PE-11`), `blueprints/legal-and-trust.md`.
+`PE-23`, `PE-11`), `blueprints/legal-and-trust.md`.
 
 1. **Plan.** Ask the questions in `analytics/PLAN.md` (success, tool, ads, who reads). Write the plan into
    `proui/DECISIONS.md` under Analytics.

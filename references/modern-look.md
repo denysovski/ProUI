@@ -21,8 +21,8 @@ small cards. Buttons are pills. Motion is slow, eased and rare. Nothing exists o
 - **One giant word.** A wordmark or a single word across the full width, often behind or cropped by the
   subject, in the same family as the body, heavy or regular. Use it once per site (`EF-20`).
 - **Swiss order.** 12 columns, text in columns 1 to 5 or 8 to 12, never centred blocks of paragraph text.
-  Small labels carry information (a section number, a category, a year), not decoration (`SL-16`).
-- **Big numbers as content.** Stats rows (50+, 100+, $3.5M), section indexes (01, 03), prices: set large,
+  Small labels carry information (a category, a place, a year), not decoration (`SL-16`).
+- **Big numbers as content.** Stats rows (50+, 100+, $3.5M), prices, years: set large,
   with a short label beneath, instead of icons.
 - **Rhythm.** 120 to 160 px between sections on desktop, 72 to 96 px on phones ([landing/ANATOMY.md](../landing/ANATOMY.md)).
 - **Edge to edge or inset, never both on one page.** Pick full-bleed photography (Lexington Coleman) or
@@ -41,11 +41,11 @@ Most gradients in good designs are not "gradients": they are light. Use them for
 
 Make them better:
 
-- **Interpolate in OKLCH** (`linear-gradient(in oklch, …)`) so midpoints do not turn grey or muddy (`GR-05`).
+- **Interpolate in OKLCH** (`linear-gradient(in oklch, …)`) so midpoints do not turn grey or muddy (`GR-18`).
 - **Close hues.** Stay within about 40 degrees of hue (forest to lime, sky to pale blue). Rainbow is a tell (`SL-01`).
 - **Few stops, long ramps.** Two or three stops over a large distance; add 2 to 4 % noise against banding (`GR-08`).
 - **From the palette.** Every stop is a token (`GR-04`); the dark end of a section gradient is the next section's background.
-- **Never** on every button, behind body text, in headings as rainbow text, or animated behind text (`GR-15`, `GR-16`, `GR-03`).
+- **Never** on every button, behind body text, in headings as rainbow text, or animated behind text (`GR-15`, `EF-14`, `SL-28`).
 
 ## Buttons
 
@@ -60,7 +60,7 @@ and states is [buttons.md](buttons.md); open [buttons.html](buttons.html) to see
   ([typography](../typography/README.md)).
 - Display headlines tight: letter spacing -0.03 to -0.05 em, line height 0.9 to 1.0. Body 16 to 18 px, line height
   1.45 to 1.6, spacing 0.
-- An italic or serif accent word works on editorial and wellness sites (pin 54) as one word per page at most;
+- A serif accent word works on editorial and wellness sites (pin 54), upright and one per page at most (`SL-23`);
   never mix two display families.
 - Uppercase for short headlines (two to five words) and small labels only, tracked +0.02 to +0.06 em when small.
 
@@ -99,7 +99,7 @@ label that the layout already makes clear (`SL-79`, `SL-80`).
 
 - Ease out for entrances (`cubic-bezier(.2,.8,.2,1)`), ease in-out for moves (`cubic-bezier(.7,0,.2,1)`), springs
   only for things the finger moves.
-- 200 to 300 ms for UI, 600 to 900 ms for reveals, under 900 ms for page transitions (`MO-11`).
+- 200 to 300 ms for UI, 600 to 900 ms for reveals, under 900 ms for page transitions (`IN-24`).
 - Things rise 16 to 24 px and fade, once. Images settle from scale 1.06 to 1. No bounce on text.
 - One signature moment per page; everything else quiet (`EF-20`). Ready pieces: [effects/fx](../effects/fx/README.md).
 

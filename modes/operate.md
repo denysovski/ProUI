@@ -13,8 +13,8 @@ set in a timetable's rhythm). It never supplies the layout, the navigation model
   series, selection
 - one type family, fixed `rem` scale, ratio about 1.125–1.2 (`TY-02`, `TY-05`, `TY-07`)
 - standard controls and navigation (`IX-02`, `DB-02`)
-- transitions 150–250 ms, no page-load choreography, motion only for state (`DB-15`)
-- every component with every state (`IX-01`), skeleton loading, teaching empty states (`DB-11`, `DB-12`)
+- transitions 150–250 ms, no page-load choreography, motion only for state (`MO-41`)
+- every component with every state (`IX-01`), skeleton loading, teaching empty states (`IN-03`, `DB-12`)
 
 ## Self-check
 
@@ -23,4 +23,4 @@ and is it at least as clean as the best product in the category, and more distin
 
 ## Rules that weigh most
 
-`DB`, `IX`, `ST`, `AX`, `TY`, `CL`, `LY`, `CP-10` to `CP-13`, `PF-08` to `PF-10`.
+`DB`, `IX`, `ST`, `AX`, `TY`, `CL`, `LY`, `CP-10`, `ST-10`, `PF-08` to `PF-10`.

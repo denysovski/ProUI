@@ -68,7 +68,7 @@ What do you need help with?      What is your main goal?      Where can we reach
 - One field for the way back; it accepts a phone number or an email.
 - The message goes where the owner answers fastest (WhatsApp, email, CRM), topic in the subject, routed to the right person.
 - No CAPTCHA by default; a honeypot and server-side checks first (`FO-17`, `security/attacks/abuse-and-cost.md`).
-- After sending: who answers and when (`PE-07`). The privacy policy is linked beside the last button, no pre-ticked box.
+- After sending: who answers and when (`ST-10`). The privacy policy is linked beside the last button, no pre-ticked box.
 - A plain phone number and email address stay on the page for anyone who would rather write directly (`PG-20`).
 
 Markup, WhatsApp link and the longer version for studios: [conversational-contact.md](conversational-contact.md).

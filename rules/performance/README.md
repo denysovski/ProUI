@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Performance Rulebook: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals." width="100%">
 
-[All rulebooks](../README.md) · Prefix `PF` · Production · 34 rules
+[All rulebooks](../README.md) · Prefix `PF` · Production · 33 rules
 
 **Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.**
 
@@ -10,12 +10,12 @@ Review this page against PF-01 to PF-05.
 Why does PF-01 matter here?
 ```
 
-## Do · 28
+## Do · 27
 
 What a finished, professional site does.
 
-- `PF-01` **Compress images.** Modern formats (AVIF/WebP), correct dimensions, `srcset` and `sizes`, explicit `width` and `height` to prevent layout shift.
-- `PF-02` **Lazy loading.** Images, iframes and heavy sections below the fold load lazily (`loading="lazy"`); nothing in the first viewport does.
+- `PF-01` **Images in modern formats and the right size.** AVIF or WebP with a fallback, `srcset` and `sizes` on every content image, served at the size it is shown (dimensions: `LY-17`).
+- `PF-02` **Lazy loading.** Images, iframes and heavy sections below the fold load lazily (`loading="lazy"`). Nothing in the first viewport does, above all not the largest image (`PF-22`).
 - `PF-03` **Core Web Vitals.** Good LCP (under 2.5 s), INP (under 200 ms) and CLS (under 0.1).
 - `PF-04` **Code splitting.** Load only the JavaScript the current page needs.
 - `PF-05` **Minify JS and CSS.** Production builds minify JavaScript and CSS; any modern bundler does this when configured for production.
@@ -32,7 +32,6 @@ What a finished, professional site does.
 - `PF-18` **Database connection pooling.** Servers reuse a pool of database connections instead of opening a new one per request; serverless functions use the provider's pooler.
 - `PF-19` **Load balancing.** When traffic needs more than one server, a load balancer spreads it and health checks remove broken instances.
 - `PF-20` **Lighthouse audit.** Run Lighthouse before launch on every page type, on mobile, and fix what it flags.
-- `PF-21` **Heavy visuals stay light.** WebGL, video and large animations render only while visible, cap pixel ratio and frame rate, and have a static fallback for weak devices and reduced motion.
 - `PF-22` **Prioritise the LCP image.** The largest image above the fold is a real `<img>` in the HTML with `fetchpriority="high"`, never lazy-loaded.
 - `PF-23` **Preconnect to critical origins.** `<link rel="preconnect">` for the one or two third-party origins needed above the fold (fonts, image CDN).
 - `PF-24` **Long cache for hashed assets.** Fingerprinted files get `Cache-Control: public, max-age=31536000, immutable`; HTML is revalidated.
@@ -53,6 +52,12 @@ What never ships.
 - `PF-31` **Autoplaying hero video on mobile data.** Large background videos do not autoplay on small screens or with `prefers-reduced-data`; show a poster image.
 - `PF-32` **Too many third-party scripts.** Every tag, widget and pixel costs performance and privacy. Remove what nobody looks at; load the rest after interaction or consent.
 - `PF-33` **Huge DOM.** Avoid pages with thousands of nodes. Paginate, virtualise or simplify markup (about 1,500 nodes is a warning sign).
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `PF-21` → `EF-05` Render only while visible
 
 ## How to check
 

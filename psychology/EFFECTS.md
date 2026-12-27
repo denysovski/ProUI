@@ -14,7 +14,7 @@
 ## Price and choice
 
 - **Anchoring**: In one line: the first number sets the scale · On the site: show the yearly total or the pro plan first · Honest version: a real price or a real alternative cost · Rule: `PS-03`
-- **Compare to the professional**: In one line: 39 EUR feels small next to a 600 EUR technician · On the site: "A dentist whitening costs 400 EUR" · Honest version: a real, sourced comparison · Rule: `PS-04`, `CM-04`
+- **Compare to the professional**: In one line: 39 EUR feels small next to a 600 EUR technician · On the site: "A dentist whitening costs 400 EUR" · Honest version: a real, sourced comparison · Rule: `PS-04`
 - **Contrast**: In one line: the second option is judged by the first · On the site: the expensive plan shown before the middle one · Honest version: real plans, no fake "was" prices · Rule: `PS-05`
 - **Decoy**: In one line: a third option makes one clearly better · On the site: a small plan that is almost the price of the middle · Honest version: a plan someone could really want · Rule: `PS-06`
 - **Framing**: In one line: the same fact said kindly · On the site: "94 % success" not "6 % fail"; "1 EUR a day" · Honest version: true in both framings · Rule: `PS-07`
@@ -42,9 +42,9 @@
 ## Never
 
 - **Fake timers that reset, fake "only 2 left"**: illegal in the EU and UK, and people notice · Rule: `PS-22`
-- **Invented counts, crowds and reviews**: illegal, and one screenshot ruins the brand · Rule: `PS-23`
+- **Invented counts, crowds and reviews**: illegal, and one screenshot ruins the brand · Rule: `CP-14`
 - **"No, I don't like saving money" buttons**: confirmshaming makes people angry, not loyal · Rule: `PS-24`
-- **Cancel by phone only, hidden unsubscribe**: roach motel; illegal in many places · Rule: `PS-25`
+- **Cancel by phone only, hidden unsubscribe**: roach motel; illegal in many places · Rule: `PE-28`
 - **Five effects on one screen**: reads as a scam · Rule: `PS-26`
 - **Pressure on children, people in debt, gambling or health fears**: harmful, and ProUI will not build it · Rule: `PS-27`
 

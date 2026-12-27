@@ -1,6 +1,6 @@
 ---
 name: proui
-description: ProUI, the playbook for beautiful websites. Use it for almost any frontend or visual web task - building, redesigning, styling, fixing, critiquing or auditing a website, landing page, portfolio, e-shop, web app, dashboard, single page or component in HTML, CSS, JS, React, Next.js, Astro, Svelte, Vue or Tailwind; choosing fonts, colours, gradients, buttons, layout, copy or images; adding animations, effects, 3D, scroll or page transitions; SEO, accessibility, speed or security of a site. Also when the user names ProUI, a ProUI command (critique, audit, polish, ship), a rule ID or a style keyword such as MODERN SWISS, or says no slop or make it not look vibecoded. Holds site blueprints, colour and type methods, effect kits, 73 plain effects and app navigations, 63 motion briefs, references, a twelve-step chain led by a script and a browser check and 780 rules.
+description: ProUI, the playbook for beautiful websites. Use it for almost any frontend or visual web task - building, redesigning, styling, fixing, critiquing or auditing a website, landing page, portfolio, e-shop, web app, dashboard, single page or component in HTML, CSS, JS, React, Next.js, Astro, Svelte, Vue or Tailwind; choosing fonts, colours, gradients, buttons, layout, copy or images; adding animations, effects, 3D, scroll or page transitions; SEO, accessibility, speed or security of a site. Also when the user names ProUI, a ProUI command (critique, audit, polish, ship), a rule ID or a style keyword such as MODERN SWISS, or says no slop or make it not look vibecoded. Holds site blueprints, colour and type methods, effect kits, 72 plain effects and app navigations, 63 motion briefs, references, a twelve-step chain led by a script and a browser check and 660 rules.
 ---
 
 # ProUI
@@ -49,7 +49,7 @@ Each step starts from what the one before left behind. A small job has [one page
 
 A brand may use something ProUI advises against; keep it and use it well. Two limits: a HARD RULE never comes back (invented reviews and claims, placeholder business data, decorative counting, side stripes; the list is in `rules/README.md`), and if a wish collides with the law or basic accessibility, do it and say the risk in one line.
 
-`keep SL-25` allows a soft rule · `skip PE-10` leaves one out · `only SEO and PF` uses just those · `ProUI <command>` runs one from `commands/README.md`. XSlop is the old name of ProUI.
+`keep SL-25` allows a soft rule · `skip PE-23` leaves one out · `only SEO and PF` uses just those · `ProUI <command>` runs one from `commands/README.md`. XSlop is the old name of ProUI.
 
 ## Always, in every step
 
@@ -75,7 +75,7 @@ node <this folder>/scripts/proui.mjs read recipes/dropdowns.md
 - **What moves:** `effects/`, `recipes/`, `toolkit/`, `sounds/`
 - **What sells and gets found:** `psychology/`, `seo/`, `analytics/`
 - **What keeps it alive:** `production/`, `security/`
-- **What must hold:** `rules/`, 780 rules with fixed IDs (`SEO-05` is rule 5 of the SEO rulebook)
+- **What must hold:** `rules/`, 660 rules with fixed IDs (`SEO-05` is rule 5 of the SEO rulebook)
 - **What you fill in:** `templates/`, `commands/`
 
 Everything by need: [MAP.md](MAP.md). For the owner of this repository (denysovski), read `style/MY-STYLE.md` as well.

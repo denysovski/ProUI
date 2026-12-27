@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Code Quality Rulebook: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines." width="100%">
 
-[All rulebooks](../README.md) · Prefix `CQ` · Production · 16 rules
+[All rulebooks](../README.md) · Prefix `CQ` · Production · 14 rules
 
 **Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines.**
 
@@ -16,8 +16,8 @@ What a finished, professional site does.
 
 - `CQ-01` **Think before coding.** State the assumptions, the inputs and the expected result before writing code. When something is unclear, ask one precise question instead of guessing. Name the trade-off when there is one.
 - `CQ-02` **Interview first on anything big.** For a new feature or page, ask the questions that change the build (who, what data, which states, what happens on failure) before the first line. A wrong guess costs more than a question.
-- `CQ-03` **Stop at the first rung that holds.** Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform for behaviour (`<dialog>`, `<details>`, form elements, CSS), with visible controls drawn by you (`IX-33`); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code.
-- `CQ-04` **Simplicity first.** The least code that fully solves the task: no abstraction for one use, no option nobody asked for, no "future-proof" layer. Three similar lines are better than a premature helper.
+- `CQ-03` **Stop at the first rung that holds.** Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform for behaviour (`<dialog>`, `<details>`, form elements, CSS), with visible controls drawn by you (`IX-33`); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code. No date library or scroll library for what the platform or an existing dependency already does.
+- `CQ-04` **Simplicity first.** The least code that fully solves the task: no abstraction for one use, no option nobody asked for, no "future-proof" layer. Three similar lines are better than a premature helper. No config systems, plugin layers or factories for needs that do not exist yet.
 - `CQ-05` **Surgical changes.** Touch only what the task needs. No drive-by reformatting, renaming or refactoring inside a feature change; open a separate change for those. Small diffs are easy to review and to revert.
 - `CQ-06` **Goal-driven loops.** Define what "done" looks like as a check that can pass or fail (a test, a screenshot, a curl), then loop until it passes. Weak goals like "make it work" lead to endless fixes.
 - `CQ-07` **Tests where the risk is.** Every piece of risky logic ships with a test: money, permissions, dates, parsing, anything that deletes. Write the failing test first when fixing a bug. Do not test framework code or trivial markup.
@@ -26,15 +26,20 @@ What a finished, professional site does.
 - `CQ-10` **Delete as you go.** Remove dead code, unused imports, components, packages, flags and console logs as soon as they are unused; the final cleanup pass proves it (`PE-32`).
 - `CQ-11` **Review generated code like a stranger's.** <sub>HARD RULE</sub> Read every line an agent wrote as if from an unknown contributor: what it does, what breaks, what is missing. Run it, test it, and check it against the Security Rulebook before it ships.
 
-## Don't · 5
+## Don't · 3
 
 What never ships.
 
 - `CQ-12` **Cutting safety to save lines.** <sub>HARD RULE</sub> Removing validation, error handling, security checks, accessibility or tests to make code shorter. These are never bloat.
-- `CQ-13` **Rebuilding what the platform has.** A 400-line date picker, a custom select, a hand-made modal, a scroll library for smooth scrolling, when the browser or an existing dependency does it.
-- `CQ-14` **Speculative generality.** Config systems, plugin layers, factories and generic wrappers for needs that do not exist yet.
 - `CQ-15` **Copy-paste duplication.** The same logic in three places with small differences. Extract it on the third use, not the second.
 - `CQ-16` **Silent catch-alls.** `catch {}` that swallows errors, `any` types to quiet the compiler, disabled lint rules without a reason in a comment.
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `CQ-13` → `CQ-03` Stop at the first rung that holds
+- `CQ-14` → `CQ-04` Simplicity first
 
 ## How to check
 

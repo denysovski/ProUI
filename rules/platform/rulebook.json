@@ -46,7 +46,7 @@
       "id": "PL-04",
       "kind": "do",
       "title": "Responsibility",
-      "text": "Be transparent about what the product does with data, ask for permissions with a reason at the moment they are needed, collect only what is needed (`SEC-17`)."
+      "text": "Be transparent about what the product does with data. Ask for a permission or a detail at the moment it is needed, say what you need and what the person gets for it, and collect only that (`SEC-17`)."
     },
     {
       "id": "PL-05",
@@ -55,22 +55,10 @@
       "text": "Delight comes from the sum of care: speed, clear feedback, kind words in errors, one well-made moment. Effects that slow the task are not delight."
     },
     {
-      "id": "PL-06",
-      "kind": "do",
-      "title": "Respect user settings",
-      "text": "Colour scheme, reduced motion, reduced transparency, more contrast, text size and language preferences of the browser and OS are honoured, not overridden."
-    },
-    {
       "id": "PL-07",
       "kind": "do",
       "title": "Materials only in the control layer",
       "text": "Translucent \"glass\" belongs to bars and overlays that float over content (a header over a photo, a sheet over a map), never to content cards, and never stacked glass on glass. Text on glass uses a thicker material or a scrim (`SL-04`)."
-    },
-    {
-      "id": "PL-08",
-      "kind": "do",
-      "title": "Concentric corners",
-      "text": "Nested radii follow the parent: inner radius = outer radius − padding (`DC-14`). Radii come from a small radius scale."
     },
     {
       "id": "PL-09",
@@ -83,12 +71,6 @@
       "kind": "do",
       "title": "Platform-appropriate input",
       "text": "Hover and right-click on desktop, large targets and thumb reach on phones, visible focus for keyboard, and voice/screen-reader-friendly labels."
-    },
-    {
-      "id": "PL-11",
-      "kind": "do",
-      "title": "Same experience across sizes",
-      "text": "Content and controls keep predictable positions when the window resizes; layouts change structure (tab bar to sidebar), not function (`LY-14`)."
     },
     {
       "id": "PL-12",
@@ -108,5 +90,10 @@
       "title": "Breaking the back button",
       "text": "Navigation, filters and opened items create history entries where people expect them, and Back always returns to the previous view."
     }
-  ]
+  ],
+  "merged": {
+    "PL-06": "AX-14",
+    "PL-08": "DC-14",
+    "PL-11": "LY-14"
+  }
 }

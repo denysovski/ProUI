@@ -14,7 +14,7 @@ strong reference for product UI (`modes/operate.md`).
   `colorBrandForeground1`), component tokens. Components never use raw values. ProUI: `CL-04`, `DC-05`.
 - **An elevation ramp** (shadow 2, 4, 8, 16, 28, 64) where higher means more temporary: cards low, flyouts
   medium, dialogs high. ProUI: `PL-09`.
-- **A radius ramp** (none, small, medium, large, circular) used consistently. ProUI: `PL-08`.
+- **A radius ramp** (none, small, medium, large, circular) used consistently. ProUI: `DC-14`.
 - **Motion with purpose:** short durations for small changes, longer for large spatial moves, decelerate on
   enter, accelerate on exit. ProUI: `MO`.
 - **Content guidance:** sentence case, short, verb-first buttons, helpful errors. ProUI: `CP`.

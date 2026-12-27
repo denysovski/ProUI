@@ -1,20 +1,19 @@
 <img src="cover.jpg" alt="Localisation Rulebook: Sites in more than one language or market: language, formats, currencies and switching." width="100%">
 
-[All rulebooks](../README.md) · Prefix `LO` · Content · 10 rules
+[All rulebooks](../README.md) · Prefix `LO` · Content · 9 rules
 
 **Sites in more than one language or market: language, formats, currencies and switching.**
 
 ```text
 Apply the Localisation Rulebook (LO) to this page.
-Review this page against LO-01 to LO-05.
-Why does LO-01 matter here?
+Review this page against LO-02 to LO-06.
+Why does LO-02 matter here?
 ```
 
-## Do · 7
+## Do · 6
 
 What a finished, professional site does.
 
-- `LO-01` **Correct lang on every page.** `<html lang>` matches the page language, and passages in another language have their own `lang`.
 - `LO-02` **hreflang for language versions.** Pages that exist in several languages link to each other with `hreflang`, including `x-default`.
 - `LO-03` **Locale formats.** Dates, numbers, currencies and units are formatted for the locale with `Intl` APIs, never assembled by hand.
 - `LO-04` **Room for longer text.** Layouts allow text that is 30–40 % longer than English and words that do not break (German, Czech).
@@ -29,6 +28,12 @@ What never ships.
 - `LO-08` **Flags for languages.** Flags stand for countries, not languages. Use language names.
 - `LO-09` **Automatic redirect by location.** Never force a language or country version based on IP alone. Suggest it and let people stay.
 - `LO-10` **Sentences built from fragments.** Never join translated pieces in code ("You have " + n + " items"); use full messages with placeholders and plural rules.
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `LO-01` → `AX-02` Language set
 
 ## How to check
 

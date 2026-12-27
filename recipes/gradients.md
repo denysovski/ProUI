@@ -21,7 +21,7 @@ Code for the `GR` rules. Replace the colour values with the project's tokens.
 }
 ```
 
-## Linear gradient interpolated in OKLCH (GR-05)
+## Linear gradient interpolated in OKLCH (GR-18)
 
 ```css
 .band {
@@ -84,7 +84,7 @@ steps. This is anti-banding, not a visible grain effect:
 }
 ```
 
-## Animated gradient, only while visible (GR-13, PF-21)
+## Animated gradient, only while visible (GR-13, EF-05)
 
 ```js
 const el = document.querySelector('.hero');

@@ -14,7 +14,7 @@ A stage with the slides stacked. During a change, the outgoing image is rendered
 
 - Each column animates its clip edge sideways (toward the travel direction) with a small stagger from one side to the other.
 - The incoming image starts slightly scaled up and settles to 1 underneath.
-- Title and label roll out upward and the new ones roll in; the index counts to the new number.
+- Title and label roll out upward and the new ones roll in.
 - Navigation by arrows, drag or swipe, and keyboard; optional autoplay.
 
 ## Options

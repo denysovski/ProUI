@@ -15,7 +15,6 @@
     "SL-02",
     "SL-03",
     "SL-28",
-    "SL-55",
     "SL-56"
   ],
   "rules": [
@@ -29,25 +28,13 @@
       "id": "GR-02",
       "kind": "do",
       "title": "One signature gradient per site",
-      "text": "Reuse it in two or three places (hero, one feature, the footer or OG image). Different gradients in every section are noise."
-    },
-    {
-      "id": "GR-03",
-      "kind": "dont",
-      "title": "Gradients in text or as border glows",
-      "text": "No gradient-filled headlines (`SL-28`), no glowing gradient borders around cards (`SL-54`)."
+      "text": "Reuse it in two or three places (hero, one feature, the footer or OG image). The other sections live on the plain background: seven sections with seven washes are noise (`SL-02`)."
     },
     {
       "id": "GR-04",
       "kind": "do",
       "title": "Colours from the palette",
       "text": "Stops come from the colour tokens (`CL-04`), or from the hero photo. Never the purple-to-blue default (`SL-01`)."
-    },
-    {
-      "id": "GR-05",
-      "kind": "do",
-      "title": "Interpolate in OKLCH",
-      "text": "`linear-gradient(in oklch, …)` avoids the grey, muddy middle that sRGB gradients get between distant hues. Close hues are safer than opposite ones."
     },
     {
       "id": "GR-06",
@@ -59,13 +46,13 @@
       "id": "GR-07",
       "kind": "do",
       "title": "Mesh gradients from layered radials",
-      "text": "Build soft \"mesh\" backgrounds from two to four overlapping `radial-gradient()` layers on a base colour, or export one from a gradient tool as an image. Keep the brightest area behind the content that matters, not dead centre by reflex (`SL-55`)."
+      "text": "Build soft \"mesh\" backgrounds from two to four overlapping `radial-gradient()` layers on a base colour, or export one from a gradient tool as an image. Keep the brightest area behind the content that matters, not dead centre by reflex (`SL-03`)."
     },
     {
       "id": "GR-08",
       "kind": "do",
-      "title": "Fight banding",
-      "text": "Large smooth gradients band on 8-bit screens. Add very subtle noise (an exported noise PNG at 2–4 % opacity, or noise baked into an exported image), or export with dithering. Grain as a visible effect is a style choice (`SL-08`, `DITHER GRAIN`)."
+      "title": "Fine grain against banding",
+      "text": "Large smooth gradients band on 8-bit screens. Add very fine noise (about 2–4 % opacity at 1×) or export with dithering; never bake a heavy grain into a PNG that is then scaled, and test it on a phone, where coarse grain reads as dirt. Grain as a visible effect is a style choice (`SL-08`, `DITHER GRAIN`)."
     },
     {
       "id": "GR-09",
@@ -95,7 +82,7 @@
       "id": "GR-13",
       "kind": "do",
       "title": "Export the right format",
-      "text": "SVG for patterns and shapes (optimised with SVGO), AVIF/WebP for photo-like gradients and mesh exports, CSS only when the gradient is simple. Animated shader gradients render only while visible and stop for reduced motion (`PF-21`)."
+      "text": "SVG for patterns and shapes (optimised with SVGO), AVIF/WebP for photo-like gradients and mesh exports, CSS only when the gradient is simple. Animated shader gradients render only while visible and stop for reduced motion (`EF-05`)."
     },
     {
       "id": "GR-14",
@@ -110,12 +97,6 @@
       "text": "Buttons are solid colours from the palette. A gradient button is a template tell and loses contrast at one end."
     },
     {
-      "id": "GR-16",
-      "kind": "dont",
-      "title": "Animated gradients behind text",
-      "text": "Text never sits on a background that moves. Animate gradients only where nothing has to be read."
-    },
-    {
       "id": "GR-17",
       "kind": "do",
       "title": "Pick the source by the job",
@@ -124,32 +105,27 @@
     {
       "id": "GR-18",
       "kind": "do",
-      "title": "No grey middle",
-      "text": "Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`in oklch`), add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends."
-    },
-    {
-      "id": "GR-19",
-      "kind": "do",
-      "title": "Grain at the size it is seen",
-      "text": "Grain or ordered dither hides banding and makes a flat wash feel printed. Keep it fine (about 2–4 % opacity at 1× on screen), never bake a heavy grain into a PNG that is then scaled, and test it on a phone, where coarse grain reads as dirt."
+      "title": "Mix in OKLCH, no grey middle",
+      "text": "Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`linear-gradient(in oklch, …)`), prefer close hues, add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends."
     },
     {
       "id": "GR-20",
       "kind": "do",
       "title": "Animated gradients behave like video",
-      "text": "A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`GR-16`). Slow: one loop of 12–30 s; nothing that pulses."
+      "text": "A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`EF-14`). Slow: one loop of 12–30 s; nothing that pulses."
     },
     {
       "id": "GR-21",
       "kind": "do",
       "title": "Art-direct bought backgrounds",
       "text": "Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`)."
-    },
-    {
-      "id": "GR-22",
-      "kind": "dont",
-      "title": "A gradient for every section",
-      "text": "Seven sections, seven washes. The site gets one signature gradient (`GR-02`) and the other sections live on the plain background, so the gradient still means something when it appears."
     }
-  ]
+  ],
+  "merged": {
+    "GR-03": "SL-28",
+    "GR-05": "GR-18",
+    "GR-16": "EF-14",
+    "GR-19": "GR-08",
+    "GR-22": "GR-02"
+  }
 }

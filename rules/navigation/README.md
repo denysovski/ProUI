@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Navigation Rulebook: Menus, wayfinding, search, footers and URLs that let people find things and know where they are." width="100%">
 
-[All rulebooks](../README.md) · Prefix `NV` · Interaction · 17 rules
+[All rulebooks](../README.md) · Prefix `NV` · Interaction · 16 rules
 
 **Menus, wayfinding, search, footers and URLs that let people find things and know where they are.**
 
@@ -10,7 +10,7 @@ Review this page against NV-01 to NV-05.
 Why does NV-01 matter here?
 ```
 
-## Do · 12
+## Do · 11
 
 What a finished, professional site does.
 
@@ -20,7 +20,6 @@ What a finished, professional site does.
 - `NV-04` **Logo links home.** The logo in the header links to the home page on every page.
 - `NV-05` **One primary action in the header.** The header carries at most one primary button (Book, Buy, Contact); everything else is a link.
 - `NV-06` **Search for larger sites.** Sites with more than a few dozen pages or products have a search field that is visible, forgiving and fast.
-- `NV-07` **A footer that works.** The footer repeats key links: contact, opening hours or support, legal pages, social profiles, a short sitemap.
 - `NV-08` **Accessible mobile menu.** The mobile menu opens with a labelled button, traps focus while open, closes with Escape and returns focus to the button.
 - `NV-09` **URLs for every state worth sharing.** Tabs, filters, search results and opened items that people may share or revisit have their own URL.
 - `NV-15` **Every new page opens at its top.** <sub>HARD RULE</sub> A link to another page always lands at the top of that page, also between pages that share a layout (a list and its detail, one project and the next). In the Next.js App Router a root `template.tsx` does not remount when only a deeper segment changes, so run the arrival (scroll to top, reveal) in an effect keyed on the pathname. With Lenis or another smooth scroll, jump it to 0 immediately and repeat for two frames, because the new page can mount a frame later. Back and forward keep their saved position.
@@ -36,6 +35,12 @@ What never ships.
 - `NV-12` **Mega menus without structure.** Large menus have grouped, labelled columns; never a wall of links.
 - `NV-13` **Different navigation on every page.** The header and its order stay the same across the site. Only the current marker changes.
 - `NV-14` **Links that open new tabs by default.** Internal links stay in the same tab. External links open in the same tab too unless leaving would lose work.
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `NV-07` → `PG-23` A footer grouped by what people look for
 
 ## How to check
 

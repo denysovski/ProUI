@@ -13,6 +13,9 @@
 - **DITHER GRAIN**: Background or hero: `Dither`, `PixelBlast`, `Grainient`; 21st Dither Helix Carousel, ASCII Turntable · Text: `AsciiText`, `DecryptedText` · Interaction: `PixelCard` · Level needed: Modern
 - **SWISS MINIMAL**: Background or hero: none · Text: `SplitText` on the headline only · Interaction: `Magnet` on the main button · Level needed: Subtle
 - **MEGA TYPE**: Background or hero: none or `Noise` · Text: `TextPressure`, `VariableProximity`, `ScrollVelocity` · Interaction: none · Level needed: Modern
+- **MODERN SWISS**: Background or hero: none, the photo carries it · Text: [Blur lines](fx/blur-lines/) · Interaction: [Lift](fx/lift/), [Card expand](fx/card-expand/) once · Level needed: Subtle
+- **QUIET STUDIO**: Background or hero: none, an inset photo · Text: [Blur lines](fx/blur-lines/) once · Interaction: [Lift](fx/lift/) · Level needed: Subtle
+- **FRAMER**: Background or hero: [Recede hero](fx/recede-hero/) or [Word split](fx/word-split/) · Text: [Blur lines](fx/blur-lines/) · Interaction: [Dock menu](fx/dock-menu/), one scroll scene · Level needed: Modern
 - **EDITORIAL CREAM**: Background or hero: none · Text: `ScrollReveal`, `GradualBlur` · Interaction: `FadeContent` · Level needed: Subtle
 - **GALLERY CLASSIC**: Background or hero: none · Text: `BlurText` · Interaction: `Masonry`, `CircularGallery` · Level needed: Subtle or Modern
 - **POSTER COLLAGE**: Background or hero: `Noise` · Text: `FallingText` · Interaction: `BounceCards`, `StickerPeel` · Level needed: Modern
@@ -35,7 +38,7 @@
 ## Rules for every preset
 
 - Every preset lives inside one kit (`kits.md`); keep the whole site in that kit (`EF-21`).
-- For light motion (text, reveals, cards, accordion) use Motion Primitives first: its source is in this repository.
+- For light motion (text, reveals, cards, accordion) use Motion Primitives first: it is the quietest of the libraries.
 - Prefer Motion Primitives, Aceternity or React Bits over 21st.dev when they have a similar effect: 21st.dev downloads are limited on free accounts (`install.md`).
 - When the user asked for only a few effects, take the hero column and nothing else (`EF-20`).
 - Replace demo colours, radii and fonts with the project's tokens.

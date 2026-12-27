@@ -21,7 +21,7 @@ each answer whole, so it still makes sense when quoted alone.
 
 AI tools trust what many independent places say. Being mentioned in the right places counts as much as your own site.
 
-- your field's directories, comparison sites and review platforms, with consistent details (`SEO-23`)
+- your field's directories, comparison sites and review platforms, with consistent details (`SEO-32`)
 - answers on Reddit, Quora, Stack Overflow or forums of your field, written by a real person who discloses who they are
 - YouTube videos with real transcripts; podcasts with show notes
 - guest articles and interviews on sites your customers read

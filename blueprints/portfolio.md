@@ -104,7 +104,7 @@ Whatever the hero, the work is one scroll away at most.
 
 A portfolio is the one site where a strong personal style is expected, as long as it does not get in the way of the
 work. Let the work carry the colour; keep the frame quiet. Custom cursors and heavy effects are allowed here
-(`IX-25`), but the work loads first and every effect has a still version (`MO`, `AX` rules).
+(`EF-15`), but the work loads first and every effect has a still version (`MO`, `AX` rules).
 
 ## Keep it alive
 

@@ -1,15 +1,17 @@
-<img src="cover.jpg" alt="ProUI fx: seventy-three small effects in plain HTML, CSS and JavaScript" width="100%">
+<img src="cover.jpg" alt="ProUI fx: seventy-two small effects in plain HTML, CSS and JavaScript" width="100%">
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Seventy-three small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Seventy-two small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+
+**Every effect has a prompt:** [PROMPTS.md](PROMPTS.md). Copy its line, fill in the place and the content.
 
 ## The effects
 
 - [Progressive blur](progressive-blur/): five stacked blur layers with masks, so blur ramps up toward an edge (captions over photos, scroll edges) · Files: CSS · Similar idea in: Skiper `skiper41`
 - [Scroll fade](scroll-fade/): soft fade at the edges of a scroll area; with scroll-driven animations it only fades where more content exists · Files: CSS · Similar idea in: Skiper `skiper87`
 - [Expanding panels](expand-panels/): row or column of image panels, the hovered or focused one widens and its title rises; stacks on phones · Files: CSS · Similar idea in: Skiper `skiper52`, `skiper53`
-- [Stack scroll](stack-scroll/): sticky cards; the covered card shrinks and dims as the next arrives · Files: CSS + 30 lines JS · Similar idea in: Skiper `skiper16`, `skiper17`
+- [Stack scroll](stack-scroll/): sticky cards or whole sections; the covered one shrinks, rounds and dims as the next arrives (`data-xfx-stack` for cards, `data-xfx-sstack` for sections) · Files: CSS + JS · Similar idea in: Skiper `skiper16`, `skiper17`, Annnimate Section Stack
 - [Coverflow](coverflow/): native scroll-snap carousel with a 3D tilt; swipe, keys and buttons · Files: CSS + JS · Similar idea in: Skiper `skiper47`, `skiper49`
 - [Theme toggle](theme-toggle/): light and dark switch with a circular reveal from the button (View Transitions), remembers the choice · Files: CSS + JS · Similar idea in: Skiper `skiper4`, `skiper26`
 - [Roll link](roll-link/): link letters roll up one after another on hover and focus · Files: CSS + JS · Similar idea in: Skiper `skiper58`
@@ -22,7 +24,7 @@
 
 ## Unanim set
 
-Twelve more effects from the November 2026 study of [unanim.studio](../../inspiration/site-studies/unanim.md),
+Effects from the November 2026 study of [unanim.studio](../../inspiration/site-studies/unanim.md),
 the [seven reference sites](../../inspiration/site-studies/reference-sites.md), Skiper UI `skiper6` and the
 [Annnimate catalogue](../catalog/annnimate.md). Timings are the measured ones; the code is new. Open
 [motion-demo.html](motion-demo.html) to try all of them on one page.
@@ -31,7 +33,6 @@ the [seven reference sites](../../inspiration/site-studies/reference-sites.md), 
 - [Recede hero](recede-hero/): hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it · Files: CSS + JS · Seen on: unanim.studio
 - [Blur lines](blur-lines/): text appears line by line, each word fades through a 4 px blur and rises .25 em, 60 ms per line; blocks only fade through the blur · Files: CSS + JS · Seen on: unanim.studio
 - [Hover members](hover-members/): row of small portraits over a giant word; the hovered one grows, a round tag follows the pointer, the word swaps letter by letter to the name · Files: CSS + JS · Seen on: Skiper UI `skiper6`
-- [Section stack](section-stack/): each section holds while the next slides over; the covered one scales to 0.94, rounds and dims · Files: CSS + JS · Seen on: Annnimate Section Stack
 - [Word split](word-split/): a small photo between two words grows to fill the screen, pushing the words apart and cutting through photos · Files: CSS + JS · Seen on: Annnimate Word Split Expand
 - [Scroll fill](scroll-fill/): a statement fills from grey to ink word by word with the scroll · Files: CSS + JS · Seen on: jeppesen.dev, Annnimate Text Fill Wave
 - [Card expand](card-expand/): the next section arrives as an inset rounded card and squares off to full width; its headline rises at the end · Files: CSS + JS · Seen on: Annnimate Card Expand, Image Handoff
@@ -46,7 +47,7 @@ the [seven reference sites](../../inspiration/site-studies/reference-sites.md), 
 - [Skeleton](skeleton/): skeletons drawn inside the real layout, shown only after 150 ms, last data kept while refreshing (`IN-03`, `IN-07`) · Files: CSS + JS · Seen on: Linear, Vercel dashboard
 
 Budget: the dock menu, underline swap and hide header are navigation details and do not count against
-`EF-20`. The recede hero, word split, section stack and card expand are signature scroll moments: one
+`EF-20`. The recede hero, word split, stack scroll and card expand are signature scroll moments: one
 per page. Hover members is a signature section: one per site. The tunnel, image tunnel and genie scroll are
 signature moments too. Press and skeleton are not effects but basic feedback: use them on every interactive page
 (see [Instant Feedback](../../rules/instant/README.md)). Open [signature-demo.html](signature-demo.html) to see the five.
@@ -60,7 +61,7 @@ Rebuilt from studying Annnimate component pages in December 2026, written from s
 [studio-demo.html](studio-demo.html) for all of them on one page, and [transitions-demo.html](transitions-demo.html)
 for the seven page transitions. Detailed build prompts for each are in [briefs](../briefs/README.md).
 
-- [Page transitions](page-transitions/): fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`MO-11`) · Files: CSS + JS · Similar idea in: Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns
+- [Page transitions](page-transitions/): fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`IN-24`) · Files: CSS + JS · Similar idea in: Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns
 - [Gooey preloader](gooey-preloader/): blobs swirl and melt into one disc while a counter steps to 100 in four beats, the disc grows over the hero; waits for load and a minimum time, then fires `xfx:loaded` · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Gooey Preloader
 - [Bubble tabs](bubble-tabs/): each tab is a packed cluster of word and photo circles; shared circles glide on an arc, others pop; deterministic packing, wide on desktop and tall on phones; WAI tabs keys · Files: CSS + JS · Similar idea in: Annnimate Bubble Tabs
 - [Image tabs](image-tabs/): the frame pulls back to 90 %, hard-cuts at full speed, the next shot drifts in from 110 %; copy rises line by line; clicks mid-way continue from where the frame is · Files: CSS + JS · Similar idea in: Annnimate Image Tabs
@@ -76,7 +77,7 @@ for the seven page transitions. Detailed build prompts for each are in [briefs](
 - [Zoom through text](zoom-text/): a giant word grows until the camera flies through the gap between two letters into the next section · Files: CSS + JS · Similar idea in: Annnimate Zoom Through Text
 - [Image handoff](image-handoff/): a photo card rises under the hero card, fills the frame, then lands in a real empty slot of the next section while its copy arrives from both sides · Files: CSS + JS · Similar idea in: Annnimate Image Handoff
 - [Gradient reveal](gradient-reveal/): a soft banded hill rises from the page and swells until its dark core fills the screen; plain 2D canvas, leans toward the pointer · Files: Canvas + JS · Similar idea in: Annnimate Gradient Reveal
-- [Horizontal case](horizontal-case/): vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a counter and hairline show progress; stacks on phones · Files: CSS + JS · Similar idea in: Annnimate Horizontal Case Study
+- [Horizontal case](horizontal-case/): vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a hairline shows progress; stacks on phones · Files: CSS + JS · Similar idea in: Annnimate Horizontal Case Study
 - [Dial](dial/): a big ring of photos that clicks round one step per scroll stop with an elastic landing; `year` mode (months, active on the left) and `portrait` mode (active at the top in colour) · Files: CSS + JS · Similar idea in: Annnimate Year Dial, Portrait Ring
 - [Shape stretch](shape-stretch/): plus, capsule, octagon and diamond shapes stretch tall and open onto photos; the outline is redrawn in pixels so corners stay round · Files: CSS + JS + SVG · Similar idea in: Annnimate Shape Stretch
 - [Linked panels](linked-panels/): cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck and it grows back · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Linked Panels

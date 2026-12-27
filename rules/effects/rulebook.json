@@ -77,7 +77,7 @@
       "id": "EF-05",
       "kind": "do",
       "title": "Render only while visible",
-      "text": "Animated canvases pause when off screen (IntersectionObserver) and when the tab is hidden."
+      "text": "Canvases, video and large animations run only while on screen (IntersectionObserver) and stop when the tab is hidden. Pixel ratio: `EF-06`, fallback: `EF-07`."
     },
     {
       "id": "EF-06",
@@ -90,12 +90,6 @@
       "kind": "do",
       "title": "A static fallback",
       "text": "Every GPU effect has a poster image or CSS gradient that shows before it loads, if WebGL fails, and for reduced motion."
-    },
-    {
-      "id": "EF-08",
-      "kind": "do",
-      "title": "Reduced motion version",
-      "text": "With `prefers-reduced-motion`, effects stop or become a still frame; text animations show the final text immediately."
     },
     {
       "id": "EF-09",
@@ -130,26 +124,20 @@
     {
       "id": "EF-14",
       "kind": "dont",
-      "title": "Effects behind body text",
-      "text": "No moving background behind paragraphs, forms or prices."
+      "title": "Moving backgrounds behind text",
+      "text": "No moving background, gradient or shader behind text that has to be read: paragraphs, forms, prices."
     },
     {
       "id": "EF-15",
       "kind": "dont",
       "title": "Cursor replacements in working UI",
-      "text": "No custom cursors, cursor trails or blob cursors on forms, shops, dashboards or long reading pages."
+      "text": "No custom cursors, cursor trails or blob cursors on forms, shops, dashboards or long reading pages. They are a style choice for portfolios and experiences only."
     },
     {
       "id": "EF-16",
       "kind": "dont",
       "title": "Effects as the LCP element",
       "text": "The largest element of the first screen is never a canvas that waits for JavaScript; use a poster or real image."
-    },
-    {
-      "id": "EF-17",
-      "kind": "dont",
-      "title": "Demo content left in",
-      "text": "No placeholder images, sample names or lorem text from component demos."
     },
     {
       "id": "EF-18",
@@ -173,13 +161,7 @@
       "id": "EF-21",
       "kind": "do",
       "title": "One kit per site",
-      "text": "Pick one kit (Quiet, Modern dark, Modern light, Studio, Immersive, Retro, Playful) and take every effect from it, so motion, light and depth look like one family. When the kit has nothing for a section, build that section plain."
-    },
-    {
-      "id": "EF-22",
-      "kind": "dont",
-      "title": "Mixing effect families",
-      "text": "An Aceternity beam hero, a React Bits shader section, a 21st.dev 3D carousel and Motion Primitives cards on one page. Each library has its own motion language; mixed, the page looks assembled from demos."
+      "text": "Pick one kit (Quiet, Modern dark, Modern light, Studio, Immersive, Retro, Playful) and take every effect from it, so motion, light and depth look like one family. A beam hero from one library, a shader from another and a 3D carousel from a third look assembled from demos. When the kit has nothing for a section, build that section plain."
     },
     {
       "id": "EF-23",
@@ -193,5 +175,10 @@
       "title": "Copying paid components",
       "text": "Rebuilding a paid library component from its preview code, or pasting Pro source into a project without a licence. The motion recipes describe the pattern; build it from the description."
     }
-  ]
+  ],
+  "merged": {
+    "EF-08": "AX-12",
+    "EF-17": "EF-03",
+    "EF-22": "EF-21"
+  }
 }

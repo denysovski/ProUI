@@ -30,7 +30,7 @@ What the site needs:
 - the main text, links, title and headings in the HTML the server sends (`SEO-17`): static export, server
   rendering or prerendering, not an empty `<div id="root">`
 - real `<a href>` links, not click handlers
-- images with `alt` and descriptive file names (`SEO-09`, `SEO-20`)
+- images with `alt` and descriptive file names (`AX-07`, `SEO-20`)
 
 ## 3. Indexing
 
@@ -54,9 +54,9 @@ What helps, in rough order:
 
 1. **The page answers the question** better than the others, in the first lines (`SEO-33`).
 2. **Trust**: links and mentions from real sites in your field, a real company and author behind the page
-   (`SEO-22`), consistent name, address and phone for local businesses (`SEO-23`).
+   (`SEO-22`), consistent name, address and phone for local businesses (`SEO-32`).
 3. **Experience**: fast on phones (Core Web Vitals, see the [Performance Rulebook](../rules/performance/README.md)),
-   HTTPS (`SEO-14`), no pop-ups covering the content (`SEO-25`).
+   HTTPS (`SEC-01`), no pop-ups covering the content (`IX-26`).
 4. **Structure**: internal links that show which pages matter (`SEO-11`), schema that explains what a page is
    (`SEO-10`), breadcrumbs (`SEO-21`).
 

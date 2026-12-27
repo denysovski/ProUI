@@ -5,7 +5,7 @@ A technical review of the implementation. It does not fix; it documents for othe
 
 Score five dimensions 0–4 (total out of 20):
 
-- **Accessibility** (`AX`, `DC-15`, `IX-05`): contrast, focus, keyboard, semantics, labels, reduced motion.
+- **Accessibility** (`AX`, `AX-05`, `IX-05`): contrast, focus, keyboard, semantics, labels, reduced motion.
 - **Performance** (`PF`): Lighthouse, Core Web Vitals, image weight, JavaScript size, layout shift, heavy
   visuals.
 - **Theming** (`CL`, `DC-05`): tokens used everywhere, no hard-coded values, dark mode correct if offered.

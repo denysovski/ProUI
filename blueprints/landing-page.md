@@ -51,7 +51,7 @@ The landing page sends people to the pages that close the decision. Each of them
 - **Pricing section**: Goes to: **Pricing page** · That page has: tiers, comparison table, billing toggle, FAQ, contact for custom needs
 - **Proof**: Goes to: **Case studies / work** · That page has: one page per project with result
 - **"About", footer**: Goes to: **About** · That page has: people, story, facts
-- **Primary action**: Goes to: **Contact, booking or sign-up** · That page has: the shortest form possible, then a thank-you page with what happens next (`PE-07`)
+- **Primary action**: Goes to: **Contact, booking or sign-up** · That page has: the shortest form possible, then a thank-you page with what happens next (`ST-10`)
 - **FAQ, footer**: Goes to: **Help, FAQ, docs** · That page has: answers, then contact
 
 ## Common mistakes

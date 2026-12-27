@@ -7,7 +7,7 @@
 browser in November 2026: computed styles, stylesheets and transforms were read from the live page at
 1440 × 900, and the studio's Dribbble shots (US©24, US©26, ACE Padel Club SoMe) were looked at for
 the identity outside the website. Everything below is measured or described in our own words. No text,
-photos, logos or code from the site go into a build (`SL-43`, `EF-24`): learn the system, then make
+photos, logos or code from the site go into a build (`IM-09`, `EF-24`): learn the system, then make
 your own.
 
 ## Why it works, in one paragraph

@@ -26,7 +26,7 @@ Total out of 40: 36–40 excellent, 28–35 good, 20–27 needs work, below 20 p
 - more than one focal point competing in a viewport
 - jargon or abbreviations without explanation
 - information the user must remember from a previous screen
-- forms asking for things not needed yet (`SL-47`)
+- forms asking for things not needed yet (`FO-14`)
 
 ## Personas
 

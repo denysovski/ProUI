@@ -12,11 +12,11 @@ to look and explore.
 ## Must still
 
 - load fast and stay smooth: heavy visuals render only while visible, cap pixel ratio, static fallback
-  (`PF-21`, `PF-03`)
+  (`EF-05`, `PF-03`)
 - keep content visible without JavaScript and in screenshots (`SL-72`)
 - work with reduced motion and keyboard (`AX-12`, `AX-09`)
 - let people reach contact or the next project without solving a puzzle
 
 ## Rules that weigh most
 
-`SL`, `MO`, `PF-21`, `AX-12`, `GR`, `TY`, `CL`.
+`SL`, `MO`, `EF-05`, `AX-12`, `GR`, `TY`, `CL`.

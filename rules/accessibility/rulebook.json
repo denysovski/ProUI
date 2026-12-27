@@ -26,7 +26,6 @@
   ],
   "related": [
     "SL-06",
-    "SL-48",
     "SL-72"
   ],
   "rules": [
@@ -40,7 +39,7 @@
       "id": "AX-02",
       "kind": "do",
       "title": "Language set",
-      "text": "`<html lang=\"…\">`, and `lang` on passages in another language."
+      "text": "`<html lang=\"…\">` matches the language of the page, and a passage in another language carries its own `lang`."
     },
     {
       "id": "AX-03",
@@ -58,19 +57,19 @@
       "id": "AX-05",
       "kind": "do",
       "title": "Contrast",
-      "text": "Text 4.5:1 (large text 3:1), UI components and focus indicators 3:1 against neighbours (`CL-09`). Placeholder and disabled text that carries information also pass."
+      "text": "WCAG AA at least: text 4.5:1 (large text 3:1), UI components and focus indicators 3:1 against their neighbours. Look at muted text, dark mode, and placeholder and disabled text that carries information. How to check every pair before building: `CL-09`."
     },
     {
       "id": "AX-06",
       "kind": "do",
       "title": "Visible focus",
-      "text": "A focus ring of at least 2 px with 3:1 contrast, never removed with `outline: none` without a replacement; use `:focus-visible`."
+      "text": "A focus ring of at least 2 px in its own colour token, with 3:1 contrast against every surface it can appear on, not the accent at low opacity. Never `outline: none` without a replacement; use `:focus-visible`."
     },
     {
       "id": "AX-07",
       "kind": "do",
       "title": "Text alternatives",
-      "text": "Meaningful alt text on informative images, `alt=\"\"` on decorative ones, labels on icon-only buttons (`aria-label`), captions or transcripts for video and audio."
+      "text": "Meaningful alt text on informative images, `alt=\"\"` on decorative ones, labels on icon-only buttons (`aria-label`), captions or transcripts for video and audio. Alt text says what the picture shows and why it is there."
     },
     {
       "id": "AX-08",
@@ -85,12 +84,6 @@
       "text": "Every interactive element reachable and usable by keyboard in a logical order, no keyboard traps, custom widgets follow the ARIA Authoring Practices keyboard patterns."
     },
     {
-      "id": "AX-10",
-      "kind": "do",
-      "title": "Target size and spacing",
-      "text": "Touch targets at least 44 × 44 px with space between neighbours; never below the WCAG 2.2 AA floor of 24 × 24 px (`IX-05`)."
-    },
-    {
       "id": "AX-11",
       "kind": "dont",
       "title": "Time traps",
@@ -100,7 +93,7 @@
       "id": "AX-12",
       "kind": "do",
       "title": "Reduced motion",
-      "text": "`prefers-reduced-motion: reduce` replaces movement with fades or instant changes but keeps the state change visible. Do not kill all transitions to 0 ms if feedback is lost."
+      "text": "`prefers-reduced-motion: reduce` replaces movement with fades or instant changes but keeps the state change visible. Effects stop or become a still frame, animated text shows its final words at once. Do not kill all transitions to 0 ms if feedback is lost."
     },
     {
       "id": "AX-13",
@@ -111,8 +104,8 @@
     {
       "id": "AX-14",
       "kind": "do",
-      "title": "Reduced transparency and more contrast",
-      "text": "Honour `prefers-reduced-transparency` (solid surfaces instead of glass) and `prefers-contrast: more` (stronger borders and text)."
+      "title": "Respect user settings",
+      "text": "Colour scheme, reduced motion, text size and language set in the browser or the system are honoured, not overridden. `prefers-reduced-transparency` gets solid surfaces instead of glass, `prefers-contrast: more` gets stronger borders and text."
     },
     {
       "id": "AX-15",
@@ -124,20 +117,20 @@
       "id": "AX-16",
       "kind": "do",
       "title": "Test accessibility before every release",
-      "text": "Run it, do not assume it: an axe or Lighthouse accessibility audit (no serious issues, score 95+), a keyboard-only walkthrough, a screen reader pass (VoiceOver or NVDA, and VoiceOver or TalkBack on a phone) on the main flow, contrast checks and a 200 % zoom check, on desktop and on a real phone, before every handoff and release.",
+      "text": "Run it, do not assume it: an axe or Lighthouse accessibility audit (no serious issues, score 95+), a keyboard-only walkthrough, a screen reader pass (VoiceOver or NVDA, and VoiceOver or TalkBack on a phone) on the main flow, contrast checks and a 200 % zoom check, on desktop and on a real phone, before every handoff and release. The basics it must find in place: semantic HTML, labelled inputs, visible focus, keyboard for everything, `lang`, reduced motion.",
       "level": "hard"
     },
     {
       "id": "AX-17",
       "kind": "do",
-      "title": "Focus not obscured",
-      "text": "A focused element is never hidden behind sticky headers, footers, cookie bars or chat widgets (WCAG 2.2, 2.4.11)."
+      "title": "Nothing hides behind sticky elements",
+      "text": "Sticky headers, footers, cookie bars and chat widgets never cover a focused element, an anchor's target or the last line of content (WCAG 2.2, 2.4.11)."
     },
     {
       "id": "AX-18",
       "kind": "do",
-      "title": "Alternatives to dragging",
-      "text": "Everything done by dragging (sliders, sorting, maps) can also be done with single clicks or taps (WCAG 2.2, 2.5.7)."
+      "title": "Alternatives to dragging and gestures",
+      "text": "Everything done by dragging, swiping or a long press (sliders, sorting, maps) can also be done with single clicks or taps on a visible button (WCAG 2.2, 2.5.7). Drag surfaces set `touch-action` and clean up when a gesture is interrupted."
     },
     {
       "id": "AX-19",
@@ -173,7 +166,7 @@
       "id": "AX-24",
       "kind": "do",
       "title": "Accessibility statement",
-      "text": "Sites that sell to EU consumers publish an accessibility statement and a way to report barriers, as the European Accessibility Act requires since 28 June 2025."
+      "text": "Sites that sell to EU consumers publish an accessibility statement and a way to report barriers, linked from the footer, as the European Accessibility Act requires since 28 June 2025."
     },
     {
       "id": "AX-25",
@@ -199,5 +192,8 @@
       "title": "Accessibility overlays",
       "text": "Do not install overlay widgets that promise automatic compliance. They do not fix the underlying markup and often get in the way of assistive technology."
     }
-  ]
+  ],
+  "merged": {
+    "AX-10": "IX-05"
+  }
 }

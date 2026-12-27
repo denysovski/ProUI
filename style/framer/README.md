@@ -44,8 +44,8 @@ Signature moments, one per page: recede hero (F-01), word split (F-04), card exp
 ## What FRAMER is not
 
 The generic Framer template look is full of things ProUI forbids, and FRAMER keeps them out: no glowing
-orbs or radial halos (`SL-03`, `SL-55`), no "New" chip above the hero (`SL-58`), no icon tile stacks
-(`SL-57`), no empty bento (`SL-10`), no marquee filler (`SL-68`), no purple gradients (`SL-01`), no
+orbs or radial halos (`SL-03`), no "New" chip above the hero (`SL-15`), no icon tile stacks
+(`SL-73`), no empty bento (`SL-10`), no marquee filler (`SL-68`), no purple gradients (`SL-01`), no
 cursor spotlights (`SL-34`), no fake testimonials (`SL-43`). Glass appears only over real imagery (F-57,
 the dock, the deck covers).
 

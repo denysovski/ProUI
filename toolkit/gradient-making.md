@@ -13,9 +13,9 @@ its Gradient Lab, Learn UI Design's gradient and mesh tools, and the gradients o
 - **Carry the brand across hero, one feature and the OG image**: Kind: one signature gradient, reused (`GR-02`) · Made with: CSS mesh of layered radials, or one exported image · Example: the same blue-to-ink field in three places
 - **A painterly or photographic surface: silk, smoke, chrome, aurora, glass, halftone**: Kind: a picture · Made with: a library (Backgrounds Supply) or a generator (Gradient Lab, ShaderGradient), exported once · Example: a silk background behind a pricing card
 - **A living background for one moment**: Kind: an animated shader or a video · Made with: Gradient Lab embed or MP4/WebM, ShaderGradient · Example: a slow mesh behind a launch headline
-- **Text or a border that glows**: Kind: usually nothing · Made with: (`GR-03`)
+- **Text or a border that glows**: Kind: usually nothing · Made with: (`SL-28`)
 
-If none of the jobs fits, use the plain background (`GR-01`, `GR-22`).
+If none of the jobs fits, use the plain background (`GR-01`, `GR-02`).
 
 ## 2. Mix colours without a grey middle
 
@@ -61,7 +61,7 @@ sites:
 ## 4. Texture: grain, dither, halftone
 
 - **Grain** makes a flat wash feel printed and hides banding. Keep it fine: about 2–4 % opacity at 1×
-  (`GR-19`). Add it as a tiny tiled noise image or an SVG `feTurbulence` layer with `mix-blend-mode: overlay`,
+  (`GR-08`). Add it as a tiny tiled noise image or an SVG `feTurbulence` layer with `mix-blend-mode: overlay`,
   not baked heavily into a big PNG.
 - **Ordered dither** is the cleanest fix for banding on large dark gradients and gives a crisp digital look.
 - **Halftone** (dots that grow with the shade) suits poster, retro and print brands; keep the dots big enough
@@ -104,7 +104,7 @@ How to use them in a build:
 - Choose the cheapest form that looks the same: an MP4/WebM loop (about 1–3 MB for 10 s at 1080p) is cheaper
   than a live WebGL shader on phones; an iframe embed is easiest but loads a script and a canvas you do not
   control. A CSS `@property` animation of two radial positions is the lightest of all.
-- Never behind body text (`GR-16`); behind a short headline only if the contrast holds at every frame.
+- Never behind body text (`EF-14`); behind a short headline only if the contrast holds at every frame.
 
 ```css
 /* the lightest moving gradient: animate a registered custom property */
@@ -117,9 +117,9 @@ How to use them in a build:
 
 ## 7. Checklist
 
-- The gradient has a job and the site has one signature gradient (`GR-01`, `GR-02`, `GR-22`).
+- The gradient has a job and the site has one signature gradient (`GR-01`, `GR-02`).
 - Colours come from the palette and are mixed in OKLCH or OKLab, no grey middle (`GR-04`, `GR-18`).
-- No visible banding on a large dark screen (grain or dither) (`GR-08`, `GR-19`).
+- No visible banding on a large dark screen (grain or dither) (`GR-08`).
 - Text passes contrast over every part it sits on (`GR-09`).
 - Pictures are AVIF/WebP at the displayed size with a phone crop (`GR-13`, `GR-21`).
 - Moving gradients have a poster, pause off screen and stop for reduced motion (`GR-20`).

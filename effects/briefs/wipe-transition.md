@@ -17,7 +17,7 @@ One fixed cover element above everything, in the brand colour. On a same-origin 
 - Cover: translateX(-100 %) → 0 in about 420 ms, cubic-bezier(.7,0,.2,1), faster than the reveal so it seems to overtake the page.
 - Reveal: 0 → translateX(100 %) in about 520 ms on the new page.
 - Titles rise line by line starting at 25 % of the reveal ("enter at").
-- Total under 900 ms (`MO-11`).
+- Total under 900 ms (`IN-24`).
 
 ## Options
 

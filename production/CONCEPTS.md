@@ -37,7 +37,7 @@ small site, and say so if someone asks.
 - **Optimistic and pessimistic locking**: In one line: detect or prevent conflicting edits · When: Grows: a `version` column for edits by several people (`ST-13`)
 - **Deadlocks**: In one line: two transactions wait for each other forever · When: Grows: short transactions, same lock order
 - **Data validation**: In one line: check every input on the server · When: Now: a schema on every endpoint (`SEC-05`)
-- **Health checks, liveness and readiness probes**: In one line: a URL that says "I am up" · When: Now: `/api/health` checking the database; uptime monitor on it (`PE-19`)
+- **Health checks, liveness and readiness probes**: In one line: a URL that says "I am up" · When: Now: `/api/health` checking the database; uptime monitor on it (`SEC-50`)
 - **Circuit breakers**: In one line: stop calling a service that keeps failing · When: Grows: fallback message when the AI or payment provider is down
 - **Message queues, pub/sub, dead letter queues**: In one line: do slow work later, keep failed jobs · When: Grows: a job queue (Inngest, Trigger.dev, QStash, BullMQ) for emails, exports, AI jobs
 - **Cron jobs**: In one line: scheduled tasks · When: Now when needed: the host's cron; make each run idempotent and logged
@@ -63,11 +63,11 @@ small site, and say so if someone asks.
 ## Watching production
 
 - **Logging**: In one line: write down what happened · When: Now: structured logs without personal data (`SEC-26`)
-- **Monitoring, metrics, alerts**: In one line: know when it breaks before users tell you · When: Now: uptime + error tracking (Sentry) alerting a person (`PE-19`)
+- **Monitoring, metrics, alerts**: In one line: know when it breaks before users tell you · When: Now: uptime + error tracking (Sentry) alerting a person (`SEC-50`)
 - **Observability, distributed tracing**: In one line: follow one request through everything · When: Grows: the host's tracing or OpenTelemetry
 - **SLIs, SLOs, error budgets**: In one line: targets for uptime and speed · When: Grows: "99.9 % of checkouts succeed" once someone depends on you
 - **Production incidents, on-call, postmortems**: In one line: who wakes up and what we learn · When: Grows: a named owner (`PE-21`), a short written postmortem after any outage
-- **Backups, disaster recovery, failover**: In one line: getting data back · When: Now: automatic backups and one tested restore (`PE-20`)
+- **Backups, disaster recovery, failover**: In one line: getting data back · When: Now: automatic backups and one tested restore (`SEC-51`)
 - **Multi-region, chaos engineering**: In one line: survive a whole region going down · When: Big: not for small sites
 - **Cost optimisation**: In one line: the bill grows faster than the users · When: Now: budgets and alerts on every provider (`SEC-32`)
 

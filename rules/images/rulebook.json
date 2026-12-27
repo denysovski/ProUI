@@ -20,7 +20,6 @@
     }
   ],
   "related": [
-    "SL-45",
     "SL-46",
     "SL-70"
   ],
@@ -38,28 +37,10 @@
       "text": "All images share light, colour grade, crop logic and angle, so the site looks like one story."
     },
     {
-      "id": "IM-03",
-      "kind": "do",
-      "title": "Modern formats and responsive sizes",
-      "text": "AVIF or WebP with a fallback, `srcset` and `sizes` for every content image, served at the size displayed (`PF-01`)."
-    },
-    {
       "id": "IM-04",
       "kind": "do",
       "title": "Set the focal point",
       "text": "Use `object-fit: cover` with `object-position` so faces and products stay in frame on every crop."
-    },
-    {
-      "id": "IM-05",
-      "kind": "do",
-      "title": "Width, height and aspect ratio",
-      "text": "Every image and video has dimensions or `aspect-ratio` to prevent layout shift."
-    },
-    {
-      "id": "IM-06",
-      "kind": "do",
-      "title": "Meaningful alt text",
-      "text": "Alt text says what the image shows and why it is there; decorative images use `alt=\"\"` (`AX-07`)."
     },
     {
       "id": "IM-07",
@@ -77,7 +58,7 @@
       "id": "IM-09",
       "kind": "do",
       "title": "Credit and licence",
-      "text": "Every image that is not the client's own has a licence that allows the use, recorded in the project."
+      "text": "Every image that is not the client's own has a licence that allows the use, recorded in the project. Studied sites are for ideas: no text, logo, photo or code of theirs goes into a build."
     },
     {
       "id": "IM-10",
@@ -110,16 +91,16 @@
       "text": "Video and audio never start with sound. Background video is muted, short, pausable and stops for reduced motion."
     },
     {
-      "id": "IM-15",
-      "kind": "dont",
-      "title": "Lazy-loading the first image",
-      "text": "Never lazy-load images in the first viewport, especially the largest one (`PF-22`)."
-    },
-    {
       "id": "IM-16",
       "kind": "do",
       "title": "Blend white product shots into the page",
       "text": "Product photos shot on white sit on a tinted card with `mix-blend-mode: multiply`, so the white square disappears and the product stands on the page's own colour. Do not use it on photos with white parts that must stay white (labels, white garments) or on dark backgrounds."
     }
-  ]
+  ],
+  "merged": {
+    "IM-03": "PF-01",
+    "IM-05": "LY-17",
+    "IM-06": "AX-07",
+    "IM-15": "PF-02"
+  }
 }

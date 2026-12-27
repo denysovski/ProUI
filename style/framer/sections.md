@@ -2,7 +2,8 @@
 
 [FRAMER style](README.md) · [Motion recipes](motion.md) · [Live gallery](gallery/index.html) · [Reference sites](../../inspiration/site-studies/reference-sites.md)
 
-Every section has an ID (`F-01`…`F-80`), a build prompt, its motion and what it does on a phone. Ask for them
+Every section has an ID (`F-01`…`F-80`), a description that works as a build prompt, and what it does on a phone. A section without a
+*Motion* line stays still or moves only as its text says. Ask for them
 by ID or name: *"hero F-03, then F-27 and F-44, close with F-66 and footer F-69"*. All 80 are built in plain
 HTML, CSS and JS in the [live gallery](gallery/index.html); in a React project use the Framer Motion
 recipes in [motion.md](motion.md).
@@ -12,6 +13,12 @@ Rules that hold for every section: real content only (`SL-43`, `SL-44`), one sig
 everything interactive (`AX`), phone layout designed, not squeezed (`LY-24`).
 
 Groups: [Heroes](#heroes) · [Headers and navigation](#headers-and-navigation) · [Proof](#proof) · [Features](#features) · [Work and galleries](#work-and-galleries) · [Process and story](#process-and-story) · [Numbers](#numbers) · [Pricing, questions and calls to action](#pricing-questions-and-calls-to-action) · [Footers](#footers) · [Deck](#deck)
+
+```text
+Build F-<number> from style/framer/sections.md for <site>, in <React with motion/react | plain HTML, CSS and JS>.
+Content: <real text, photos, links>. Main action: <action>. Our tokens, not the gallery's colours.
+Build its phone version as written, its reduced-motion version and its focus states, then show me both widths.
+```
 
 ## Heroes
 
@@ -66,7 +73,7 @@ it into the section list. *Motion:* layout animation of the capsule (shared `lay
 *Motion:* the rail label rolls to the current chapter. *Phone:* becomes a top bar.
 
 **F-16 Mega panel.** One white sheet under the bar that changes height between groups; content slides in
-from the side you move toward; images inside zoom slightly on hover. *Phone:* accordion sheet.
+from the side you move toward; images inside keep still (`IX-34`). *Phone:* accordion sheet.
 
 **F-17 Full-screen menu.** The page slides down and dims while a dark panel with five large links rises;
 each link rolls its letters on hover. *Phone:* the same with 40 px links.
@@ -85,7 +92,7 @@ at both edges. Only with real logos (`SL-68`). *Phone:* the same, slower.
 **F-21 Quote with portrait.** One real quote at 32–40 px, the person's photo, name, role and company.
 *Motion:* quote appears line by line. *Phone:* photo above.
 
-**F-22 Testimonial slider.** Three real quotes, arrows and a "1 of 3" counter, the logos of the companies
+**F-22 Testimonial slider.** Three real quotes, arrows and the names of the people as tabs, the logos of the companies
 under the quote. *Motion:* cross-fade with 12 px slide. *Phone:* swipe.
 
 **F-23 Case result strip.** Three results from real projects ("+38 % bookings, Hotel Lipa"), each linking
@@ -226,8 +233,8 @@ month. *Phone:* full width.
 **F-65 Big CTA statement.** A black half with one paragraph and a small pill button, next to a portrait
 lit in the brand colour. *Phone:* stacked.
 
-**F-66 Contact form, short.** Name, email, one message field, a budget select, and the reply time.
-*Phone:* the same.
+**F-66 Contact in three taps.** One question at a time (`FO-19`): what it is about as five choices, one line of detail, then a phone
+number or an email. Phone and email as plain links beside it, and the real reply time. *Motion:* the next question slides in. *Phone:* the same.
 
 ## Footers
 
@@ -245,8 +252,8 @@ through masks. *Phone:* no parallax.
 ## Deck
 
 Ten screens from the grayscale pitch-deck system in the [reference reel](../../inspiration/site-studies/reference-sites.md#pitch-deck-reel),
-rebuilt as website sections. Corner metadata (page name top left, company bottom left, page number bottom
-right) is allowed here only because it is real navigation in a deck-like page, never as decoration (`SL-17`).
+rebuilt as website sections. Corner metadata is the page name top left and the company bottom left; no page numbers (`SL-17`).
+*Phone, for all ten:* one column, corners become one line above the title, pictures under the text.
 
 **F-71 Glass cover.** A soft checkerboard of frosted squares, title bottom left at 64 px, small meta above it.
 
@@ -266,4 +273,4 @@ right) is allowed here only because it is real navigation in a deck-like page, n
 
 **F-79 Mission on glass.** One large statement centred on the glass texture.
 
-**F-80 Closing page.** Thank-you line, one contact action, the logo, and the page number in the corner.
+**F-80 Closing page.** Thank-you line, one contact action and the logo.

@@ -6,5 +6,5 @@
 
 - [INTAKE.md](INTAKE.md): the six rounds of intake questions and their defaults
 - [BRIEF.md](BRIEF.md): the brief
-- [DIRECTIONS.md](DIRECTIONS.md): the direction checkpoint
+- [DIRECTIONS.md](DIRECTIONS.md): the look step
 - [DECISIONS.md](DECISIONS.md): the running record every session reads first

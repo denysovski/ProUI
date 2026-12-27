@@ -38,7 +38,7 @@ code to read.
 - **B7**: Check: `npm audit` without high or critical issues; lockfile committed · Must: must · Attack: `AT-62` · Rule: `SEC-14`
 - **B8**: Check: Third-party scripts few, pinned, with SRI; none on payment pages · Must: should · Attack: `AT-45` · Rule: `SEC-13`
 - **B9**: Check: Error pages without stack traces; no debug routes, dotfiles or backups served · Must: must · Attack: `AT-14`, `AT-54` · Rule: `SEC-15`, `SEC-24`
-- **B10**: Check: `/.well-known/security.txt` with a contact · Must: should · Rule: `SEC-18`
+- **B10**: Check: `/.well-known/security.txt` with a contact · Must: should · Rule: `PE-24`
 - **B11**: Check: Only the data the site needs; nothing personal in URLs or logs · Must: must · Attack: `AT-63` · Rule: `SEC-17`, `SEC-26`
 
 ## 4. Intermediate: sites with data, accounts, money or AI

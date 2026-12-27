@@ -2,7 +2,7 @@
 
 [Inspiration](../README.md) · [Animations](animations.md) · [Typography](../../typography/README.md) · [Footers and legal pages](../../blueprints/legal-and-trust.md)
 
-**Twenty-five live websites, studied in the browser in November 2026.** For each one: its type, colour, navigation, motion, cookie banner and footer, measured from the page itself, and a prompt that rebuilds the *idea* for a different brand. Inspiration, never a copy: no text, logos, images, illustrations or code from these sites go into a build (`SL-43`, `EF-24`).
+**Twenty-five live websites, studied in the browser in November 2026.** For each one: its type, colour, navigation, motion, cookie banner and footer, measured from the page itself, and a prompt that rebuilds the *idea* for a different brand. Inspiration, never a copy: no text, logos, images, illustrations or code from these sites go into a build (`IM-09`, `EF-24`).
 
 > [!TIP]
 > **New (December 2026):** [what makes studio-grade sites special](details-so.md): 56 sites from

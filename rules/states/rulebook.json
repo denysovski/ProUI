@@ -26,19 +26,13 @@
       "id": "ST-02",
       "kind": "do",
       "title": "Loading state",
-      "text": "Skeletons that match the final layout, disabled and busy buttons, progress where the duration is known. The wait should look active."
+      "text": "Every action and every data region has one: skeletons in the final layout (`IN-03`), a busy button (`IN-06`), progress where the duration is known (`IN-11`)."
     },
     {
       "id": "ST-03",
       "kind": "do",
       "title": "Error state",
       "text": "Say what happened in plain words and give a way out: retry, go back, contact support. Never only \"Something went wrong\"."
-    },
-    {
-      "id": "ST-04",
-      "kind": "do",
-      "title": "Offline state",
-      "text": "Tell the user they are offline (a small bar), keep already loaded content visible, queue or disable actions that need the network."
     },
     {
       "id": "ST-05",
@@ -69,13 +63,13 @@
       "id": "ST-09",
       "kind": "do",
       "title": "Form validation",
-      "text": "Errors appear inline at the exact field, in plain words, after the user leaves the field or submits. Focus moves to the first error. Correct tab order, Enter submits, visible focus rings."
+      "text": "Errors appear inline at the exact field, in plain words, after the user leaves the field or submits, never on every keystroke. Focus moves to the first error. Correct tab order, Enter submits, visible focus rings."
     },
     {
       "id": "ST-10",
       "kind": "do",
       "title": "Success state",
-      "text": "Confirm completion clearly and offer the next step (\"Track your order\", \"Continue shopping\")."
+      "text": "After a form, an order or a saved change, name the result and offer the next step: \"Order 4821 is placed. We will email you when it ships.\" with \"Track your order\"."
     },
     {
       "id": "ST-11",
@@ -87,7 +81,7 @@
       "id": "ST-12",
       "kind": "do",
       "title": "Partial content",
-      "text": "When part of a page fails, show what loaded and explain what did not, with a retry for that part only."
+      "text": "When one part of a page or one dashboard widget fails, the rest keeps working: show what loaded and explain what did not, with a retry for that part only."
     },
     {
       "id": "ST-13",
@@ -117,7 +111,7 @@
       "id": "ST-17",
       "kind": "do",
       "title": "Every request has a timeout and a way out",
-      "text": "Every request, in the browser and on the server, has a timeout (10–15 s for normal calls), after which the screen shows what happened and a retry. Reads (GET) retry once or twice with exponential backoff; writes retry only with an idempotency key (`SEC-31`). After about 3 s of waiting, say that it is still working (`ST-05`). Use one shared request helper (`production/RESILIENCE.md`).",
+      "text": "Every request, in the browser and on the server, has a timeout (10–15 s for normal calls), after which the screen shows what happened and a retry. Reads (GET) retry quietly once or twice with exponential backoff before any error shows; writes retry only with an idempotency key (`SEC-31`). After about 3 s of waiting, say that it is still working (`ST-05`). Use one shared request helper (`production/RESILIENCE.md`). The error offers one clear action: try again, keep a copy, or continue offline.",
       "level": "hard"
     },
     {
@@ -159,5 +153,8 @@
       "title": "Sold out leads somewhere",
       "text": "A sold-out product keeps its page and replaces the buy button with \"Notify me when it is back\" (one email field, one purpose, no newsletter tick) and the closest things that are in stock. \"Go back\" is not an answer."
     }
-  ]
+  ],
+  "merged": {
+    "ST-04": "IN-09"
+  }
 }

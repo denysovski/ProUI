@@ -33,7 +33,7 @@ licence that allows it.
 - `.editorconfig`: From: `templates/github/editorconfig.template` · Rule: `GH-05`
 - **formatter and linter config**: From: Prettier + ESLint (or the stack's own), with `lint` and `format` scripts · Rule: `GH-05`
 - `PRODUCT.md`, `DESIGN.md`, `proui/DECISIONS.md`: From: ProUI · Rule: design memory for later sessions
-- `public/.well-known/security.txt`: From: `templates/github/security.txt.template` · Rule: `SEC-18`
+- `public/.well-known/security.txt`: From: `templates/github/security.txt.template` · Rule: `PE-24`
 
 `package.json` scripts the rest of the pipeline expects: `dev`, `build`, `preview`, `lint`, `typecheck` (if
 TypeScript), `test` (if any).
@@ -91,12 +91,12 @@ Pick one host and keep its config in the repository (`GH-13`):
 - **Cloudflare Pages**: Setup: connect the repo; `_headers` and `_redirects` files or `wrangler.toml` · Preview per PR (GH-12): yes
 
 Security headers (`SEC-01` to `SEC-03`) go in the host's config file, not only in a meta tag. Custom domain:
-DNS at the registrar, HTTPS enforced on the host (`SEO-14`).
+DNS at the registrar, HTTPS enforced on the host (`SEC-01`).
 
 ## After deploy
 
 - Open the live URL at 390 and 1440 px; run Lighthouse on the live site.
-- Submit `sitemap.xml` in Google Search Console (`SEO-15`).
+- Submit `sitemap.xml` in Google Search Console (`SEO-31`).
 - Tag the release (`GH-15`):
 
 ```bash

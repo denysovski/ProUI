@@ -41,7 +41,7 @@
       "id": "IN-01",
       "kind": "do",
       "title": "Every press answers within 100 ms",
-      "text": "A tap, click or key press changes something on screen in the same frame: a pressed state, a ripple of colour, the item moving. People judge speed by this first response, not by when the server finishes. Keep the work behind it off the main thread (`PF-28`).",
+      "text": "A tap, click or key press changes something on screen in the same frame: a pressed state, a ripple of colour, the item moving. People judge speed by this first response, not by when the server finishes. Keep the work behind it off the main thread (`PF-28`). Then confirm the result (`DC-20`, `ST-10`).",
       "level": "hard"
     },
     {
@@ -54,7 +54,7 @@
       "id": "IN-03",
       "kind": "do",
       "title": "Skeletons in the real layout",
-      "text": "While content loads, show the page in its final shape: grey blocks where text and images will be, at their real sizes. Content replaces them in place, nothing jumps. A spinner in an empty page is the last resort, for actions without a known shape."
+      "text": "While content loads, tables and charts included, show the page in its final shape: grey blocks where text and images will be, at their real sizes. Content replaces them in place, nothing jumps. A centred spinner on a blank screen hides how long the wait is and what is coming; it is the last resort, for actions without a known shape."
     },
     {
       "id": "IN-04",
@@ -85,14 +85,14 @@
       "id": "IN-08",
       "kind": "do",
       "title": "Work survives a lost connection",
-      "text": "Typed text, form answers, drafts and cart contents are saved locally as the user types. Actions taken offline go into a queue, show as \"Waiting to send\", and are sent in order when the connection returns, each with a unique key so nothing is sent twice (`ST-04`).",
+      "text": "Typed text, form answers, drafts and cart contents are saved locally as the user types. Actions taken offline go into a queue, show as \"Waiting to send\", and are sent in order when the connection returns, each with a unique key so nothing is sent twice (`IN-09`).",
       "level": "hard"
     },
     {
       "id": "IN-09",
       "kind": "do",
       "title": "Say when you are offline, then carry on",
-      "text": "A small, calm banner says the connection is gone and what still works; it disappears by itself when the connection returns and the queue has been sent. No modal, no blocked screen."
+      "text": "A small, calm banner says the connection is gone and what still works. Loaded content stays visible, actions that need the network are queued (`IN-08`) or disabled. It disappears by itself when the connection returns and the queue has been sent. No modal, no blocked screen."
     },
     {
       "id": "IN-10",
@@ -104,13 +104,13 @@
       "id": "IN-11",
       "kind": "do",
       "title": "Progress for anything over a second",
-      "text": "Uploads, exports and long jobs show real progress (percent, step 2 of 4, time left) and let the user leave the screen. Under a second, show nothing extra: a flash of spinner is worse than none."
+      "text": "Uploads, exports and long jobs show real progress (percent, the name of the current step, time left) and let the user leave the screen. Under a second, show nothing extra: a flash of spinner is worse than none."
     },
     {
       "id": "IN-12",
       "kind": "do",
       "title": "Motion that follows the finger",
-      "text": "Drags, sheets, carousels and swipes move 1:1 with the pointer and keep its speed when released. Animations can be interrupted and reversed mid-way; a second tap never waits for the first animation to finish."
+      "text": "Drags, sheets, carousels and swipes move 1:1 with the pointer and keep its speed when released. Animations can be interrupted and reversed mid-way; a second tap never waits for the first animation to finish. No easing while the finger is down; animate only after release (`MO-40`)."
     },
     {
       "id": "IN-13",
@@ -131,22 +131,10 @@
       "text": "Links prefetch, page transitions start on press, not on load, and the back button returns to the same scroll position with content already there (`PF-27`)."
     },
     {
-      "id": "IN-16",
-      "kind": "do",
-      "title": "Retry by itself, then ask",
-      "text": "A failed request retries quietly with backoff two or three times before showing an error. The error says what happened and offers one clear action: try again, keep a copy, or continue offline."
-    },
-    {
       "id": "IN-17",
       "kind": "do",
       "title": "Tactile extras, never required",
       "text": "Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`sounds/`). Every confirmation also shows on screen."
-    },
-    {
-      "id": "IN-18",
-      "kind": "dont",
-      "title": "A spinner instead of a page",
-      "text": "A centred spinner on a blank screen while data loads. It hides how long the wait is and what is coming. Use the skeleton of the real layout."
     },
     {
       "id": "IN-19",
@@ -161,12 +149,6 @@
       "text": "Reloading the page, clearing a form or jumping to the top after an action. Update the part that changed and keep focus where it was."
     },
     {
-      "id": "IN-21",
-      "kind": "dont",
-      "title": "Layout jumping when content arrives",
-      "text": "Images without dimensions, late fonts and inserted banners pushing content down after the first paint (`PF-03`)."
-    },
-    {
       "id": "IN-22",
       "kind": "dont",
       "title": "Fake speed",
@@ -176,14 +158,19 @@
       "id": "IN-23",
       "kind": "dont",
       "title": "Double submits",
-      "text": "A slow button pressed twice creating two orders, two messages or two charges. Disable on first press, send an idempotency key, and make the server ignore repeats (`SEC-31`).",
+      "text": "A slow button pressed twice creating two orders, two messages or two charges. A submit button is disabled while its request runs and says so (\"Sending…\", \"Paying…\"), then unlocks with a clear result or an error. Send an idempotency key and make the server ignore repeats (`SEC-31`). Inputs live in a real `<form>` with `onSubmit`, so Enter submits.",
       "level": "hard"
     },
     {
       "id": "IN-24",
       "kind": "dont",
       "title": "Animations that make people wait",
-      "text": "Entrance animations on every screen, page transitions longer than 400 ms, or a loader shown on purpose to look busy. Motion explains a change; it never sits between the user and their content."
+      "text": "Entrance animations on every screen, page transitions longer than 400 ms in an app (900 ms on a brand site, once per navigation), or a loader shown on purpose to look busy. Motion explains a change; it never sits between the user and their content."
     }
-  ]
+  ],
+  "merged": {
+    "IN-16": "ST-17",
+    "IN-18": "IN-03",
+    "IN-21": "LY-17"
+  }
 }

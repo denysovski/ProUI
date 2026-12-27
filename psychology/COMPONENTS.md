@@ -47,13 +47,13 @@ the project tokens like every other component; persuasion that looks pasted on d
 - **Effects:** loss aversion (`PS-08`), told honestly.
 - **Build:** one screen that says what they keep and lose, an optional pause, and a clear "Cancel subscription"
   button that works on the first click. A kind "No thanks" on every offer (`PS-24`).
-- **Never:** cancel by phone only, hidden links, guilt (`PS-25`).
+- **Never:** cancel by phone only, hidden links, guilt (`PE-28`).
 
 ## Video and ad structure
 
 Short videos and ads that sell follow the same shape (`CM-03`, `CM-11`):
 
-- **Hook**: Seconds: 0 to 2 · What it shows: the result or the promise, never the problem first (`CM-12`) · Effect: curiosity gap
+- **Hook**: Seconds: 0 to 2 · What it shows: the result or the promise, never the problem first (`CM-03`) · Effect: curiosity gap
 - **Promise**: Seconds: 2 to 6 · What it shows: what life looks like with the product · Effect: identity, verbatim
 - **Proof**: Seconds: 6 to 12 · What it shows: a real customer, a number, a before and after · Effect: social proof, compare to the professional
 - **Offer**: Seconds: 12 to 15 · What it shows: price, what is included, the guarantee · Effect: anchoring, framing
@@ -66,5 +66,5 @@ ad links to repeats the same promise and image in its hero (`CM-11`).
 
 - **Effects:** reciprocity (`PS-09`), commitment (`PS-10`).
 - **Build:** offer something useful (a guide, a discount, early access), shown after the visitor scrolled or
-  showed interest, never on load (`SEO-25`). One field.
+  showed interest, never on load (`IX-26`). One field.
 - **Never:** a pop-up that covers the page on arrival, pre-ticked consent boxes.

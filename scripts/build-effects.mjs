@@ -8,7 +8,7 @@
 //
 // Usage: node scripts/build-effects.mjs [--check]   (run from the repository root, Node 18+)
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 
 const CHECK = process.argv.includes('--check');
 const esc = (s = '') => String(s);
@@ -198,6 +198,18 @@ const outputs = new Map();
   out.push('---', '', NOTE, '');
   outputs.set('effects/catalog/motion-recipes.md', out.join('\n'));
 }
+
+// ---------- everything has a prompt, nothing is listed twice, every quoted number is true ----------
+const wrong = [], text = (f) => readFileSync(f, 'utf8'), folders = readdirSync('effects/fx').filter((d) => statSync(`effects/fx/${d}`).isDirectory());
+const briefs = readdirSync('effects/briefs').filter((f) => f.endsWith('.md') && f !== 'README.md'), rules = readdirSync('rules').filter((d) => existsSync(`rules/${d}/rulebook.json`)).map((d) => JSON.parse(text(`rules/${d}/rulebook.json`)).rules.length);
+const total = rules.reduce((a, b) => a + b, 0), effects = folders.length - 1 + 10; // app-nav is one folder with ten navigations
+const listed = (file, link) => (text(file).match(new RegExp(`^- \\[[^\\]]+\\]\\(${link}\\)`, 'gm')) || []).length;
+for (const d of folders) if (d !== 'app-nav') for (const f of ['README.md', 'PROMPTS.md']) { const n = listed(`effects/fx/${f}`, `${d}/`); if (n !== 1) wrong.push(`effects/fx/${f} lists ${d} ${n} times, it should once`); }
+for (const b of briefs) { if (!/^## Prompt\n+```text\n[^`]{80,}/m.test(text(`effects/briefs/${b}`))) wrong.push(`effects/briefs/${b} has no prompt`); if (listed('effects/briefs/README.md', b.replace('.', '\\.')) !== 1) wrong.push(`effects/briefs/README.md should list ${b} once`); }
+for (const s of text('style/STYLES.md').split(/^(?=## )/m).filter((x) => x.includes('\nKeyword:'))) { const name = s.slice(3, s.indexOf('\n')); if (!s.includes('- **Prompt:**')) wrong.push(`style ${name} has no prompt`); if (!text('style/STYLES.md').includes(`- \`${name}\`: `) || !text('style/README.md').includes(`- \`${name}\`: `)) wrong.push(`style ${name} is missing in an overview`); }
+for (const m of text('style/STYLES.md').split('## Modifiers')[0].matchAll(/^- `([A-Z ]+)`: /gm)) if (m[1] !== 'FRAMER' && !text('style/STYLES.md').includes(`\n## ${m[1]}\n`)) wrong.push(`style ${m[1]} is in the overview but has no section`);
+for (const f of ['SKILL.md', 'README.md', 'MAP.md', 'effects/README.md']) for (const [, n, what] of text(f).matchAll(/(\d+)(?: Do and Don't)? (rules|rulebooks|plain effects|ready effects|small effects|motion briefs|briefs|detailed build briefs)\b/g)) { const real = what === 'rules' ? total : what === 'rulebooks' ? rules.length : what.includes('brief') ? briefs.length : effects; if (+n !== real) wrong.push(`${f} says ${n} ${what}, there are ${real}`); }
+if (wrong.length) { console.error(wrong.join('\n')); process.exit(1); }
 
 let stale = 0;
 for (const [p, content] of outputs) {

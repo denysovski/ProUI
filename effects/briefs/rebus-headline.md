@@ -10,7 +10,7 @@ Ready code: [`effects/fx/rebus`](../fx/rebus/) (plain JS, no library). Build fro
 
 ## Structure
 
-Several centred lines. Each line mixes heavy uppercase words, image chips (height about 0.78em, rounded 0.1em), small icons (0.7em) and one or two odd words set in an outlined italic or a real script. The words carry the meaning; images are decoration.
+Several centred lines. Each line mixes heavy uppercase words, image chips (height about 0.78em, rounded 0.1em), small icons (0.7em) and one or two odd words set as an outline or in a real script. The words carry the meaning; images are decoration.
 
 ## Motion
 
@@ -40,7 +40,7 @@ Font size clamps down (22 to 40 px); lines wrap naturally and stay centred; keep
 ```text
 Build the "Rebus headline" effect for <section> of <site>, following effects/briefs/rebus-headline.md.
 <h2 class="rebus" aria-label="full sentence">; each line is a flex row (wrap, centre, gap .22em .08em).
-Words: 800 weight uppercase, letter-spacing −.035em, size clamp(28px, 6.2vw, 96px). Image chip: inline-block, height .78em, aspect 1.45, radius .1em, object-fit cover. Odd word: italic, transparent fill with a .022em text stroke (or the brand script). Pop-in on intersection, 45 ms stagger.
+Words: 800 weight uppercase, letter-spacing −.035em, size clamp(28px, 6.2vw, 96px). Image chip: inline-block, height .78em, aspect 1.45, radius .1em, object-fit cover. Odd word: upright, transparent fill with a .022em text stroke (or the brand script). Pop-in on intersection, 45 ms stagger.
 Use the design tokens for colour, type, radius and spacing; real content only.
 Count it against the effect budget (EF-20); respect prefers-reduced-motion with the static version
 described in the brief; pause work off screen and clean up listeners on unmount.

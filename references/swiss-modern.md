@@ -4,7 +4,7 @@
 
 **Nine website and presentation designs the owner chose as the target look, analysed one by one, with the
 shared system and a prompt that rebuilds it.** The designs belong to their authors and are not stored here;
-only the analysis is. Use it as the style keyword `MODERN SWISS` at the direction checkpoint.
+only the analysis is. Use it as the style keyword `MODERN SWISS` in the look step.
 
 ## The nine designs
 

@@ -20,4 +20,4 @@
 - Motion that is quick for the interface (150–400 ms) and slow only for the one reveal that matters.
 
 > [!NOTE]
-> Inspiration means learning the idea. No text, logos, images or code from a studied site go into a build (`SL-43`, `EF-24`).
+> Inspiration means learning the idea. No text, logos, images or code from a studied site go into a build (`IM-09`, `EF-24`).

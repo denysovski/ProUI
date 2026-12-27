@@ -27,7 +27,7 @@
     "SL-13",
     "SL-14",
     "SL-51",
-    "SL-57",
+    "SL-73",
     "SL-61"
   ],
   "rules": [
@@ -64,8 +64,8 @@
     {
       "id": "LY-06",
       "kind": "do",
-      "title": "Proximity groups",
-      "text": "Space inside a group is clearly smaller than space between groups (at least about 1.5–2×). Spacing groups before borders or backgrounds do (`DC-08`, `SL-12`)."
+      "title": "Group with spacing",
+      "text": "Space inside a group is clearly smaller than space between groups (at least about 1.5–2×). Spacing does the grouping before any border or background does (`SL-12`)."
     },
     {
       "id": "LY-07",
@@ -101,7 +101,7 @@
       "id": "LY-12",
       "kind": "dont",
       "title": "Every section as a centred stack",
-      "text": "Mix compositions: split, offset, full-bleed image, list, table, long text. A row of equal cards is the template (`SL-09`, `SL-57`)."
+      "text": "Mix compositions: split, offset, full-bleed image, list, table, long text. A row of equal cards is the template (`SL-09`, `SL-73`)."
     },
     {
       "id": "LY-13",
@@ -113,7 +113,7 @@
       "id": "LY-14",
       "kind": "do",
       "title": "Same function on every size",
-      "text": "A smaller screen may show less at once (sidebar becomes a drawer, a table becomes cards or scrolls) but never removes a feature."
+      "text": "A smaller screen may show less at once (sidebar becomes a drawer, a table becomes cards) but never removes a feature, and controls keep a predictable place when the window changes size."
     },
     {
       "id": "LY-15",
@@ -130,8 +130,8 @@
     {
       "id": "LY-17",
       "kind": "do",
-      "title": "Reserve space for media",
-      "text": "Images, videos, embeds and ads have `width`/`height` or `aspect-ratio`, so nothing jumps while loading (`PF-03`)."
+      "title": "Reserve space for everything that loads later",
+      "text": "Images, videos, embeds, ads and late banners have `width`/`height` or `aspect-ratio`, and fallback fonts have matching metrics (`TY-19`), so nothing jumps when they arrive (`PF-03`)."
     },
     {
       "id": "LY-18",
@@ -152,23 +152,11 @@
       "text": "Boxes that hold text grow with it. Fixed heights cut off translations, larger text and user zoom."
     },
     {
-      "id": "LY-21",
-      "kind": "dont",
-      "title": "Full-width lines on large screens",
-      "text": "On wide screens text never runs edge to edge; the measure stays capped (`TY-10`) even when the layout is wide."
-    },
-    {
-      "id": "LY-22",
-      "kind": "dont",
-      "title": "Content hidden behind sticky elements",
-      "text": "Sticky headers, footers, cookie bars and chat buttons never cover focused elements, anchors or the last line of content (`AX-17`)."
-    },
-    {
       "id": "LY-23",
       "kind": "do",
       "level": "hard",
       "title": "Every page works on a phone",
-      "text": "Build and check every page at 320, 360, 390 and 430 px, not only desktop: nothing overflows sideways, text fits its box and is start-aligned (`TY-25`), images are cropped or swapped for the narrow frame where needed, controls are at least 44 px, the navigation stays reachable, and every feature still works (`LY-14`, `LY-19`, `AX-08`)."
+      "text": "Build and check every page at 320, 360, 390 and 430 px, not only desktop: nothing overflows sideways, text fits its box and is start-aligned (`TY-14`), images are cropped or swapped for the narrow frame where needed, controls are at least 44 px, the navigation stays reachable, and every feature still works (`LY-14`, `LY-19`, `AX-08`)."
     },
     {
       "id": "LY-24",
@@ -190,5 +178,9 @@
       "text": "A table that does not fit a phone is not scaled down or left to scroll sideways at 11 px. Rebuild it in six moves: rank the columns by use (identity, value, state), stack each row into two lines (name left, value right, state below), keep one aligned slot for the numbers, label the ambiguous values (dates get a label, prices do not), reveal the rest on tap in an expanding row or a sheet (never a new page), and let the table own its breakpoint with a container query (`blueprints/tables-on-phones.md`, `DB-09`).",
       "level": "hard"
     }
-  ]
+  ],
+  "merged": {
+    "LY-21": "TY-10",
+    "LY-22": "AX-17"
+  }
 }

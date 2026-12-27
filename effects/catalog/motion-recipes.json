@@ -298,7 +298,7 @@
   "name": "Stacking cards",
   "level": "Modern",
   "tools": "ScrollTrigger",
-  "prompt": "Pinned frame; each new card slides up over the last, which scales back, tilts and dims; a small counter jumps to any card. Text arrives after its card settles.",
+  "prompt": "Pinned frame; each new card slides up over the last, which scales back, tilts and dims; a row of card names jumps to any card. Text arrives after its card settles.",
   "inspiration": "https://annnimate.com/animations/stacking-cards",
   "brief": "../briefs/stacking-cards.md"
  },
@@ -416,7 +416,7 @@
   "name": "Step wipe",
   "level": "Modern",
   "tools": "ScrollTrigger, SplitText",
-  "prompt": "Tall section where background and centre card clip open together for each product step; title, number and text swap in sync.",
+  "prompt": "Tall section where background and centre card clip open together for each product step; title and text swap in sync.",
   "inspiration": "https://annnimate.com/animations/step-wipe"
  },
  {
@@ -706,10 +706,10 @@
  {
   "category": "Galleries and sliders",
   "id": "flip-filter",
-  "name": "Animated filter grid",
+  "name": "Grid and list switch",
   "level": "Subtle",
   "tools": "Flip",
-  "prompt": "Category filter and grid/list toggle where cards fly to new places instead of jumping.",
+  "prompt": "Switch between grid and list: every card moves to its new place in 0.45 s instead of jumping. For filtering use the fade, swap and rise of effects/fx/filter-swap (MO-29), never flying cards.",
   "inspiration": "https://annnimate.com/animations/flip-filter"
  },
  {

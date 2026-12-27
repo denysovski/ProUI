@@ -6,7 +6,7 @@ skip a whole round when it does not apply (no effects round for an effect level 
 `proui/DECISIONS.md` under Intake; later stages read them from there.
 
 Six rounds. Rounds 1, 2, 3 and 6 are always asked; rounds 4 and 5 only when they apply. The intake is the
-only place ProUI asks many questions at once; after it, it asks only at the four checkpoints.
+only place ProUI asks many questions at once; after it, it asks only where a step says the person chooses or agrees.
 
 ## Round 1: the kind of site
 
@@ -136,7 +136,7 @@ service area (Google Business Profile, `SEO-32`).
 - Numbers (users, orders, years)
 - Press or awards
 - Nothing yet
-  Proof sections are built only from what is real (`PS-23`).
+  Proof sections are built only from what is real (`CP-14`).
 
 **How much persuasion is welcome?**
 - Calm: facts and proof only
@@ -162,7 +162,7 @@ service area (Google Business Profile, `SEO-32`).
 
 **Is this a prototype or a product?**
 - A prototype to show an idea: fast, the rules still apply, the cleanup is light
-- A product that goes live: the full passes, tests where the risk is (`CQ-07`)
+- A product that goes live: every checking step, tests where the risk is (`CQ-07`)
 - Already live, we are improving it: surgical changes only (`CQ-05`)
 
 **What matters most?** (pick up to two)

@@ -18,7 +18,7 @@
 
 ## Written for ProUI
 
-- [fx/](fx/README.md): 52 small effects in plain HTML, CSS and JavaScript, no library, with demo pages: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more
+- [fx/](fx/README.md): 72 small effects and app navigations in plain HTML, CSS and JavaScript, no library, each with [a prompt](fx/PROMPTS.md) and a demo: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more
 - [briefs/](briefs/README.md): 63 detailed build briefs with prompts, from page transitions and morphing UI to fluid heroes, particle morphs, liquid glass and chrome logos
 
 ## Catalogues
@@ -39,7 +39,7 @@ Each catalogue is generated from its `.json` file by `scripts/build-effects.mjs`
 - **Feel and level**: Source: [kits.md](kits.md) · Result: one kit and an effect budget
 - **Direction**: Source: [presets.md](presets.md) · Result: a preset inside that kit
 - **Sections**: Source: [../blueprints/sections.md](../blueprints/sections.md) · Result: one component per section, within the budget
-- **Checkpoint**: Result: you see the picks with links and approve
+- **Before building**: Result: you see the picks with links and approve
 - **Build**: Source: [install.md](install.md) · Result: installed from the registry, restyled to the project's tokens, checked against `EF`
 
 ## The short version

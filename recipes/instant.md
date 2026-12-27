@@ -17,7 +17,7 @@ The press shows in the same frame as the touch; the release eases back. `touch-a
 double-tap zoom delay on phones. For long lists, use [`effects/fx/press`](../effects/fx/press/) which sets the state on
 `pointerdown` instead of waiting for `:active`.
 
-## 2. Optimistic action with rollback (`IN-05`, `IN-16`, `IN-23`)
+## 2. Optimistic action with rollback (`IN-05`, `ST-17`, `IN-23`)
 
 ```js
 // Show the result now, send in the background, roll back with a message if it fails.
@@ -139,4 +139,4 @@ async function submitting(button, work) {
 }
 ```
 
-The button keeps its width while the label changes (`min-width` or a fixed grid cell), so nothing jumps (`IN-21`).
+The button keeps its width while the label changes (`min-width` or a fixed grid cell), so nothing jumps (`LY-17`).

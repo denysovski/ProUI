@@ -5,7 +5,7 @@
 **Check the contrast before anyone falls in love with a palette.** A colour scheme that looks calm on a mood board
 often fails the moment real text sits on it: grey secondary text on an off-white page, a brand red used for links,
 white text on a mid-tone button, thin type on a dark background. Fixing it later means repainting a finished site.
-This check runs in the workflow *before* the type and colour checkpoint, so the user only ever chooses between
+This check runs in the workflow *before* the system step shows anything, so the user only ever chooses between
 palettes that already work (`CL-09`, `AX-05`).
 
 ## The order
@@ -22,7 +22,7 @@ palettes that already work (`CL-09`, `AX-05`).
    pair passes; the checker suggests the nearest passing value. Never fix contrast by making text bigger alone, or
    by adding a shadow behind it.
 5. **Write the list into `proui/DECISIONS.md`** with every pair, its ratio and the result, then show only passing
-   palettes at the checkpoint.
+   palettes in that step.
 6. **Check text on images separately.** Measure the text against the lightest and the darkest part of the image
    area it sits on; if either fails, add a scrim or move the text (`IM` rules).
 7. **Check again at the end.** Run the checker on the final CSS and an axe or Lighthouse audit in the browser before

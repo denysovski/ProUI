@@ -5,7 +5,7 @@
 (() => {
   const roundPoly = (pts, r) => pts.map((p, i) => {                       // a polygon with rounded corners (quadratic curves)
     const a = pts[(i - 1 + pts.length) % pts.length], b = pts[(i + 1) % pts.length];
-    const la = Math.hypot(p[0] - a[0], p[1] - a[1]), lb = Math.hypot(b[0] - p[0], b[1] - p[1]), rr = Math.min(r, la / 2, lb / 2);
+    const la = Math.hypot(p[0] - a[0], p[1] - a[1]) || 1, lb = Math.hypot(b[0] - p[0], b[1] - p[1]) || 1, rr = Math.min(r, la / 2, lb / 2);
     const s = [p[0] + (a[0] - p[0]) * rr / la, p[1] + (a[1] - p[1]) * rr / la], e = [p[0] + (b[0] - p[0]) * rr / lb, p[1] + (b[1] - p[1]) * rr / lb];
     return `${i ? 'L' : 'M'}${s[0]},${s[1]} Q${p[0]},${p[1]} ${e[0]},${e[1]}`;
   }).join(' ') + 'Z';

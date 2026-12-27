@@ -7,8 +7,6 @@
 - `proui-cover.png`: the main README, profile and marketplace cover: Host Grotesk only, near-black and quiet greys, the ProUI name and one line on the left, four sites built with ProUI (BONE, BrandIt, HMOTA, CourtSy) as the main element on the right · Source: [src/proui-cover.html](src/proui-cover.html)
 - `proui-logo.svg`, `proui-logo.png`: the logo: "UI" with a blue cursor · Source: drawn as SVG; the PNG is 1024 px
 - `map.jpg`: the "what is inside" board on the main README · Source: [src/covers/build.py](src/covers/build.py)
-- `workflow-v2.jpg`: the workflow diagram · Source: [src/workflow.html](src/workflow.html)
-- `xslop-banner-v3.jpg`: the earlier banner from when the project was called XSlop · Source: [src/banner.html](src/banner.html)
 - `*/cover.jpg` in every folder: the README covers with their wireframe sketches · Source: [src/covers/build.py](src/covers/build.py)
 - `typography/specimens/*.jpg`: the type specimen sheets · Source: [typography/specimens/src](../typography/specimens/src/)
 
@@ -22,7 +20,7 @@ python3 assets/src/covers/build.py <node_modules>
 python3 assets/src/covers/build.py <node_modules> blueprints/cover.jpg
 python3 assets/src/covers/build.py <node_modules> rulebooks
 
-# banner and workflow diagram, with counts read from the repository
+# the main cover, with counts read from the repository
 python3 assets/src/render.py <node_modules>
 ```
 

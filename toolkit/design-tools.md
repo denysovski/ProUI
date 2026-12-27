@@ -13,7 +13,7 @@ where it helps; the user does the export when the tool needs a person at the con
 - **Symbl**: testing how a mark reads at every size and contrast; use before making favicons (`PE-05`).
 - **SVGL** (https://svgl.app): official SVG logos of well-known brands for "works with" rows (real ones only).
 
-## Typography (design-system checkpoint)
+## Typography (system step)
 
 - **UNCUT.wtf** (https://uncut.wtf): 163 free indie fonts (Sans 66, Serif 27, Mono 23, Display 47) for the shortlist step
   of the type choice; licence per font, files from the designers, self-host (`TY-27`, `typography/README.md`).
@@ -27,7 +27,7 @@ where it helps; the user does the export when the tool needs a person at the con
   (`TY-18`, `TY-20`).
 - **FontFreezer**: freezing variable-font settings into static files for smaller loads.
 
-## Colour and gradients (type-and-colour checkpoint)
+## Colour and gradients (system step)
 
 - **OKLCH** (https://oklch.com), **Realtime Colors** (https://www.realtimecolors.com): palettes previewed on a
   real page layout.
@@ -48,7 +48,7 @@ where it helps; the user does the export when the tool needs a person at the con
 - **Spline** (https://spline.design): interactive 3D scenes, already in `TOOLKIT.md`.
 - **Morflax Studio**, **Valessa**: 3D product and device compositions, materials, HDRI lighting, GLB export.
 - **Poly Haven** (https://polyhaven.com): free CC0 HDRIs, textures and models for lighting a three.js scene.
-- **glTF Report** (https://gltf.report): inspecting and compressing GLB files before they ship (`PF-21`).
+- **glTF Report** (https://gltf.report): inspecting and compressing GLB files before they ship (`EF-05`).
 - minitools 3D filter: Sticky (chrome, glass and foil wraps), Liquid Metal, Liquid Orb Editor, Glass, i3Dify.
   Use for one hero object, exported as an optimised image or video, not as a live scene by default.
 
@@ -57,7 +57,7 @@ where it helps; the user does the export when the tool needs a person at the con
 - **Easings editors**, **Springs Studio**: curves and motion tokens to put in `DESIGN.md` (`MO`).
 - **Animista** (https://animista.net): CSS keyframe ideas; adapt timing to `MO` rules before using.
 
-## Mockups and launch (final stage)
+## Mockups and launch (live step)
 
 - **shots.so** (https://shots.so), **Presenta**, **Tokokino**, **Ultramock**, **Sliick**, **mckp.live**: the
   real site's screenshots placed in device frames for the README, case study and OG image (`PE-06`).
@@ -70,4 +70,4 @@ where it helps; the user does the export when the tool needs a person at the con
 - **Squoosh** (https://squoosh.app): compressing and converting images by hand (`PF-01`).
 - **SVGOMG**: optimising SVG.
 - **Triim**: trimming transparent edges from PNG/WebP.
-- **tldraw** (https://tldraw.com): quick wireframes and flow sketches at the outline checkpoint.
+- **tldraw** (https://tldraw.com): quick wireframes and flow sketches in the outline step.

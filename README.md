@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 780 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 660 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -23,14 +23,14 @@ by step, so nothing gets skipped.
 
 **Start here:** [SKILL.md](SKILL.md) · [The chain](workflow/README.md) · [Map](MAP.md) · [Rules](rules/README.md) · [Modern look](references/modern-look.md)
 
-- [`rules/`](rules/README.md): 28 rulebooks, 780 Do and Don't rules with fixed IDs
+- [`rules/`](rules/README.md): 28 rulebooks, 660 Do and Don't rules with fixed IDs
 - [`workflow/`](workflow/README.md): the twelve steps from a wish to a live site, one short page each
 - [`blueprints/`](blueprints/README.md): pages, sections, portfolio, service lists, pricing, contact, footers
 - [`landing/`](landing/README.md): landing anatomy, 19 heroes, 10 page types
 - [`style/`](style/README.md): style keywords such as `MODERN SWISS`
 - [`typography/`](typography/README.md): fonts, pairings, specimens
 - [`colors/`](colors/README.md): palettes as JSON and CSS variables
-- [`effects/`](effects/README.md): levels, kits, 73 plain effects and app navigations, 63 briefs, catalogues
+- [`effects/`](effects/README.md): levels, kits, 72 plain effects and app navigations, 63 briefs, catalogues
 - [`references/`](references/README.md): modern look, buttons, latest pins, templates, guidelines
 - [`inspiration/`](inspiration/README.md): galleries and 25 site studies
 - [`psychology/`](psychology/README.md): honest persuasion
@@ -88,7 +88,7 @@ Buy ProUI on [Agensi](https://agensi.io/skills/proui), install it in your agent 
 ```text
 Build a website for a coffee shop using ProUI.
 ProUI, direction MODERN SWISS: site for a timber house builder.
-Use ProUI, but keep SL-25. Skip PE-10.
+Use ProUI, but keep SL-25. Skip PE-23.
 ProUI critique
 ```
 

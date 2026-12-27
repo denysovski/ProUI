@@ -1,6 +1,6 @@
 // ProUI fx: cover page transitions (wipe, columns, smoke) and title rise. Original ProUI code.
 // <html data-xfx-pt="wipe|columns|smoke"> on every page. Same-origin links only; new tabs, downloads,
-// hashes and modified clicks navigate normally. The cover takes under 900 ms in total (MO-11).
+// hashes and modified clicks navigate normally. The cover takes under 900 ms in total (IN-24).
 (() => {
   const html = document.documentElement, kind = html.dataset.xfxPt, KEY = 'xfx-pt';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;

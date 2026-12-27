@@ -28,7 +28,7 @@ GSAP [motion recipe](../effects/catalog/motion-recipes.md) instead. "Plain" mean
 
 ## Services, product or features
 
-- **show what the visitor gets**: each service or feature with a real visual, what it includes, a price or link · None: plain grid or alternating rows (`SL-09`, `SL-57`) · Subtle: MP `tilt` or `spotlight` on cards, MP `animated-group` for the entrance · Modern: ACE `bento-grid`, `glowing-effect` borders, `card-hover-effect`, `sticky-scroll-reveal` for a feature tour; RB `MagicBento`, `SpotlightCard` · Immersive 3D: ACE `3d-card`, `3d-pin`, RB `DomeGallery`, 21st 3D carousel, for one section only
+- **show what the visitor gets**: each service or feature with a real visual, what it includes, a price or link · None: plain grid or alternating rows (`SL-09`, `SL-73`) · Subtle: MP `tilt` or `spotlight` on cards, MP `animated-group` for the entrance · Modern: ACE `bento-grid`, `glowing-effect` borders, `card-hover-effect`, `sticky-scroll-reveal` for a feature tour; RB `MagicBento`, `SpotlightCard` · Immersive 3D: ACE `3d-card`, `3d-pin`, RB `DomeGallery`, 21st 3D carousel, for one section only
 
 ## How it works
 

@@ -5,7 +5,7 @@
 **Knowing what visitors actually do, without tracking anyone who said no.** A page view says someone arrived. It
 does not say whether they sent the form, called, or read the part about prices. This folder turns "install
 analytics" (`PE-11`) into a measurement plan: the few actions that matter for the business, counted only after
-consent (`PE-10`), split by phone and computer, and checked before launch.
+consent (`PE-23`), split by phone and computer, and checked before launch.
 
 - [PLAN.md](PLAN.md): the questions to ask, picking the tool (GA4, Plausible, Umami, Clarity), the measurement plan template
 - [EVENTS.md](EVENTS.md): the event dictionary: names, parameters, when each fires, which are key events
@@ -39,7 +39,7 @@ checks above.
 
 ## Rules this folder applies
 
-- `PE-10`: cookie banner: Reject as easy as Accept, nothing pre-ticked, scripts only after consent
+- `PE-23`: cookie banner: Reject as easy as Accept, nothing pre-ticked, scripts only after consent
 - `PE-11`: analytics installed, respecting consent
 - `PE-08`: the privacy policy names the tools and what they measure
 - `PF-06`: analytics loads `async`/`defer`, never blocks the first paint

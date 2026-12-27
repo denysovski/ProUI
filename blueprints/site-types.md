@@ -38,7 +38,7 @@ Information-heavy companies need a [fat footer](footer.md) and usually a search 
 ## Product or SaaS
 
 - **Home (landing page)**: the full [landing page](landing-page.md): promise, product, proof, pricing preview, FAQ, final CTA
-- **Product or features**: one page per major capability, with real screenshots or a demo (`SL-45`)
+- **Product or features**: one page per major capability, with real screenshots or a demo (`DC-06`)
 - **Pricing**: tiers, billing toggle, comparison table, FAQ ([pricing.md](pricing.md))
 - **Sign in / Sign up**: in the header, top right
 - **Use cases or solutions**: per role or industry
@@ -53,12 +53,12 @@ Information-heavy companies need a [fat footer](footer.md) and usually a search 
 - **Home**: current collection or bestsellers, categories, shipping and returns promise
 - **Category / listing**: filters, sort, product cards with price and stock
 - **Product detail**: photos, price, variants, add to cart, delivery estimate, reviews, details and care
-- **Cart and checkout**: a cart drawer that sells honestly ([cart.md](cart.md), `PG-24`–`PG-28`), guest checkout first, full price early (`FO-08`, `FO-09`)
+- **Cart and checkout**: a cart drawer that sells honestly ([cart.md](cart.md), `PG-24`–`PG-28`), guest checkout first, full price early (`FO-08`, `CM-09`)
 - **Shipping, returns, payment**: one clear page each, linked from product pages and the footer
 - **Contact and order help**: order status, returns, email or chat
 - **Lookbook**: fashion and lifestyle shops: full-screen, tappable looks with shop the look ([lookbook.md](lookbook.md), `PG-29`, `PG-30`)
 - **About or story**: the maker, the materials
-- **Account**: orders, addresses, only when needed (`FO-15`)
+- **Account**: orders, addresses, only when needed (`FO-08`)
 
 ## Portfolio or creative work
 

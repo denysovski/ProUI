@@ -27,9 +27,12 @@ const books = readdirSync(ROOT)
 const allIds = new Map();
 for (const b of books) {
   if (!/^[A-Z]{2,3}$/.test(b.prefix)) errors.push(`${b.folder}: bad prefix ${b.prefix}`);
+  // numbers run without a gap; a number that is missing among the rules has to say in "merged" which rule took it over
+  const have = new Set([...b.rules.map((r) => r.id), ...Object.keys(b.merged || {})]);
+  for (let i = 1; i <= have.size; i++) { const id = `${b.prefix}-${String(i).padStart(2, '0')}`; if (!have.has(id)) errors.push(`${b.folder}: ${id} is neither a rule nor merged`); }
+  if (have.size !== b.rules.length + Object.keys(b.merged || {}).length) errors.push(`${b.folder}: an id is both a rule and merged, or used twice`);
   b.rules.forEach((r, i) => {
-    const want = `${b.prefix}-${String(i + 1).padStart(2, '0')}`;
-    if (r.id !== want) errors.push(`${b.folder}: expected ${want}, found ${r.id}`);
+    if (i && r.id <= b.rules[i - 1].id) errors.push(`${b.folder}: ${r.id} is out of order`);
     if (!['do', 'dont'].includes(r.kind)) errors.push(`${r.id}: kind must be "do" or "dont"`);
     if (r.level && !['soft', 'hard'].includes(r.level)) errors.push(`${r.id}: level must be "soft" or "hard"`);
     if (!r.title || !r.text) errors.push(`${r.id}: title and text are required`);
@@ -37,6 +40,7 @@ for (const b of books) {
     allIds.set(r.id, r);
   });
 }
+for (const b of books) for (const [old, to] of Object.entries(b.merged || {})) if (!allIds.has(to)) errors.push(`${old} is merged into ${to}, which does not exist`);
 for (const b of books) for (const id of b.related || []) if (!allIds.has(id)) errors.push(`${b.folder}: related ${id} does not exist`);
 
 // every `XX-00` reference in Markdown and JSON text must exist
@@ -48,7 +52,9 @@ function scanRefs(dir) {
     else if (/\.(md|json)$/.test(name)) {
       for (const m of readFileSync(p, 'utf8').matchAll(/`([A-Z]{2,3})-(\d{2})`/g)) {
         const id = `${m[1]}-${m[2]}`;
-        if (books.some((b) => b.prefix === m[1]) && !allIds.has(id)) errors.push(`${p}: reference to missing rule ${id}`);
+        const to = books.find((b) => b.prefix === m[1])?.merged?.[id];
+        if (to && !p.startsWith('rules') && name !== 'CHANGELOG.md') errors.push(`${p}: ${id} was merged, write ${to}`);
+        if (!to && books.some((b) => b.prefix === m[1]) && !allIds.has(id)) errors.push(`${p}: reference to missing rule ${id}`);
       }
     }
   }
@@ -87,6 +93,9 @@ function renderBook(b) {
     out.push('## Related anti-slop rules', '', 'Don\'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this subject.', '',
       ...b.related.map((id) => `- \`${id}\` ${allIds.get(id)?.title || ''}`), '');
   }
+  const merged = Object.entries(b.merged || {});
+  if (merged.length) out.push('## Kept in one place', '', 'These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.', '',
+    ...merged.map(([old, to]) => `- \`${old}\` → \`${to}\` ${allIds.get(to)?.title || ''}`), '');
   if (b.check?.length) out.push('## How to check', '', ...b.check.map((c) => `- ${c}`), '');
   if (b.sources?.length) out.push('## Sources', '', ...b.sources.map((s) => `- [${s.title}](${s.url})`), '');
   out.push('---', '', `Previous: [${prev.name}](../${prev.folder.split('/').pop()}/README.md) · Next: [${next.name}](../${next.folder.split('/').pop()}/README.md)`, '', NOTE, '');
@@ -131,7 +140,8 @@ function renderIndex() {
     '# 3. validate (also runs in CI)',
     'node scripts/build-rulebooks.mjs --check', '```', '');
   out.push('A rule object:', '', '```json', JSON.stringify({ id: 'SEO-30', kind: 'do', title: 'Short title', text: 'One or two sentences: what to do and why.', level: 'soft' }, null, 2), '```', '');
-  out.push('`kind` is `do` or `dont`; `level` is optional (`soft` or `hard`). IDs are never reused or renumbered.', '');
+  out.push('`kind` is `do` or `dont`; `level` is optional (`soft` or `hard`). IDs are never reused or renumbered.', '',
+    'Before adding one, look whether another rulebook already says it (`node scripts/proui.mjs find <word>`). When two rules say the same, one keeps the text and the other number goes to `"merged": { "OLD-01": "NEW-02" }` of its rulebook.', '');
   out.push('---', '', NOTE.replace('`rulebook.json`', 'the `rulebook.json` files'), '');
   return out.join('\n');
 }

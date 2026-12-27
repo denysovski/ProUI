@@ -1,6 +1,6 @@
 # A small job
 
-One component, a fix, a restyle, one section. No questions, no research, no checkpoints.
+One component, a fix, a restyle, one section. No questions, no research, no choices to approve.
 
 **Starts from:** the code around the change. **Leaves behind:** the change, checked.
 

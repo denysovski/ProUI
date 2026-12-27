@@ -3,7 +3,7 @@
 # Clickability
 
 **Clean is not the same as clear.** A page can look tidy and still cost people time, because nothing on it tells
-them what they can press. This page is the reasoning behind `IX-03`, `IX-31` and `IX-32`.
+them what they can press. This page is the reasoning behind `IX-31` and `IX-32`.
 
 ## What the research found
 

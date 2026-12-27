@@ -29,16 +29,13 @@
   "related": [
     "SL-22",
     "SL-23",
-    "SL-24",
+    "SL-62",
     "SL-25",
     "SL-26",
     "SL-27",
     "SL-28",
     "SL-59",
-    "SL-60",
     "SL-61",
-    "SL-62",
-    "SL-63",
     "SL-66"
   ],
   "rules": [
@@ -58,7 +55,7 @@
       "id": "TY-03",
       "kind": "do",
       "title": "At most two families, three only with a reason",
-      "text": "A display face, a text face, and optionally a mono for data (`DC-04`). Every extra family weakens the hierarchy."
+      "text": "A display face, a text face, and optionally a mono for data (`SL-25`). Every extra family weakens the hierarchy."
     },
     {
       "id": "TY-04",
@@ -70,7 +67,7 @@
       "id": "TY-05",
       "kind": "do",
       "title": "A real type scale",
-      "text": "5 to 7 sizes on a ratio: about 1.125–1.2 for product UI, 1.25–1.5 for marketing. Adjacent heading levels differ by at least about 1.25× (`SL-60`). Define them as tokens (`DC-05`); no one-off sizes."
+      "text": "5 to 7 sizes on a ratio: about 1.125–1.2 for product UI, 1.25–1.5 for marketing. Adjacent heading levels differ by at least about 1.25×. Define them as tokens (`DC-05`); no one-off sizes."
     },
     {
       "id": "TY-06",
@@ -100,7 +97,7 @@
       "id": "TY-10",
       "kind": "do",
       "title": "Line length 45–75 characters for body text",
-      "text": "Set `max-width` in `ch` (about `65ch`). Data tables and dense UI can run wider; prose cannot."
+      "text": "Set `max-width` in `ch` (about `65ch`), however wide the screen is. Data tables and dense UI can run wider; prose cannot."
     },
     {
       "id": "TY-11",
@@ -123,20 +120,20 @@
     {
       "id": "TY-14",
       "kind": "dont",
-      "title": "Justified text",
-      "text": "It creates rivers without proper hyphenation. Left-aligned (start aligned) text, centred only for short display lines."
+      "title": "Justified or centred paragraphs",
+      "text": "Justified text creates rivers without proper hyphenation. Centred text is for short display lines; anything longer than two or three lines is start-aligned."
     },
     {
       "id": "TY-15",
       "kind": "dont",
-      "title": "All-caps paragraphs",
-      "text": "Uppercase is for short labels of a few words. See `SL-26`."
+      "title": "All-caps text",
+      "text": "Uppercase is for short labels of a few words (`SL-26`), never for paragraphs or for emphasis inside a sentence; use weight or placement for that."
     },
     {
       "id": "TY-16",
       "kind": "do",
       "title": "Balance and pretty wrapping",
-      "text": "`text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs, no single-word last lines (`DC-16`). Use `text-box: trim-both cap alphabetic` where supported to align text to its box optically."
+      "text": "`text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs, no single word alone on the last line. Use `text-box: trim-both cap alphabetic` where supported to align text to its box optically."
     },
     {
       "id": "TY-17",
@@ -148,7 +145,7 @@
       "id": "TY-18",
       "kind": "do",
       "title": "Numerals by context",
-      "text": "Tabular figures in tables, prices and timers (`DC-18`); proportional or oldstyle figures in running text if the face has them."
+      "text": "Tabular figures (`font-variant-numeric: tabular-nums`) in tables, prices, timers and counters, so digits do not jump; proportional or oldstyle figures in running text if the face has them."
     },
     {
       "id": "TY-19",
@@ -187,12 +184,6 @@
       "text": "Display and decorative faces are for large sizes only. Paragraphs, labels and forms use a text face designed for small sizes."
     },
     {
-      "id": "TY-25",
-      "kind": "dont",
-      "title": "Centred long paragraphs",
-      "text": "Centred text is for short display lines. Anything longer than two or three lines is start-aligned."
-    },
-    {
       "id": "TY-26",
       "kind": "do",
       "title": "Test the pair on a specimen",
@@ -217,5 +208,8 @@
       "title": "Line height that shows the whole font",
       "text": "Give every line enough height for the whole font: ascenders, accents (Á, Č, Ř, Ů) and descenders (g, j, p, q, y). Body and UI text at 1.3 to 1.6. Display headings may go tight (0.85 to 1) only where no box clips them; the moment a box clips the line (a reveal mask, `overflow: hidden`, a fixed height), pad that box by about 0.22 em at the bottom and 0.08 em at the right and pull it back with negative margins, and start the reveal fully below the padding (translateY of 130 % or more), so no sliver shows on the first frame. Test the heading with a word that has a descender and an accent, at every width (`TY-28`)."
     }
-  ]
+  ],
+  "merged": {
+    "TY-25": "TY-14"
+  }
 }

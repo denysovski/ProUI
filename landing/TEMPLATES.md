@@ -19,6 +19,6 @@ Numbers in the order refer to the sections in [ANATOMY.md](ANATOMY.md).
 ## Ask before building
 
 - What is the one action? Every section should move toward it.
-- What proof exists today? Build the proof sections from what is real; leave out what is not (`PS-23`).
+- What proof exists today? Build the proof sections from what is real; leave out what is not (`CP-14`).
 - Who arrives from where? An ad visitor needs the ad's promise in the hero (`CM-11`); a search visitor needs the answer
   to their query (`SEO-33`).

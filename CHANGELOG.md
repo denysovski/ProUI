@@ -1,5 +1,18 @@
 # Changelog
 
+## 7.2.0 (2026-12-27)
+
+Every rule, effect, prompt and guide read again and checked against the others.
+
+- **One rule, one place.** 120 rules that said the same as another one were merged: 660 remain, each with everything its doubles knew. Old numbers still work: `rules PE-10` prints `PE-23`, and every rulebook lists what moved.
+- **Rules no longer contradict each other.** Form labels always stay (`DC-02`, `FO-02`). Steps and pictures are never numbered, also not in our own briefs, sections and gallery (`SL-17`). One number of retries (`ST-17`). Own controls, but no rebuilt behaviour (`CQ-03`, `IX-33`). Page transitions up to 400 ms in an app, 900 ms on a brand site (`IN-24`). No italics as decoration (`SL-23`).
+- **A prompt for everything.** New [effects/fx/PROMPTS.md](effects/fx/PROMPTS.md) with one for each of the 72 effects, one in each of the 17 styles, a common one for the 80 Framer sections.
+- **Section stack and stack scroll are one effect**, for cards and for whole sections.
+- **Fixed:** `BLACK COAL` had lost its heading, `QUIET STUDIO` was missing from the overview, shape stretch broke its outline on phones, wrong rule numbers in several guides, old words from before the chain ("checkpoints", "passes").
+- `F-66` is now contact in three taps, as `FO-19` asks. `MODERN SWISS`, `QUIET STUDIO` and `FRAMER` have effect presets.
+- `rules SL-17` prints a single rule.
+- The check that runs on every push now fails when an effect, brief or style has no prompt, when something is listed twice, when a merged number is used in a guide, or when a quoted count is wrong.
+
 ## 7.1.1 (2026-12-26)
 
 - **The CI template downloads nothing.** `quality.yml` runs the two scanners from the project's own `proui/tools/`. `proui.mjs start` now puts them there together with the other tools.

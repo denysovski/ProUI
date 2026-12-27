@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Colour Rulebook: Colour strategy, roles, OKLCH, contrast and dark mode." width="100%">
 
-[All rulebooks](../README.md) · Prefix `CL` · Design · 24 rules
+[All rulebooks](../README.md) · Prefix `CL` · Design · 21 rules
 
 **Colour strategy, roles, OKLCH, contrast and dark mode.**
 
@@ -10,7 +10,7 @@ Review this page against CL-01 to CL-05.
 Why does CL-01 matter here?
 ```
 
-## Do · 18
+## Do · 16
 
 What a finished, professional site does.
 
@@ -23,23 +23,20 @@ What a finished, professional site does.
 - `CL-07` **A small palette.** About 8–12 tokens for a marketing site, a few more for an app with states. Fewer opacities and fewer shades (`SL-07`).
 - `CL-08` **One meaning per colour.** If the accent means "you can click this", do not use it for decoration or static text. Status colours mean status only.
 - `CL-09` **Contrast table before building.** Check every text/background pair you will use: 4.5:1 for body text, 3:1 for large text (about 24 px, or 19 px bold), icons and control borders, 7:1 for small text when possible. Check both themes and hover/disabled states.
-- `CL-12` **Dark mode is redesigned, not inverted.** Dim, slightly tinted grounds; raised surfaces get lighter, not shadowed; accents usually lose a little chroma and gain lightness; body text is off-white, not pure white. Large white areas in images are softened.
-- `CL-13` **Follow the system setting.** Respect `prefers-color-scheme`; add a manual switch only when people ask for it, and remember their choice. Support `prefers-contrast: more` with stronger borders and text.
-- `CL-14` **Elevation in dark mode is lighter, not darker.** Each raised layer (card, popover, dialog) is a step lighter than the one below.
-- `CL-15` **Accent sparingly.** The primary action, links, the current selection and focus. Not every icon, heading and border (`DC-11`).
+- `CL-12` **Dark mode is redesigned, not inverted.** Dim, slightly tinted grounds; raised surfaces get lighter, not shadowed; accents usually lose a little chroma and gain lightness; body text is off-white, not pure white. Large white areas in images are softened. Each raised layer (card, popover, dialog) is a step lighter than the one below.
+- `CL-13` **Follow the system setting.** Respect `prefers-color-scheme`; add a manual switch only when people ask for it, and remember their choice.
+- `CL-15` **One accent colour, used sparingly.** One accent, for the primary action, links, the current selection and key highlights. Not every icon, heading and border.
 - `CL-16` **Respect culture and context.** Red can mean danger, loss or luck; green can mean gain or not. In charts and finance follow the audience's convention, and label the meaning.
 - `CL-17` **Define state colours once.** Success, warning, danger and info are tokens with a background, border and text variant each, checked for contrast in both themes.
-- `CL-18` **A visible focus colour.** The focus ring has its own token with 3:1 contrast against every surface it can appear on, not the accent at low opacity.
 - `CL-22` **Start from a palette that is proven.** Base the palette on combinations that already work on real, respected sites: a warm off-white or warm near-black ground, ink that is not pure black, and one accent. `inspiration/site-studies/` and `blueprints/colour-schemes.md` list measured palettes. Adapt the hue to the subject; do not invent a scheme from nothing.
 - `CL-24` **No theme flash on load.** Set the colour theme (dark, light or system) in a small blocking script in the `<head>` before the first paint, reading the saved choice and `prefers-color-scheme`, so a refresh never flashes the wrong theme. Mark the root with `color-scheme` so form controls and scrollbars match.
 
-## Don't · 6
+## Don't · 5
 
 What never ships.
 
-- `CL-10` **Colour as the only signal.** Errors, status, chart series and required fields also carry a label, icon, pattern or shape. Check with a colour-blindness simulation.
+- `CL-10` **Colour as the only signal.** Errors, status, chart series and required fields also carry a label, icon, pattern or shape. Check with a colour-blindness simulation. A red and green pair alone is the most common case: add a sign, an icon or a word.
 - `CL-11` **Grey text on coloured backgrounds.** Muted grey on a coloured surface drops contrast; use a tint of the surface colour or white/near-black at a checked ratio.
-- `CL-19` **Red and green as the only difference.** Never rely on a red/green pair alone for good and bad, up and down, or valid and invalid; add a sign, icon or label (`CL-10`).
 - `CL-20` **Several saturated accents in one view.** One saturated accent per view. A second strong colour competes with the primary action.
 - `CL-21` **Pure black text on pure white for long reading.** For long reading, soften the extremes slightly (near-black on off-white) to reduce glare, while keeping contrast well above 7:1.
 - `CL-23` **Garish colour.** Neon on neon, fully saturated backgrounds behind long text, rainbow gradients, more than one loud colour fighting for attention, or a saturated accent on every element. Luxury and trust read as restraint: muted grounds, deep inks and one confident accent used for the main action only.
@@ -50,7 +47,7 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 
 - `SL-01` Purple-to-blue gradients
 - `SL-02` Gradient backgrounds as filler
-- `SL-03` Glowing background orbs
+- `SL-03` Glowing orbs and halos
 - `SL-04` Glassmorphism everywhere
 - `SL-05` Pointless shadows
 - `SL-06` Low-contrast dark mode
@@ -58,9 +55,16 @@ Don'ts from the [Anti-Slop Rulebook](../anti-slop/README.md) that belong to this
 - `SL-08` Dithering and grain as decoration
 - `SL-53` Thin border plus wide soft shadow
 - `SL-54` Dark glow
-- `SL-55` Radial halo or spotlight behind the hero
 - `SL-64` Cream, terracotta and serif
 - `SL-65` Near-black and one neon
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `CL-14` → `CL-12` Dark mode is redesigned, not inverted
+- `CL-18` → `AX-06` Visible focus
+- `CL-19` → `CL-10` Colour as the only signal
 
 ## How to check
 

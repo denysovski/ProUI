@@ -17,7 +17,6 @@ starts from the plain list in HTML, so it reads without JavaScript, on phones an
 <ol class="svc">
   <li class="svc-row">
     <a href="/services/branding">
-      <span class="svc-n">01</span>          <!-- only if the order means something (SL-17) -->
       <h3>Branding</h3>
       <p>Names, logos and the system around them.</p>
       <img src="branding.webp" alt="" width="800" height="600" loading="lazy">
@@ -28,7 +27,7 @@ starts from the plain list in HTML, so it reads without JavaScript, on phones an
 
 - The whole row is one link, with a visible focus style (`IX-01`).
 - Images in the row are decorative (`alt=""`) unless they show something the text does not.
-- Numbers only when they mean something (steps, a real order); never as decoration (`SL-17`).
+- No numbers in front of the names, even when the order is real (`SL-17`); the position says it.
 
 ## The ten patterns
 
@@ -50,7 +49,7 @@ in the display face at 3 to 5 times the body size. **Fits:** agencies with a cle
 ### 4. Stacking rows
 *Seen on OH Architecture.* Each row is sticky and the next one slides over it, so the list becomes a stack of
 cards. **Build:** `position: sticky` with increasing `top` offsets; no JavaScript needed. See
-[section-stack](../effects/fx/section-stack/) and [stacking cards](../effects/briefs/stacking-cards.md).
+[stack-scroll](../effects/fx/stack-scroll/) and [stacking cards](../effects/briefs/stacking-cards.md).
 **Fits:** architecture, interiors, anything with strong photos. **Level:** Subtle.
 
 ### 5. Rows that open vertically with parallax images
@@ -98,7 +97,7 @@ to five thumbnails per row; on hover the strip grows and slides. See
 
 - The plain list works on its own: readable, in order, every row a real link.
 - Hover is a bonus; on touch the same information is visible or one tap away (`IX-06`).
-- One effect per list, and the same ease as the rest of the site (`EF-01`, `MO-13`).
+- One effect per list, and the same ease as the rest of the site (`EF-01`, `DC-05`).
 - Images sized and lazy-loaded below the fold (`PF` rules).
 - Reduced motion: rows simply appear; nothing unfolds, stacks or follows the pointer.
 

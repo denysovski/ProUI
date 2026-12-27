@@ -22,7 +22,7 @@ people upload for others to open.
 **Test it.** Upload a `.html` file renamed to `.jpg`, an SVG, and a 100 MB file to your own site: all three
 rejected with a clear message.
 
-**Rules.** `SEC-11`, `PE-25`
+**Rules.** `SEC-11`
 
 ---
 

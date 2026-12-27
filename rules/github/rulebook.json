@@ -28,7 +28,7 @@
       "id": "GH-01",
       "kind": "do",
       "title": "One repository per site",
-      "text": "Each site has its own repository with a clear name, a description, topics and the live website URL set."
+      "text": "Each site has its own repository with a clear name, a description, topics and the live website URL set. Every change is a commit with a meaningful message (`GH-07`)."
     },
     {
       "id": "GH-02",
@@ -40,7 +40,7 @@
       "id": "GH-03",
       "kind": "do",
       "title": "Ignore what must not be committed",
-      "text": "`.gitignore` for `node_modules`, build output, `.env*` (except `.env.example`), OS and editor files, logs, local caches."
+      "text": "`.gitignore` for `node_modules`, build output, `.env*` (except `.env.example`), OS and editor files, logs, local caches. Large media goes to a CDN or Git LFS."
     },
     {
       "id": "GH-04",
@@ -58,7 +58,7 @@
       "id": "GH-06",
       "kind": "do",
       "title": "`main` is always deployable",
-      "text": "Work happens on short branches (`feat/…`, `fix/…`, `chore/…`), merged by pull request."
+      "text": "Work happens on short branches (`feat/…`, `fix/…`, `chore/…`), merged by pull request. Branches live days, not months."
     },
     {
       "id": "GH-07",
@@ -70,13 +70,13 @@
       "id": "GH-08",
       "kind": "do",
       "title": "Pull requests with a checklist",
-      "text": "Every PR uses the template: what changed, screenshots at mobile and desktop, ProUI passes touched, how it was tested."
+      "text": "Every PR uses the template: what changed, screenshots at mobile and desktop, ProUI steps touched, how it was tested."
     },
     {
       "id": "GH-09",
       "kind": "do",
       "title": "Protected `main`",
-      "text": "Branch protection (or a ruleset): pull request required, CI must pass, no force pushes. For a solo project, at least require CI."
+      "text": "Branch protection (or a ruleset): pull request required, CI must pass, no force pushes. For a solo project, at least require CI. The history of `main` is never rewritten: revert with a new commit."
     },
     {
       "id": "GH-10",
@@ -112,19 +112,13 @@
       "id": "GH-15",
       "kind": "do",
       "title": "Releases",
-      "text": "Tag versions (`v1.0.0`) at launch and at major changes, with release notes generated from the commits."
+      "text": "Tag semantic versions (`v1.0.0`: major.minor.patch) at launch and at major changes, with release notes generated from the commits."
     },
     {
       "id": "GH-16",
       "kind": "do",
       "title": "Issue and PR templates",
       "text": "A bug template (steps, expected, actual, device, screenshot) and a feature template, so feedback after launch arrives in a usable shape."
-    },
-    {
-      "id": "GH-17",
-      "kind": "do",
-      "title": "Semantic versions",
-      "text": "Releases follow semantic versioning (major.minor.patch), so it is clear what a change means."
     },
     {
       "id": "GH-18",
@@ -137,24 +131,12 @@
       "kind": "do",
       "title": "CODEOWNERS on team projects",
       "text": "A `CODEOWNERS` file asks the right people to review changes in their area."
-    },
-    {
-      "id": "GH-20",
-      "kind": "dont",
-      "title": "Force-pushing to main",
-      "text": "Never rewrite the history of `main`. Revert with a new commit instead."
-    },
-    {
-      "id": "GH-21",
-      "kind": "dont",
-      "title": "Committing generated files",
-      "text": "No build output, `node_modules`, caches or large binaries in Git. Large media goes to a CDN or Git LFS."
-    },
-    {
-      "id": "GH-22",
-      "kind": "dont",
-      "title": "Long-lived branches",
-      "text": "Branches live days, not months. Merge small changes often to avoid painful conflicts."
     }
-  ]
+  ],
+  "merged": {
+    "GH-17": "GH-15",
+    "GH-20": "GH-09",
+    "GH-21": "GH-03",
+    "GH-22": "GH-06"
+  }
 }

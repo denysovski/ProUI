@@ -67,6 +67,6 @@ export function Hero() {
 ## 21st.dev download limits
 
 A free 21st.dev account can download two components per day (the counter resets at midnight UTC); more needs
-a paid marketplace membership. So the agent picks 21st.dev components only at the design checkpoint, at most
+a paid marketplace membership. So the agent picks 21st.dev components only in the system step, at most
 the one or two the site really uses, and prefers React Bits (no account, no limit) when both offer a similar
 effect.

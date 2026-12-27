@@ -36,7 +36,7 @@
       "id": "CM-01",
       "kind": "do",
       "title": "The product alone, on plain white",
-      "text": "The first image on a product page is the product by itself on a plain white or very light background, sharp and well lit. 75 % of the 48 leading beauty brands studied open this way. Lifestyle shots, texture close-ups and people come after it."
+      "text": "The first image on a product page is the product by itself on a plain white or very light background, sharp and well lit. 75 % of the 48 leading beauty brands studied open this way. Lifestyle shots, texture close-ups and people come after it. No busy background, sticker, badge or discount burst over it."
     },
     {
       "id": "CM-02",
@@ -48,13 +48,7 @@
       "id": "CM-03",
       "kind": "do",
       "title": "Sell the promise in ads and heroes",
-      "text": "Open on the result the customer wants (glowing skin, a calm inbox, a finished kitchen), not on the problem. 96 % of the studied brands' ads never open on the problem. Show the problem later, if at all, as the \"before\" (`PS-05`)."
-    },
-    {
-      "id": "CM-04",
-      "kind": "do",
-      "title": "Compare to the professional",
-      "text": "Put the product beside what people pay a professional for the same result: the salon, the agency, the mechanic. At a tenth or a twentieth of that price, the product looks small and smart (`PS-04`)."
+      "text": "Open on the result the customer wants (glowing skin, a calm inbox, a finished kitchen), not on the problem. 96 % of the studied brands' ads never open on the problem. Show the problem later, if at all, as the \"before\" (`PS-05`). Openings on wrinkles, failure, debt or shame draw attention and lower trust in a premium brand."
     },
     {
       "id": "CM-05",
@@ -69,12 +63,6 @@
       "text": "The same currency sign, position, separators and tax note on cards, product pages, cart and emails, in the visitor's language (`LO`). Show the total including shipping and tax before the last step (`FO`)."
     },
     {
-      "id": "CM-07",
-      "kind": "do",
-      "title": "The buy button never leaves",
-      "text": "On product pages, the price and the main button stay visible: a sticky bar on phones once the original button scrolls away. One primary action per page (`DC-10`)."
-    },
-    {
       "id": "CM-08",
       "kind": "do",
       "title": "Proof next to the price",
@@ -84,7 +72,7 @@
       "id": "CM-09",
       "kind": "do",
       "title": "Shipping and returns said early",
-      "text": "Delivery cost and time, the free-shipping threshold and the return window appear on the product page, not first in checkout. Surprise costs are the main reason carts are abandoned."
+      "text": "Delivery cost and time, the free-shipping threshold and the return window appear on the product page, and shipping, taxes and fees are added up in the cart, before the payment step. Surprise costs are the main reason carts are abandoned."
     },
     {
       "id": "CM-10",
@@ -97,18 +85,6 @@
       "kind": "do",
       "title": "Ads and landing page say the same thing",
       "text": "The ad's image, promise and offer appear on the first screen it links to. A visitor who has to look for what they clicked leaves."
-    },
-    {
-      "id": "CM-12",
-      "kind": "dont",
-      "title": "Problem-first hooks and fear",
-      "text": "Ads and heroes that open on wrinkles, failure, debt or shame. They draw attention and lower trust in a premium brand."
-    },
-    {
-      "id": "CM-13",
-      "kind": "dont",
-      "title": "Cluttered first product image",
-      "text": "The hero product shot on a busy background, cropped, with stickers, text, badges and discount bursts over it."
     },
     {
       "id": "CM-14",
@@ -124,5 +100,11 @@
       "text": "Fees, shipping or tax first shown on the payment step, pre-ticked add-ons or insurance in the cart.",
       "level": "hard"
     }
-  ]
+  ],
+  "merged": {
+    "CM-04": "PS-04",
+    "CM-07": "PE-03",
+    "CM-12": "CM-03",
+    "CM-13": "CM-01"
+  }
 }

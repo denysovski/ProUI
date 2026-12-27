@@ -1,6 +1,6 @@
 # Stacking cards
 
-> A pinned frame where each new card slides up and covers the previous one, which shrinks back, tilts slightly and sinks away. A small counter shows the position and jumps to any card.
+> A pinned frame where each new card slides up and covers the previous one, which shrinks back, tilts slightly and sinks away. A short row of card names shows the position and jumps to any card.
 
 [Briefs](README.md) · [Motion recipes](../catalog/motion-recipes.md) · [Kits](../kits.md)
 
@@ -8,25 +8,25 @@
 
 ## Structure
 
-A tall section with a sticky stage; an ordered list of cards, each with an image (inside a clipping frame) and a label; a counter.
+A tall section with a sticky stage; an ordered list of cards, each with an image (inside a clipping frame) and a label; a row of card names.
 
 ## Motion
 
 - For each card after the first, scroll moves it from below the frame to its place.
 - At the same time the card underneath scales to about 0.9, rotates a degree or two, darkens, and its frame insets from the edges while its image zooms a little more, so it reads as moving away.
 - Labels do not scrub: each one rises on its own once its card is mostly in place.
-- The counter rolls to the current card; clicking a number scrolls to that card.
+- The name of the current card takes the ink colour; clicking a name scrolls to that card.
 
 ## Options
 
 - scale and tilt of the covered card
 - darken amount
 - label threshold
-- counter on or off
+- row of names on or off
 
 ## Accessibility and reduced motion
 
-- Cards are a list with real headings; the counter buttons have labels ("Go to card 3").
+- Cards are a list with real headings; the names are buttons with `aria-current` on the current one.
 - Reduced motion: a normal vertical list of cards.
 - Provide a skip link past the pinned section.
 

@@ -8,12 +8,12 @@
 
 ## Structure
 
-An SVG path behind a row of steps; each step has a number, a title, a short text and an image.
+An SVG path behind a row of steps; each step has a title, a short text and an image.
 
 ## Motion
 
 - Scroll progress drives the bead along the path (motion path) and the stroke draws from 0 to the bead position.
-- When the bead passes a step, its number rolls in, the title gets the accent colour and its image fades in and stays.
+- When the bead passes a step, the title gets the accent colour and its image fades in and stays.
 - Optional pinning so the whole rail stays on screen while it fills.
 
 ## Options

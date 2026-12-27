@@ -50,13 +50,13 @@
       "id": "CQ-03",
       "kind": "do",
       "title": "Stop at the first rung that holds",
-      "text": "Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform for behaviour (`<dialog>`, `<details>`, form elements, CSS), with visible controls drawn by you (`IX-33`); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code."
+      "text": "Before writing a component, climb the ladder and stop at the first step that solves it: change nothing; use the platform for behaviour (`<dialog>`, `<details>`, form elements, CSS), with visible controls drawn by you (`IX-33`); reuse something already in the project; use the standard library; add one small dependency that is maintained; only then write new code. No date library or scroll library for what the platform or an existing dependency already does."
     },
     {
       "id": "CQ-04",
       "kind": "do",
       "title": "Simplicity first",
-      "text": "The least code that fully solves the task: no abstraction for one use, no option nobody asked for, no \"future-proof\" layer. Three similar lines are better than a premature helper."
+      "text": "The least code that fully solves the task: no abstraction for one use, no option nobody asked for, no \"future-proof\" layer. Three similar lines are better than a premature helper. No config systems, plugin layers or factories for needs that do not exist yet."
     },
     {
       "id": "CQ-05",
@@ -109,18 +109,6 @@
       "level": "hard"
     },
     {
-      "id": "CQ-13",
-      "kind": "dont",
-      "title": "Rebuilding what the platform has",
-      "text": "A 400-line date picker, a custom select, a hand-made modal, a scroll library for smooth scrolling, when the browser or an existing dependency does it."
-    },
-    {
-      "id": "CQ-14",
-      "kind": "dont",
-      "title": "Speculative generality",
-      "text": "Config systems, plugin layers, factories and generic wrappers for needs that do not exist yet."
-    },
-    {
       "id": "CQ-15",
       "kind": "dont",
       "title": "Copy-paste duplication",
@@ -132,5 +120,9 @@
       "title": "Silent catch-alls",
       "text": "`catch {}` that swallows errors, `any` types to quiet the compiler, disabled lint rules without a reason in a comment."
     }
-  ]
+  ],
+  "merged": {
+    "CQ-13": "CQ-03",
+    "CQ-14": "CQ-04"
+  }
 }

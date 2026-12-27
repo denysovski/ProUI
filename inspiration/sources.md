@@ -15,7 +15,7 @@ them. Researched in December 2026 from the sources' own pages.
 - **To make a gradient**: Open: [Gradient Lab](#gradient-lab), the tools in `toolkit/gradients.md` · It gives you: an editor that exports PNG, video or a live embed · Stage: Type and colour
 
 Rule of thumb: whole-site galleries teach rhythm and tone, section libraries teach layout options, motion
-libraries teach timing, background libraries supply material. Never take copy, logos, photos or code (`SL-43`).
+libraries teach timing, background libraries supply material. Never take copy, logos, photos or code (`IM-09`).
 
 ## Details.so
 
@@ -54,7 +54,7 @@ libraries teach timing, background libraries supply material. Never take copy, l
 ## Supahero
 
 - **What it is:** a free curated library of hero sections only.
-- **How to use it:** at the Structure stage, when the first screen is the problem. Compare heroes side by side
+- **How to use it:** in the outline step, when the first screen is the problem. Compare heroes side by side
   for four things: what fills the screen (product, person, type, place), where the headline sits, how many
   words it has, and whether there is one action or two. Then pick a hero pattern from `landing/` that fits
   the content.

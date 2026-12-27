@@ -55,7 +55,7 @@ stepper people do not know how many looks there are or that they can swipe.
 - **Stories progress bars** at the top, one segment per look; the pattern is familiar from Instagram, so no
   one needs to learn it (Jakob's law, `IX-27`).
 - **Tap zones** on the left and right third, swipe as a second way, arrow keys and visible buttons for
-  keyboard and screen readers (`IX-18`). No auto-advance unless the visitor presses play (`IX-21`).
+  keyboard and screen readers (`AX-18`). No auto-advance unless the visitor presses play (`IX-21`).
 - **Close** returns to the grid at the same look.
 
 ## Level 3: shop the look (`PG-30`)
@@ -71,7 +71,7 @@ Shovel Studio built this for the western-wear brand Diamond Cross Ranch, aiming 
 ## Build notes
 
 - **Images:** AVIF or WebP at 1080 × 1920 and 720 × 1280, `sizes="100vw"`, the next look preloaded, the
-  rest lazy (`IM-03`, `PF`). Focal point set so faces are not cropped on desktop (`IM-04`).
+  rest lazy (`PF-01`, `PF`). Focal point set so faces are not cropped on desktop (`IM-04`).
 - **Height:** the story is `100dvh`, never `100vh` (`LY-25`).
 - **State in the URL:** `/lookbook/autumn-26?look=4`, so a look can be shared and the back button closes it.
 - **Accessibility:** the story is a dialog with a title; each look has alt text naming the outfit; the

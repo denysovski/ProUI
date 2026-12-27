@@ -1,6 +1,6 @@
 <img src="cover.jpg" alt="Security Rulebook: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/." width="100%">
 
-[All rulebooks](../README.md) · Prefix `SEC` · Production · 54 rules
+[All rulebooks](../README.md) · Prefix `SEC` · Production · 53 rules
 
 **Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/.**
 
@@ -10,11 +10,11 @@ Review this page against SEC-01 to SEC-05.
 Why does SEC-01 matter here?
 ```
 
-## Do · 41
+## Do · 40
 
 What a finished, professional site does.
 
-- `SEC-01` **HTTPS only.** The site is served only over HTTPS, with HSTS (`Strict-Transport-Security: max-age=31536000; includeSubDomains`) once HTTPS is confirmed working.
+- `SEC-01` **HTTPS only.** The site is served only over HTTPS, with HSTS (`Strict-Transport-Security: max-age=31536000; includeSubDomains`) once HTTPS is confirmed working. Every http address redirects permanently to https.
 - `SEC-02` **Content Security Policy.** A CSP header (or meta tag on static hosting) that allows only the origins the site really uses; no `unsafe-eval`, avoid `unsafe-inline` for scripts (use nonces or hashes).
 - `SEC-03` **Security headers.** `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy` that turns off unused features (camera, microphone, geolocation), and `frame-ancestors 'none'` (or `X-Frame-Options: DENY`) unless embedding is wanted.
 - `SEC-05` **Validate input on the server.** Every form and API endpoint checks type, length and format on the server, not only in the browser.
@@ -23,14 +23,13 @@ What a finished, professional site does.
 - `SEC-08` **Forms protected from abuse.** CSRF protection on state-changing requests, rate limiting, and spam protection that does not punish people (honeypot field, time check, or a privacy-friendly challenge).
 - `SEC-09` **Safe cookies and sessions.** `Secure`, `HttpOnly` and `SameSite=Lax` (or `Strict`) cookies; sessions expire; log-out really ends the session.
 - `SEC-10` **Authentication done properly.** When the site has accounts: use a proven provider or library, hash passwords with a slow algorithm (argon2 or bcrypt), offer two-factor where it matters, and never reveal whether an email is registered.
-- `SEC-11` **Safe uploads.** When the site accepts files: check type and size on the server, rename files, store them outside the web root or in object storage, and never execute them.
+- `SEC-11` **Safe uploads.** User uploads are checked for type and size on the server, renamed, stripped of metadata, stored privately (object storage, outside the web root) and served through expiring links, never executed or rendered as HTML or SVG on the main domain, and deleted when their purpose ends, as the privacy policy says.
 - `SEC-12` **Restricted CORS.** Allow only the origins that need the API; never `*` with credentials.
 - `SEC-13` **Third-party code is pinned and checked.** Exact versions for CDN scripts with Subresource Integrity (`integrity` + `crossorigin`), sandboxed iframes for embeds, as few third-party scripts as possible.
 - `SEC-14` **Dependencies audited.** Run `npm audit` (or the stack's equivalent) and fix high and critical issues; remove unused packages (`PF-07`); keep a lockfile.
 - `SEC-15` **Errors without leaks.** Production error pages and API errors show a friendly message, never stack traces, file paths, queries or versions.
 - `SEC-16` **Safe external links.** `rel="noopener noreferrer"` on links that open in a new tab.
 - `SEC-17` **Collect only what is needed.** Minimal personal data, stored securely, with a retention period and a way to delete it; matches the privacy policy (`PE-08`).
-- `SEC-18` **Security contact.** `/.well-known/security.txt` with a contact address for reporting issues.
 - `SEC-19` **Rate-limit sign-in and forms.** Repeated failed sign-ins, password resets and form posts are slowed down or blocked per IP and account.
 - `SEC-20` **Verify webhooks.** Incoming webhooks (payments, forms) are checked by signature before anything happens.
 - `SEC-21` **Least-privilege keys.** API keys and service accounts have only the rights they need, and are rotated when people leave or keys leak.
@@ -50,8 +49,8 @@ What a finished, professional site does.
 - `SEC-47` **AI tools act with the user's permissions.** <sub>HARD RULE</sub> Tools and actions an AI feature can call (search records, send email, change data) run with the signed-in user's permissions and go through the same server checks as a normal request. The model never chooses whose data to read (`SEC-33`).
 - `SEC-48` **Sensitive data encrypted.** Passwords hashed with a slow algorithm (Argon2id, bcrypt); tokens, health, identity and financial fields encrypted at rest; backups encrypted; everything encrypted in transit (`SEC-01`).
 - `SEC-49` **Audit log for important actions.** Sign-ins, failed sign-ins, role changes, exports, deletions, payments and admin actions are written to a log with who, what and when, without passwords or tokens (`SEC-26`).
-- `SEC-50` **Monitoring and alerts.** Errors, sudden traffic, failed sign-in spikes, provider spend and uptime are watched, and someone gets a message when they cross a limit (`SEC-32`).
-- `SEC-51` **Backups you have restored.** Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan.
+- `SEC-50` **Monitoring and alerts.** Uptime, front-end and server errors, sudden traffic, failed sign-in spikes and provider spend are watched, and a real person gets a message when they cross a limit (`SEC-32`).
+- `SEC-51` **Backups you have restored.** Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan. Content counts too, not only the database.
 - `SEC-52` **Internal dashboards behind sign-in.** Admin panels, analytics, queues, feature flags and database consoles are never on a public URL without authentication, and are not linked or indexed.
 - `SEC-53` **Build logs and CI without secrets.** Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run.
 - `SEC-54` **Pick a test level and run it.** Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data.
@@ -69,10 +68,16 @@ What never ships.
 - `SEC-34` **Secrets in Git, now or ever.** <sub>HARD RULE</sub> `.env*` files are ignored before the first commit, with a `.env.example` of names only; a secret scan runs before commits and in CI. A key that was ever pushed is rotated at the provider first, then removed from the history, because it must be assumed copied (AT-61).
 - `SEC-37` **File paths and shell commands from input.** Never build a file path, an archive entry path or a shell command from user input. Map IDs to stored paths, check that resolved paths stay inside their folder, and call programs with `execFile` and an argument array (AT-04, AT-51).
 - `SEC-38` **Session tokens in localStorage.** <sub>HARD RULE</sub> Never keep session or refresh tokens in `localStorage` or `sessionStorage`: any script on the page, including an XSS or a compromised third-party script, can read them. Use `HttpOnly`, `Secure`, `SameSite` cookies set by the server (`SEC-09`).
-- `SEC-40` **Public storage buckets.** <sub>HARD RULE</sub> Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `PE-25`).
+- `SEC-40` **Public storage buckets.** <sub>HARD RULE</sub> Storage buckets (S3, Supabase Storage, Firebase Storage, R2) are private by default. Only intentionally public assets (product images, the logo) live in a public bucket; user uploads, invoices and exports are served through short-lived signed URLs after an ownership check (`SEC-27`, `SEC-11`).
 - `SEC-41` **Source maps and debug pages in production.** <sub>HARD RULE</sub> Public `.map` files, `/debug`, `/_next/static/*.map`, test routes, GraphQL playgrounds and framework error overlays on the live site. They hand an attacker the code and the internals. Turn them off in the production build and check the deployed URL.
 - `SEC-42` **Public test and staging environments.** Preview, staging and test deployments reachable by anyone and indexed by search engines, often with real data, debug mode and weaker auth. Protect them with a password or the host's access control and `noindex`, and never copy production data into them.
 - `SEC-43` **Default and shared credentials.** <sub>HARD RULE</sub> Admin accounts, database users and dashboards left with the default or a shared password. Change every default before launch, one account per person, two-factor sign-in on every admin and provider account.
+
+## Kept in one place
+
+These numbers said the same as another rule. They still work in prompts and lead to the rule that holds now; check it together with this rulebook.
+
+- `SEC-18` → `PE-24` Security contact and status page
 
 ## How to check
 

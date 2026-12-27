@@ -34,7 +34,6 @@
     "SL-08",
     "SL-53",
     "SL-54",
-    "SL-55",
     "SL-64",
     "SL-65"
   ],
@@ -97,7 +96,7 @@
       "id": "CL-10",
       "kind": "dont",
       "title": "Colour as the only signal",
-      "text": "Errors, status, chart series and required fields also carry a label, icon, pattern or shape. Check with a colour-blindness simulation."
+      "text": "Errors, status, chart series and required fields also carry a label, icon, pattern or shape. Check with a colour-blindness simulation. A red and green pair alone is the most common case: add a sign, an icon or a word."
     },
     {
       "id": "CL-11",
@@ -109,25 +108,19 @@
       "id": "CL-12",
       "kind": "do",
       "title": "Dark mode is redesigned, not inverted",
-      "text": "Dim, slightly tinted grounds; raised surfaces get lighter, not shadowed; accents usually lose a little chroma and gain lightness; body text is off-white, not pure white. Large white areas in images are softened."
+      "text": "Dim, slightly tinted grounds; raised surfaces get lighter, not shadowed; accents usually lose a little chroma and gain lightness; body text is off-white, not pure white. Large white areas in images are softened. Each raised layer (card, popover, dialog) is a step lighter than the one below."
     },
     {
       "id": "CL-13",
       "kind": "do",
       "title": "Follow the system setting",
-      "text": "Respect `prefers-color-scheme`; add a manual switch only when people ask for it, and remember their choice. Support `prefers-contrast: more` with stronger borders and text."
-    },
-    {
-      "id": "CL-14",
-      "kind": "do",
-      "title": "Elevation in dark mode is lighter, not darker",
-      "text": "Each raised layer (card, popover, dialog) is a step lighter than the one below."
+      "text": "Respect `prefers-color-scheme`; add a manual switch only when people ask for it, and remember their choice."
     },
     {
       "id": "CL-15",
       "kind": "do",
-      "title": "Accent sparingly",
-      "text": "The primary action, links, the current selection and focus. Not every icon, heading and border (`DC-11`)."
+      "title": "One accent colour, used sparingly",
+      "text": "One accent, for the primary action, links, the current selection and key highlights. Not every icon, heading and border."
     },
     {
       "id": "CL-16",
@@ -140,18 +133,6 @@
       "kind": "do",
       "title": "Define state colours once",
       "text": "Success, warning, danger and info are tokens with a background, border and text variant each, checked for contrast in both themes."
-    },
-    {
-      "id": "CL-18",
-      "kind": "do",
-      "title": "A visible focus colour",
-      "text": "The focus ring has its own token with 3:1 contrast against every surface it can appear on, not the accent at low opacity."
-    },
-    {
-      "id": "CL-19",
-      "kind": "dont",
-      "title": "Red and green as the only difference",
-      "text": "Never rely on a red/green pair alone for good and bad, up and down, or valid and invalid; add a sign, icon or label (`CL-10`)."
     },
     {
       "id": "CL-20",
@@ -183,5 +164,10 @@
       "title": "No theme flash on load",
       "text": "Set the colour theme (dark, light or system) in a small blocking script in the `<head>` before the first paint, reading the saved choice and `prefers-color-scheme`, so a refresh never flashes the wrong theme. Mark the root with `color-scheme` so form controls and scrollbars match."
     }
-  ]
+  ],
+  "merged": {
+    "CL-14": "CL-12",
+    "CL-18": "AX-06",
+    "CL-19": "CL-10"
+  }
 }

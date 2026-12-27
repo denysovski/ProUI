@@ -44,7 +44,7 @@ Then note what you would take (principle) and what you would not (anything that 
   decoration.
 - **What dark sites that work tend to do:**
   - Near-black backgrounds (not pure #000 everywhere) with 2–3 surface steps for depth.
-  - Off-white text, not pure white, for long reading; muted text still passes contrast (see ProUI `DC-15`).
+  - Off-white text, not pure white, for long reading; muted text still passes contrast (see ProUI `AX-05`).
   - One saturated accent used rarely: a link colour, a live dot, a button.
   - Product UI or work shown at large size as the main visual, on dark it reads like a gallery wall.
   - Hairline borders (1 px, low-contrast) rather than shadows, which do not show on black.
@@ -117,7 +117,7 @@ Then note what you would take (principle) and what you would not (anything that 
   straight to the real sites, with sections and components taken from them.
 - **Organised by:** industry shelves (Agency, E-commerce, Education, Finance and more), then filters for
   style, visuals, attributes, tags, media type and date. Advanced filters are paid.
-- **Use it for:** the Research stage when you need several real sites of the same industry and style side by
+- **Use it for:** the look step when you need several real sites of the same industry and style side by
   side, for example "e-commerce, editorial, photography-led".
 
 ### Details · details.so
@@ -137,7 +137,7 @@ Then note what you would take (principle) and what you would not (anything that 
   Integrations, Partners), industry (AI, agents, calendar, developer tools, finance, security, legal,
   automation, infrastructure), stack (Next.js, Framer, Webflow) and style (dark mode).
 - **Use it for:** product sites: how real SaaS pages order the hero, proof, features, pricing and the final
-  call to action, how they show the product itself instead of fake dashboards (`SL-20`, `SL-45`), and the
+  call to action, how they show the product itself instead of fake dashboards (`SL-20`, `DC-06`), and the
   inner pages that are easy to forget (customers, integrations, careers, contact).
 - **Watch out for:** the SaaS default look this gallery is full of (`SL-01`, `SL-15`, `SL-09`): collect the
   structure, not the purple gradient.
@@ -148,7 +148,7 @@ Then note what you would take (principle) and what you would not (anything that 
   collections, website types, industries, fonts in use and templates.
 - **Organised by:** 13 section types (Hero, Testimonials, Feature, CTA, Footer, Blog, Navbar, Pricing, Logo,
   FAQs, Team, Contact, Portfolio), then filters for style, layout and elements.
-- **Use it for:** the Structure stage, when one section needs better options than the usual three cards. Pick
+- **Use it for:** the outline step, when one section needs better options than the usual three cards. Pick
   by what the section has to answer (`blueprints/sections.md`), and check its Contact examples against
   `FO-19`.
 
@@ -181,7 +181,7 @@ Then note what you would take (principle) and what you would not (anything that 
 - **Use it for:** one polished micro-interaction (a copy button, an animated checkbox, a text reveal) at the
   Modern effect level, restyled to the brand (`SL-19`).
 - **Watch out for:** shimmer, light rays, gradient text and marquees are on the slop list when used as filler
-  (`SL-28`, `SL-55`, `SL-68`).
+  (`SL-28`, `SL-03`, `SL-68`).
 
 ---
 

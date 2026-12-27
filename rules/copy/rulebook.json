@@ -24,7 +24,6 @@
     "SL-38",
     "SL-39",
     "SL-40",
-    "SL-41",
     "SL-42",
     "SL-43",
     "SL-44",
@@ -41,19 +40,13 @@
       "id": "CP-02",
       "kind": "do",
       "title": "Specific beats clever",
-      "text": "Name the thing, the number, the place and the time: \"Fresh bread from 7:00, Vinohradská 12\" beats \"Crafted with passion\"."
+      "text": "Name the thing, the number, the place and the time: \"Fresh bread from 7:00, Vinohradská 12\" beats \"Crafted with passion\", and \"Invoices sent in 30 seconds\" beats \"Revolutionise your finances\". Headlines first of all."
     },
     {
       "id": "CP-03",
       "kind": "dont",
       "title": "Buzzwords",
       "text": "Avoid \"seamless\", \"unlock\", \"elevate\", \"empower\", \"revolutionise\", \"next-level\", \"cutting-edge\", \"game-changing\", \"supercharge\", \"effortless\", \"delve\", \"leverage\", \"robust\", \"in today's fast-paced world\", and the newer AI tells \"quiet\" (quiet confidence, quietly powerful), \"real\" (real results, real people), \"crafted\" and \"thoughtfully\"."
-    },
-    {
-      "id": "CP-04",
-      "kind": "dont",
-      "title": "Slogan rhythm",
-      "text": "Avoid three-word fragments in a row, rhetorical questions as headings, and \"not X but Y\" contrasts (`SL-38`, `SL-71`)."
     },
     {
       "id": "CP-05",
@@ -71,7 +64,7 @@
       "id": "CP-07",
       "kind": "do",
       "title": "Buttons say what happens",
-      "text": "Verb plus object: \"Book a table\", \"Download the menu\", \"Save changes\". The button keeps the same words as the heading or link that led to it (`SL-41`)."
+      "text": "Verb plus object: \"Book a table\", \"Download the price list\", \"Save changes\", never \"Get started\", \"Learn more\" or \"Submit\". The button keeps the same words as the heading or link that led to it."
     },
     {
       "id": "CP-08",
@@ -89,31 +82,13 @@
       "id": "CP-10",
       "kind": "do",
       "title": "Error messages: what, why, how to fix",
-      "text": "\"This card has expired. Use another card or update the expiry date.\" Never blame the user, never \"Invalid input\", never only a code."
-    },
-    {
-      "id": "CP-11",
-      "kind": "do",
-      "title": "Empty states invite",
-      "text": "Say what will be here and how to start (`ST-01`)."
-    },
-    {
-      "id": "CP-12",
-      "kind": "do",
-      "title": "Confirmations name the result",
-      "text": "\"Order 4821 is placed. We will email you when it ships.\" (`ST-10`)."
-    },
-    {
-      "id": "CP-13",
-      "kind": "do",
-      "title": "Permission and data requests explain why",
-      "text": "Say what you need and what the user gets for it, at the moment you ask (`PL-04`)."
+      "text": "\"This card has expired. Use another card or update the expiry date.\" Never blame the user, never \"Invalid input\", never only a code. No \"Oops!\", \"Uh-oh\" or jokes: people with a problem want the cause and the fix."
     },
     {
       "id": "CP-14",
       "kind": "dont",
       "title": "Invented claims, numbers or customers",
-      "text": "No invented numbers, customers, awards or reviews. Placeholders are marked as placeholders for the client to replace (`SL-42` to `SL-44`).",
+      "text": "No invented numbers, user counts, ratings, customers, client logos, awards or reviews. Placeholders are marked as placeholders for the client to replace (`SL-42` to `SL-44`).",
       "level": "hard"
     },
     {
@@ -141,28 +116,19 @@
       "text": "Gender-neutral wording, no idioms that do not translate, explain necessary jargon once."
     },
     {
-      "id": "CP-19",
-      "kind": "dont",
-      "title": "Cute error messages",
-      "text": "No \"Oops!\", \"Uh-oh\" or jokes in errors. People with a problem want the cause and the fix."
-    },
-    {
       "id": "CP-20",
       "kind": "dont",
       "title": "Exclamation marks everywhere",
       "text": "At most one exclamation mark on a page, saved for real good news."
-    },
-    {
-      "id": "CP-21",
-      "kind": "dont",
-      "title": "All-caps for emphasis",
-      "text": "Do not shout. Use weight or placement for emphasis, never capitals in sentences."
-    },
-    {
-      "id": "CP-22",
-      "kind": "dont",
-      "title": "Placeholder copy in a design",
-      "text": "No lorem ipsum in reviewed designs. Write real or realistic copy; placeholder text hides layout problems."
     }
-  ]
+  ],
+  "merged": {
+    "CP-04": "SL-71",
+    "CP-11": "ST-01",
+    "CP-12": "ST-10",
+    "CP-13": "PL-04",
+    "CP-19": "CP-10",
+    "CP-21": "TY-15",
+    "CP-22": "SL-44"
+  }
 }

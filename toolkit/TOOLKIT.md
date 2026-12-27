@@ -11,7 +11,7 @@ General rules for every resource here:
   slop.
 - **One signature effect per page**, plus quiet supporting motion. Do not stack five showcase effects.
 - **Performance budget** for every visual effect: render only while visible, respect
-  `prefers-reduced-motion`, give weak devices a static fallback (`PF-21`).
+  `prefers-reduced-motion`, give weak devices a static fallback (`EF-05`).
 
 ---
 
@@ -188,7 +188,7 @@ General rules for every resource here:
 - **Erode**: Style: sturdy serif · Good for: headlines and reading
 
 - **Pairing rule:** one characterful display face over one neutral body face, at most two families plus a
-  mono for data (`DC-04`). Avoid the default "AI serif" look (`SL-22`).
+  mono for data (`SL-25`). Avoid the default "AI serif" look (`SL-22`).
 
 ---
 

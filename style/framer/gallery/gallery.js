@@ -62,8 +62,13 @@
   // F-22 slider
   $$('[data-f22]').forEach((root) => {
     const s = $$('.slide', root), c = $('[data-count]', root); let i = 0;
-    const go = (d) => { i = (i + d + s.length) % s.length; s.forEach((x, k) => x.classList.toggle('is-on', k === i)); c.textContent = `${i + 1} of ${s.length}`; };
+    const go = (d) => { i = (i + d + s.length) % s.length; s.forEach((x, k) => x.classList.toggle('is-on', k === i)); c.textContent = $('figcaption', s[i]).textContent.replace(/[[\]]/g, '').split(',')[0]; };
     $('[data-prev]', root).onclick = () => go(-1); $('[data-next]', root).onclick = () => go(1); go(0);
+  });
+  // F-66 one question at a time
+  $$('[data-f66]').forEach((root) => {
+    const s = $$('[data-step]', root);
+    s.forEach((x, i) => $$('[data-next]', x).forEach((b) => { b.onclick = () => { x.hidden = true; s[i + 1].hidden = false; ($('input', s[i + 1]) || s[i + 1]).focus?.({ preventScroll: true }); }; }));
   });
   // follow image (F-24, F-45)
   const follow = $('.follow'), fimg = $('img', follow);

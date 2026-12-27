@@ -14,7 +14,7 @@
 - **Build in OKLCH**: keep hue and chroma, step lightness for ramps (50 to 950). Tint neutrals with a little of the brand hue (chroma 0.005 to 0.02) · Rules: `CL-05`, `CL-06`
 - **Keep it small**: one dominant, one secondary, one accent, two or three neutrals, then state colours. Five to seven in total · Rules: `CL-07`
 - **Check contrast**: body text 4.5:1 or more (aim for 7:1), large text and UI parts 3:1, button text on the accent 4.5:1. List them for both themes before building · Rules: `CL-09`
-- **Design the other theme**: dark mode is a new palette: lower chroma, lighter surfaces for elevation, no pure black under pure white · Rules: `CL-12`, `CL-14`
+- **Design the other theme**: dark mode is a new palette: lower chroma, lighter surfaces for elevation, no pure black under pure white · Rules: `CL-12`
 
 ## Reading the feel
 
@@ -90,7 +90,7 @@ else; a saturated field is used once, in the hero, if at all.
 
 - Picking colours before the strategy and the reason (`CL-01`).
 - Several saturated accents in one view (`CL-20`); the accent on large backgrounds.
-- Grey text on coloured backgrounds (`CL-11`); colour as the only signal (`CL-10`, `CL-19`).
+- Grey text on coloured backgrounds (`CL-11`); colour as the only signal (`CL-10`).
 - Demo colours from a component library left in place (`SL-19`, `EF-03`).
 
 ## Tools

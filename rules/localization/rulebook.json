@@ -22,12 +22,6 @@
   "related": [],
   "rules": [
     {
-      "id": "LO-01",
-      "kind": "do",
-      "title": "Correct lang on every page",
-      "text": "`<html lang>` matches the page language, and passages in another language have their own `lang`."
-    },
-    {
       "id": "LO-02",
       "kind": "do",
       "title": "hreflang for language versions",
@@ -81,5 +75,8 @@
       "title": "Sentences built from fragments",
       "text": "Never join translated pieces in code (\"You have \" + n + \" items\"); use full messages with placeholders and plural rules."
     }
-  ]
+  ],
+  "merged": {
+    "LO-01": "AX-02"
+  }
 }

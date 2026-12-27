@@ -42,4 +42,4 @@ Every section answers one of them. A section that cannot be filled with real con
 - **Intake**: the kind of site and the feel · Produces: a sitemap from [site-types.md](site-types.md) and a section order from [landing-page.md](landing-page.md)
 - **Design system**: [colour-schemes.md](colour-schemes.md), [type-pairing.md](type-pairing.md) · Produces: two or three palettes and pairings to choose from
 - **Structure**: [sections.md](sections.md), [service-lists.md](service-lists.md), [portfolio.md](portfolio.md), [pricing.md](pricing.md), [cart.md](cart.md), [lookbook.md](lookbook.md), [contact.md](contact.md), [footer.md](footer.md), [legal-and-trust.md](legal-and-trust.md) · Produces: every page with its sections, content and one component each
-- **Outline checkpoint**: everything above · Produces: you see the plan and approve it before anything is built
+- **The outline step**: everything above · Produces: you see the plan and approve it before anything is built

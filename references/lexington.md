@@ -4,7 +4,7 @@
 
 **Every template on [lexingtonthemes.com](https://lexingtonthemes.com/templates) (Astro and Tailwind v4),
 read page by page in December 2026, reduced to the patterns worth reusing.** Descriptions are ours; nothing is
-copied. When a site type matches, open the template's live demo and study it before the direction checkpoint.
+copied. When a site type matches, open the template's live demo and study it before the look step ends.
 
 ## What makes them good
 

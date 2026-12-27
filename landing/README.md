@@ -23,4 +23,4 @@ down so ProUI can use them without copying any template.
    [CM](../rules/commerce/README.md) rules.
 
 Inspired by studying templates on the Framer and Webflow marketplaces and award sites; no layout, text or asset is
-copied (`SL-19`).
+copied (`IM-09`).

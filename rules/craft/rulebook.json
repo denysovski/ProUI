@@ -25,47 +25,28 @@
     "SL-33",
     "SL-34",
     "SL-49",
-    "SL-50",
     "SL-52",
     "SL-67",
     "SL-70"
   ],
   "rules": [
     {
-      "id": "DC-01",
-      "kind": "do",
-      "title": "Delete filler badges",
-      "text": "Remove any badge, chip or label that does not carry information."
-    },
-    {
       "id": "DC-02",
       "kind": "do",
-      "title": "Drop redundant labels",
-      "text": "No \"Email:\" above a field whose placeholder is already an email. No \"Our Services\" above three service cards. If the content says it, the label does not need to."
-    },
-    {
-      "id": "DC-03",
-      "kind": "do",
-      "title": "Unitalicize random words",
-      "text": "Italics only for titles of works, foreign words or one deliberate emphasis."
-    },
-    {
-      "id": "DC-04",
-      "kind": "do",
-      "title": "Mono only where needed",
-      "text": "Numbers that change or align (prices, timers, tables), codes, IDs."
+      "title": "Drop labels that repeat the content",
+      "text": "No \"Our Services\" above three service cards that say so themselves, no \"Email:\" in front of an address, no text that repeats its heading. Form fields are the exception: they always keep their label (`FO-02`)."
     },
     {
       "id": "DC-05",
       "kind": "do",
       "title": "Use a design system",
-      "text": "Define tokens before building: colour, type scale (about 5–7 sizes), spacing scale (for example 4, 8, 12, 16, 24, 32, 48, 64, 96), radii, shadows, motion durations. Never invent a one-off value."
+      "text": "Define tokens before building: colour, type scale (about 5–7 sizes), spacing scale (for example 4, 8, 12, 16, 24, 32, 48, 64, 96), radii, shadows, motion durations. A one-off value is a missing token or a mistake."
     },
     {
       "id": "DC-06",
       "kind": "do",
       "title": "Show the actual product",
-      "text": "Real screenshots, real photos, real UI. Mockups only of the real thing."
+      "text": "Real screenshots, real photos, a video or a live demo of the real thing, never an abstract illustration in its place."
     },
     {
       "id": "DC-07",
@@ -74,40 +55,16 @@
       "text": "The most important thing on each page is clearly the biggest. Hierarchy is readable at a glance."
     },
     {
-      "id": "DC-08",
-      "kind": "do",
-      "title": "Group with spacing",
-      "text": "Related items sit closer together, groups sit further apart. Spacing does the grouping before any border or background."
-    },
-    {
-      "id": "DC-09",
-      "kind": "do",
-      "title": "Make headlines specific",
-      "text": "\"Invoices sent in 30 seconds\" beats \"Revolutionise your finances\"."
-    },
-    {
       "id": "DC-10",
       "kind": "do",
       "title": "Emphasise the CTA",
       "text": "One primary action per view, visually the strongest element. Secondary actions look secondary."
     },
     {
-      "id": "DC-11",
-      "kind": "do",
-      "title": "One accent colour, used sparingly",
-      "text": "For the primary button, links and key highlights only."
-    },
-    {
       "id": "DC-12",
       "kind": "do",
       "title": "Keep icons consistent",
-      "text": "One set, one stroke width, one size grid, one corner style."
-    },
-    {
-      "id": "DC-13",
-      "kind": "do",
-      "title": "Remove embellishments",
-      "text": "Ornaments, extra gradients and decorative shapes that say nothing go."
+      "text": "One set, one stroke width, one corner style, one size grid (16, 20, 24), each icon balanced by eye against the cap height of the text next to it."
     },
     {
       "id": "DC-14",
@@ -116,34 +73,10 @@
       "text": "A card with 20 px radius and 8 px padding holds children with 12 px radius. Nested corners then look concentric."
     },
     {
-      "id": "DC-15",
-      "kind": "do",
-      "title": "Text contrast",
-      "text": "WCAG AA at least: 4.5:1 for body text, 3:1 for large text and UI parts. Check muted text and dark mode especially."
-    },
-    {
-      "id": "DC-16",
-      "kind": "do",
-      "title": "Wrap headlines properly",
-      "text": "`text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs. No single orphaned word on the last line. Set a sensible max width (about 60–75 characters for body text)."
-    },
-    {
       "id": "DC-17",
       "kind": "do",
       "title": "Align by eye, not by pixels",
       "text": "Optically centre play triangles, arrows and round icons. Nudge icons next to text to sit on the visual centre line."
-    },
-    {
-      "id": "DC-18",
-      "kind": "do",
-      "title": "Tabular numbers",
-      "text": "`font-variant-numeric: tabular-nums` for prices, timers, counters and table columns, so digits do not jump."
-    },
-    {
-      "id": "DC-19",
-      "kind": "do",
-      "title": "Loading states everywhere",
-      "text": "Every action and every data region has a loading state that matches the final layout (`ST-02`)."
     },
     {
       "id": "DC-20",
@@ -158,28 +91,10 @@
       "text": "Corners come from a small radius scale (for example 4, 8, 12, 999). Every card, button and input uses it, and nested corners stay concentric (`DC-14`)."
     },
     {
-      "id": "DC-22",
-      "kind": "do",
-      "title": "Every interactive element looks interactive",
-      "text": "Cards that link have a hover and focus state, a cursor change and a clear target; static cards do not pretend to be clickable."
-    },
-    {
-      "id": "DC-23",
-      "kind": "do",
-      "title": "Optical sizes for icons",
-      "text": "Icons sit on a fixed size grid (16, 20, 24) with one stroke width, and are visually balanced against the cap height of the text next to them."
-    },
-    {
       "id": "DC-24",
       "kind": "dont",
       "title": "Decoration that competes with content",
-      "text": "No ornament, shape or effect draws the eye before the headline, the product or the action. If people remember the decoration first, remove it."
-    },
-    {
-      "id": "DC-25",
-      "kind": "dont",
-      "title": "One-off values",
-      "text": "No spacing, colour, radius, shadow or font size that is not a token. A one-off value is a missing token or a mistake (`DC-05`)."
+      "text": "No ornament, shape or effect draws the eye before the headline, the product or the action. If people remember the decoration first, remove it. Ornaments, extra gradients and shapes that say nothing go as well."
     },
     {
       "id": "DC-26",
@@ -206,5 +121,21 @@
       "title": "Fade the edges of scrolling rows",
       "text": "A horizontally scrolling row (carousel, logo strip, tabs) fades out at the edges with a mask (`mask-image: linear-gradient(90deg, transparent, #000 8% 92%, transparent)`) instead of cutting items off hard or adding gradient overlays that fight the background."
     }
-  ]
+  ],
+  "merged": {
+    "DC-01": "SL-14",
+    "DC-03": "SL-23",
+    "DC-04": "SL-25",
+    "DC-08": "LY-06",
+    "DC-09": "CP-02",
+    "DC-11": "CL-15",
+    "DC-13": "DC-24",
+    "DC-15": "AX-05",
+    "DC-16": "TY-16",
+    "DC-18": "TY-18",
+    "DC-19": "ST-02",
+    "DC-22": "IX-31",
+    "DC-23": "DC-12",
+    "DC-25": "DC-05"
+  }
 }

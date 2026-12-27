@@ -5,8 +5,8 @@ be clear within a few seconds.
 
 ## The first screen must
 
-- say what this is and for whom, in a specific headline (`DC-09`, `CP-02`)
-- show proof only this business has: the product, the place, the work, a real number (`DC-06`, `SL-45`)
+- say what this is and for whom, in a specific headline (`CP-02`)
+- show proof only this business has: the product, the place, the work, a real number (`DC-06`)
 - put the real action in its working form where the category expects it: a booking form, add to cart, a
   search, opening hours and a phone number, not only a "Learn more" link (`PE-02`, `CP-07`)
 

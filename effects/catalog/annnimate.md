@@ -15,7 +15,7 @@
 - Level: **S** subtle, **M** modern, **I** immersive (`effects/levels.md`). Shaders and WebGL are **I**.
 - Every one needs a reduced-motion version and real text in the DOM (`MO`, `AX`).
 - Page transitions on multi-page sites: build them on the View Transitions API with a GSAP or CSS
-  timeline, and keep them under 900 ms in total (`MO-11`).
+  timeline, and keep them under 900 ms in total (`IN-24`).
 
 ## Contents
 
@@ -219,6 +219,6 @@
 ## Ready in plain JavaScript
 
 Several of these ideas are now in [`effects/fx`](../fx/README.md) without GSAP: Section Stack
-(`section-stack`), Word Split Expand (`word-split`), Text Fill Wave (`scroll-fill`), Image Handoff
+(`stack-scroll`), Word Split Expand (`word-split`), Text Fill Wave (`scroll-fill`), Image Handoff
 and Card Expand (`card-expand`), Morphing Pill Menu (`dock-menu`), Hide Header, Focus Text
 (`focus-words`), and the filter idea of Flip Filter (`filter-swap`).

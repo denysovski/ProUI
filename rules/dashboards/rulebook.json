@@ -21,7 +21,7 @@
   ],
   "related": [
     "SL-20",
-    "SL-57"
+    "SL-73"
   ],
   "rules": [
     {
@@ -76,7 +76,7 @@
       "id": "DB-09",
       "kind": "do",
       "title": "Real tables",
-      "text": "Sticky header, sortable columns with a visible sort state, right-aligned tabular numbers (`DC-18`), left-aligned text, row hover, selection with bulk actions, pagination or virtualisation for long lists (`PF-10`)."
+      "text": "Sticky header, sortable columns with a visible sort state, right-aligned tabular numbers (`TY-18`), left-aligned text, row hover, selection with bulk actions, pagination or virtualisation for long lists (`PF-10`)."
     },
     {
       "id": "DB-10",
@@ -85,40 +85,16 @@
       "text": "Filters sit above or beside the data they scope, show what is active, and can be cleared in one action. The URL keeps filter state so views can be shared."
     },
     {
-      "id": "DB-11",
-      "kind": "do",
-      "title": "Skeletons, not spinners in content",
-      "text": "Loading tables and charts show their own shape (`ST-02`)."
-    },
-    {
       "id": "DB-12",
       "kind": "do",
       "title": "Empty states teach",
       "text": "A new account's empty dashboard explains what will appear and offers the first action, with sample data clearly labelled as sample if shown (`ST-01`)."
     },
     {
-      "id": "DB-13",
-      "kind": "do",
-      "title": "Partial failure",
-      "text": "One failed widget shows its own error and retry; the rest of the dashboard keeps working."
-    },
-    {
       "id": "DB-14",
       "kind": "do",
       "title": "Status colours only for status",
       "text": "Red for critical, amber for warning, green for success, blue for information, each with an icon or label. Inactive items are not shown in full-saturation colours."
-    },
-    {
-      "id": "DB-15",
-      "kind": "do",
-      "title": "Fast transitions",
-      "text": "150–250 ms for UI changes, no page-load choreography, no decorative motion (`MO-02`)."
-    },
-    {
-      "id": "DB-16",
-      "kind": "do",
-      "title": "Inline over modal",
-      "text": "Edit in place or in a side panel; keep context. Modals only for short focused tasks (`IX-07`)."
     },
     {
       "id": "DB-17",
@@ -180,5 +156,11 @@
       "title": "Auto-refresh that moves content",
       "text": "Live updates never shift what the user is reading or clicking. Show \"3 new items\" and let people load them."
     }
-  ]
+  ],
+  "merged": {
+    "DB-11": "IN-03",
+    "DB-13": "ST-12",
+    "DB-15": "MO-41",
+    "DB-16": "IX-07"
+  }
 }

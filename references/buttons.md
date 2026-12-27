@@ -45,4 +45,4 @@ from the latest pins, the Lexington templates and the reference designs; the cod
 - Hero: one primary with chip, optionally one text link; under the support sentence, left aligned with it.
 - Cards: the whole card is the link; no button inside unless there are two actions.
 - Phones: primary buttons can be full width at the bottom of a form or a product page (`.block-sm`), and the
-  buy button stays reachable (`CM-07`).
+  buy button stays reachable (`PE-03`).

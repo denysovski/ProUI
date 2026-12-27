@@ -64,7 +64,7 @@ Lighter alternative: analytics that set no cookies and collect no personal data 
 
 ## Accessibility
 
-The European Accessibility Act applies from 28 June 2025 to products and services offered to consumers in the EU, including e-commerce, banking and passenger transport services, also for businesses outside the EU. Microenterprises (fewer than 10 employees and under €2 million turnover) are exempt for services. Designing to EN 301 549 normally meets the requirements, which in practice means WCAG 2.1 AA (`AX`). Publish an accessibility statement with known limitations and a contact (`PE-15`).
+The European Accessibility Act applies from 28 June 2025 to products and services offered to consumers in the EU, including e-commerce, banking and passenger transport services, also for businesses outside the EU. Microenterprises (fewer than 10 employees and under €2 million turnover) are exempt for services. Designing to EN 301 549 normally meets the requirements, which in practice means WCAG 2.1 AA (`AX`). Publish an accessibility statement with known limitations and a contact (`AX-24`).
 
 ## Security contact
 
@@ -87,7 +87,7 @@ Products that people log in to, pay through or integrate with need a public stat
 - **scheduled maintenance**: announced in advance
 - subscribe by email or RSS:
 
-Hosted status tools or a static page updated by the monitoring service both work; the monitoring itself is `PE-19`.
+Hosted status tools or a static page updated by the monitoring service both work; the monitoring itself is `SEC-50`.
 
 ## Footer checklist from the studied sites
 

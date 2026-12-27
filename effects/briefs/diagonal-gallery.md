@@ -8,12 +8,12 @@
 
 ## Structure
 
-A pinned stage with photos, a text block (title, line), a step counter and a total.
+A pinned stage with photos, a text block (title, line), and a hairline that fills with progress.
 
 ## Motion
 
 - On each step: the current photo moves to a small thumbnail top left and fades; the next grows from bottom right into the centre; a new one appears bottom right.
-- Text swaps with a mask rise; the counter rolls to the next number.
+- Text swaps with a mask rise; the hairline grows by one step.
 - Scroll snaps to steps.
 
 ## Options

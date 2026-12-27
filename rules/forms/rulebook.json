@@ -23,10 +23,7 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete"
     }
   ],
-  "related": [
-    "SL-47",
-    "SL-48"
-  ],
+  "related": [],
   "rules": [
     {
       "id": "FO-01",
@@ -37,8 +34,8 @@
     {
       "id": "FO-02",
       "kind": "do",
-      "title": "Labels above fields",
-      "text": "Every field has a visible label above it, always visible while typing (`IX-11`)."
+      "title": "A label above every field, always visible",
+      "text": "Every field has a visible label above it that stays while the person types. A placeholder is an example, never the label: it disappears with the first letter and is too pale to read."
     },
     {
       "id": "FO-03",
@@ -50,13 +47,7 @@
       "id": "FO-04",
       "kind": "do",
       "title": "Autocomplete and the right keyboard",
-      "text": "`autocomplete` tokens (name, email, tel, street-address, postal-code, cc-number) and `inputmode` on every field, so browsers fill them in and phones show the right keyboard."
-    },
-    {
-      "id": "FO-05",
-      "kind": "do",
-      "title": "Validate after leaving the field",
-      "text": "Check a field when the user leaves it and on submit, not on every keystroke. Show success quietly and errors next to the field."
+      "text": "`autocomplete` tokens (name, email, tel, street-address, postal-code, cc-number) and `inputmode` on every field, so browsers fill them in and phones show the right keyboard. `type=\"email\"` and `tel` where they fit, `number` only for real numbers. The arrows, calendar and colour picker are your own (`IX-33`)."
     },
     {
       "id": "FO-06",
@@ -67,20 +58,14 @@
     {
       "id": "FO-07",
       "kind": "do",
-      "title": "Keep everything on error",
-      "text": "A failed submit keeps every value, including payment fields where allowed (`IX-14`)."
+      "title": "Nothing typed is ever cleared",
+      "text": "A failed submit, a timeout or a sign-out keeps every value, including payment fields where allowed (`ST-08`, `IN-08`). No Reset button."
     },
     {
       "id": "FO-08",
       "kind": "do",
       "title": "Guest checkout first",
-      "text": "Shops let people buy as a guest as the most prominent option and offer an account after the order."
-    },
-    {
-      "id": "FO-09",
-      "kind": "do",
-      "title": "Full price early",
-      "text": "Shipping, taxes and fees are visible in the cart, before the payment step."
+      "text": "Shops let people buy as a guest as the most prominent option and offer an account after the order. Never require an account to buy, book or download something."
     },
     {
       "id": "FO-10",
@@ -101,22 +86,10 @@
       "text": "Offer address autocomplete or postcode lookup, with manual entry always possible."
     },
     {
-      "id": "FO-13",
-      "kind": "dont",
-      "title": "Placeholder as the label",
-      "text": "Never use placeholder text as the only label. It disappears while typing and has poor contrast."
-    },
-    {
       "id": "FO-14",
       "kind": "dont",
       "title": "Asking for what is not needed",
-      "text": "No title, gender, birth date, company or phone unless the task truly needs it now (`SL-47`)."
-    },
-    {
-      "id": "FO-15",
-      "kind": "dont",
-      "title": "Forced account creation",
-      "text": "Never require an account to buy, book or download something."
+      "text": "No title, gender, birth date, company, job title, budget or phone unless the task truly needs it now. Show the value first."
     },
     {
       "id": "FO-16",
@@ -131,24 +104,19 @@
       "text": "No puzzle for every visitor. Use invisible protection (honeypot, time check, rate limits) and show a challenge only on suspicious traffic (`SEC-08`)."
     },
     {
-      "id": "FO-18",
-      "kind": "dont",
-      "title": "Clearing the form or resetting it",
-      "text": "No \"Reset\" button, and never clear fields after an error or a session timeout."
-    },
-    {
       "id": "FO-19",
       "kind": "do",
       "title": "No contact form, one question at a time",
       "text": "The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap (\"What do you need help with?\", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [blueprints/conversational-contact.md](../../blueprints/conversational-contact.md).",
       "level": "hard"
-    },
-    {
-      "id": "FO-20",
-      "kind": "do",
-      "title": "Lock the button while it sends",
-      "text": "A submit button is disabled while its request runs and its label says so (\"Sending…\", \"Paying…\"), so a double click or an impatient second tap cannot send it twice. The server is protected too (`SEC-31`). The button unlocks with a clear result or an error. Inputs live in a real `<form>` with `onSubmit`, so Enter submits.",
-      "level": "hard"
     }
-  ]
+  ],
+  "merged": {
+    "FO-05": "ST-09",
+    "FO-09": "CM-09",
+    "FO-13": "FO-02",
+    "FO-15": "FO-08",
+    "FO-18": "FO-07",
+    "FO-20": "IN-23"
+  }
 }

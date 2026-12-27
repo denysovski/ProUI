@@ -58,12 +58,6 @@
       "text": "Sites with more than a few dozen pages or products have a search field that is visible, forgiving and fast."
     },
     {
-      "id": "NV-07",
-      "kind": "do",
-      "title": "A footer that works",
-      "text": "The footer repeats key links: contact, opening hours or support, legal pages, social profiles, a short sitemap."
-    },
-    {
       "id": "NV-08",
       "kind": "do",
       "title": "Accessible mobile menu",
@@ -125,5 +119,8 @@
       "title": "App navigation with one idea of its own",
       "text": "The bottom bar of an app stays where people expect it (`PS-28`), and gets one considered behaviour instead of the default grey row: it shrinks on scroll, floats as a pill, grows into a menu, lets you swipe between tabs, has icons that answer the tap, puts search by the thumb, pushes the screen aside for a drawer, offers shortcuts on a long press, shrinks a big title into the top bar, or goes back with a swipe from anywhere. Pick one, two at most. Every gesture also has a button. Code for all ten: `effects/fx/app-nav/`."
     }
-  ]
+  ],
+  "merged": {
+    "NV-07": "PG-23"
+  }
 }

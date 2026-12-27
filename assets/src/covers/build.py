@@ -20,11 +20,11 @@ def _count_rules():
         if os.path.exists(j): books += 1; rules += len(json.load(open(j))['rules'])
     return books, rules
 N_BOOKS, N_RULES = _count_rules()
-N_FX = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path.isdir(os.path.join(ROOT, 'effects', 'fx', d)))
+N_FX = sum(1 for d in os.listdir(os.path.join(ROOT, 'effects', 'fx')) if os.path.isdir(os.path.join(ROOT, 'effects', 'fx', d))) + 9  # app-nav holds ten
 N_BRIEFS = sum(1 for f in os.listdir(os.path.join(ROOT, 'effects', 'briefs')) if f.endswith('.md') and f != 'README.md')
-N_STUDIES = sum(1 for l in open(os.path.join(ROOT, 'inspiration', 'site-studies', 'README.md')) if l.startswith('| ['))
+N_STUDIES = 25  # inspiration/site-studies/README.md
 N_COMMANDS = sum(1 for f in os.listdir(os.path.join(ROOT, 'commands')) if f.endswith('.md') and f != 'README.md')
-N_STYLES = sum(1 for l in open(os.path.join(ROOT, 'style', 'STYLES.md')).read().split('## Modifiers')[0].splitlines() if l.startswith('| `'))
+N_STYLES = sum(1 for l in open(os.path.join(ROOT, 'style', 'STYLES.md')).read().split('## Modifiers')[0].splitlines() if l.startswith('- `'))
 N_PASSES = sum(1 for f in os.listdir(os.path.join(ROOT, 'workflow')) if f[:2].isdigit())
 
 def ff(name, path, weight='400', extra=''):
@@ -103,15 +103,15 @@ def sk_blueprints():
     return s + cursor(300, 150)
 
 def sk_workflow():
-    stages = [('Intake', 0), ('Brief', 0), ('Research', 0), ('Direction', 1), ('Type and colour', 1), ('Structure', 1), ('First screen', 1), ('Build', 0), ('Passes', 0), ('Ship', 0)]
+    stages = [('Ask', 0), ('Look', 1), ('System', 1), ('Outline', 1), ('First screen', 1), ('Build', 0), ('Eyes', 0), ('Words', 0), ('Hands', 0), ('Ready', 0), ('Last look', 0), ('Live', 0)]
     s = '<div class="a" style="left:60px;top:44px;width:2px;height:330px;background:rgba(255,255,255,.12)"></div>'
     for i, (n, cp) in enumerate(stages):
-        y = 30 + i * 34
+        y = 24 + i * 30
         mark = f'<span style="width:14px;height:14px;transform:rotate(45deg);background:{"#3b6dff" if cp else "#1b2030"};border:1.5px solid {"#7da0ff" if cp else "rgba(255,255,255,.3)"};display:inline-block"></span>'
-        s += f'<div class="a" style="left:54px;top:{y}px;display:flex;align-items:center;gap:18px">{mark}<span style="font-size:16px;color:{"#f4f5f8" if cp else "#aeb4c3"}">{n}</span>{"<span class=mono style=\"font-size:11px;color:#7da0ff;letter-spacing:.06em\">CHECKPOINT</span>" if cp else ""}</div>'
+        s += f'<div class="a" style="left:54px;top:{y}px;display:flex;align-items:center;gap:18px">{mark}<span style="font-size:16px;color:{"#f4f5f8" if cp else "#aeb4c3"}">{n}</span>{"<span class=mono style=\"font-size:11px;color:#7da0ff;letter-spacing:.06em\">YOU DECIDE</span>" if cp else ""}</div>'
     s += box(380, 40, 300, 150)
     s += lbl(400, 58, 'proui/DECISIONS.md') + ln(400, 92, 220) + ln(400, 114, 180, 's') + ln(400, 136, 240, 's') + ln(400, 158, 150, 's')
-    s += box(380, 214, 300, 150) + lbl(400, 232, 'Checkpoint · Direction')
+    s += box(380, 214, 300, 150) + lbl(400, 232, 'Look · you choose')
     for i in range(3): s += box(400 + i * 90, 262, 80, 82, 'border-color:#3b6dff;background:rgba(59,109,255,.12)' if i == 1 else '')
     return s + cursor(510, 318)
 
@@ -189,7 +189,7 @@ def cm(t): return f'<span style="color:#5d6475">{t}</span>'
 def pl(t): return f'<span style="color:#dfe3ec">{t}</span>'
 
 def sk_commands():
-    rows = [('ProUI workflow: portfolio for a ceramics studio', 'run everything, stop at checkpoints'), ('ProUI critique', 'scores, personas, P0–P3 issues'),
+    rows = [('ProUI workflow: portfolio for a ceramics studio', 'the whole chain, you choose on the way'), ('ProUI critique', 'scores, personas, P0–P3 issues'),
             ('ProUI polish', 'refine without redesigning'), ('ProUI effects', 'pick a kit within the budget'), ('ProUI ship', 'SEO, speed, security, deploy'), ('ProUI continue', 'resume from DECISIONS.md')]
     s = ''
     for i, (c, d) in enumerate(rows):
@@ -439,7 +439,7 @@ SKETCH = {
 # (out path, crumb, title, lede, chips, sketch key, frame label)
 COVERS = [
     ('blueprints/cover.jpg', 'blueprints', 'Blueprints', 'How real websites are put together: pages, sections, pricing, contact, footers and legal pages.', ['10 guides', 'Structure', 'Design system'], 'blueprints', 'Landing page · 1440'),
-    ('workflow/cover.jpg', 'workflow', 'Workflow', 'From a short brief to a live site, with six intake rounds and four checkpoints where you decide.', ['6 intake rounds', '4 checkpoints', f'{N_PASSES} steps'], 'workflow', 'Workflow · stages'),
+    ('workflow/cover.jpg', 'workflow', 'Workflow', 'Twelve short steps from a wish to a live site. Each one starts from what the step before left behind.', [f'{N_PASSES} steps', '4 choices are yours', 'proof before next'], 'workflow', 'The chain'),
     ('rules/cover.jpg', 'rules', 'Rulebooks', f'{N_BOOKS} rulebooks of Do and Don\'t rules that keep a site looking designed, not generated.', [f'{N_BOOKS} rulebooks', f'{N_RULES} rules', 'IDs you can switch'], 'rules', 'rules / overview'),
     ('effects/cover.jpg', 'effects', 'Effects library', 'Kits, levels and an effect budget, plus catalogues of ready components and motion recipes.', ['4 levels', '7 kits', '133 recipes'], 'effects', 'Motion · kit and budget'),
     ('effects/fx/cover.jpg', 'effects / fx', 'ProUI fx', f'{N_FX} small effects in plain HTML, CSS and JavaScript, from page transitions to gooey menus. No library.', [f'{N_FX} effects', 'no dependencies', 'reduced motion'], 'fx', 'fx / demo.html'),
