@@ -1,0 +1,7 @@
+/* ProUI fx: ribbed glass. A glowing gradient seen through a sheet of ribbed (reeded) glass.
+   <section class="xfx-ribs" data-xfx-ribs data-colors="#1c0203 #7d0a10 #d92a16 #ff8a1c #ffd043"> … content … </section>
+   Colours go from the field to the core of the glow. Without WebGL, before the script runs and when saving data,
+   this CSS picture stays: a radial glow under fine ribs. */
+.xfx-ribs { position: relative; isolation: isolate; overflow: clip; background: radial-gradient(38% 62% at 42% 46%, var(--r4, #ffd043), var(--r3, #ff8a1c) 28%, var(--r2, #d92a16) 58%, transparent), linear-gradient(90deg, var(--r1, #7d0a10), var(--r2, #d92a16) 55%, var(--r1, #7d0a10)); }
+.xfx-ribs::before { content: ""; position: absolute; inset: 0; z-index: -1; background: repeating-linear-gradient(90deg, rgb(255 255 255 / .07) 0 1px, transparent 1px 11px, rgb(0 0 0 / .1) 22px); }
+.xfx-ribs > canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: 0; transition: opacity .6s; pointer-events: none; } .xfx-ribs.is-on > canvas { opacity: 1; }

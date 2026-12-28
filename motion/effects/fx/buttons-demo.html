@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUI fx: one button, thirty-six reactions</title>
+<link rel="stylesheet" href="button-reactions/button-reactions.css">
+<style>
+  :root { --bg: #f4f5f1; --text: #111413; --accent: #2f62f4; }
+  * { box-sizing: border-box; } body { margin: 0; font: 15px/1.5 "Hanken Grotesk", "Inter", system-ui, sans-serif; background: var(--bg); color: var(--text); overflow-x: clip; }
+  main { max-width: 1180px; margin: auto; padding: clamp(28px, 5vw, 64px) clamp(16px, 4vw, 40px); }
+  h1 { font-size: clamp(34px, 5.4vw, 64px); line-height: 1; letter-spacing: -.045em; margin: 0 0 16px; font-weight: 600; max-width: 14ch; } .lead { max-width: 58ch; margin: 0 0 48px; color: #4c524f; }
+  h2 { font-size: 20px; letter-spacing: -.02em; margin: 52px 0 14px; font-weight: 600; } .g { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr)); border-top: 1px solid #d8dad4; border-left: 1px solid #d8dad4; }
+  .c { display: grid; grid-template-rows: 1fr auto; min-height: 150px; padding: 12px; border-right: 1px solid #d8dad4; border-bottom: 1px solid #d8dad4; } .c > div { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; } .c p { margin: 0; font-size: 13px; color: #4c524f; }
+</style>
+</head>
+<body><main>
+<h1>One button, thirty-six reactions</h1>
+<p class="lead">Hover, press, hold and use the keyboard. Each button does what its name says. Take one reaction for hover and one for each kind of result, not all of them.</p>
+<h2>Answers to a press</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="press">Press</button></div><p>Press down</p></div>
+<div class="c"><div><button class="xb" data-react="ripple">Tap</button></div><p>Ripple</p></div>
+<div class="c"><div><button class="xb" data-react="jelly">Boing</button></div><p>Jelly</p></div>
+<div class="c"><div><button class="xb" data-react="echo">Ping</button></div><p>Echo ring</p></div>
+</div><h2>Follow the pointer</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="magnetic">Pull</button></div><p>Magnetic</p></div>
+<div class="c"><div><button class="xb" data-react="tilt">Tilt</button></div><p>3D tilt</p></div>
+<div class="c"><div><button class="xb" data-react="spotlight">Look</button></div><p>Spotlight</p></div>
+</div><h2>Fill and line on hover</h2><div class="g">
+<div class="c"><div><button class="xb" data-line data-react="sweep">Hover</button></div><p>Fill sweep</p></div>
+<div class="c"><div><button class="xb" data-line data-react="draw">Explore</button></div><p>Border draw</p></div>
+<div class="c"><div><button class="xb" data-react="shine">Go Pro</button></div><p>Shine</p></div>
+<div class="c"><div><button class="xb" data-react="pixel">Start</button></div><p>Pixel fill</p></div>
+<div class="c"><div><button class="xb" data-line data-react="liquid">Fill up</button></div><p>Liquid fill</p></div>
+</div><h2>The label moves</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="roll">Let's go</button></div><p>Text roll</p></div>
+<div class="c"><div><button class="xb" data-line data-react="arrow">Next</button></div><p>Arrow slide</p></div>
+<div class="c"><div><button class="xb" data-react="flip" data-to="€48">Buy</button></div><p>Flip</p></div>
+<div class="c"><div><button class="xb" data-react="peel">Peel</button></div><p>Peel</p></div>
+<div class="c"><div><button class="xb" data-line data-react="tip" data-tip="Ctrl + S" data-keys="Control+S">Save</button></div><p>Tooltip</p></div>
+<div class="c"><div><button class="xb" data-react="gooey">New</button></div><p>Gooey split</p></div>
+</div><h2>Work and its result</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="load" data-demo="1200">Submit</button></div><p>Load to check</p></div>
+<div class="c"><div><button class="xb" data-react="download" data-demo="1800">Get</button></div><p>Download</p></div>
+<div class="c"><div><button class="xb" data-react="hold">Hold</button></div><p>Hold to confirm</p></div>
+<div class="c"><div><button class="xb" data-react="slide">Slide</button></div><p>Slide to unlock</p></div>
+<div class="c"><div><button class="xb" data-line data-react="copied" data-copy="npm i proui">Copy</button></div><p>Copied</p></div>
+<div class="c"><div><button class="xb" data-react="shake" data-error="Wrong code">Log in</button></div><p>Error shake</p></div>
+<div class="c"><div><button class="xb" data-line data-react="cart">Add</button></div><p>Add to cart</p></div>
+<div class="c"><div><button class="xb" data-react="send">Send</button></div><p>Send</p></div>
+<div class="c"><div><button class="xb" data-react="delete">Delete</button></div><p>Delete</p></div>
+</div><h2>Small moments</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="like" data-count="128">Like</button></div><p>Like burst</p></div>
+<div class="c"><div><button class="xb" data-react="bell" data-count="3">Notify</button></div><p>Bell ring</p></div>
+<div class="c"><div><button class="xb" data-react="confetti">Claim</button></div><p>Confetti</p></div>
+<div class="c"><div><button class="xb" data-react="daynight">Dark</button></div><p>Day and night</p></div>
+<div class="c"><div><button class="xb" data-line data-react="play">Play</button></div><p>Play and pause</p></div>
+</div><h2>One button becomes several</h2><div class="g">
+<div class="c"><div><button class="xb" data-react="stepper" data-label="in the cart">Add</button></div><p>Stepper</p></div>
+<div class="c"><div><span class="xb-split"><button class="xb">Share</button><span class="xb-set"><a href="#link" aria-label="Copy link" data-i="copy"></a><a href="#mail" aria-label="Email" data-i="plane"></a><a href="#save" aria-label="Save" data-i="heart"></a></span></span></div><p>Share split</p></div>
+<div class="c"><div><form class="xb-seek" role="search" onsubmit="return false"><button aria-label="Search"></button><input type="search" aria-label="What are you looking for?" placeholder="Boots"></form></div><p>Search expand</p></div>
+<div class="c"><div><span class="xb-react"><button class="xb">React</button><span class="xb-set"><button aria-label="Love" data-i="heart"></button><button aria-label="Agree" data-i="check"></button><button aria-label="More of this" data-i="plus"></button></span></span></div><p>Reactions</p></div>
+</div>
+</main>
+<script src="button-reactions/button-reactions.js"></script>
+<script>
+  // the demo has no server, so these two get something to wait for
+  for (const b of document.querySelectorAll('[data-demo]')) b.addEventListener('xb:run', (e) => e.detail.until(new Promise((done) => { const t0 = performance.now(), ms = +b.dataset.demo; const tick = () => { const p = Math.min(1, (performance.now() - t0) / ms); e.detail.progress(p); p < 1 ? setTimeout(tick, 60) : done(); }; tick(); })));
+  for (const x of document.querySelectorAll('[data-i]')) x.innerHTML = xbIcons[x.dataset.i];
+</script>
+</body></html>
