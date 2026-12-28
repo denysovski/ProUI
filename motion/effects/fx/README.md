@@ -2,7 +2,7 @@
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Seventy-two small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Seventy-five small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 **Every effect has a prompt:** [PROMPTS.md](PROMPTS.md). Copy its line, fill in the place and the content.
 
@@ -21,6 +21,26 @@
 - [Count up](count-up/): numbers count up once in view; final values stay in the HTML, formatted for the page language · Files: CSS + JS · Similar idea in: Skiper `skiper37`
 - [Filter swap](filter-swap/): the only filtering transition (`MO-29`): shown items fade out and drop 14 px, the set swaps after 260 ms, new items rise in 45 ms apart; nothing grows or shuffles · Files: CSS + JS · Similar idea in: machacekdesign.cz portfolio
 - [Petal loader](petal-loader/): intro loader for a heavy first screen (`MO-30`–`MO-32`): six circles around one fill clockwise in the accent, each from the side of the previous one; no outlines, large on desktop, static with reduced motion · Files: CSS + JS · Similar idea in: HMOTA hero
+
+## Shop, buttons and light
+
+Added in December 2026 after three videos and one hero picture. The code is new.
+
+- [Button reactions](button-reactions/): thirty-six answers one button can give, from press and ripple to hold, slide, copied, like, stepper and search. `data-react="sweep"` on a button; buttons that work wait for your promise and shake when it fails. Try them: [buttons-demo.html](buttons-demo.html) (`IX-35`) · Files: CSS + JS · Seen on: builtbyzeroth
+- [Size finder](size-finder/): a drawer over a blurred page: height and weight, a figure that grows with them, shape, fit, one size, "Save my size". The shop then chooses it beforehand and sorts by it. Try it: [shop.html](../../../pages/landing/templates/shop.html) (`CM-16`) · Files: CSS + JS · Seen on: wennyvisual
+- [Ribbed glass](ribbed-glass/): a glowing gradient behind upright glass ribs, drawn live from five colours, a CSS picture without WebGL, PNG on request. Try it: [gradient-studio.html](../../../code/toolkit/gradient-studio.html) (`GR-23`) · Files: CSS + WebGL · Seen on: Pelmatech, lusi.uxui
+
+### The thirty-six buttons
+
+- **Answers to a press:** `press`, `ripple`, `jelly`, `echo`
+- **Follow the pointer:** `magnetic`, `tilt`, `spotlight`
+- **Fill and line on hover:** `sweep`, `draw`, `shine`, `pixel`, `liquid`
+- **The label moves:** `roll`, `arrow`, `flip`, `peel`, `tip`, `gooey`
+- **Work and its result:** `load`, `download`, `hold`, `slide`, `copied`, `shake`, `cart`, `send`, `delete`
+- **Small moments:** `like`, `bell`, `confetti`, `daynight`, `play`
+- **One becomes several:** `stepper`, and the boxes `xb-split`, `xb-seek`, `xb-react`
+
+Which one: a shop takes `sweep` and `cart`, `like`, `stepper`. An app takes `press`, `load`, `copied`, `shake`. A studio takes `roll` or `magnetic` and nothing else. `hold` and `slide` only before something that cannot be undone. `confetti` once in a customer's life, not at every order.
 
 ## Unanim set
 

@@ -10,6 +10,7 @@ down so ProUI can use them without copying any template.
 - [ANATOMY.md](ANATOMY.md): the grid, spacing, type scale and section rhythm of a premium landing page, section by section
 - [HEROES.md](HEROES.md): fourteen hero patterns, when each fits, and the effect or brief that builds it
 - [TEMPLATES.md](TEMPLATES.md): ten landing page types (SaaS, app, AI product, studio, product launch, shop, event, course, local business, waitlist) with section order, effect level and proof
+- [templates/](templates/README.md): six whole pages to start from, moving and responsive: health, software, studio, shop, app, event
 - [COMMERCE.md](COMMERCE.md): what 48 direct-to-consumer brands do on product pages and in ads: the product alone on white, selling the promise, comparing to the professional, whole-number prices
 
 ## How the workflow uses it

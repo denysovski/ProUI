@@ -223,6 +223,31 @@
       "level": "hard",
       "title": "Render 3D on demand",
       "text": "A WebGL scene on a page draws only when something changes: render on demand (`frameloop=\"demand\"` in React Three Fiber) and request a frame from scroll, pointer and running animations. Cap the pixel ratio at 2 (1 is enough below 768 px for heavy scenes), load the 3D code as its own chunk and prefetch it as soon as the page starts. Draw the shadow map by hand (`shadowMap.autoUpdate = false`) while the scene or the light changes, and keep drawing it for about 24 frames after the last change, because parts updated a frame late would otherwise freeze a stale shadow."
+    },
+    {
+      "id": "PF-35",
+      "kind": "do",
+      "title": "Load test before launch",
+      "text": "Before a site with a server goes live, run `node scripts/load-test.mjs` against a copy with real amounts of data, up to three times the busiest hour you expect. 95 % of requests stay under 800 ms and under 1 % fail. Look at the slowest five percent, never at the average. Only your own site, never a stranger's (`code/production/SCALE.md`)."
+    },
+    {
+      "id": "PF-36",
+      "kind": "dont",
+      "level": "hard",
+      "title": "A shared cache with personal answers",
+      "text": "An answer that depends on who is signed in is never stored under a key without that person's id, and never sent with a public `Cache-Control`. Language, currency and role belong in the key too. One forgotten part shows a person somebody else's account."
+    },
+    {
+      "id": "PF-37",
+      "kind": "do",
+      "title": "Slow work goes into a job",
+      "text": "Everything that can take longer than about a second (PDF, import, e-mail, pictures, AI) is saved as a job and answered at once. A worker does it, repeats it with growing pauses, and running twice does no harm. The screen shows waiting, working, ready and failed. A table in the existing database is enough."
+    },
+    {
+      "id": "PF-38",
+      "kind": "do",
+      "title": "Index what you filter and sort by",
+      "text": "Every query that people wait for has an index that starts with the filtered columns and ends with the sorted one, foreign keys included. Check with `explain analyze`: no `Seq Scan` on a table over about 10 000 rows."
     }
   ],
   "merged": {

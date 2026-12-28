@@ -17,6 +17,8 @@ jobs:
           node-version: 22
       - run: node scripts/build-rulebooks.mjs --check
       - run: node scripts/build-effects.mjs --check
+      - run: node scripts/check-links.mjs
+      - run: node --check scripts/load-test.mjs
       - run: node --check scripts/proui-scan.mjs
       - run: node --check scripts/proui-contrast.mjs
       - run: node --check scripts/proui.mjs

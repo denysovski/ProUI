@@ -22,6 +22,7 @@ palette, type, layout, imagery and motion, built from my Pinterest board (`PINS.
 - `FRAMER`: The look of the best Framer and studio sites: one grotesk in two weights, full-bleed photos, springs and layout animations, 80 ready sections. Also triggered by "Framer Motion" or "component page". See [framer/](framer/README.md).
 - `MODERN SWISS`: The current premium look: real photography in inset rounded cards, one giant wordmark interacting with the subject, two-tone statements, glass proof chips, pill buttons with an arrow chip, a strict grid with lots of air. Real estate, architecture, energy, travel, sport, studios. See [look/references/swiss-modern.md](../references/swiss-modern.md).
 - `QUIET STUDIO`: The clean studio look: soft grey canvas, white rounded panels, small text, big calm numbers, real photos. Studios, property, consultancies, services. See [look/references/quiet-components.md](../references/quiet-components.md).
+- `EMBER GLASS`: Feels like: a light behind ribbed glass, deep red, white type · Good for: health, sport, energy, launches
 - `MEGA TYPE`: The headline is the image: one or two words so big they run off the edges. Can be combined with any palette.
 - `LIGHT BEAM`: Dark tech and SaaS where the product sits in a beam or glow of light in the brand colour.
 - `VOID PARTICLES`: Particle and point-cloud typography on black: generative, techy, music or AI brands.
@@ -74,6 +75,21 @@ the components in [look/references/quiet-components.md](../references/quiet-comp
 - **ProUI rules it allows:** small 12 px meta text for labels and captions only; glass only over photos (SL-04)
 - **Avoid:** borders between sections, alternating colour bands, more than one filled button per view, chips on every card, decorative numbers, bold headings
 - **Prompt:** `Use ProUI. Build <site> for <a studio or a service business> in QUIET STUDIO: soft grey canvas, white panels, one grotesk at 400 to 500, light big numbers, captioned photo grid, the black pill as the only filled button. Main action: <action>.`
+
+## EMBER GLASS
+
+Keyword: `EMBER GLASS` or `ember-glass`
+
+One light glowing behind ribbed glass, frosted panels, white type. Hot, bodily, without a stock photo. Studied on
+[Pelmatech](../inspiration/site-studies/pelmatech.md), ready as [health.html](../../pages/landing/templates/health.html).
+
+- **Palette:** field #210204 to #7D0A10, light #CF1F14 to #FF8A1C, core #FFD043 under a tenth of the area, text #FFF4EE, one white button; a calm section in #F8EDE5. Another hue keeps the same order from nearly black to bright
+- **Type:** one grotesk at 400 (Host Grotesk, Neue Montreal), headline 7 to 8 % of the width, tracking −4.5 %; body 17 to 18 px
+- **Layout and imagery:** full-screen hero with an empty middle, frosted bar, a card with real times or data on the right, headline bottom left, button bottom right, five short facts in the last row; below it one light section, then dark again
+- **Motion:** the glow drifts slowly behind the ribs, headline lines rise, the card comes from the right; nothing else moves
+- **ProUI rules it allows:** glass over the picture (SL-04), one signature gradient (GR-02, GR-23)
+- **Avoid:** glow behind paragraphs, a yellow core behind white text, grey glass, neon outlines, more than two glowing sections
+- **Prompt:** `Use ProUI. Build <site> for <a health, sport or energy brand> in EMBER GLASS: a glow behind ribbed glass in <hue>, frosted bar and one frosted card with <real data>, light headline bottom left, one white button, five facts under it, one light section below. Main action: <action>.`
 
 ## BLACK COAL
 

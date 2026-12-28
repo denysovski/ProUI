@@ -4,12 +4,23 @@
 
 The long list, for people and for the rare case when the chain doesn't send you there. Quicker: `node <proui>/scripts/proui.mjs find <word>`.
 
+## The folders
+
+- `workflow/`: what do I do now · `pages/`: what do I build · `look/`: how does it look · `motion/`: what moves · `code/`: does it work with real people · `grow/`: do people find it and trust it · `rules/`: what must hold
+
 ## By need
+
+- **A whole page to start from: health, software, studio, shop, app, event**: `pages/landing/templates/README.md`
+- **Buttons: thirty-six reactions, one for hover and one for each result**: `motion/effects/fx/button-reactions/`, `motion/effects/fx/buttons-demo.html` (`IX-35`)
+- **Clothes shop: find my size, remember it, show first what fits**: `pages/blueprints/size-finder.md`, `motion/effects/fx/size-finder/`, `pages/landing/templates/shop.html` (`CM-16` to `CM-19`)
+- **A web app: which part for which job, and the parts ready**: `pages/blueprints/app-components.md`, `code/recipes/app-kit/`, `look/references/saas-ui.md` (`DB-27` to `DB-29`)
+- **Many users at once: load test, indexes, caching, jobs, more servers**: `code/production/SCALE.md`, `node scripts/load-test.mjs <address>` (`PF-35` to `PF-38`)
+- **A glow behind ribbed glass, the red and amber health look**: `motion/effects/fx/ribbed-glass/`, `code/toolkit/gradient-studio.html`, `look/inspiration/site-studies/pelmatech.md` (`GR-23`)
 
 - **The list of rulebooks and how IDs work**: `rules/README.md`
 - **One rulebook (Do and Don't, how to check, sources)**: `rules/<rulebook>/README.md`
 - **The questions to ask before anything else**: `workflow/templates/workflow/INTAKE.md`
-- **Modern effects, 3D, shaders, animated components**: `motion/effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `motion/effects/fx/` with 72 ready effects in plain HTML, CSS and JS and a prompt for each (`motion/effects/fx/PROMPTS.md`): tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass)
+- **Modern effects, 3D, shaders, animated components**: `motion/effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `motion/effects/fx/` with 75 ready effects in plain HTML, CSS and JS and a prompt for each (`motion/effects/fx/PROMPTS.md`): tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass)
 - **Sitemaps, landing page order, sections, pricing, contact, footers**: `pages/blueprints/`
 - **Landing pages that look like premium templates: anatomy, hero patterns, page types, product pages**: `pages/landing/`
 - **Never making people wait: pressed states, skeletons, optimistic actions, offline queue**: `rules/instant/README.md`, `code/recipes/instant.md`, `motion/effects/fx/press/`, `motion/effects/fx/skeleton/`

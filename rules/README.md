@@ -1,6 +1,6 @@
 # Rules
 
-[Back to ProUI](../README.md) · 28 rulebooks · 660 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 673 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -26,7 +26,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - [Design Craft Rulebook](craft/README.md) `DC`, 15 rules: Small decisions that separate a considered design from a template.
 - [Typography Rulebook](typography/README.md) `TY`, 28 rules: Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly.
 - [Colour Rulebook](color/README.md) `CL`, 21 rules: Colour strategy, roles, OKLCH, contrast and dark mode.
-- [Gradients and Backgrounds Rulebook](gradients/README.md) `GR`, 17 rules: When a gradient or background pattern has a job, and how to make one that looks intentional.
+- [Gradients and Backgrounds Rulebook](gradients/README.md) `GR`, 18 rules: When a gradient or background pattern has a job, and how to make one that looks intentional.
 - [Effects and 3D Rulebook](effects/README.md) `EF`, 21 rules: Modern effects, shaders and 3D from the effects library, used at the level the user chose and without hurting speed or access.
 - [Layout and Spacing Rulebook](layout/README.md) `LY`, 24 rules: Hierarchy, spacing scale, rhythm, grid and adapting to every screen.
 - [Page Structure Rulebook](structure/README.md) `PG`, 29 rules: Which pages a site needs, which sections a landing page has and in what order, and how pricing, contact and footers are built.
@@ -35,7 +35,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 ## Interaction
 
 - [Navigation Rulebook](navigation/README.md) `NV`, 16 rules: Menus, wayfinding, search, footers and URLs that let people find things and know where they are.
-- [Components and Interaction Rulebook](components/README.md) `IX`, 23 rules: Controls, overlays, feedback and behaviour that feel familiar and trustworthy.
+- [Components and Interaction Rulebook](components/README.md) `IX`, 24 rules: Controls, overlays, feedback and behaviour that feel familiar and trustworthy.
 - [Forms and Checkout Rulebook](forms/README.md) `FO`, 14 rules: Forms people can finish: fields, labels, validation, errors and checkout.
 - [States Rulebook](states/README.md) `ST`, 22 rules: Every situation the interface has to handle, not only the happy path.
 - [Instant Feedback Rulebook](instant/README.md) `IN`, 21 rules: Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app.
@@ -45,20 +45,20 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 ## Product
 
-- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 22 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
+- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 25 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
 
 ## Content
 
 - [Copy and UX Writing Rulebook](copy/README.md) `CP`, 15 rules: Words that sound like the business and help people act: headlines, buttons, errors, claims.
 - [Persuasion and Psychology Rulebook](psychology/README.md) `PS`, 26 rules: How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern.
-- [Commerce and Ads Rulebook](commerce/README.md) `CM`, 11 rules: How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them.
+- [Commerce and Ads Rulebook](commerce/README.md) `CM`, 15 rules: How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them.
 - [Localisation Rulebook](localization/README.md) `LO`, 9 rules: Sites in more than one language or market: language, formats, currencies and switching.
 
 ## Production
 
 - [Launch Essentials Rulebook](launch/README.md) `PE`, 23 rules: What every real, launched website has: system pages, legal pages, contact details, monitoring.
 - [SEO Rulebook](seo/README.md) `SEO`, 31 rules: Being found: technical SEO, content signals, structured data and what search engines penalise.
-- [Performance Rulebook](performance/README.md) `PF`, 33 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
+- [Performance Rulebook](performance/README.md) `PF`, 37 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
 - [Security Rulebook](security/README.md) `SEC`, 53 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
 - [Code Quality Rulebook](code/README.md) `CQ`, 14 rules: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines.
 - [GitHub Workflow Rulebook](github/README.md) `GH`, 18 rules: The repository, branches, commits, pull requests, CI, quality gates, deploys and releases.
@@ -100,6 +100,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `PS-27` Manipulating people who are vulnerable
 - `CM-14` Fake reference prices
 - `CM-15` Hidden costs at the last step
+- `CM-19` Judging or collecting bodies
 - `PE-27` Deleting an account deletes the data
 - `PE-28` Cancelling is as easy as signing up
 - `PE-29` Remind before a trial turns into a payment
@@ -108,6 +109,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `PE-34` No finishing with an open step
 - `SEO-36` Spam on other people's sites
 - `PF-34` Render 3D on demand
+- `PF-36` A shared cache with personal answers
 - `SEC-27` Check the owner on every object
 - `SEC-28` Admin routes checked on the server
 - `SEC-29` Allow-list the fields a request may set

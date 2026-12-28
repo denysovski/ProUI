@@ -155,6 +155,24 @@
       "kind": "dont",
       "title": "Auto-refresh that moves content",
       "text": "Live updates never shift what the user is reading or clicking. Show \"3 new items\" and let people load them."
+    },
+    {
+      "id": "DB-27",
+      "kind": "do",
+      "title": "A theme from two seeds",
+      "text": "An app's colours are calculated from one tinted grey and one accent in OKLCH: surfaces, text, lines and hover from the grey (line 10 %, hover 5 %, pressed 8 % of the text colour), fills, focus and states from the accent. Tokens name a job (`--panel`, `--fg-2`), not a colour. See `code/recipes/app-kit/`."
+    },
+    {
+      "id": "DB-28",
+      "kind": "do",
+      "title": "Filters read as a sentence and live in the address",
+      "text": "A filter is a chip of field, operator and value, each its own button. Several values fold into \"2 statuses\". The state is in the URL, so a view can be reloaded, sent and saved."
+    },
+    {
+      "id": "DB-29",
+      "kind": "do",
+      "title": "Undo instead of asking",
+      "text": "What can be undone happens at once and offers Undo for a few seconds. Only what cannot be undone, or hits many things, asks first, with the verb and the number on the button: \"Delete 5\"."
     }
   ],
   "merged": {

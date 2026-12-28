@@ -19,6 +19,7 @@ ProUI workflow, direction BLACK COAL, ACCENT cobalt: portfolio for a photographe
 - `SWISS MINIMAL`: Feels like: strict grid, white space, small precise type · Good for: studios, portfolios, consultancies
 - `MODERN SWISS`: Feels like: photo in an inset card, giant wordmark, two-tone statements, glass proof, pill buttons · Good for: real estate, architecture, energy, travel, sport, studios
 - `QUIET STUDIO`: Feels like: grey canvas, white panels, small text, calm big numbers · Good for: studios, property, services
+- `EMBER GLASS`: Feels like: a light behind ribbed glass, deep red, white type · Good for: health, sport, energy, launches
 - `FRAMER`: Feels like: one grotesk, full-bleed photos, springs, 80 ready sections ([framer/](framer/README.md)) · Good for: studios, launches, "like a Framer template"
 - `MEGA TYPE`: Feels like: the headline is the image · Good for: combines with any palette
 - `LIGHT BEAM`: Feels like: product in a beam of brand-coloured light · Good for: dark tech and SaaS

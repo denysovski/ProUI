@@ -10,6 +10,7 @@
 
 - [apple-hig.md](apple-hig.md): Apple Human Interface Guidelines distilled for the web, mapped to ProUI rules
 - [fluent-2.md](fluent-2.md): Microsoft Fluent 2 distilled: spacing, type ramp, tokens, elevation, motion
+- [saas-ui.md](saas-ui.md): what Saas UI does well: a theme from two seeds, tokens that name a job, quiet buttons, sizes and times
 - [impeccable.md](impeccable.md): what ProUI adopted from Impeccable and what it does differently
 - [opendesign.md](opendesign.md): OpenDesign and the idea of one `DESIGN.md` per brand
 - [critique-rubric.md](critique-rubric.md): heuristics scored 0–4, cognitive load, personas, P0–P3 severity

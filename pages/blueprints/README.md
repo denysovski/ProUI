@@ -24,6 +24,8 @@ Every section answers one of them. A section that cannot be filled with real con
 - [Service and project lists](service-lists.md): ten list patterns that do not look generated: unfolding, stacking, diagonal, sideways, hover reveals, pointer images, more work on hover
 - [Lookbook](lookbook.md): a clothing brand's lookbook in three levels: grid with stepper, full-screen stories with tap zones, shop the look
 - [Cart drawer](cart.md): a shop's cart drawer: layout, free-gift ladder, one-click add-ons, paid extras done legally, what to measure
+- [Size finder](size-finder.md): a clothes shop that asks for the size once, remembers it and shows first what fits, with the shop design around it
+- [Which part for which job](app-components.md): forty parts of a web app, when to take which, sizes and times
 - [Pricing](pricing.md): three named packages for services, tiers and comparison tables for products
 - [Contact](contact.md): contact pages for companies and local businesses: forms, maps, departments
 - [Footers](footer.md): slim, standard or fat, by the amount of information, plus designed footers

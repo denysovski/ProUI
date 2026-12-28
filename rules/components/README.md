@@ -1,6 +1,6 @@
 # Components and Interaction Rulebook
 
-[All rulebooks](../README.md) · Prefix `IX` · Interaction · 23 rules
+[All rulebooks](../README.md) · Prefix `IX` · Interaction · 24 rules
 
 **Controls, overlays, feedback and behaviour that feel familiar and trustworthy.**
 
@@ -10,7 +10,7 @@ Review this page against IX-01 to IX-06.
 Why does IX-01 matter here?
 ```
 
-## Do · 16
+## Do · 17
 
 What a finished, professional site does.
 
@@ -30,6 +30,7 @@ What a finished, professional site does.
 - `IX-29` **Dropdowns stay inside the window and on top.** <sub>HARD RULE</sub> Every dropdown, menu, select list, popover, date picker and tooltip opens fully inside the visible window on every screen size: it flips above or to the other side when there is no room, its width is capped at the window minus 16 px on each side, and a long list scrolls inside the menu (`max-height: calc(100dvh - 32px)`, `overflow-y: auto`) instead of running off the page. It renders on the top layer (popover API or `<dialog>`), or in a portal with a z-index from the shared scale above headers, sticky bars, cards and video, so nothing on the page ever covers it. On phones under 480 px a long menu becomes a bottom sheet. Test every dropdown at 360 px wide, at the bottom and the right edge of the screen, and inside a scrolled container. When something still covers or clips it, fix the cause (a parent with `transform`, `filter`, `opacity` or `overflow: hidden`) by moving it to the top layer, never with z-index 9999.
 - `IX-31` **Make what is clickable look clickable.** The main action is a filled button, links in text are underlined, and the current tab or page is marked by more than colour. Flat, borderless controls make people slower: in Nielsen Norman Group's eyetracking study, pages with weak clickability signifiers took 22% longer to scan. See [look/references/clickability.md](../../look/references/clickability.md). A card that links has a hover and focus state and a clear target; a static card does not pretend to be clickable. Buttons are for actions, links for going somewhere.
 - `IX-34` **Hover lifts, it does not jump.** <sub>HARD RULE</sub> A card or a photo answers the pointer quietly: at most `scale(1.01)` on the card, `transform .3s cubic-bezier(0,0,.5,1)` in and out, with the shadow going from `2px 4px 12px rgba(0,0,0,.08)` to `2px 4px 16px rgba(0,0,0,.16)`; on dark pages the edge gets lighter instead. A photo inside never zooms on its own; a plain photo gets a border that fades in and out. No `scale(1.03)` and more, no 8 px jumps, no tilt on ordinary cards. The curve makes it feel instant: after one frame it is 10 % there, ease-in-out only 0.6 %. Code: `motion/effects/fx/lift/`.
+- `IX-35` **One reaction for hover, one for each result.** A site picks one hover reaction for its main button and keeps it everywhere. Besides that a button answers what really happened: loading, copied, added, sent, failed. A result shows only after it is true, and the button waits for the promise. Thirty-six ready ones: `motion/effects/fx/button-reactions/`.
 
 ## Don't · 7
 

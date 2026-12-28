@@ -1,6 +1,6 @@
 # Gradients and Backgrounds Rulebook
 
-[All rulebooks](../README.md) · Prefix `GR` · Design · 17 rules
+[All rulebooks](../README.md) · Prefix `GR` · Design · 18 rules
 
 **When a gradient or background pattern has a job, and how to make one that looks intentional.**
 
@@ -10,7 +10,7 @@ Review this page against GR-01 to GR-07.
 Why does GR-01 matter here?
 ```
 
-## Do · 16
+## Do · 17
 
 What a finished, professional site does.
 
@@ -30,6 +30,7 @@ What a finished, professional site does.
 - `GR-18` **Mix in OKLCH, no grey middle.** Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`linear-gradient(in oklch, …)`), prefer close hues, add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends.
 - `GR-20` **Animated gradients behave like video.** A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`EF-14`). Slow: one loop of 12–30 s; nothing that pulses.
 - `GR-21` **Art-direct bought backgrounds.** Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`).
+- `GR-23` **A glow goes from dark to vivid to light.** A gradient that should glow has a nearly black field of the same hue, a vivid middle and a small light core, in this order, with the core under a tenth of the area and away from the text. Ribbed glass over it is upright, 20 to 30 px a rib, once per page. Code: `motion/effects/fx/ribbed-glass/`, tool: `code/toolkit/gradient-studio.html`.
 
 ## Don't · 1
 

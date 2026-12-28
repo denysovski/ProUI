@@ -7,6 +7,7 @@ tap on "Pay", a deleted post that someone shared, a provider outage and a codeba
 tried and threw away. This folder covers what happens after the design is done.
 
 - [CONCEPTS.md](CONCEPTS.md): about 90 engineering terms ("who's gonna tell vibe coders about…") sorted into **now**, **grows** and **big**, each with what it means and what to do for a website or small app
+- [SCALE.md](SCALE.md): from one user to many: load test, indexes, caching, background jobs, more servers, in this order and with tested code (`PF-35` to `PF-38`)
 - [BREAK-TESTS.md](BREAK-TESTS.md): nineteen things real people do that a demo never does (back at checkout, emoji names, airplane mode, huge text, Arabic, two phones…), each with what to check and how to fix it (`PE-33`)
 - [REAL-LIFE.md](REAL-LIFE.md): thirteen interruptions (a call at Pay, Face ID that fails, swipe back in a sign-up, an upload in the background, a dead battery…) with what must stay true, how to build it, how to test it, and a draft helper (`ST-22`, HARD RULE)
 - [RESILIENCE.md](RESILIENCE.md): what bad networks do (11 cases) and what deleting breaks (11 cases), with fixes, a fetch helper with timeout and retry, and tests

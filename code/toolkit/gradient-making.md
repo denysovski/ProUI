@@ -58,7 +58,25 @@ sites:
   never to pure white.
 - Vary the mesh per product or feature by swapping the hue and keeping the shape; it reads as a family.
 
-## 4. Texture: grain, dither, halftone
+## 4. Glow behind ribbed glass
+
+The gradient most asked for at the end of 2026: a blurred light seen through a sheet of ribbed glass. After a tutorial by lusi.uxui, checked on [Pelmatech](../../look/inspiration/site-studies/pelmatech.md). By hand, in Figma:
+
+1. A frame in a very dark shade of the hue (`#2b1000` for orange).
+2. A thick pencil squiggle, stroke about 100, round ends, in the vivid colour (`#ff4b00`).
+3. Three copies, each a little higher and lighter (`#fd773c`, then towards yellow). **The order dark, vivid, light is what makes it glow.**
+4. Select all, layer blur, until no edge is left.
+5. A rectangle over everything, light grey at 20 %, with a glass effect: refraction 100, depth 100, frost 4.
+6. Pattern refraction on it: lenticular, strength 50, softness 0, a little dispersion (4 %), angle 0° for upright ribs.
+
+**On the web it is ready:** [ribbed-glass](../../motion/effects/fx/ribbed-glass/) draws it live from five colours, field first, core last. [gradient-studio.html](gradient-studio.html) is the same with sliders: move the glow, take a PNG in the size of a post, a slide or a share picture, or copy the HTML.
+
+- **The core is under a tenth of the area** and away from the headline. Text sits on the dark side, with the field's own colour rising from below (`GR-09`).
+- **Ribs 20 to 30 px wide.** Thinner flickers when it moves, wider looks like a blind. On phones they keep their width, so there are fewer.
+- **One per page,** twice at most when the end repeats the beginning. Never behind paragraphs.
+- Other materials with the same five colours: no ribs and more blur for silk, `data-lens="0"` for a plain glow, ribs of 60 px for a folded curtain.
+
+## 5. Texture: grain, dither, halftone
 
 - **Grain** makes a flat wash feel printed and hides banding. Keep it fine: about 2–4 % opacity at 1×
   (`GR-08`). Add it as a tiny tiled noise image or an SVG `feTurbulence` layer with `mix-blend-mode: overlay`,
@@ -68,7 +86,7 @@ sites:
   to read as a pattern, not as noise.
 - **Vignette** (a slight darkening at the edges) focuses the middle; one per page at most.
 
-## 5. Pictures: libraries and generators
+## 6. Pictures: libraries and generators
 
 **Backgrounds Supply** is a paid library of about 2,500 backgrounds in some 70 collections (gradients, mesh,
 grain, chrome, halftone, blur, aurora, glass, silk, smoke, plasma, ASCII, animated MP4s). Files are 16:9,
@@ -96,7 +114,7 @@ How to use them in a build:
 4. Crop a 4:5 or 9:16 version for phones and serve it with `<picture>` (`GR-21`).
 5. Check the headline contrast over the lightest and darkest point (`GR-09`).
 
-## 6. Moving gradients
+## 7. Moving gradients
 
 - An animated gradient is video: a still poster first, paused when off screen and in background tabs, a still
   for `prefers-reduced-motion` and on low-power devices (`GR-20`).
@@ -115,7 +133,7 @@ How to use them in a build:
 @media (prefers-reduced-motion: reduce) { .live { animation: none; } }
 ```
 
-## 7. Checklist
+## 8. Checklist
 
 - The gradient has a job and the site has one signature gradient (`GR-01`, `GR-02`).
 - Colours come from the palette and are mixed in OKLCH or OKLab, no grey middle (`GR-04`, `GR-18`).

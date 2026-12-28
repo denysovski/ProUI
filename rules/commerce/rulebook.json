@@ -99,6 +99,31 @@
       "title": "Hidden costs at the last step",
       "text": "Fees, shipping or tax first shown on the payment step, pre-ticked add-ons or insurance in the cart.",
       "level": "hard"
+    },
+    {
+      "id": "CM-16",
+      "kind": "do",
+      "title": "Ask for the size once and remember it",
+      "text": "A clothes shop offers \"Find my size\" beside the sizes: height, weight, shape, fit, one result, \"Save my size\". After that the size is in the header, chosen beforehand on every product and used in recommendations. Code: `motion/effects/fx/size-finder/`, plan: `pages/blueprints/size-finder.md`."
+    },
+    {
+      "id": "CM-17",
+      "kind": "do",
+      "title": "What fits comes first",
+      "text": "With a saved size, lists show pieces in stock in that size first and sold out ones last, and one line under each says why. \"Only in my size\" is a switch, off by default."
+    },
+    {
+      "id": "CM-18",
+      "kind": "dont",
+      "title": "A size guess that sounds certain",
+      "text": "A size from height and weight is a guide and says so. No percentage nobody measured, the table in centimetres is one tap away, and outside the table the shop says that it may not fit instead of offering the largest size."
+    },
+    {
+      "id": "CM-19",
+      "kind": "dont",
+      "level": "hard",
+      "title": "Judging or collecting bodies",
+      "text": "Height and weight stay on the device unless the person agreed to send them for a named purpose. No BMI, no red, no comment on a number, no words that judge a body. The question can always be skipped."
     }
   ],
   "merged": {

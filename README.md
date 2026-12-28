@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 660 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 673 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -19,33 +19,56 @@ by step, so nothing gets skipped.
 
 ## Contents
 
-<img src="assets/map.jpg" alt="A board of ProUI's main folders" width="100%">
+Seven folders, each answers one question.
 
-**Start here:** [SKILL.md](SKILL.md) · [The chain](workflow/README.md) · [Map](MAP.md) · [Rules](rules/README.md) · [Modern look](look/references/modern-look.md)
+### [workflow](workflow/README.md): what do I do now?
 
-- [`rules/`](rules/README.md): 28 rulebooks, 660 Do and Don't rules with fixed IDs
-- [`workflow/`](workflow/README.md): the twelve steps from a wish to a live site, one short page each
-- [`pages/blueprints/`](pages/blueprints/README.md): pages, sections, portfolio, service lists, pricing, contact, footers
-- [`pages/landing/`](pages/landing/README.md): landing anatomy, 19 heroes, 10 page types
-- [`look/style/`](look/style/README.md): style keywords such as `MODERN SWISS`
-- [`look/typography/`](look/typography/README.md): fonts, pairings, specimens
-- [`look/colors/`](look/colors/README.md): palettes as JSON and CSS variables
-- [`motion/effects/`](motion/effects/README.md): levels, kits, 72 plain effects and app navigations, 63 briefs, catalogues
-- [`look/references/`](look/references/README.md): modern look, buttons, latest pins, templates, guidelines
-- [`look/inspiration/`](look/inspiration/README.md): galleries and 25 site studies
-- [`grow/psychology/`](grow/psychology/README.md): honest persuasion
-- [`grow/seo/`](grow/seo/README.md): being found, domain first
-- [`grow/analytics/`](grow/analytics/README.md): what visitors actually do: leads, calls, section time, by device, after consent
-- [`code/security/`](code/security/README.md): attacks, test levels, the fifty holes, scanner
-- [`code/production/`](code/production/README.md): code quality, resilience, thirteen real-life interruptions, cleanup
-- [`code/recipes/`](code/recipes/README.md): tested code: motion, dropdowns, offline, dashboards
-- [`code/toolkit/`](code/toolkit/README.md): libraries and when each is allowed
-- [`workflow/modes/`](workflow/modes/README.md): persuade, operate, read, experience
-- [`workflow/commands/`](workflow/commands/README.md): 22 short commands
-- [`workflow/templates/`](workflow/templates/README.md): files the agent fills in
-- [`motion/sounds/`](motion/sounds/README.md): interface sounds, off unless you say Yes
-- [`scripts/`](scripts/README.md): the guide that leads the agent, the browser check, scanners
-- [`assets/`](assets/README.md): banner, covers and their sources
+The way from a wish to a live site. The agent walks through it; you decide at the marked places.
+
+- **[Twelve steps](workflow/README.md)**: ask, look, system, outline, first screen, build, four checks, last look, live
+- **[Modes](workflow/modes/README.md)**: what the visitor came for: to be convinced, to work, to read, to experience. Changes what matters on the page
+- **[Commands](workflow/commands/README.md)**: 22 short orders for a finished site, such as `critique`, `audit`, `polish`, `ship`
+- **[Templates](workflow/templates/README.md)**: papers to fill in: brief, decisions, brand guidelines, GitHub files, reports
+
+### [pages](pages/README.md): what do I build?
+
+- **[Blueprints](pages/blueprints/README.md)**: plans of pages: sitemap, sections, pricing, contact, portfolio, cart, size finder, footer, legal pages. They say what belongs on a page and in which order, so that it makes sense before it looks good
+- **[Landing](pages/landing/README.md)**: only the page that sells: how the best are built, nineteen first screens, ten kinds
+- **[Ready landing pages](pages/landing/templates/README.md)**: six whole moving pages: health, software, studio, shop, app, event
+
+### [look](look/README.md): how does it look?
+
+- **[Style](look/style/README.md)**: named directions such as `MODERN SWISS`. One word sets type, colour, spacing and motion together
+- **[Typography](look/typography/README.md)**: which typefaces, which pairs, how large, what is free
+- **[Colours](look/colors/README.md)**: ready palettes, contrast, replacements for the colours that look generated
+- **[References](look/references/README.md)**: the rules of good taste in decisions: the current look, buttons, Apple, Fluent, Saas UI
+- **[Inspiration](look/inspiration/README.md)**: where to look and what to learn there, with studies of real sites
+
+### [motion](motion/README.md): what moves?
+
+- **[Effects](motion/effects/README.md)**: how much is enough, and which effects belong together
+- **[Ready effects](motion/effects/fx/README.md)**: 75 plain effects and app navigations without a library, thirty-six button reactions, a size finder, ribbed glass
+- **[Motion briefs](motion/effects/briefs/README.md)**: 63 briefs for one big moment
+- **[Sounds](motion/sounds/README.md)**: off unless you say yes
+
+### [code](code/README.md): does it work with real people?
+
+- **[Recipes](code/recipes/README.md)**: tested pieces: menus, forms, instant answers, sign-in, and an [app kit](code/recipes/app-kit/) for web apps
+- **[Toolkit](code/toolkit/README.md)**: libraries and when each is worth it, and a [gradient studio](code/toolkit/gradient-studio.html)
+- **[Production](code/production/README.md)**: bad signal, a call in the middle of paying, [a thousand users at once](code/production/SCALE.md), tidying up
+- **[Security](code/security/README.md)**: what attackers try, and what must be closed before launch
+
+### [grow](grow/README.md): do people find it and trust it?
+
+- **[SEO](grow/seo/README.md)**: being found by search and by AI tools
+- **[Psychology](grow/psychology/README.md)**: honest persuasion, no false countdowns
+- **[Analytics](grow/analytics/README.md)**: what visitors really do, after consent
+
+### [rules](rules/README.md): what must hold?
+
+673 rules in 28 rulebooks. Each is one Do or Don't with a fixed number, so you can name it, skip it or check it.
+
+Beside them: [scripts](scripts/README.md) lead the agent and check the result, [MAP.md](MAP.md) finds everything by need, [CHANGELOG.md](CHANGELOG.md) says what is new.
 
 ## How it works
 
@@ -96,6 +119,7 @@ ProUI critique
 node ~/.claude/skills/proui/scripts/proui.mjs find dropdown         # what ProUI knows about it
 node ~/.claude/skills/proui/scripts/proui-scan.mjs ./src           # slop and hard rules
 node ~/.claude/skills/proui/scripts/proui-security-scan.mjs ./src  # security
+node ~/.claude/skills/proui/scripts/load-test.mjs http://localhost:3000/  # how many people it carries
 ```
 
 ## Licence
@@ -111,5 +135,5 @@ Inspired by [Impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus, 
 [Ponytail](https://github.com/DietrichGebert/ponytail), [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills),
 [Matt Pocock's skills](https://github.com/mattpocock/skills), [Condom](https://github.com/murphyaidanbusiness-ux/condom) and
 [Emil Kowalski's apple-design](https://github.com/emilkowalski/skills). Ideas studied from Annnimate, Skiper UI, Lexington Themes,
-Motion, Kokonut UI, Bklit UI and award sites are written in our own words; nothing is copied. Pinterest pins are linked,
+Motion, Kokonut UI, Bklit UI, Saas UI and award sites are written in our own words; nothing is copied. Pinterest pins are linked,
 not copied. Full list: [NOTICE](NOTICE).

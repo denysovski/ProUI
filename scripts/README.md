@@ -6,6 +6,7 @@
 
 - [proui.mjs](proui.mjs): **start here.** Leads the agent through [the chain](../workflow/README.md): prints the current step, refuses to skip, wants proof; `find`, `rules` and `read` open the right file
 - [proui-verify.mjs](proui-verify.mjs): opens every page in a real browser at six widths and fails on overflow, broken or blurry images, unreadable text over photos, cut text, small targets, layout jumps and errors; needs Playwright
+- [load-test.mjs](load-test.mjs): more and more people use your own site at once until it stops being good; shows the slowest page and what failed ([code/production/SCALE.md](../code/production/SCALE.md))
 - [proui-scan.mjs](proui-scan.mjs): scans a website project for slop patterns and hard-rule violations
 - [proui-security-scan.mjs](proui-security-scan.mjs): scans a project, its Git history and its build output for the code patterns behind the attacks in [`code/security/`](../code/security/README.md)
 - [proui-cut-text.js](proui-cut-text.js): runs in the browser (console or Playwright) and lists every letter, digit or word that is clipped by a box or the window edge (`TY-28`, [code/production/CUT-TEXT.md](../code/production/CUT-TEXT.md))

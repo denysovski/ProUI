@@ -119,6 +119,12 @@
       "kind": "do",
       "title": "Art-direct bought backgrounds",
       "text": "Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`)."
+    },
+    {
+      "id": "GR-23",
+      "kind": "do",
+      "title": "A glow goes from dark to vivid to light",
+      "text": "A gradient that should glow has a nearly black field of the same hue, a vivid middle and a small light core, in this order, with the core under a tenth of the area and away from the text. Ribbed glass over it is upright, 20 to 30 px a rib, once per page. Code: `motion/effects/fx/ribbed-glass/`, tool: `code/toolkit/gradient-studio.html`."
     }
   ],
   "merged": {

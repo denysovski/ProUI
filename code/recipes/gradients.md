@@ -102,3 +102,29 @@ io.observe(el);
 @keyframes drift { to { --x: 60%; } }
 .hero { background: radial-gradient(60% 70% at var(--x) 40%, var(--accent-2), transparent 70%), var(--bg); }
 ```
+
+## Glow behind ribbed glass (GR-23)
+
+Files: [ribbed-glass](../../motion/effects/fx/ribbed-glass/). Colours from the field to the core. Until WebGL is ready, and without it, the CSS version of the same picture shows.
+
+```html
+<section class="xfx-ribs" data-xfx-ribs data-colors="#210204 #7d0a10 #cf1f14 #ff8a1c #ffd043"
+         data-glow=".47 .36" data-glow-phone=".72 .2" data-shade=".75">
+  <h1>…</h1>
+</section>
+```
+
+```css
+/* calm ground for the text, in the field's own colour */
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(0deg, rgb(40 2 4 / .85), rgb(40 2 4 / .5) 34%, transparent 72%); }
+```
+
+Only ribs over a picture you already have, without a script:
+
+```css
+.ribs { position: relative; }
+.ribs::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  backdrop-filter: blur(6px);
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .16) 0 1px, transparent 1px 12px, rgb(0 0 0 / .16) 24px); }
+```

@@ -15,6 +15,7 @@
 - **MEGA TYPE**: Background or hero: none or `Noise` · Text: `TextPressure`, `VariableProximity`, `ScrollVelocity` · Interaction: none · Level needed: Modern
 - **MODERN SWISS**: Background or hero: none, the photo carries it · Text: [Blur lines](fx/blur-lines/) · Interaction: [Lift](fx/lift/), [Card expand](fx/card-expand/) once · Level needed: Subtle
 - **QUIET STUDIO**: Background or hero: none, an inset photo · Text: [Blur lines](fx/blur-lines/) once · Interaction: [Lift](fx/lift/) · Level needed: Subtle
+- **EMBER GLASS**: Background or hero: [Ribbed glass](fx/ribbed-glass/) · Text: lines rising from a mask, `data-lines` in the [landing kit](../../pages/landing/templates/README.md) · Interaction: [Button reactions](fx/button-reactions/) `press` · Level needed: Modern
 - **FRAMER**: Background or hero: [Recede hero](fx/recede-hero/) or [Word split](fx/word-split/) · Text: [Blur lines](fx/blur-lines/) · Interaction: [Dock menu](fx/dock-menu/), one scroll scene · Level needed: Modern
 - **EDITORIAL CREAM**: Background or hero: none · Text: `ScrollReveal`, `GradualBlur` · Interaction: `FadeContent` · Level needed: Subtle
 - **GALLERY CLASSIC**: Background or hero: none · Text: `BlurText` · Interaction: `Masonry`, `CircularGallery` · Level needed: Subtle or Modern

@@ -18,6 +18,7 @@
 ## The sites
 
 - [Details.so study](details-so.md): Kind of site: 56 studio-grade sites, Thunderbuns in depth · The idea worth learning: five moments done with care: intro, first screen, menu, page change, footer
+- [Pelmatech](pelmatech.md): Kind of site: health app, one hero · The idea worth learning: a glow behind ribbed glass instead of a stock photo, real class times in a frosted card
 - [unanim.studio](unanim.md): Kind of site: digital studio, Brussels · The idea worth learning: one font in two weights, a dock menu, a hero that recedes into shade
 - [Journalist House](reference-sites.md#journalist-house): Kind of site: residential tower · The idea worth learning: a chaptered story; the archive photo becomes the new building
 - [Apekon](reference-sites.md#apekon): Kind of site: product studio · The idea worth learning: a WebGL night sky and a wordmark that switches alphabets

@@ -165,6 +165,12 @@
       "level": "hard",
       "title": "Hover lifts, it does not jump",
       "text": "A card or a photo answers the pointer quietly: at most `scale(1.01)` on the card, `transform .3s cubic-bezier(0,0,.5,1)` in and out, with the shadow going from `2px 4px 12px rgba(0,0,0,.08)` to `2px 4px 16px rgba(0,0,0,.16)`; on dark pages the edge gets lighter instead. A photo inside never zooms on its own; a plain photo gets a border that fades in and out. No `scale(1.03)` and more, no 8 px jumps, no tilt on ordinary cards. The curve makes it feel instant: after one frame it is 10 % there, ease-in-out only 0.6 %. Code: `motion/effects/fx/lift/`."
+    },
+    {
+      "id": "IX-35",
+      "kind": "do",
+      "title": "One reaction for hover, one for each result",
+      "text": "A site picks one hover reaction for its main button and keeps it everywhere. Besides that a button answers what really happened: loading, copied, added, sent, failed. A result shows only after it is true, and the button waits for the promise. Thirty-six ready ones: `motion/effects/fx/button-reactions/`."
     }
   ],
   "merged": {

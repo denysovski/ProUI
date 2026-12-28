@@ -1,6 +1,6 @@
 # Performance Rulebook
 
-[All rulebooks](../README.md) · Prefix `PF` · Production · 33 rules
+[All rulebooks](../README.md) · Prefix `PF` · Production · 37 rules
 
 **Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.**
 
@@ -10,7 +10,7 @@ Review this page against PF-01 to PF-05.
 Why does PF-01 matter here?
 ```
 
-## Do · 27
+## Do · 30
 
 What a finished, professional site does.
 
@@ -41,8 +41,11 @@ What a finished, professional site does.
 - `PF-28` **Break up long tasks.** JavaScript work over about 50 ms is split up or moved to a worker so input stays responsive (INP under 200 ms).
 - `PF-29` **Skip off-screen rendering.** `content-visibility: auto` with `contain-intrinsic-size` on long pages with heavy sections below the fold.
 - `PF-34` **Render 3D on demand.** <sub>HARD RULE</sub> A WebGL scene on a page draws only when something changes: render on demand (`frameloop="demand"` in React Three Fiber) and request a frame from scroll, pointer and running animations. Cap the pixel ratio at 2 (1 is enough below 768 px for heavy scenes), load the 3D code as its own chunk and prefetch it as soon as the page starts. Draw the shadow map by hand (`shadowMap.autoUpdate = false`) while the scene or the light changes, and keep drawing it for about 24 frames after the last change, because parts updated a frame late would otherwise freeze a stale shadow.
+- `PF-35` **Load test before launch.** Before a site with a server goes live, run `node scripts/load-test.mjs` against a copy with real amounts of data, up to three times the busiest hour you expect. 95 % of requests stay under 800 ms and under 1 % fail. Look at the slowest five percent, never at the average. Only your own site, never a stranger's (`code/production/SCALE.md`).
+- `PF-37` **Slow work goes into a job.** Everything that can take longer than about a second (PDF, import, e-mail, pictures, AI) is saved as a job and answered at once. A worker does it, repeats it with growing pauses, and running twice does no harm. The screen shows waiting, working, ready and failed. A table in the existing database is enough.
+- `PF-38` **Index what you filter and sort by.** Every query that people wait for has an index that starts with the filtered columns and ends with the sorted one, foreign keys included. Check with `explain analyze`: no `Seq Scan` on a table over about 10 000 rows.
 
-## Don't · 6
+## Don't · 7
 
 What never ships.
 
@@ -52,6 +55,7 @@ What never ships.
 - `PF-31` **Autoplaying hero video on mobile data.** Large background videos do not autoplay on small screens or with `prefers-reduced-data`; show a poster image.
 - `PF-32` **Too many third-party scripts.** Every tag, widget and pixel costs performance and privacy. Remove what nobody looks at; load the rest after interaction or consent.
 - `PF-33` **Huge DOM.** Avoid pages with thousands of nodes. Paginate, virtualise or simplify markup (about 1,500 nodes is a warning sign).
+- `PF-36` **A shared cache with personal answers.** <sub>HARD RULE</sub> An answer that depends on who is signed in is never stored under a key without that person's id, and never sent with a public `Cache-Control`. Language, currency and role belong in the key too. One forgotten part shows a person somebody else's account.
 
 ## Kept in one place
 

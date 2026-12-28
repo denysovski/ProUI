@@ -38,3 +38,10 @@ liquid-glass-js (https://github.com/dashersw/liquid-glass-js), liquid-glass-reac
 (https://github.com/rdev/liquid-glass-react), ShaderGradient (https://github.com/ruucm/shadergradient),
 liquid-logo by Paper (https://github.com/paper-design/liquid-logo) and Bencho sounds by Lorenzo Cabra
 (https://bencho.dev). motion/effects/fx/tunnel, image-tunnel, genie-scroll, press and skeleton are original ProUI code.
+
+Saas UI (https://saas-ui.dev, https://github.com/saas-js/saas-ui), Copyright (c) 2021 Eelco Wiersma, MIT License, was
+studied for look/references/saas-ui.md, pages/blueprints/app-components.md and code/recipes/app-kit/. The proportions of its
+colour scale are used; its source is not included.
+
+Videos the ideas came from, described in our own words: 36 button reactions by builtbyzeroth, a size finder by wennyvisual,
+five steps of scaling by swerikcodes, a ribbed gradient by lusi.uxui (all Instagram, December 2026). The code is new.

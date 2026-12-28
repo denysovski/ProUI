@@ -1,6 +1,6 @@
 # Commerce and Ads Rulebook
 
-[All rulebooks](../README.md) · Prefix `CM` · Content · 11 rules
+[All rulebooks](../README.md) · Prefix `CM` · Content · 15 rules
 
 **How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them.**
 
@@ -10,7 +10,7 @@ Review this page against CM-01 to CM-06.
 Why does CM-01 matter here?
 ```
 
-## Do · 9
+## Do · 11
 
 What a finished, professional site does.
 
@@ -23,13 +23,17 @@ What a finished, professional site does.
 - `CM-09` **Shipping and returns said early.** Delivery cost and time, the free-shipping threshold and the return window appear on the product page, and shipping, taxes and fees are added up in the cart, before the payment step. Surprise costs are the main reason carts are abandoned.
 - `CM-10` **Bundles and sets as the decoy.** Offer the single item, the set and the bigger set so that the middle option is the clear best value (`PS-06`). Name them by outcome ("The full routine"), never by metal (`PG-18`).
 - `CM-11` **Ads and landing page say the same thing.** The ad's image, promise and offer appear on the first screen it links to. A visitor who has to look for what they clicked leaves.
+- `CM-16` **Ask for the size once and remember it.** A clothes shop offers "Find my size" beside the sizes: height, weight, shape, fit, one result, "Save my size". After that the size is in the header, chosen beforehand on every product and used in recommendations. Code: `motion/effects/fx/size-finder/`, plan: `pages/blueprints/size-finder.md`.
+- `CM-17` **What fits comes first.** With a saved size, lists show pieces in stock in that size first and sold out ones last, and one line under each says why. "Only in my size" is a switch, off by default.
 
-## Don't · 2
+## Don't · 4
 
 What never ships.
 
 - `CM-14` **Fake reference prices.** <sub>HARD RULE</sub> A struck-through "was" price the product was never sold at. In the EU the reference must be the lowest price of the last 30 days (Omnibus Directive).
 - `CM-15` **Hidden costs at the last step.** <sub>HARD RULE</sub> Fees, shipping or tax first shown on the payment step, pre-ticked add-ons or insurance in the cart.
+- `CM-18` **A size guess that sounds certain.** A size from height and weight is a guide and says so. No percentage nobody measured, the table in centimetres is one tap away, and outside the table the shop says that it may not fit instead of offering the largest size.
+- `CM-19` **Judging or collecting bodies.** <sub>HARD RULE</sub> Height and weight stay on the device unless the person agreed to send them for a named purpose. No BMI, no red, no comment on a number, no words that judge a body. The question can always be skipped.
 
 ## Related anti-slop rules
 

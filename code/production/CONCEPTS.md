@@ -13,6 +13,8 @@ small site, and say so if someone asks.
 
 ## Traffic and speed
 
+How to do the five that matter first, with code: [SCALE.md](SCALE.md).
+
 - **Rate limiting**: In one line: cap how often one user or IP can call something · When: Now: on sign-in, forms, every paid API (`SEC-19`, `SEC-32`)
 - **Caching**: In one line: keep a ready answer instead of computing it again · When: Now: static pages, CDN, cache API reads (`PF-12` to `PF-14`)
 - **CDN, edge caching**: In one line: serve files from a server near the visitor · When: Now: the host does it; long cache for hashed assets (`PF-24`)

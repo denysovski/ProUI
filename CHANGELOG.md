@@ -1,5 +1,19 @@
 # Changelog
 
+## 8.0.0 (2026-12-28)
+
+A new order, and a lot to start from.
+
+- **Seven folders instead of twenty-three.** `workflow`, `pages`, `look`, `motion`, `code`, `grow` and `rules`, each answers one question. The README says what every part is for. Old paths still open: `read recipes/dropdowns.md` finds `code/recipes/dropdowns.md`.
+- **No pictures in the guides.** 27 covers and all screenshots are gone. Only the opening picture stays, and the font sheets as links.
+- **Six ready landing pages** in `pages/landing/templates/`: health in the ember look, software, studio, shop, mobile app, festival. Plain code, responsive, moving, with one shared motion file.
+- **Thirty-six button reactions**, a **size finder** that a shop remembers, and **ribbed glass**. 75 effects now.
+- **App kit** for web apps: shell, filters, table, command palette, detail, toasts with Undo, settings, light and dark from two seeds; and a guide which part fits which job, after a study of Saas UI.
+- **From one user to many** (`SCALE.md`): load test, indexes, caching, jobs, more servers, with code that was run and measured. New `scripts/load-test.mjs`.
+- **Gradient studio:** a tool that makes the glowing ribbed gradients and saves them in the size of a post, a slide or a website.
+- **Study of Pelmatech**, 13 new rules (`PF-35` to `PF-38`, `CM-16` to `CM-19`, `DB-27` to `DB-29`, `IX-35`, `GR-23`), 673 in all.
+- Every link and path in the guides is checked on every push (`scripts/check-links.mjs`).
+
 ## 7.2.0 (2026-12-27)
 
 Every rule, effect, prompt and guide read again and checked against the others.

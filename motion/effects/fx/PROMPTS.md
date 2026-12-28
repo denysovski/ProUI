@@ -2,7 +2,7 @@
 
 # Prompts for every effect
 
-One line for each of the seventy-two. Replace what is in `<angle brackets>`, and put this ending under it once:
+One line for each of the seventy-five. Replace what is in `<angle brackets>`, and put this ending under it once:
 
 ```text
 Use the ready code in motion/effects/fx/<folder>/ (markup and options are at the top of its files).
@@ -15,6 +15,9 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 
 ## Effects
 
+- [`button-reactions`](button-reactions/): Give the buttons of <site or app> one hover reaction, <sweep>, everywhere. Where a button does work, let it show the real result: <load, copied, cart, send>. Connect each to its promise through xb:run; a failure shakes and says what went wrong. No other reactions on the site.
+- [`size-finder`](size-finder/): Put "Find my size" next to the sizes and in the header of <shop>. Use the shop's own size tables <tables>, one per brand and kind. After "Save my size": size chosen beforehand, pieces in stock in it first, a switch "Only in my size". Say that height and weight stay on the device.
+- [`ribbed-glass`](ribbed-glass/): Fill <the hero> with a glow behind ribbed glass in five colours of <hue>, from nearly black to a bright core. The core stays under a tenth of the area and away from the headline; the text stands on the dark side. Once per page.
 - [`progressive-blur`](progressive-blur/): Put a progressive blur along the bottom edge of <photo or scroll area> so the caption on it stays readable. Band about 40 % of the height, strongest blur 12 px, no dark box behind the text.
 - [`scroll-fade`](scroll-fade/): Let <scrolling list, tabs or carousel> fade out softly at the edges where more content follows, and end sharp where nothing does.
 - [`expand-panels`](expand-panels/): Show <4 to 6 projects or rooms> as a row of tall photo panels. The one under the pointer or focus widens and its title rises. Each panel is a link; on phones they stack.

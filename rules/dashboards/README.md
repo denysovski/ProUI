@@ -1,6 +1,6 @@
 # Dashboards and Product UI Rulebook
 
-[All rulebooks](../README.md) · Prefix `DB` · Product · 22 rules
+[All rulebooks](../README.md) · Prefix `DB` · Product · 25 rules
 
 **Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.**
 
@@ -10,7 +10,7 @@ Review this page against DB-01 to DB-05.
 Why does DB-01 matter here?
 ```
 
-## Do · 18
+## Do · 21
 
 What a finished, professional site does.
 
@@ -32,6 +32,9 @@ What a finished, professional site does.
 - `DB-20` **Compact numbers with exact values on demand.** Large numbers are shortened (48.2k) in tiles and charts, with the exact value in a tooltip or table.
 - `DB-21` **Export and share.** Tables and charts that people report from can be exported (CSV) and the current view shared by URL.
 - `DB-22` **Accessible charts.** Every chart has a text summary and a data table alternative; series are distinguishable without colour.
+- `DB-27` **A theme from two seeds.** An app's colours are calculated from one tinted grey and one accent in OKLCH: surfaces, text, lines and hover from the grey (line 10 %, hover 5 %, pressed 8 % of the text colour), fills, focus and states from the accent. Tokens name a job (`--panel`, `--fg-2`), not a colour. See `code/recipes/app-kit/`.
+- `DB-28` **Filters read as a sentence and live in the address.** A filter is a chip of field, operator and value, each its own button. Several values fold into "2 statuses". The state is in the URL, so a view can be reloaded, sent and saved.
+- `DB-29` **Undo instead of asking.** What can be undone happens at once and offers Undo for a few seconds. Only what cannot be undone, or hits many things, asks first, with the verb and the number on the button: "Delete 5".
 
 ## Don't · 4
 
