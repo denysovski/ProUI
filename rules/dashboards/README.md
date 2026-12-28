@@ -1,6 +1,6 @@
 # Dashboards and Product UI Rulebook
 
-[All rulebooks](../README.md) · Prefix `DB` · Product · 25 rules
+[All rulebooks](../README.md) · Prefix `DB` · Product · 28 rules
 
 **Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.**
 
@@ -10,7 +10,7 @@ Review this page against DB-01 to DB-05.
 Why does DB-01 matter here?
 ```
 
-## Do · 21
+## Do · 24
 
 What a finished, professional site does.
 
@@ -35,6 +35,9 @@ What a finished, professional site does.
 - `DB-27` **A theme from two seeds.** An app's colours are calculated from one tinted grey and one accent in OKLCH: surfaces, text, lines and hover from the grey (line 10 %, hover 5 %, pressed 8 % of the text colour), fills, focus and states from the accent. Tokens name a job (`--panel`, `--fg-2`), not a colour. See `code/recipes/app-kit/`.
 - `DB-28` **Filters read as a sentence and live in the address.** A filter is a chip of field, operator and value, each its own button. Several values fold into "2 statuses". The state is in the URL, so a view can be reloaded, sent and saved.
 - `DB-29` **Undo instead of asking.** What can be undone happens at once and offers Undo for a few seconds. Only what cannot be undone, or hits many things, asks first, with the verb and the number on the button: "Delete 5".
+- `DB-30` **Money: who, how much, since when.** A first screen about money answers three things in this order: how much is still open, who owes it and how many days it is late, with the reminder in the same row. Income and charts come after.
+- `DB-31` **Every card is built the same way.** Name top left, one control top right, then value, then detail. One radius, one padding, one gap on the whole screen. A card you can press shows it. Mixed cards make people read each one from the start.
+- `DB-32` **What is still to come is pale or hatched.** In bars, rings and progress the done part is solid, the open part a pale or hatched version of the same colour. Late is a word and a colour, not a third pattern.
 
 ## Don't · 4
 

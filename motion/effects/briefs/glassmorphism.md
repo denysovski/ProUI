@@ -8,6 +8,8 @@
 
 Ready code: [`motion/effects/fx/glass`](../fx/glass/) (plain JS, no library). Build from the brief when the project uses GSAP or React.
 
+**The real thing:** [`real-glass`](../fx/real-glass/) bends light and needs no library; the guide is [Making real glass](../../../code/toolkit/glass.md).
+
 ## Structure
 
 A panel over a photo, video or strong colour field, never over plain white or flat grey (it then just looks grey). One or two glass elements per screen. Layers: tint (white 12 to 20 % on dark imagery, white 60 % on light), backdrop blur 14 to 24 px with saturate 140 to 170 %, a 1 px inner border at 25 to 35 % white, an inset top highlight, a soft shadow.

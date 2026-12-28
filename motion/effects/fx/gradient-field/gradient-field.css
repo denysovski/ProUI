@@ -1,0 +1,7 @@
+/* ProUI fx: gradient field. Nine lights made on the graphics card, mixed in OKLab, dithered so they never band.
+   <section class="xfx-field" data-xfx-field="beam" data-colors="#03060c #0b2c63 #2f8df0 #bfe6ff"> … content … </section>
+   Until the script runs, without WebGL and when saving data, a CSS picture in the same colours stays. */
+.xfx-field { position: relative; isolation: isolate; overflow: clip; background: radial-gradient(70% 80% at 70% 10%, var(--f2, #7b4bd8), transparent), radial-gradient(60% 70% at 10% 100%, var(--f3, #e98f6a), transparent), var(--f0, #0b0a14); }
+.xfx-field[data-xfx-field="beam"] { background: radial-gradient(38% 70% at 50% 0, var(--f3, #bfe6ff), var(--f2, #2f8df0) 34%, transparent 74%), linear-gradient(var(--f1, #0b2c63), var(--f0, #03060c) 72%); }
+.xfx-field[data-xfx-field="corner"] { background: radial-gradient(120% 120% at 100% 0, var(--f3), var(--f2) 26%, var(--f1) 48%, var(--f0) 74%); }
+.xfx-field > canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; opacity: 0; transition: opacity .7s; pointer-events: none; } .xfx-field.is-on > canvas { opacity: 1; }

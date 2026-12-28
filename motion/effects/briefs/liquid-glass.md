@@ -6,6 +6,8 @@
 
 - **Modern**: Tools: liquidGL (naughtyduk/liquidGL), liquid-glass-js (dashersw), liquid-glass-react (rdev) or an SVG displacement filter · Use in: floating navigation, media controls, one hero card over a photo · Seen on: apple.com (iOS 26 design language)
 
+**The real thing:** [`real-glass`](../fx/real-glass/) bends light and needs no library; the guide is [Making real glass](../../../code/toolkit/glass.md).
+
 ## Structure
 
 The glass element sits over a real photo or video. A displacement map bends what is behind it near the edges; the centre stays clear and readable. Text on the glass keeps its own contrast.
@@ -40,7 +42,7 @@ Safari and Firefox support SVG displacement only partly; fall back to `backdrop-
 
 ```text
 Build the "Liquid glass panel" effect for <section> of <site>, following motion/effects/briefs/liquid-glass.md.
-Use liquidGL (naughtyduk/liquidGL), liquid-glass-js (dashersw), liquid-glass-react (rdev) or an SVG displacement filter. Write it from this description; do not copy demo code from the sites it was seen on.
+Use motion/effects/fx/real-glass (WebGL over known pictures, an SVG filter over living pages); liquidGL, liquid-glass-js or liquid-glass-react only when the user names them. Write it from this description; do not copy demo code from the sites it was seen on.
 Content: <real content>. Use the design tokens for colour, type, radius and spacing.
 It is the one signature moment of the page: count it against the effect budget (EF-20).
 Respect prefers-reduced-motion with the static version, pause it off screen, and clean up on unmount.

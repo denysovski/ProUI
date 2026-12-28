@@ -14,13 +14,14 @@ The long list, for people and for the rare case when the chain doesn't send you 
 - **Buttons: thirty-six reactions, one for hover and one for each result**: `motion/effects/fx/button-reactions/`, `motion/effects/fx/buttons-demo.html` (`IX-35`)
 - **Clothes shop: find my size, remember it, show first what fits**: `pages/blueprints/size-finder.md`, `motion/effects/fx/size-finder/`, `pages/landing/templates/shop.html` (`CM-16` to `CM-19`)
 - **A web app: which part for which job, and the parts ready**: `pages/blueprints/app-components.md`, `code/recipes/app-kit/`, `look/references/saas-ui.md` (`DB-27` to `DB-29`)
+- **The first screen of an app: order, cards, buttons, windows, movement**: `pages/blueprints/dashboard.md` (`DB-30` to `DB-32`)
 - **Many users at once: load test, indexes, caching, jobs, more servers**: `code/production/SCALE.md`, `node scripts/load-test.mjs <address>` (`PF-35` to `PF-38`)
 - **A glow behind ribbed glass, the red and amber health look**: `motion/effects/fx/ribbed-glass/`, `code/toolkit/gradient-studio.html`, `look/inspiration/site-studies/pelmatech.md` (`GR-23`)
 
 - **The list of rulebooks and how IDs work**: `rules/README.md`
 - **One rulebook (Do and Don't, how to check, sources)**: `rules/<rulebook>/README.md`
 - **The questions to ask before anything else**: `workflow/templates/workflow/INTAKE.md`
-- **Modern effects, 3D, shaders, animated components**: `motion/effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `motion/effects/fx/` with 75 ready effects in plain HTML, CSS and JS and a prompt for each (`motion/effects/fx/PROMPTS.md`): tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass)
+- **Modern effects, 3D, shaders, animated components**: `motion/effects/` (levels, kits and budget, presets, install, catalogues for Motion Primitives, Aceternity, Skiper UI (all 106 indexed), React Bits, 21st.dev, Annnimate (168 animations described), 133 GSAP motion recipes, 63 motion briefs including WebGL, liquid glass, page transitions, gooey and morphing patterns, and `motion/effects/fx/` with 77 ready effects in plain HTML, CSS and JS and a prompt for each (`motion/effects/fx/PROMPTS.md`): tunnels, genie scroll, page transitions, gooey preloader, bubble tabs, morphing dialog, infinite grid, dial, rebus headline, glass)
 - **Sitemaps, landing page order, sections, pricing, contact, footers**: `pages/blueprints/`
 - **Landing pages that look like premium templates: anatomy, hero patterns, page types, product pages**: `pages/landing/`
 - **Never making people wait: pressed states, skeletons, optimistic actions, offline queue**: `rules/instant/README.md`, `code/recipes/instant.md`, `motion/effects/fx/press/`, `motion/effects/fx/skeleton/`
@@ -43,7 +44,8 @@ The long list, for people and for the rare case when the chain doesn't send you 
 - **Critique and audit report formats**: `workflow/templates/reports/`, `look/references/critique-rubric.md`
 - **Inspiration sources and how to analyse them**: `look/inspiration/` (galleries, and `look/inspiration/site-studies/` with 25 studied sites, build prompts and their animations; `unanim.md` is the deepest study of a brand identity; `details-so.md`: 56 studio-grade sites by the moments they are known for, copy patterns, timings, prompts)
 - **Which source for which question: whole sites, one section, motion, components, gradients**: `look/inspiration/sources.md` (Details.so, Unsection, Supahero, Backgrounds Supply, Gradient Lab)
-- **Making a gradient: mixing without a grey middle, mesh, grain, library pictures, moving gradients**: `code/toolkit/gradient-making.md`, `GR-17`, `GR-18`, `GR-20`, `GR-21`
+- **Making a gradient: mixing without a grey middle, mesh, grain, library pictures, moving gradients**: `code/toolkit/gradient-making.md`, nine ready ones in `motion/effects/fx/gradient-field/`, `GR-17`, `GR-18`, `GR-20`, `GR-21`
+- **Real glass: what it does to light, which technology, numbers, words on it**: `code/toolkit/glass.md`, `motion/effects/fx/real-glass/`, `GR-25`, `GR-26`
 - **Libraries, gradients, shapes, design tools**: `code/toolkit/` (`code/toolkit/ui-libraries.md`: Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, used only when asked)
 - **Code for motion, components, gradients, dashboards**: `code/recipes/`
 - **Own number arrows, calendar, colour picker, select, suggestions, tooltips and file buttons instead of the browser's**: `code/recipes/own-controls.md` (`IX-33`)

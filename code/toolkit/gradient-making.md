@@ -76,7 +76,38 @@ The gradient most asked for at the end of 2026: a blurred light seen through a s
 - **One per page,** twice at most when the end repeats the beginning. Never behind paragraphs.
 - Other materials with the same five colours: no ribs and more blur for silk, `data-lens="0"` for a plain glow, ribs of 60 px for a folded curtain.
 
-## 5. Texture: grain, dither, halftone
+## 5. Nine gradients, drawn by the graphics card
+
+[gradient-field](../../motion/effects/fx/gradient-field/) draws all of them from three to five colours. It mixes in OKLab, so there is no grey between far colours, and adds a trace of noise, so there are no bands. See them side by side in [glass-demo.html](../../motion/effects/fx/glass-demo.html#fields). Every one can be a still picture (`data-still`, or `xfxField(el).png(1600, 1000)`), which is the right choice for most pages.
+
+- **mesh** · colours that flow into each other. App backgrounds, a hero with a product. One colour owns 60 %, the light one stays small. `#3a2fc0 #7a63f2 #cdb8ff #ffe3d4 #ff8f6b`
+- **beam** · a cone of light from above. A launch, a dark widget. The thing it falls on stands in it, words beside it. `#020409 #0a2b66 #2f8df0 #c8ecff`
+- **corner** · one light from one corner over nearly black, with visible grain. A card with one number. The number stands in the opposite corner. `#050312 #0d0a5c #2a1ad8 #8a3ff0`
+- **silk** · folds like cloth. Beauty, fashion, calm products. Colours of one family only. `#1a0b12 #6a1d38 #d8637a #ffd6cf`
+- **aurora** · curtains of light over a dark sky. Night, music, sleep. Never behind small text. `#04070f #0b3b4a #28b89a #d6ffd0`
+- **orb** · one glowing ball with a rim. An assistant, one thing in the middle. Alone on the screen. `#0a0a12 #2b1f7a #7a5cff #ffc6e8 #ffffff`
+- **horizon** · the edge of a planet at sunrise. The end of a page, a sign-in. Words above it, a button on the dark ground. `#04050a #18245e #4f7dff #ffd9b0 #ffffff`
+- **smoke** · dark, with colour somewhere inside. The best ground for glass, because there is something to bend. `#0c0a10 #45235c #b0528e #f0a060`
+- **dawn** · a wide sky from one colour to another. Friendly apps, travel, money. Dark words in the light half, white ones at the top. `#2836b0 #8f86ea #f4d3dc #ff9a86`
+
+```html
+<div class="xfx-field" data-xfx-field="dawn" data-colors="#2836b0 #8f86ea #f4d3dc #ff9a86" data-seed="3" data-still></div>
+```
+
+**Pick the kind by what stands on it.** One number: corner. A product: beam or mesh. A panel of glass: smoke. A form: horizon, below it. A whole phone screen: dawn. A table: none.
+
+**Build the colours from one.** Take the brand colour as the vivid one. The ground is the same hue at 8 to 14 % lightness with a third of the chroma. The light one is 88 to 94 % light, 20 to 40° further along the wheel, towards yellow for warm and towards cyan for cold colours. A far colour (blue and orange) needs a pale one between them, never a direct step.
+
+**What the good ones share** (from [eleven shots](../../look/inspiration/site-studies/eleven-shots.md)):
+
+- The light comes from one side, and it is the same side in the whole picture (`GR-24`).
+- Colour covers the smaller part. The rest is calm, dark or white.
+- The darkest colour is never pure black. It has the hue of the light.
+- In an interface the gradient sits in **one** place: the top panel, one card, the main button. Data never sits on it.
+- A small gradient on a button runs from top to bottom, 6 to 10 % in lightness, same hue. A button from violet to pink is a cliché (`SL-01`).
+- A chart line or arc may run from dark to vivid. The strong end is where today is.
+
+## 6. Texture: grain, dither, halftone
 
 - **Grain** makes a flat wash feel printed and hides banding. Keep it fine: about 2–4 % opacity at 1×
   (`GR-08`). Add it as a tiny tiled noise image or an SVG `feTurbulence` layer with `mix-blend-mode: overlay`,
@@ -86,7 +117,7 @@ The gradient most asked for at the end of 2026: a blurred light seen through a s
   to read as a pattern, not as noise.
 - **Vignette** (a slight darkening at the edges) focuses the middle; one per page at most.
 
-## 6. Pictures: libraries and generators
+## 7. Pictures: libraries and generators
 
 **Backgrounds Supply** is a paid library of about 2,500 backgrounds in some 70 collections (gradients, mesh,
 grain, chrome, halftone, blur, aurora, glass, silk, smoke, plasma, ASCII, animated MP4s). Files are 16:9,
@@ -114,7 +145,7 @@ How to use them in a build:
 4. Crop a 4:5 or 9:16 version for phones and serve it with `<picture>` (`GR-21`).
 5. Check the headline contrast over the lightest and darkest point (`GR-09`).
 
-## 7. Moving gradients
+## 8. Moving gradients
 
 - An animated gradient is video: a still poster first, paused when off screen and in background tabs, a still
   for `prefers-reduced-motion` and on low-power devices (`GR-20`).
@@ -133,7 +164,7 @@ How to use them in a build:
 @media (prefers-reduced-motion: reduce) { .live { animation: none; } }
 ```
 
-## 8. Checklist
+## 9. Checklist
 
 - The gradient has a job and the site has one signature gradient (`GR-01`, `GR-02`).
 - Colours come from the palette and are mixed in OKLCH or OKLab, no grey middle (`GR-04`, `GR-18`).

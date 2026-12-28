@@ -1,6 +1,6 @@
 # Rules
 
-[Back to ProUI](../README.md) · 28 rulebooks · 673 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 679 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -26,7 +26,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - [Design Craft Rulebook](craft/README.md) `DC`, 15 rules: Small decisions that separate a considered design from a template.
 - [Typography Rulebook](typography/README.md) `TY`, 28 rules: Choosing faces, setting a scale, measure, leading and tracking, and loading fonts properly.
 - [Colour Rulebook](color/README.md) `CL`, 21 rules: Colour strategy, roles, OKLCH, contrast and dark mode.
-- [Gradients and Backgrounds Rulebook](gradients/README.md) `GR`, 18 rules: When a gradient or background pattern has a job, and how to make one that looks intentional.
+- [Gradients and Backgrounds Rulebook](gradients/README.md) `GR`, 21 rules: When a gradient or background pattern has a job, and how to make one that looks intentional.
 - [Effects and 3D Rulebook](effects/README.md) `EF`, 21 rules: Modern effects, shaders and 3D from the effects library, used at the level the user chose and without hurting speed or access.
 - [Layout and Spacing Rulebook](layout/README.md) `LY`, 24 rules: Hierarchy, spacing scale, rhythm, grid and adapting to every screen.
 - [Page Structure Rulebook](structure/README.md) `PG`, 29 rules: Which pages a site needs, which sections a landing page has and in what order, and how pricing, contact and footers are built.
@@ -45,7 +45,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 ## Product
 
-- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 25 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
+- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 28 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
 
 ## Content
 

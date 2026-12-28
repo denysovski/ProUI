@@ -1,5 +1,15 @@
 # Changelog
 
+## 8.1.0 (2026-12-28)
+
+Light: gradients and glass that look like the real thing.
+
+- **Real glass.** `motion/effects/fx/real-glass/` bends the picture behind it with the law of refraction, splits a little colour at the rim, has a lit edge and weight. WebGL over photos and gradients in every browser, an SVG filter over living pages in Chromium, a frosted version for the rest.
+- **Nine gradients** in `gradient-field/`: mesh, beam, corner, silk, aurora, orb, horizon, smoke, dawn. Mixed in OKLab, no grey middle, no bands, still or moving, PNG on request.
+- **See both:** `motion/effects/fx/glass-demo.html`.
+- **New guides:** [Making real glass](code/toolkit/glass.md), nine kinds of gradient with colours in [Making gradients](code/toolkit/gradient-making.md), [A dashboard that answers](pages/blueprints/dashboard.md) with buttons, windows and movement, and [eleven shots studied](look/inspiration/site-studies/eleven-shots.md).
+- Six new rules: `GR-24` to `GR-26`, `DB-30` to `DB-32`. 679 in all, 77 effects.
+
 ## 8.0.0 (2026-12-28)
 
 A new order, and a lot to start from.

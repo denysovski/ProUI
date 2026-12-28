@@ -1,6 +1,6 @@
 # Gradients and Backgrounds Rulebook
 
-[All rulebooks](../README.md) · Prefix `GR` · Design · 18 rules
+[All rulebooks](../README.md) · Prefix `GR` · Design · 21 rules
 
 **When a gradient or background pattern has a job, and how to make one that looks intentional.**
 
@@ -10,7 +10,7 @@ Review this page against GR-01 to GR-07.
 Why does GR-01 matter here?
 ```
 
-## Do · 17
+## Do · 20
 
 What a finished, professional site does.
 
@@ -31,6 +31,9 @@ What a finished, professional site does.
 - `GR-20` **Animated gradients behave like video.** A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`EF-14`). Slow: one loop of 12–30 s; nothing that pulses.
 - `GR-21` **Art-direct bought backgrounds.** Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`).
 - `GR-23` **A glow goes from dark to vivid to light.** A gradient that should glow has a nearly black field of the same hue, a vivid middle and a small light core, in this order, with the core under a tenth of the area and away from the text. Ribbed glass over it is upright, 20 to 30 px a rib, once per page. Code: `motion/effects/fx/ribbed-glass/`, tool: `code/toolkit/gradient-studio.html`.
+- `GR-24` **Light has one direction.** Ground, card edges, buttons and shadows are lit from the same side in the whole view. Colour comes from that side and covers less than a third. The darkest tone carries the hue of the light and is never pure black.
+- `GR-25` **Real glass bends, not only blurs.** Glass needs something behind it, an edge that is bright on two opposite sides and nearly gone between, and a rim that bends the picture while the middle stays flat. Over a known picture draw it in WebGL, over a scrolling page with an SVG filter and a frosted fallback. Controls and small panels only, at most three in a view (`SL-04`). Guide: `code/toolkit/glass.md`, code: `motion/effects/fx/real-glass/`.
+- `GR-26` **A panel takes its colour from its ground.** A see-through panel on a gradient gets a tint of black or white, never a colour of its own. Below 30 % black or 45 % white, words on it are checked at the lightest and darkest spot (`GR-09`).
 
 ## Don't · 1
 

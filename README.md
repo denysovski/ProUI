@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 673 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 679 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -47,7 +47,7 @@ The way from a wish to a live site. The agent walks through it; you decide at th
 ### [motion](motion/README.md): what moves?
 
 - **[Effects](motion/effects/README.md)**: how much is enough, and which effects belong together
-- **[Ready effects](motion/effects/fx/README.md)**: 75 plain effects and app navigations without a library, thirty-six button reactions, a size finder, ribbed glass
+- **[Ready effects](motion/effects/fx/README.md)**: 77 plain effects and app navigations without a library, thirty-six button reactions, a size finder, ribbed glass, real glass, nine gradients
 - **[Motion briefs](motion/effects/briefs/README.md)**: 63 briefs for one big moment
 - **[Sounds](motion/sounds/README.md)**: off unless you say yes
 
@@ -66,7 +66,7 @@ The way from a wish to a live site. The agent walks through it; you decide at th
 
 ### [rules](rules/README.md): what must hold?
 
-673 rules in 28 rulebooks. Each is one Do or Don't with a fixed number, so you can name it, skip it or check it.
+679 rules in 28 rulebooks. Each is one Do or Don't with a fixed number, so you can name it, skip it or check it.
 
 Beside them: [scripts](scripts/README.md) lead the agent and check the result, [MAP.md](MAP.md) finds everything by need, [CHANGELOG.md](CHANGELOG.md) says what is new.
 

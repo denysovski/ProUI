@@ -173,6 +173,24 @@
       "kind": "do",
       "title": "Undo instead of asking",
       "text": "What can be undone happens at once and offers Undo for a few seconds. Only what cannot be undone, or hits many things, asks first, with the verb and the number on the button: \"Delete 5\"."
+    },
+    {
+      "id": "DB-30",
+      "kind": "do",
+      "title": "Money: who, how much, since when",
+      "text": "A first screen about money answers three things in this order: how much is still open, who owes it and how many days it is late, with the reminder in the same row. Income and charts come after."
+    },
+    {
+      "id": "DB-31",
+      "kind": "do",
+      "title": "Every card is built the same way",
+      "text": "Name top left, one control top right, then value, then detail. One radius, one padding, one gap on the whole screen. A card you can press shows it. Mixed cards make people read each one from the start."
+    },
+    {
+      "id": "DB-32",
+      "kind": "do",
+      "title": "What is still to come is pale or hatched",
+      "text": "In bars, rings and progress the done part is solid, the open part a pale or hatched version of the same colour. Late is a word and a colour, not a third pattern."
     }
   ],
   "merged": {

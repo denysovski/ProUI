@@ -2,7 +2,7 @@
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Seventy-five small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Seventy-seven small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 **Every effect has a prompt:** [PROMPTS.md](PROMPTS.md). Copy its line, fill in the place and the content.
 
@@ -29,6 +29,8 @@ Added in December 2026 after three videos and one hero picture. The code is new.
 - [Button reactions](button-reactions/): thirty-six answers one button can give, from press and ripple to hold, slide, copied, like, stepper and search. `data-react="sweep"` on a button; buttons that work wait for your promise and shake when it fails. Try them: [buttons-demo.html](buttons-demo.html) (`IX-35`) · Files: CSS + JS · Seen on: builtbyzeroth
 - [Size finder](size-finder/): a drawer over a blurred page: height and weight, a figure that grows with them, shape, fit, one size, "Save my size". The shop then chooses it beforehand and sorts by it. Try it: [shop.html](../../../pages/landing/templates/shop.html) (`CM-16`) · Files: CSS + JS · Seen on: wennyvisual
 - [Ribbed glass](ribbed-glass/): a glowing gradient behind upright glass ribs, drawn live from five colours, a CSS picture without WebGL, PNG on request. Try it: [gradient-studio.html](../../../code/toolkit/gradient-studio.html) (`GR-23`) · Files: CSS + WebGL · Seen on: Pelmatech, lusi.uxui
+- [Real glass](real-glass/): glass that bends what is behind it, with a lit edge, a coloured rim and weight. WebGL over photos and gradients, an SVG filter over a living page, frosted CSS for the rest; can be dragged. See it: [glass-demo.html](glass-demo.html) (`GR-25`, `GR-26`) · Files: CSS + WebGL · Seen on: Apple, Nixtio, Md Zia Uddin
+- [Gradient field](gradient-field/): nine gradients from three to five colours, mixed without a grey middle and without bands: mesh, beam, corner, silk, aurora, orb, horizon, smoke, dawn; still or moving, PNG on request (`GR-24`) · Files: CSS + WebGL · Similar idea in: Paperpillar, Outcrowd, One Collective
 
 ### The thirty-six buttons
 

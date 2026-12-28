@@ -17,6 +17,7 @@
 
 ## The sites
 
+- [Eleven shots](eleven-shots.md): Kind of site: apps and dashboards from Dribbble · The idea worth learning: one light, colour in the minority, big number, small unit
 - [Details.so study](details-so.md): Kind of site: 56 studio-grade sites, Thunderbuns in depth · The idea worth learning: five moments done with care: intro, first screen, menu, page change, footer
 - [Pelmatech](pelmatech.md): Kind of site: health app, one hero · The idea worth learning: a glow behind ribbed glass instead of a stock photo, real class times in a frosted card
 - [unanim.studio](unanim.md): Kind of site: digital studio, Brussels · The idea worth learning: one font in two weights, a dock menu, a hero that recedes into shade

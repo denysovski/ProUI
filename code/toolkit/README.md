@@ -6,7 +6,8 @@
 
 - [TOOLKIT.md](TOOLKIT.md): GSAP, Lenis, React Bits, 21st.dev, Codrops, Spline, three.js, SVGL, SVG Doodles, Fontshare: install code, licences, guardrails
 - [gradients.md](gradients.md): Gradient Lab, Backgrounds Supply, Learn UI, Balsa UI Gradient Studio, Pryzm Studio, ShaderGradient, the OKLCH picker and how to use them
-- [gradient-making.md](gradient-making.md): how to make a gradient: the job, mixing without a grey middle, mesh, grain and dither, library pictures, moving gradients
+- [gradient-making.md](gradient-making.md): how to make a gradient: the job, mixing without a grey middle, mesh, grain and dither, library pictures, moving gradients, nine kinds with colours
+- [glass.md](glass.md): how to make real glass: what it does to light, which technology, numbers, words on it, mistakes
 - [gradient-studio.html](gradient-studio.html): a tool in the browser: eight presets, five colours, ribs, a light you move by hand; saves a PNG for a post, a slide or a website, or copies the HTML
 - [shapes-and-backgrounds.md](shapes-and-backgrounds.md): Book of Shapes, Hero Patterns, Get Waves, SVGOMG and pattern guidelines
 - [ui-libraries.md](ui-libraries.md): Motion, Kokonut UI, Bklit UI, React Three Fiber, ShaderGradient, liquid glass, liquid chrome logos, Bencho sounds: when each is allowed

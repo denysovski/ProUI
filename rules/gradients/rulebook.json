@@ -125,6 +125,24 @@
       "kind": "do",
       "title": "A glow goes from dark to vivid to light",
       "text": "A gradient that should glow has a nearly black field of the same hue, a vivid middle and a small light core, in this order, with the core under a tenth of the area and away from the text. Ribbed glass over it is upright, 20 to 30 px a rib, once per page. Code: `motion/effects/fx/ribbed-glass/`, tool: `code/toolkit/gradient-studio.html`."
+    },
+    {
+      "id": "GR-24",
+      "kind": "do",
+      "title": "Light has one direction",
+      "text": "Ground, card edges, buttons and shadows are lit from the same side in the whole view. Colour comes from that side and covers less than a third. The darkest tone carries the hue of the light and is never pure black."
+    },
+    {
+      "id": "GR-25",
+      "kind": "do",
+      "title": "Real glass bends, not only blurs",
+      "text": "Glass needs something behind it, an edge that is bright on two opposite sides and nearly gone between, and a rim that bends the picture while the middle stays flat. Over a known picture draw it in WebGL, over a scrolling page with an SVG filter and a frosted fallback. Controls and small panels only, at most three in a view (`SL-04`). Guide: `code/toolkit/glass.md`, code: `motion/effects/fx/real-glass/`."
+    },
+    {
+      "id": "GR-26",
+      "kind": "do",
+      "title": "A panel takes its colour from its ground",
+      "text": "A see-through panel on a gradient gets a tint of black or white, never a colour of its own. Below 30 % black or 45 % white, words on it are checked at the lightest and darkest spot (`GR-09`)."
     }
   ],
   "merged": {
