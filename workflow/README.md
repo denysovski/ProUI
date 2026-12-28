@@ -1,6 +1,4 @@
-<img src="cover.jpg" alt="The chain: twelve steps from a wish to a live site" width="100%">
-
-[Back to ProUI](../README.md) · [Scripts](../scripts/README.md) · [The template it fills in](../templates/workflow/DECISIONS.md)
+[Back to ProUI](../README.md) · [Scripts](../scripts/README.md) · [The template it fills in](templates/workflow/DECISIONS.md)
 
 # The chain
 

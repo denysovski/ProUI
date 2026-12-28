@@ -11,7 +11,7 @@
 //   node scripts/proui-contrast.mjs src/styles.css                       custom properties from :root and dark blocks
 //   add --json for tools, --ci to exit with 1 when a pair fails
 //
-// See colors/contrast.md for the workflow and the JSON format.
+// See look/colors/contrast.md for the workflow and the JSON format.
 
 import { readFileSync } from 'node:fs';
 
@@ -192,8 +192,8 @@ function run() {
   } else if (pos.length === 1) {
     const themes = cssVars(readFileSync(pos[0], 'utf8'));
     for (const [theme, vars] of Object.entries(themes)) for (const p of guessPairs(vars)) results.push(check({ ...p, theme }, vars));
-    if (!results.length) { console.error('No colour custom properties found. Use a JSON file (see colors/contrast.md).'); process.exit(2); }
-    if (!flag('--json')) console.log('Pairs guessed from token names (every text-like token on every background-like token). For the pairs you really use, write a JSON file: colors/contrast.md.');
+    if (!results.length) { console.error('No colour custom properties found. Use a JSON file (see look/colors/contrast.md).'); process.exit(2); }
+    if (!flag('--json')) console.log('Pairs guessed from token names (every text-like token on every background-like token). For the pairs you really use, write a JSON file: look/colors/contrast.md.');
   } else {
     console.log(readFileSync(new URL(import.meta.url)).toString().split('\n').filter((l) => l.startsWith('//')).map((l) => l.slice(3)).join('\n'));
     process.exit(0);

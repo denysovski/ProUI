@@ -5,8 +5,8 @@
 
 ## Read
 - `rules SEO LO PF`, then `CQ SEC PE`
-- `seo/LAUNCH.md`, `security/CHECKLIST.md`, `security/VIBE-CODED-50.md`, `blueprints/legal-and-trust.md`
-- `analytics/PLAN.md`, if anything is measured
+- `grow/seo/LAUNCH.md`, `code/security/CHECKLIST.md`, `code/security/VIBE-CODED-50.md`, `pages/blueprints/legal-and-trust.md`
+- `grow/analytics/PLAN.md`, if anything is measured
 
 ## Do
 1. **Found** (`SEO`, `LO`): title and description for every page, one H1, canonical, sitemap, robots, structured data, share picture, `llms.txt`, languages linked. Its own domain comes first.

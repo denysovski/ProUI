@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Copy and UX Writing Rulebook: Words that sound like the business and help people act: headlines, buttons, errors, claims." width="100%">
+# Copy and UX Writing Rulebook
 
 [All rulebooks](../README.md) · Prefix `CP` · Content · 15 rules
 

@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Anti-Slop Rulebook: Patterns that make a website look AI-generated. Everything here is a don't; the positive counterparts live in the other rulebooks." width="100%">
+# Anti-Slop Rulebook
 
 [All rulebooks](../README.md) · Prefix `SL` · Design · 67 rules
 

@@ -134,7 +134,7 @@
       "id": "IN-17",
       "kind": "do",
       "title": "Tactile extras, never required",
-      "text": "Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`sounds/`). Every confirmation also shows on screen."
+      "text": "Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`motion/sounds/`). Every confirmation also shows on screen."
     },
     {
       "id": "IN-19",

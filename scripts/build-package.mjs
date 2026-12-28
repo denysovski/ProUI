@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds the marketplace package (dist/proui-<version>.zip) from the tracked files.
-// The owner's personal files (style/MY-STYLE.md, style/PINS.md) stay out of the package,
+// The owner's personal files (look/style/MY-STYLE.md, look/style/PINS.md) stay out of the package,
 // and every reference to them is removed so an agent never looks for a file that is not there.
 // Notes about building this repository are removed too, because the build scripts are not in the package.
 // Usage: node scripts/build-package.mjs [version] [--from <folder>]   (--from: an already merged copy of the skill)
@@ -14,26 +14,26 @@ const from = process.argv.includes('--from') ? process.argv[process.argv.indexOf
 const out = join(root, 'dist', `proui-${version}`);
 const zip = join(root, 'dist', `proui-${version}.zip`);
 
-const PRIVATE = ['style/MY-STYLE.md', 'style/PINS.md', 'references/pins.md'];
+const PRIVATE = ['look/style/MY-STYLE.md', 'look/style/PINS.md', 'look/references/pins.md'];
 // Left out: pictures, demos, and the JSON the readable lists are built from. Marketplaces cut packages at about 1 MB,
 // and an agent never needs both versions.
-const SKIP = /^(\.github\/|dist\/|assets\/|typography\/specimens\/|CHANGELOG\.md$|scripts\/build-[a-z]+\.mjs$|rules\/[^/]+\/rulebook\.json$|effects\/catalog\/[^/]+\.json$|effects\/fx\/[^/]+\.html$|references\/pins\.md$|\.gitignore$)|\.(png|jpe?g|gif|webp|mp4|woff2?|wav|mp3)$/;
+const SKIP = /^(\.github\/|dist\/|assets\/|look\/typography\/specimens\/|CHANGELOG\.md$|scripts\/build-[a-z]+\.mjs$|rules\/[^/]+\/rulebook\.json$|motion\/effects\/catalog\/[^/]+\.json$|motion\/effects\/fx\/[^/]+\.html$|look\/references\/pins\.md$|\.gitignore$)|\.(png|jpe?g|gif|webp|mp4|woff2?|wav|mp3)$/;
 
 // [file, exact text, replacement]; every edit must apply, so a changed source file fails loudly.
 const EDITS = [
-  ['SKILL.md', ' For the owner of this repository (denysovski), read `style/MY-STYLE.md` as well.', ''],
-  ['MAP.md', '- **Building for the repository owner (denysovski)**: `style/MY-STYLE.md`, `style/PINS.md`\n', ''],
-  ['style/README.md', '- [MY-STYLE.md](MY-STYLE.md): personal: my taste, measured from my Pinterest board\n', ''],
-  ['style/README.md', '- [PINS.md](PINS.md): personal: links to my pins, sorted by theme\n', ''],
-  ['style/STYLES.md', 'built from my Pinterest board (`PINS.md`) and my own projects.', 'built from studied references and real projects.'],
-  ['inspiration/site-studies/details-so.md', ' (`style/MY-STYLE.md`)', ''],
-  ['references/README.md', "- Pinterest board `web-design`: all 878 loadable pins viewed and measured (see `style/MY-STYLE.md`, with links\n  to example pins by theme). The pin images are not copied here because most were made by other designers.\n", ''],
-  ['MAP.md', '- **Fresh visual references: latest pins, 58 studied templates**: `references/pins.md`, `references/lexington.md`', '- **Fresh visual references: 58 studied templates**: `references/lexington.md`'],
-  ['references/README.md', '- [pins.md](pins.md): the latest 150 Pinterest pins with links and what each shows\n', ''],
-  ['references/modern-look.md', ' · [Latest 150 pins](pins.md)', ''],
-  ['references/swiss-modern.md', ' · [Latest pins](pins.md)', ''],
-  ['workflow/PRACTICE.md', ' are [pins](../references/pins.md) and the', ' are the'],
-  ['NOTICE', '\nPinterest pins listed in style/PINS.md belong to their authors and are linked only.\n', ''],
+  ['SKILL.md', ' For the owner of this repository (denysovski), read `look/style/MY-STYLE.md` as well.', ''],
+  ['MAP.md', '- **Building for the repository owner (denysovski)**: `look/style/MY-STYLE.md`, `look/style/PINS.md`\n', ''],
+  ['look/style/README.md', '- [MY-STYLE.md](MY-STYLE.md): personal: my taste, measured from my Pinterest board\n', ''],
+  ['look/style/README.md', '- [PINS.md](PINS.md): personal: links to my pins, sorted by theme\n', ''],
+  ['look/style/STYLES.md', 'built from my Pinterest board (`PINS.md`) and my own projects.', 'built from studied references and real projects.'],
+  ['look/inspiration/site-studies/details-so.md', ' (`look/style/MY-STYLE.md`)', ''],
+  ['look/references/README.md', "- Pinterest board `web-design`: all 878 loadable pins viewed and measured (see `look/style/MY-STYLE.md`, with links\n  to example pins by theme). The pin images are not copied here because most were made by other designers.\n", ''],
+  ['MAP.md', '- **Fresh visual references: latest pins, 58 studied templates**: `look/references/pins.md`, `look/references/lexington.md`', '- **Fresh visual references: 58 studied templates**: `look/references/lexington.md`'],
+  ['look/references/README.md', '- [pins.md](pins.md): the latest 150 Pinterest pins with links and what each shows\n', ''],
+  ['look/references/modern-look.md', ' · [Latest 150 pins](pins.md)', ''],
+  ['look/references/swiss-modern.md', ' · [Latest pins](pins.md)', ''],
+  ['workflow/PRACTICE.md', ' are [pins](../look/references/pins.md) and the', ' are the'],
+  ['NOTICE', '\nPinterest pins listed in look/style/PINS.md belong to their authors and are linked only.\n', ''],
 ];
 
 const base = from || root;

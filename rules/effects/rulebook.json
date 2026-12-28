@@ -53,7 +53,7 @@
       "id": "EF-01",
       "kind": "do",
       "title": "Effects match the intake answer",
-      "text": "The effect level the user chose (none, subtle, modern, immersive 3D) caps every effect on the site. Never add 3D or shaders because the brief said \"modern\" without asking (`effects/levels.md`)."
+      "text": "The effect level the user chose (none, subtle, modern, immersive 3D) caps every effect on the site. Never add 3D or shaders because the brief said \"modern\" without asking (`motion/effects/levels.md`)."
     },
     {
       "id": "EF-02",
@@ -155,7 +155,7 @@
       "id": "EF-20",
       "kind": "do",
       "title": "Respect the effect budget",
-      "text": "Count every effect that moves on its own, follows the pointer or renders on a canvas. \"A few\" or \"a couple\" means two at most on the whole site; a number the user gives is the number. List the planned effects with their places in the outline (`effects/kits.md`)."
+      "text": "Count every effect that moves on its own, follows the pointer or renders on a canvas. \"A few\" or \"a couple\" means two at most on the whole site; a number the user gives is the number. List the planned effects with their places in the outline (`motion/effects/kits.md`)."
     },
     {
       "id": "EF-21",

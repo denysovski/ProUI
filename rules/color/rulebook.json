@@ -150,7 +150,7 @@
       "id": "CL-22",
       "kind": "do",
       "title": "Start from a palette that is proven",
-      "text": "Base the palette on combinations that already work on real, respected sites: a warm off-white or warm near-black ground, ink that is not pure black, and one accent. `inspiration/site-studies/` and `blueprints/colour-schemes.md` list measured palettes. Adapt the hue to the subject; do not invent a scheme from nothing."
+      "text": "Base the palette on combinations that already work on real, respected sites: a warm off-white or warm near-black ground, ink that is not pure black, and one accent. `look/inspiration/site-studies/` and `pages/blueprints/colour-schemes.md` list measured palettes. Adapt the hue to the subject; do not invent a scheme from nothing."
     },
     {
       "id": "CL-23",

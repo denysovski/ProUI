@@ -4,10 +4,10 @@
   "folder": "security",
   "name": "Security Rulebook",
   "category": "Production",
-  "summary": "Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/.",
+  "summary": "Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.",
   "check": [
     "Run `node scripts/proui-security-scan.mjs . --build <build dir>` and fix every hard finding.",
-    "Go through security/CHECKLIST.md at the right level and run the self-tests in security/PROBES.md against localhost or staging.",
+    "Go through code/security/CHECKLIST.md at the right level and run the self-tests in code/security/PROBES.md against localhost or staging.",
     "`curl -I` the live site for headers; `npm audit`."
   ],
   "sources": [
@@ -181,7 +181,7 @@
       "kind": "do",
       "level": "hard",
       "title": "Check the owner on every object",
-      "text": "Every read, change or download of a private object (order, invoice, file, message, profile) is filtered by the signed-in user on the server: `where: { id, userId: session.user.id }`, answering 404 otherwise. Changing the ID in the URL must never show someone else's data. Add row-level security in the database as a second wall where it exists (`security/attacks/access-control.md`, AT-10)."
+      "text": "Every read, change or download of a private object (order, invoice, file, message, profile) is filtered by the signed-in user on the server: `where: { id, userId: session.user.id }`, answering 404 otherwise. Changing the ID in the URL must never show someone else's data. Add row-level security in the database as a second wall where it exists (`code/security/attacks/access-control.md`, AT-10)."
     },
     {
       "id": "SEC-28",
@@ -357,7 +357,7 @@
       "id": "SEC-54",
       "kind": "do",
       "title": "Pick a test level and run it",
-      "text": "Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data."
+      "text": "Every launch states its security test level (`code/security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data."
     }
   ],
   "merged": {

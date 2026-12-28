@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Rulebooks: 28 rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">
+# Rules
 
 [Back to ProUI](../README.md) · 28 rulebooks · 660 rules
 
@@ -59,7 +59,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - [Launch Essentials Rulebook](launch/README.md) `PE`, 23 rules: What every real, launched website has: system pages, legal pages, contact details, monitoring.
 - [SEO Rulebook](seo/README.md) `SEO`, 31 rules: Being found: technical SEO, content signals, structured data and what search engines penalise.
 - [Performance Rulebook](performance/README.md) `PF`, 33 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
-- [Security Rulebook](security/README.md) `SEC`, 53 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/.
+- [Security Rulebook](security/README.md) `SEC`, 53 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
 - [Code Quality Rulebook](code/README.md) `CQ`, 14 rules: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines.
 - [GitHub Workflow Rulebook](github/README.md) `GH`, 18 rules: The repository, branches, commits, pull requests, CI, quality gates, deploys and releases.
 
@@ -128,10 +128,10 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 ## Which rulebooks lead in each mode
 
-- [Persuade](../modes/persuade.md): Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce. Then everything else.
-- [Operate](../modes/operate.md): Dashboards, Components, Forms, States, Instant Feedback, Accessibility. Then everything else; Gradients rarely apply.
-- [Read](../modes/read.md): Typography, Layout, Navigation, Accessibility, SEO. Then everything else.
-- [Experience](../modes/experience.md): Anti-Slop, Effects, Motion, Images, Performance, Accessibility. Then everything else.
+- [Persuade](../workflow/modes/persuade.md): Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce. Then everything else.
+- [Operate](../workflow/modes/operate.md): Dashboards, Components, Forms, States, Instant Feedback, Accessibility. Then everything else; Gradients rarely apply.
+- [Read](../workflow/modes/read.md): Typography, Layout, Navigation, Accessibility, SEO. Then everything else.
+- [Experience](../workflow/modes/experience.md): Anti-Slop, Effects, Motion, Images, Performance, Accessibility. Then everything else.
 
 ## Adding or changing a rule
 

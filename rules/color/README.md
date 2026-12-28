@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Colour Rulebook: Colour strategy, roles, OKLCH, contrast and dark mode." width="100%">
+# Colour Rulebook
 
 [All rulebooks](../README.md) · Prefix `CL` · Design · 21 rules
 
@@ -28,7 +28,7 @@ What a finished, professional site does.
 - `CL-15` **One accent colour, used sparingly.** One accent, for the primary action, links, the current selection and key highlights. Not every icon, heading and border.
 - `CL-16` **Respect culture and context.** Red can mean danger, loss or luck; green can mean gain or not. In charts and finance follow the audience's convention, and label the meaning.
 - `CL-17` **Define state colours once.** Success, warning, danger and info are tokens with a background, border and text variant each, checked for contrast in both themes.
-- `CL-22` **Start from a palette that is proven.** Base the palette on combinations that already work on real, respected sites: a warm off-white or warm near-black ground, ink that is not pure black, and one accent. `inspiration/site-studies/` and `blueprints/colour-schemes.md` list measured palettes. Adapt the hue to the subject; do not invent a scheme from nothing.
+- `CL-22` **Start from a palette that is proven.** Base the palette on combinations that already work on real, respected sites: a warm off-white or warm near-black ground, ink that is not pure black, and one accent. `look/inspiration/site-studies/` and `pages/blueprints/colour-schemes.md` list measured palettes. Adapt the hue to the subject; do not invent a scheme from nothing.
 - `CL-24` **No theme flash on load.** Set the colour theme (dark, light or system) in a small blocking script in the `<head>` before the first paint, reading the saved choice and `prefers-color-scheme`, so a refresh never flashes the wrong theme. Mark the root with `color-scheme` so form controls and scrollbars match.
 
 ## Don't · 5

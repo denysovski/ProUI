@@ -1,4 +1,4 @@
-[The chain](README.md) · [Critique rubric](../references/critique-rubric.md)
+[The chain](README.md) · [Critique rubric](../look/references/critique-rubric.md)
 
 # Practice
 
@@ -11,8 +11,8 @@ lnunesdesigns ([source](#source)); the ProUI links and checks are ours.
 ### Keep a reference album
 Screenshot every design that makes you stop scrolling and drop it into one album. Over months it becomes a
 reference bank, so you never start from a blank page. Tag each shot with what you liked (type, spacing, an
-interaction), not only where it came from. ProUI's versions of this are [pins](../references/pins.md) and the
-[site studies](../inspiration/site-studies/).
+interaction), not only where it came from. ProUI's versions of this are [pins](../look/references/pins.md) and the
+[site studies](../look/inspiration/site-studies/).
 
 ### Rebuild sites without looking
 Pick a site you admire and rebuild its hero from memory, then compare. The gaps show which decisions you had not
@@ -24,8 +24,8 @@ been flattened into templates yet, which is exactly what keeps work from looking
 
 ### Fifteen-minute heroes
 Give yourself a random business and design its hero section in fifteen minutes. Speed forces decisions and builds a
-library of ideas you can reach for later. Rotate through the [hero patterns](../landing/HEROES.md), including the
-[five memorable ones](../landing/HEROES.md#five-heroes-people-remember).
+library of ideas you can reach for later. Rotate through the [hero patterns](../pages/landing/HEROES.md), including the
+[five memorable ones](../pages/landing/HEROES.md#five-heroes-people-remember).
 
 ### The greyscale test
 Turn a finished design completely grey. Without colour you see whether the hierarchy holds up on its own: size,
@@ -35,7 +35,7 @@ brighter colour (`CL-09`, `DC` rules).
 ### The blur test
 Blur the page until you cannot read the text. If you do not know where to look first, the visual hierarchy needs
 work. The main action should still be obvious as a shape (`IX-31`,
-[clickability](../references/clickability.md)).
+[clickability](../look/references/clickability.md)).
 
 ## The two tests as checks
 

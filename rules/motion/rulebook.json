@@ -169,7 +169,7 @@
       "kind": "do",
       "level": "hard",
       "title": "One transition for filtering: fade out, swap, rise in",
-      "text": "When chips, tabs or categories filter a grid or list, the shown items fade out and drop about 14 px (opacity 450 ms, transform 600 ms), the set swaps after about 260 ms, then the new items fade in rising 14 px, about 45 ms apart. Use this and nothing else for filtering: no growing cards, clip-path reveals, scaling or shuffling layouts. Ready code: `effects/fx/filter-swap/`."
+      "text": "When chips, tabs or categories filter a grid or list, the shown items fade out and drop about 14 px (opacity 450 ms, transform 600 ms), the set swaps after about 260 ms, then the new items fade in rising 14 px, about 45 ms apart. Use this and nothing else for filtering: no growing cards, clip-path reveals, scaling or shuffling layouts. Ready code: `motion/effects/fx/filter-swap/`."
     },
     {
       "id": "MO-30",
@@ -183,7 +183,7 @@
       "kind": "do",
       "level": "soft",
       "title": "A loader shaped like the brand, not a spinner",
-      "text": "Build the loader from a few simple shapes taken from the brand or the subject (circles of a flower, a house, the logo's parts) and fill them one by one in the accent colour; skip the generic rotating ring. No outlines: an empty shape is the ink at about 7 % opacity, a full one is the accent. The fill flows in one direction (for example clockwise), each shape filling from the side of the previous one and emptying toward the next, in a 2.4–3 s loop with about 170 ms between shapes. It may be large on desktop (up to about 800 px wide, never taller than the screen) and about 76 px on phones. With reduced motion it shows the full shape without moving. Ready code: `effects/fx/petal-loader/`."
+      "text": "Build the loader from a few simple shapes taken from the brand or the subject (circles of a flower, a house, the logo's parts) and fill them one by one in the accent colour; skip the generic rotating ring. No outlines: an empty shape is the ink at about 7 % opacity, a full one is the accent. The fill flows in one direction (for example clockwise), each shape filling from the side of the previous one and emptying toward the next, in a 2.4–3 s loop with about 170 ms between shapes. It may be large on desktop (up to about 800 px wide, never taller than the screen) and about 76 px on phones. With reduced motion it shows the full shape without moving. Ready code: `motion/effects/fx/petal-loader/`."
     },
     {
       "id": "MO-32",
@@ -251,7 +251,7 @@
       "id": "MO-42",
       "kind": "do",
       "title": "The interactions nobody adds unless asked",
-      "text": "Ten small moves separate a finished product from a generated one: a photo that bends as it opens, a next page that slides in with a little blur, a rim glow on the one main button, a slider that snaps to the nearest stop, a window that closes faster than it opens, an answer that fades in word by word, one tooltip that travels between buttons, dot-matrix loaders, a list that opens a gap while you drag, and a deleted photo that falls apart. The fast-exit window is the default everywhere; from the rest pick two or three that fit the job, never all. Code: `effects/fx/` and `premium-demo.html`."
+      "text": "Ten small moves separate a finished product from a generated one: a photo that bends as it opens, a next page that slides in with a little blur, a rim glow on the one main button, a slider that snaps to the nearest stop, a window that closes faster than it opens, an answer that fades in word by word, one tooltip that travels between buttons, dot-matrix loaders, a list that opens a gap while you drag, and a deleted photo that falls apart. The fast-exit window is the default everywhere; from the rest pick two or three that fit the job, never all. Code: `motion/effects/fx/` and `premium-demo.html`."
     }
   ],
   "merged": {

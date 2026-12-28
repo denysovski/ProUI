@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Dashboards and Product UI Rulebook: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states." width="100%">
+# Dashboards and Product UI Rulebook
 
 [All rulebooks](../README.md) · Prefix `DB` · Product · 22 rules
 

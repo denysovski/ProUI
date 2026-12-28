@@ -51,7 +51,7 @@ if (cmd === 'start') {
   for (const f of ['proui.mjs', 'proui-verify.mjs', 'proui-cut-text.js', 'proui-scan.mjs', 'proui-security-scan.mjs']) if (resolve(HERE, f) !== resolve(tools, f)) copyFileSync(join(HERE, f), join(tools, f));
   const w = join(HERE, '..', 'workflow'); if (existsSync(w)) for (const f of readdirSync(w).filter((x) => /^(\d\d-.*|small)\.md$/.test(x))) copyFileSync(join(w, f), join(tools, 'steps', f));
   const s = { mode: a === 'small' ? 'small' : 'full', home: existsSync(join(HERE, '..', 'SKILL.md')) ? resolve(HERE, '..') : st?.home, started: new Date().toISOString(), done: {}, waiting: null, nudges: 0 }; save(s);
-  const tpl = join(HERE, '..', 'templates', 'workflow'); for (const f of s.mode === 'full' ? ['DECISIONS.md', 'BRIEF.md'] : []) if (existsSync(join(tpl, f)) && !existsSync(join(DIR, f))) { copyFileSync(join(tpl, f), join(DIR, f)); console.log(`Empty ${DIR}/${f} is ready to fill in.`); }
+  const tpl = join(HERE, '..', 'workflow', 'templates', 'workflow'); for (const f of s.mode === 'full' ? ['DECISIONS.md', 'BRIEF.md'] : []) if (existsSync(join(tpl, f)) && !existsSync(join(DIR, f))) { copyFileSync(join(tpl, f), join(DIR, f)); console.log(`Empty ${DIR}/${f} is ready to fill in.`); }
   console.log(now(s)); process.exit(0);
 }
 if (cmd === 'guard') { // optional, Claude Code only. It changes the person's settings, so it shows the change and writes only after their yes
@@ -79,7 +79,9 @@ if (cmd === 'find') {
   walk(root); hits.sort((x, y) => y.score - x.score); console.log(hits.length ? hits.slice(0, 10).map((h) => `${h.f}${h.best?.head ? `  (${h.best.head})` : ''}\n    ${(h.best?.l || '').slice(0, 150)}`).join('\n') + `\n\nFiles are in ${resolve(root)}` : 'Nothing. Try one simpler English word.'); process.exit(0);
 }
 if (cmd === 'read') {
-  if (!a) die('read which file?'); const root = home(), f = a.replace(/^\.?\//, ''), p = join(root, f); if (existsSync(p) && statSync(p).isFile()) { console.log(readFileSync(p, 'utf8')); process.exit(0); } if (existsSync(join(p, 'README.md'))) { console.log(readFileSync(join(p, 'README.md'), 'utf8')); process.exit(0); }
+  // folders were grouped in 8.0; paths written down before that still open
+  const WAS = { workflow: 'commands modes templates', pages: 'blueprints landing', look: 'style typography colors references inspiration', motion: 'effects sounds', code: 'recipes toolkit production security', grow: 'psychology seo analytics' };
+  if (!a) die('read which file?'); const root = home(), f0 = a.replace(/^\.?\//, ''), group = Object.keys(WAS).find((g) => WAS[g].split(' ').includes(f0.split('/')[0])), f = group ? `${group}/${f0}` : f0, p = join(root, f); if (existsSync(p) && statSync(p).isFile()) { console.log(readFileSync(p, 'utf8')); process.exit(0); } if (existsSync(join(p, 'README.md'))) { console.log(readFileSync(join(p, 'README.md'), 'utf8')); process.exit(0); }
   for (let d = dirname(f); d !== '.'; d = dirname(d)) { const r = join(root, d, 'README.md'); if (!existsSync(r)) continue; const inside = relative(d, f).replace(/\\/g, '/'), part = readFileSync(r, 'utf8').split(/^## (?=\S+\.\w+$)/m).filter((x) => x.startsWith(inside)); if (part.length) { console.log(part.map((x) => '## ' + x).join('\n')); process.exit(0); } }
   die(`No ${f}. Try: find ${f.split('/').pop().replace(/\.\w+$/, '').replace(/-/g, ' ')}`);
 }

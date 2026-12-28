@@ -103,7 +103,7 @@
       "id": "PE-23",
       "kind": "do",
       "title": "Consent before tracking, Reject as easy as Accept",
-      "text": "Non-essential cookies, pixels, embedded videos and maps load only after the visitor agrees. The first layer of the banner offers Reject next to Accept, with the same size and style; no category is pre-ticked; a footer link reopens the choice. EU and Czech law require prior consent (Czech since 1 January 2022). See `blueprints/legal-and-trust.md`. \"Accept all\" with only \"Settings\" beside it, a pale text link for refusing and cookie walls are dark patterns that authorities fine."
+      "text": "Non-essential cookies, pixels, embedded videos and maps load only after the visitor agrees. The first layer of the banner offers Reject next to Accept, with the same size and style; no category is pre-ticked; a footer link reopens the choice. EU and Czech law require prior consent (Czech since 1 January 2022). See `pages/blueprints/legal-and-trust.md`. \"Accept all\" with only \"Settings\" beside it, a pale text link for refusing and cookie walls are dark patterns that authorities fine."
     },
     {
       "id": "PE-24",
@@ -143,20 +143,20 @@
       "id": "PE-31",
       "kind": "do",
       "title": "Production basics before launch, nothing bigger",
-      "text": "Before launch, every site with a back end has the \"now\" column of `production/CONCEPTS.md`: rate limits, caching, pagination, indexes, timeouts, idempotent payments, health check, monitoring, backups, migrations in Git, budgets. Do not add what a small site does not need (Kubernetes, microservices, sharding, multi-region): every extra part is another place to break."
+      "text": "Before launch, every site with a back end has the \"now\" column of `code/production/CONCEPTS.md`: rate limits, caching, pagination, indexes, timeouts, idempotent payments, health check, monitoring, backups, migrations in Git, budgets. Do not add what a small site does not need (Kubernetes, microservices, sharding, multi-region): every extra part is another place to break."
     },
     {
       "id": "PE-32",
       "kind": "do",
       "title": "Clean up before handing over",
-      "text": "The last pass before handoff removes dead code, unused components, routes, files and packages, merges duplicate logic, simplifies overbuilt code and fixes redundant queries, in small commits with a build and test after each, and records what changed (`production/CLEANUP.md`).",
+      "text": "The last pass before handoff removes dead code, unused components, routes, files and packages, merges duplicate logic, simplifies overbuilt code and fixes redundant queries, in small commits with a build and test after each, and records what changed (`code/production/CLEANUP.md`).",
       "level": "hard"
     },
     {
       "id": "PE-33",
       "kind": "do",
       "title": "Run the break tests before launch",
-      "text": "Try the things real people do that a demo never does: back during checkout, double taps, emoji and very long text, airplane mode, slow data, rotation, foldables, huge text, dark mode, another time zone, right-to-left, denied permissions, two devices. Record each result. See [production/BREAK-TESTS.md](../../production/BREAK-TESTS.md)."
+      "text": "Try the things real people do that a demo never does: back during checkout, double taps, emoji and very long text, airplane mode, slow data, rotation, foldables, huge text, dark mode, another time zone, right-to-left, denied permissions, two devices. Record each result. See [code/production/BREAK-TESTS.md](../../code/production/BREAK-TESTS.md)."
     },
     {
       "id": "PE-34",

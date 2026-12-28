@@ -1,8 +1,8 @@
-<img src="cover.jpg" alt="Security Rulebook: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/." width="100%">
+# Security Rulebook
 
 [All rulebooks](../README.md) · Prefix `SEC` · Production · 53 rules
 
-**Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: security/.**
+**Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.**
 
 ```text
 Apply the Security Rulebook (SEC) to this page.
@@ -34,7 +34,7 @@ What a finished, professional site does.
 - `SEC-20` **Verify webhooks.** Incoming webhooks (payments, forms) are checked by signature before anything happens.
 - `SEC-21` **Least-privilege keys.** API keys and service accounts have only the rights they need, and are rotated when people leave or keys leak.
 - `SEC-22` **Expiring reset links.** Password reset and magic links are single-use and expire within about an hour.
-- `SEC-27` **Check the owner on every object.** <sub>HARD RULE</sub> Every read, change or download of a private object (order, invoice, file, message, profile) is filtered by the signed-in user on the server: `where: { id, userId: session.user.id }`, answering 404 otherwise. Changing the ID in the URL must never show someone else's data. Add row-level security in the database as a second wall where it exists (`security/attacks/access-control.md`, AT-10).
+- `SEC-27` **Check the owner on every object.** <sub>HARD RULE</sub> Every read, change or download of a private object (order, invoice, file, message, profile) is filtered by the signed-in user on the server: `where: { id, userId: session.user.id }`, answering 404 otherwise. Changing the ID in the URL must never show someone else's data. Add row-level security in the database as a second wall where it exists (`code/security/attacks/access-control.md`, AT-10).
 - `SEC-28` **Admin routes checked on the server.** <sub>HARD RULE</sub> Every admin page and every admin API route checks the role on the server, from the session or the database, inside the handler as well as in middleware. A hidden link, an unlisted URL or a client-side check is not protection. Staff accounts use two-factor sign-in (AT-11).
 - `SEC-29` **Allow-list the fields a request may set.** <sub>HARD RULE</sub> Never save a request body as it came (`create({ data: req.body })`). Parse it with a schema that lists the allowed fields, so `role`, `isAdmin`, `credits`, `price` or `verified` sent by an attacker are dropped (AT-12).
 - `SEC-30` **The server sets every price.** <sub>HARD RULE</sub> The browser sends what the person wants (product, variant, quantity, coupon code); the server looks up prices, discounts, shipping and tax and computes the total, and creates the payment amount itself. Quantities are whole numbers from 1 to a sensible maximum; totals never go below zero (AT-30, AT-31).
@@ -53,7 +53,7 @@ What a finished, professional site does.
 - `SEC-51` **Backups you have restored.** Automatic daily backups of the database and uploads, kept off the main provider, and one real restore tested before launch. A backup that was never restored is a hope, not a plan. Content counts too, not only the database.
 - `SEC-52` **Internal dashboards behind sign-in.** Admin panels, analytics, queues, feature flags and database consoles are never on a public URL without authentication, and are not linked or indexed.
 - `SEC-53` **Build logs and CI without secrets.** Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run.
-- `SEC-54` **Pick a test level and run it.** Every launch states its security test level (`security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data.
+- `SEC-54` **Pick a test level and run it.** Every launch states its security test level (`code/security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data.
 
 ## Don't · 13
 
@@ -82,7 +82,7 @@ These numbers said the same as another rule. They still work in prompts and lead
 ## How to check
 
 - Run `node scripts/proui-security-scan.mjs . --build <build dir>` and fix every hard finding.
-- Go through security/CHECKLIST.md at the right level and run the self-tests in security/PROBES.md against localhost or staging.
+- Go through code/security/CHECKLIST.md at the right level and run the self-tests in code/security/PROBES.md against localhost or staging.
 - `curl -I` the live site for headers; `npm audit`.
 
 ## Sources

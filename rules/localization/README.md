@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Localisation Rulebook: Sites in more than one language or market: language, formats, currencies and switching." width="100%">
+# Localisation Rulebook
 
 [All rulebooks](../README.md) · Prefix `LO` · Content · 9 rules
 

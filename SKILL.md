@@ -49,7 +49,7 @@ Each step starts from what the one before left behind. A small job has [one page
 
 A brand may use something ProUI advises against; keep it and use it well. Two limits: a HARD RULE never comes back (invented reviews and claims, placeholder business data, decorative counting, side stripes; the list is in `rules/README.md`), and if a wish collides with the law or basic accessibility, do it and say the risk in one line.
 
-`keep SL-25` allows a soft rule · `skip PE-23` leaves one out · `only SEO and PF` uses just those · `ProUI <command>` runs one from `commands/README.md`. XSlop is the old name of ProUI.
+`keep SL-25` allows a soft rule · `skip PE-23` leaves one out · `only SEO and PF` uses just those · `ProUI <command>` runs one from `workflow/commands/README.md`. XSlop is the old name of ProUI.
 
 ## Always, in every step
 
@@ -67,15 +67,15 @@ A brand may use something ProUI advises against; keep it and use it well. Two li
 ```bash
 node <this folder>/scripts/proui.mjs find dropdown phone   # which file knows about it
 node <this folder>/scripts/proui.mjs rules SL TY           # rulebooks by prefix; without one, the list
-node <this folder>/scripts/proui.mjs read recipes/dropdowns.md
+node <this folder>/scripts/proui.mjs read code/recipes/dropdowns.md
 ```
 
-- **What to build:** `blueprints/`, `landing/`, `modes/`
-- **How it looks:** `style/`, `typography/`, `colors/`, `references/`, `inspiration/`
-- **What moves:** `effects/`, `recipes/`, `toolkit/`, `sounds/`
-- **What sells and gets found:** `psychology/`, `seo/`, `analytics/`
-- **What keeps it alive:** `production/`, `security/`
+- **What to build:** `pages/blueprints/`, `pages/landing/`, `workflow/modes/`
+- **How it looks:** `look/style/`, `look/typography/`, `look/colors/`, `look/references/`, `look/inspiration/`
+- **What moves:** `motion/effects/`, `code/recipes/`, `code/toolkit/`, `motion/sounds/`
+- **What sells and gets found:** `grow/psychology/`, `grow/seo/`, `grow/analytics/`
+- **What keeps it alive:** `code/production/`, `code/security/`
 - **What must hold:** `rules/`, 660 rules with fixed IDs (`SEO-05` is rule 5 of the SEO rulebook)
-- **What you fill in:** `templates/`, `commands/`
+- **What you fill in:** `workflow/templates/`, `workflow/commands/`
 
-Everything by need: [MAP.md](MAP.md). For the owner of this repository (denysovski), read `style/MY-STYLE.md` as well.
+Everything by need: [MAP.md](MAP.md). For the owner of this repository (denysovski), read `look/style/MY-STYLE.md` as well.

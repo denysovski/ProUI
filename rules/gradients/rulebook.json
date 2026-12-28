@@ -100,7 +100,7 @@
       "id": "GR-17",
       "kind": "do",
       "title": "Pick the source by the job",
-      "text": "A colour wash behind a section is CSS written from the palette (`recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do."
+      "text": "A colour wash behind a section is CSS written from the palette (`code/recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`code/toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do."
     },
     {
       "id": "GR-18",

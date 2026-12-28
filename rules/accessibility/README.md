@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Accessibility Rulebook: Usable by everyone, designed in from the start. Target: WCAG 2.2 AA." width="100%">
+# Accessibility Rulebook
 
 [All rulebooks](../README.md) · Prefix `AX` · Interaction · 27 rules
 

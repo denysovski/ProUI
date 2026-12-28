@@ -1,5 +1,5 @@
 // ProUI cut-text check (TY-28): lists every piece of text on the page whose letters are clipped.
-// Paste into the browser console on any page, or inject it with Playwright (see production/CUT-TEXT.md).
+// Paste into the browser console on any page, or inject it with Playwright (see code/production/CUT-TEXT.md).
 // It returns an array of findings and logs them as a table. No dependencies.
 //
 // A finding is text that is partly hidden by:

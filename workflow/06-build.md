@@ -4,11 +4,11 @@
 **Leaves behind:** every page, in every state, with real content. Not yet perfect; the next four steps are for that.
 
 ## Read, when you get to it
-- a menu, select or tooltip: `recipes/dropdowns.md`, `recipes/own-controls.md`
-- movement: `effects/fx/README.md` (ready plain effects) with a prompt for each in `effects/fx/PROMPTS.md`, `recipes/RECIPES.md`
+- a menu, select or tooltip: `code/recipes/dropdowns.md`, `code/recipes/own-controls.md`
+- movement: `motion/effects/fx/README.md` (ready plain effects) with a prompt for each in `motion/effects/fx/PROMPTS.md`, `code/recipes/RECIPES.md`
 - a form or contact: `rules FO`
-- a dashboard: `recipes/dashboard.md`
-- search or a shop: `blueprints/no-results.md`
+- a dashboard: `code/recipes/dashboard.md`
+- search or a shop: `pages/blueprints/no-results.md`
 - anything else: `node <proui>/scripts/proui.mjs find <word>`
 
 ## Do

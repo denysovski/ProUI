@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Gradients and Backgrounds Rulebook: When a gradient or background pattern has a job, and how to make one that looks intentional." width="100%">
+# Gradients and Backgrounds Rulebook
 
 [All rulebooks](../README.md) · Prefix `GR` · Design · 17 rules
 
@@ -26,7 +26,7 @@ What a finished, professional site does.
 - `GR-12` **Patterns from a real system.** Use generated patterns with a clear logic (grid, radial, flow, isometric) from a pattern tool, tuned to the palette, instead of hand-drawn random shapes (`SL-70`).
 - `GR-13` **Export the right format.** SVG for patterns and shapes (optimised with SVGO), AVIF/WebP for photo-like gradients and mesh exports, CSS only when the gradient is simple. Animated shader gradients render only while visible and stop for reduced motion (`EF-05`).
 - `GR-14` **Dividers with intent.** Wave or angled section dividers only when the style is organic or playful, and the same divider shape across the site.
-- `GR-17` **Pick the source by the job.** A colour wash behind a section is CSS written from the palette (`recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do.
+- `GR-17` **Pick the source by the job.** A colour wash behind a section is CSS written from the palette (`code/recipes/gradients.md`). A photographic or painterly background (silk, smoke, chrome, aurora) is a picture from a library or a generator, exported once (`code/toolkit/gradient-making.md`). A living background is a shader, used for one moment only. Do not fake a picture with ten CSS layers or ship a shader where a still would do.
 - `GR-18` **Mix in OKLCH, no grey middle.** Two far-apart hues mixed in sRGB pass through a dull grey or brown band. Mix in OKLCH or OKLab (`linear-gradient(in oklch, …)`), prefer close hues, add a midpoint stop with real chroma, or take the longer way round the hue wheel when the short way crosses grey. Check the middle third of every gradient, not only its ends.
 - `GR-20` **Animated gradients behave like video.** A moving gradient (a shader, an embed or an MP4) gets a still poster first, pauses when off screen or in a background tab, shows the still for reduced motion and on low-power devices, and never sits under body text (`EF-14`). Slow: one loop of 12–30 s; nothing that pulses.
 - `GR-21` **Art-direct bought backgrounds.** Library backgrounds come in 16:9. Crop a separate 4:5 or 9:16 version for phones with `<picture>`, keep the brightest or busiest part away from the headline, check the licence allows the use (client site, resale of templates is usually not), and convert to AVIF/WebP at the displayed size (`GR-13`).

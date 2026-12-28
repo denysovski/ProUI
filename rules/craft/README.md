@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Design Craft Rulebook: Small decisions that separate a considered design from a template." width="100%">
+# Design Craft Rulebook
 
 [All rulebooks](../README.md) · Prefix `DC` · Design · 15 rules
 

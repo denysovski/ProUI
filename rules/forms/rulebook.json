@@ -107,7 +107,7 @@
       "id": "FO-19",
       "kind": "do",
       "title": "No contact form, one question at a time",
-      "text": "The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap (\"What do you need help with?\", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [blueprints/conversational-contact.md](../../blueprints/conversational-contact.md).",
+      "text": "The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap (\"What do you need help with?\", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [pages/blueprints/conversational-contact.md](../../pages/blueprints/conversational-contact.md).",
       "level": "hard"
     }
   ],

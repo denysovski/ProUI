@@ -1,7 +1,7 @@
 # GitHub workflow, from first commit to live site
 
 How every ProUI site lives on GitHub. Rules: `rules/github/README.md` (`GH`). Files to copy:
-`templates/github/`. The agent asks before creating a repository, changing repository settings, adding
+`workflow/templates/github/`. The agent asks before creating a repository, changing repository settings, adding
 secrets or publishing anything.
 
 ```
@@ -28,12 +28,12 @@ licence that allows it.
 ## Scaffold the repository files
 
 - `README.md`: From: written for the project: what, live URL, install, run, build, deploy, where to edit content, stack, credits · Rule: `GH-02`
-- `.gitignore`: From: `templates/github/gitignore.template` · Rule: `GH-03`
-- `.env.example`: From: `templates/github/env.example.template` · Rule: `GH-04`, `SEC-04`
-- `.editorconfig`: From: `templates/github/editorconfig.template` · Rule: `GH-05`
+- `.gitignore`: From: `workflow/templates/github/gitignore.template` · Rule: `GH-03`
+- `.env.example`: From: `workflow/templates/github/env.example.template` · Rule: `GH-04`, `SEC-04`
+- `.editorconfig`: From: `workflow/templates/github/editorconfig.template` · Rule: `GH-05`
 - **formatter and linter config**: From: Prettier + ESLint (or the stack's own), with `lint` and `format` scripts · Rule: `GH-05`
 - `PRODUCT.md`, `DESIGN.md`, `proui/DECISIONS.md`: From: ProUI · Rule: design memory for later sessions
-- `public/.well-known/security.txt`: From: `templates/github/security.txt.template` · Rule: `PE-24`
+- `public/.well-known/security.txt`: From: `workflow/templates/github/security.txt.template` · Rule: `PE-24`
 
 `package.json` scripts the rest of the pipeline expects: `dev`, `build`, `preview`, `lint`, `typecheck` (if
 TypeScript), `test` (if any).
@@ -60,7 +60,7 @@ git push -u origin feat/hero-booking
 gh pr create --fill --base main
 ```
 
-The PR uses `templates/github/pull_request_template.md` (`GH-08`): what changed, screenshots at 390 and
+The PR uses `workflow/templates/github/pull_request_template.md` (`GH-08`): what changed, screenshots at 390 and
 1440 px, the ProUI checks, passes touched. Review the preview URL, not only the diff.
 
 ## CI and quality gates
@@ -85,7 +85,7 @@ changes repository settings, so the agent asks first.
 
 Pick one host and keep its config in the repository (`GH-13`):
 
-- **GitHub Pages**: Setup: `templates/github/workflows/pages.yml`; Settings → Pages → Source: GitHub Actions · Preview per PR (GH-12): no (use a separate preview host if needed)
+- **GitHub Pages**: Setup: `workflow/templates/github/workflows/pages.yml`; Settings → Pages → Source: GitHub Actions · Preview per PR (GH-12): no (use a separate preview host if needed)
 - **Vercel**: Setup: import the repo; `vercel.json` for headers and redirects · Preview per PR (GH-12): yes
 - **Netlify**: Setup: import the repo; `netlify.toml` with build command, publish dir, headers · Preview per PR (GH-12): yes
 - **Cloudflare Pages**: Setup: connect the repo; `_headers` and `_redirects` files or `wrangler.toml` · Preview per PR (GH-12): yes
@@ -107,10 +107,10 @@ gh release create v1.0.0 --generate-notes
 
 ## Keep it healthy
 
-- `templates/github/dependabot.yml` → `.github/dependabot.yml` for weekly npm and Actions updates (`GH-14`).
+- `workflow/templates/github/dependabot.yml` → `.github/dependabot.yml` for weekly npm and Actions updates (`GH-14`).
 - Settings → Code security: secret scanning and push protection on; CodeQL for sites with a back end.
 - The quality workflow runs `proui-security-scan.mjs --ci` and `npm audit --audit-level=high` on every push
-  (`security/CHECKLIST.md`).
-- `templates/github/ISSUE_TEMPLATE/` → `.github/ISSUE_TEMPLATE/` so the client can report bugs and changes in
+  (`code/security/CHECKLIST.md`).
+- `workflow/templates/github/ISSUE_TEMPLATE/` → `.github/ISSUE_TEMPLATE/` so the client can report bugs and changes in
   a usable shape (`GH-16`).
-- `templates/github/release.yml` → `.github/release.yml` for grouped release notes.
+- `workflow/templates/github/release.yml` → `.github/release.yml` for grouped release notes.

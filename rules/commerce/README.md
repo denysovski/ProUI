@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Commerce and Ads Rulebook: How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them." width="100%">
+# Commerce and Ads Rulebook
 
 [All rulebooks](../README.md) · Prefix `CM` · Content · 11 rules
 

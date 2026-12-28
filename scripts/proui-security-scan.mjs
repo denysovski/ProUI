@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// ProUI security scan: finds code patterns behind the attacks in security/ATTACKS.md.
+// ProUI security scan: finds code patterns behind the attacks in code/security/ATTACKS.md.
 // Usage: node proui-security-scan.mjs [dir ...] [--json] [--ci] [--build <dir>]
 //   --json         machine-readable output
 //   --ci           exit with code 1 when a hard finding remains
@@ -84,7 +84,7 @@ const CHECKS = [
     re: /(?:dangerouslySetInnerHTML\s*=\s*\{\{\s*__html\s*:\s*(?:completion|message|answer|response|output|reply|content))|rehypeRaw|allowDangerousHtml\s*:\s*true/ },
   { id: 'SEC-03', at: 'AT-41', level: 'info', kind: 'code', msg: 'iframe allowed from anywhere: set frame-ancestors',
     re: /frame-ancestors\s+\*|X-Frame-Options["']?\s*[:,]\s*["']ALLOWALL/i },
-  // Advanced attacks (security/attacks/advanced.md, AT-90 to AT-109)
+  // Advanced attacks (code/security/attacks/advanced.md, AT-90 to AT-109)
   { id: 'SEC-10', at: 'AT-97', level: 'hard', kind: 'code', msg: 'jwt.verify without a fixed algorithms list: pass { algorithms: [\'RS256\'] } (or your one algorithm)',
     re: /\bjwt\.verify\s*\(\s*[^,()]+,\s*[^,()]+\s*\)/ },
   { id: 'SEC-10', at: 'AT-93', level: 'hard', kind: 'code', msg: 'account found by the e-mail from an OAuth profile (nOAuth): look up by provider + sub',
@@ -105,7 +105,7 @@ const CHECKS = [
     re: /create\s+(?:or\s+replace\s+)?view\s+(?![^;]*security_invoker)[^;]*\bas\b/i },
   { id: 'SEC-12', at: 'AT-108', level: 'info', kind: 'code', msg: 'WebSocket server: check the Origin header on upgrade and authenticate with a token',
     re: /new\s+WebSocketServer\s*\(|new\s+WebSocket\.Server\s*\(/ },
-  // The 50 vibe-coded vulnerabilities (security/VIBE-CODED-50.md)
+  // The 50 vibe-coded vulnerabilities (code/security/VIBE-CODED-50.md)
   { id: 'SEC-41', at: 'AT-54', level: 'warn', kind: 'any', msg: 'source maps published in production builds: turn them off or upload them privately',
     re: /productionBrowserSourceMaps\s*:\s*true|(?:^|[\s,{])sourcemap\s*:\s*(?:true|['"]inline['"])/ },
   { id: 'SEC-27', at: 'AT-10', level: 'hard', kind: 'any', msg: 'database or storage rules open to everyone (allow read, write: if true)', // proui-ignore SEC-27 scanner pattern
@@ -238,8 +238,8 @@ if (asJson) {
     const where = f.line ? `${f.file}:${f.line}` : f.file;
     console.log(`  ${f.id.padEnd(7)} ${f.at.padEnd(6)} ${where}  ${f.msg}${f.match ? `  [${f.match}]` : ''}`);
   }
-  if (findings.length === 0) console.log('No findings. Now run the checklist and the self-tests: security/CHECKLIST.md, security/PROBES.md.');
-  else console.log('\nRead each finding in context (security/ATTACKS.md has the fix for every AT id).\nSuppress a false positive with "proui-ignore <ID> <reason>" on that line.');
+  if (findings.length === 0) console.log('No findings. Now run the checklist and the self-tests: code/security/CHECKLIST.md, code/security/PROBES.md.');
+  else console.log('\nRead each finding in context (code/security/ATTACKS.md has the fix for every AT id).\nSuppress a false positive with "proui-ignore <ID> <reason>" on that line.');
 }
 
 if (ci && hard > 0) process.exit(1);

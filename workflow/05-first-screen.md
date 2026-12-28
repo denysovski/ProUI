@@ -4,9 +4,9 @@
 **Leaves behind:** a working project with the first screen and the section after it. The rest of the site copies its quality.
 
 ## Read
-- `landing/HEROES.md`: the pattern you chose
-- `references/buttons.md` and `references/clickability.md`
-- `toolkit/TOOLKIT.md`, only if the project has no stack yet
+- `pages/landing/HEROES.md`: the pattern you chose
+- `look/references/buttons.md` and `look/references/clickability.md`
+- `code/toolkit/TOOLKIT.md`, only if the project has no stack yet
 
 ## Do
 1. Set up the project, put in the tokens, load the fonts from your own server.

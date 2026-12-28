@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Images and Media Rulebook: Photography, illustration, video and icons: what to use, how to prepare it, what never to ship." width="100%">
+# Images and Media Rulebook
 
 [All rulebooks](../README.md) · Prefix `IM` · Design · 12 rules
 

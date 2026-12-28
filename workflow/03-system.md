@@ -4,10 +4,10 @@
 **Leaves behind:** tokens in the project's CSS: type, colour, spacing, radii, motion. After this step nobody invents a value.
 
 ## Read
-- `blueprints/type-pairing.md`, then `typography/README.md` for free fonts and licences
-- `blueprints/colour-schemes.md` and `colors/contrast.md`
-- `effects/kits.md`, only when the effect level is above None
-- `references/modern-look.md`
+- `pages/blueprints/type-pairing.md`, then `look/typography/README.md` for free fonts and licences
+- `pages/blueprints/colour-schemes.md` and `look/colors/contrast.md`
+- `motion/effects/kits.md`, only when the effect level is above None
+- `look/references/modern-look.md`
 
 ## Do
 1. **Type.** The text face first, then the display face. Every language of the site must have all its letters (Czech: ě š č ř ž ů). Two or three pairings on the site's own headline.

@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Platform Conventions Rulebook: Principles from Apple's Human Interface Guidelines and Microsoft Fluent 2, applied to the web." width="100%">
+# Platform Conventions Rulebook
 
 [All rulebooks](../README.md) · Prefix `PL` · Interaction · 11 rules
 

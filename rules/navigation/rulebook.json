@@ -117,7 +117,7 @@
       "id": "NV-17",
       "kind": "do",
       "title": "App navigation with one idea of its own",
-      "text": "The bottom bar of an app stays where people expect it (`PS-28`), and gets one considered behaviour instead of the default grey row: it shrinks on scroll, floats as a pill, grows into a menu, lets you swipe between tabs, has icons that answer the tap, puts search by the thumb, pushes the screen aside for a drawer, offers shortcuts on a long press, shrinks a big title into the top bar, or goes back with a swipe from anywhere. Pick one, two at most. Every gesture also has a button. Code for all ten: `effects/fx/app-nav/`."
+      "text": "The bottom bar of an app stays where people expect it (`PS-28`), and gets one considered behaviour instead of the default grey row: it shrinks on scroll, floats as a pill, grows into a menu, lets you swipe between tabs, has icons that answer the tap, puts search by the thumb, pushes the screen aside for a drawer, offers shortcuts on a long press, shrinks a big title into the top bar, or goes back with a swipe from anywhere. Pick one, two at most. Every gesture also has a button. Code for all ten: `motion/effects/fx/app-nav/`."
     }
   ],
   "merged": {

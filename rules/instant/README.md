@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Instant Feedback Rulebook: Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app." width="100%">
+# Instant Feedback Rulebook
 
 [All rulebooks](../README.md) · Prefix `IN` · Interaction · 21 rules
 
@@ -29,7 +29,7 @@ What a finished, professional site does.
 - `IN-13` **Springs, critically damped by default.** Interface motion uses springs that settle without bouncing (or an ease-out of 150 to 300 ms). Bounce only where a physical object would bounce. Nothing animates longer than the user needs to understand what changed (`MO-01`).
 - `IN-14` **Inputs that keep up.** Typing never lags: filters and search show results as you type with a short debounce, and heavy work runs after the keystroke has painted (`PF-09`, `PF-28`).
 - `IN-15` **Instant navigation feel.** Links prefetch, page transitions start on press, not on load, and the back button returns to the same scroll position with content already there (`PF-27`).
-- `IN-17` **Tactile extras, never required.** Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`sounds/`). Every confirmation also shows on screen.
+- `IN-17` **Tactile extras, never required.** Sound and haptics (`navigator.vibrate`) confirm important moments such as sending or paying, only when the user turned them on (`motion/sounds/`). Every confirmation also shows on screen.
 
 ## Don't · 5
 

@@ -4,10 +4,10 @@
 **Leaves behind:** `proui/RESEARCH.md` and one direction the person chose.
 
 ## Read
-- `inspiration/sources.md`: which gallery answers which question
-- `style/STYLES.md`: the style keywords the directions are named after
-- `landing/HEROES.md`: only the patterns that fit the kind of site
-- `templates/workflow/DIRECTIONS.md`: how to show them
+- `look/inspiration/sources.md`: which gallery answers which question
+- `look/style/STYLES.md`: the style keywords the directions are named after
+- `pages/landing/HEROES.md`: only the patterns that fit the kind of site
+- `workflow/templates/workflow/DIRECTIONS.md`: how to show them
 
 ## Do
 1. Open real sites **in a browser** and look at them. At least four sources, at least six references, different moods. No browser: ask the person for three links they like.

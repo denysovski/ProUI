@@ -46,7 +46,7 @@ for (const b of books) for (const id of b.related || []) if (!allIds.has(id)) er
 // every `XX-00` reference in Markdown and JSON text must exist
 function scanRefs(dir) {
   for (const name of readdirSync(dir)) {
-    if (['.git', 'node_modules'].includes(name)) continue;
+    if (['.git', 'node_modules', 'dist'].includes(name)) continue;
     const p = join(dir, name);
     if (statSync(p).isDirectory()) scanRefs(p);
     else if (/\.(md|json)$/.test(name)) {
@@ -74,7 +74,7 @@ function renderBook(b) {
   const next = books[(i + 1) % books.length];
   const count = (n, one, many) => `${n} ${n === 1 ? one : many}`;
   const out = [];
-  out.push(`<img src="cover.jpg" alt="${b.name}: ${b.summary.replace(/"/g, "'")}" width="100%">`, '');
+  out.push(`# ${b.name}`, '');
   out.push(`[All rulebooks](../README.md) · Prefix \`${b.prefix}\` · ${b.category} · ${count(b.rules.length, 'rule', 'rules')}`, '');
   out.push(`**${b.summary}**`, '');
   if (b.prefix === 'SL') {
@@ -106,7 +106,7 @@ function renderIndex() {
   const cats = [...new Set(books.map((b) => b.category))];
   const out = [];
   const total = [...allIds.values()].length;
-  out.push(`<img src="cover.jpg" alt="Rulebooks: ${books.length} rulebooks of Do and Don't rules that keep a site looking designed, not generated" width="100%">`, '');
+  out.push('# Rules', '');
   out.push(`[Back to ProUI](../README.md) · ${books.length} rulebooks · ${total} rules`, '');
   out.push('**Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don\'t rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.', '');
   out.push('## How rules are named', '', 'Every rule has an ID made of a **prefix** and a **number**:', '', '```text',
@@ -126,10 +126,10 @@ function renderIndex() {
   const hard = [...allIds.values()].filter((r) => r.level === 'hard');
   out.push('## Hard rules', '', ...hard.map((r) => `- \`${r.id}\` ${r.title}`), '');
   out.push('## Which rulebooks lead in each mode', '',
-    '- [Persuade](../modes/persuade.md): Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce. Then everything else.',
-    '- [Operate](../modes/operate.md): Dashboards, Components, Forms, States, Instant Feedback, Accessibility. Then everything else; Gradients rarely apply.',
-    '- [Read](../modes/read.md): Typography, Layout, Navigation, Accessibility, SEO. Then everything else.',
-    '- [Experience](../modes/experience.md): Anti-Slop, Effects, Motion, Images, Performance, Accessibility. Then everything else.', '');
+    '- [Persuade](../workflow/modes/persuade.md): Anti-Slop, Craft, Typography, Colour, Copy, Psychology, Commerce. Then everything else.',
+    '- [Operate](../workflow/modes/operate.md): Dashboards, Components, Forms, States, Instant Feedback, Accessibility. Then everything else; Gradients rarely apply.',
+    '- [Read](../workflow/modes/read.md): Typography, Layout, Navigation, Accessibility, SEO. Then everything else.',
+    '- [Experience](../workflow/modes/experience.md): Anti-Slop, Effects, Motion, Images, Performance, Accessibility. Then everything else.', '');
   out.push('## Adding or changing a rule', '', '```bash',
     '# 1. edit the rulebook data',
     'rules/<rulebook>/rulebook.json   # add an object to "rules" with the next free id',

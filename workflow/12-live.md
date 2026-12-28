@@ -5,7 +5,7 @@
 
 ## Read
 - `workflow/GITHUB.md` and `rules GH`
-- `commands/document.md`
+- `workflow/commands/document.md`
 
 ## Do
 1. **Ask** before you create a repository, publish, change a domain or spend anything.

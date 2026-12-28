@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Code Quality Rulebook: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines." width="100%">
+# Code Quality Rulebook
 
 [All rulebooks](../README.md) · Prefix `CQ` · Production · 14 rules
 

@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Performance Rulebook: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals." width="100%">
+# Performance Rulebook
 
 [All rulebooks](../README.md) · Prefix `PF` · Production · 33 rules
 

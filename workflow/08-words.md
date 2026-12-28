@@ -5,7 +5,7 @@
 
 ## Read
 - `rules CP`
-- sites that sell or collect sign-ups: `rules PS CM`, `psychology/README.md`
+- sites that sell or collect sign-ups: `rules PS CM`, `grow/psychology/README.md`
 
 ## Do
 1. Read every page aloud. Cut what you wouldn't say to somebody across a table.

@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Forms and Checkout Rulebook: Forms people can finish: fields, labels, validation, errors and checkout." width="100%">
+# Forms and Checkout Rulebook
 
 [All rulebooks](../README.md) · Prefix `FO` · Interaction · 14 rules
 
@@ -24,7 +24,7 @@ What a finished, professional site does.
 - `FO-10` **Named steps in multi-step forms.** Multi-step forms show the steps by name ("Delivery", "Payment") with the current one marked. No step numbers (`SL-17`).
 - `FO-11` **Show password option.** Password fields have a show/hide toggle and accept paste and password managers.
 - `FO-12` **Address lookup where it helps.** Offer address autocomplete or postcode lookup, with manual entry always possible.
-- `FO-19` **No contact form, one question at a time.** <sub>HARD RULE</sub> The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap ("What do you need help with?", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [blueprints/conversational-contact.md](../../blueprints/conversational-contact.md).
+- `FO-19` **No contact form, one question at a time.** <sub>HARD RULE</sub> The classic form with name, email, phone, company and message is not built. The visitor answers one simple question at a time: first a tap ("What do you need help with?", about five choices such as New project, Problem, Billing, Partnership, Something else), then at most one more tap or one line, and last a single field for the way back, a phone number or an email, whichever they prefer. Three steps, under twenty seconds. The answer goes at once to the place where the owner replies fastest (WhatsApp, email, CRM) with the topic in the subject. Beside it a phone number and an email as plain links for people who hate steps. No company, no budget, no CAPTCHA (`FO-17`). Pattern: [pages/blueprints/conversational-contact.md](../../pages/blueprints/conversational-contact.md).
 
 ## Don't · 3
 

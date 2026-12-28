@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="GitHub Workflow Rulebook: The repository, branches, commits, pull requests, CI, quality gates, deploys and releases." width="100%">
+# GitHub Workflow Rulebook
 
 [All rulebooks](../README.md) · Prefix `GH` · Production · 18 rules
 

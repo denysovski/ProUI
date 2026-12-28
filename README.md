@@ -21,29 +21,29 @@ by step, so nothing gets skipped.
 
 <img src="assets/map.jpg" alt="A board of ProUI's main folders" width="100%">
 
-**Start here:** [SKILL.md](SKILL.md) · [The chain](workflow/README.md) · [Map](MAP.md) · [Rules](rules/README.md) · [Modern look](references/modern-look.md)
+**Start here:** [SKILL.md](SKILL.md) · [The chain](workflow/README.md) · [Map](MAP.md) · [Rules](rules/README.md) · [Modern look](look/references/modern-look.md)
 
 - [`rules/`](rules/README.md): 28 rulebooks, 660 Do and Don't rules with fixed IDs
 - [`workflow/`](workflow/README.md): the twelve steps from a wish to a live site, one short page each
-- [`blueprints/`](blueprints/README.md): pages, sections, portfolio, service lists, pricing, contact, footers
-- [`landing/`](landing/README.md): landing anatomy, 19 heroes, 10 page types
-- [`style/`](style/README.md): style keywords such as `MODERN SWISS`
-- [`typography/`](typography/README.md): fonts, pairings, specimens
-- [`colors/`](colors/README.md): palettes as JSON and CSS variables
-- [`effects/`](effects/README.md): levels, kits, 72 plain effects and app navigations, 63 briefs, catalogues
-- [`references/`](references/README.md): modern look, buttons, latest pins, templates, guidelines
-- [`inspiration/`](inspiration/README.md): galleries and 25 site studies
-- [`psychology/`](psychology/README.md): honest persuasion
-- [`seo/`](seo/README.md): being found, domain first
-- [`analytics/`](analytics/README.md): what visitors actually do: leads, calls, section time, by device, after consent
-- [`security/`](security/README.md): attacks, test levels, the fifty holes, scanner
-- [`production/`](production/README.md): code quality, resilience, thirteen real-life interruptions, cleanup
-- [`recipes/`](recipes/README.md): tested code: motion, dropdowns, offline, dashboards
-- [`toolkit/`](toolkit/README.md): libraries and when each is allowed
-- [`modes/`](modes/README.md): persuade, operate, read, experience
-- [`commands/`](commands/README.md): 22 short commands
-- [`templates/`](templates/README.md): files the agent fills in
-- [`sounds/`](sounds/README.md): interface sounds, off unless you say Yes
+- [`pages/blueprints/`](pages/blueprints/README.md): pages, sections, portfolio, service lists, pricing, contact, footers
+- [`pages/landing/`](pages/landing/README.md): landing anatomy, 19 heroes, 10 page types
+- [`look/style/`](look/style/README.md): style keywords such as `MODERN SWISS`
+- [`look/typography/`](look/typography/README.md): fonts, pairings, specimens
+- [`look/colors/`](look/colors/README.md): palettes as JSON and CSS variables
+- [`motion/effects/`](motion/effects/README.md): levels, kits, 72 plain effects and app navigations, 63 briefs, catalogues
+- [`look/references/`](look/references/README.md): modern look, buttons, latest pins, templates, guidelines
+- [`look/inspiration/`](look/inspiration/README.md): galleries and 25 site studies
+- [`grow/psychology/`](grow/psychology/README.md): honest persuasion
+- [`grow/seo/`](grow/seo/README.md): being found, domain first
+- [`grow/analytics/`](grow/analytics/README.md): what visitors actually do: leads, calls, section time, by device, after consent
+- [`code/security/`](code/security/README.md): attacks, test levels, the fifty holes, scanner
+- [`code/production/`](code/production/README.md): code quality, resilience, thirteen real-life interruptions, cleanup
+- [`code/recipes/`](code/recipes/README.md): tested code: motion, dropdowns, offline, dashboards
+- [`code/toolkit/`](code/toolkit/README.md): libraries and when each is allowed
+- [`workflow/modes/`](workflow/modes/README.md): persuade, operate, read, experience
+- [`workflow/commands/`](workflow/commands/README.md): 22 short commands
+- [`workflow/templates/`](workflow/templates/README.md): files the agent fills in
+- [`motion/sounds/`](motion/sounds/README.md): interface sounds, off unless you say Yes
 - [`scripts/`](scripts/README.md): the guide that leads the agent, the browser check, scanners
 - [`assets/`](assets/README.md): banner, covers and their sources
 

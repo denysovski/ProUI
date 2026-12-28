@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Builds the effect catalogues from their data files.
 //
-//   effects/catalog/react-bits.json  ->  effects/catalog/react-bits.md
-//   effects/catalog/21st-3d.json     ->  effects/catalog/21st-3d.md
-//   effects/catalog/motion-primitives.json -> effects/catalog/motion-primitives.md
-//   effects/catalog/aceternity.json  ->  effects/catalog/aceternity.md
+//   motion/effects/catalog/react-bits.json  ->  motion/effects/catalog/react-bits.md
+//   motion/effects/catalog/21st-3d.json     ->  motion/effects/catalog/21st-3d.md
+//   motion/effects/catalog/motion-primitives.json -> motion/effects/catalog/motion-primitives.md
+//   motion/effects/catalog/aceternity.json  ->  motion/effects/catalog/aceternity.md
 //
 // Usage: node scripts/build-effects.mjs [--check]   (run from the repository root, Node 18+)
 
@@ -17,7 +17,7 @@ const outputs = new Map();
 
 // ---------- React Bits ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/react-bits.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/react-bits.json', 'utf8'));
   const order = ['Backgrounds', 'Animations', 'Text animations', 'Components', 'Micro'];
   const intro = {
     Backgrounds: 'Full-section animated backgrounds, mostly WebGL shaders. Use one per page, behind the hero or one feature.',
@@ -45,12 +45,12 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/react-bits.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/react-bits.md', out.join('\n'));
 }
 
 // ---------- 21st.dev 3D ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/21st-3d.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/21st-3d.json', 'utf8'));
   const order = ['Heroes and 3D scenes', 'Backgrounds', 'Globes', '3D objects and toys', 'Cards', 'Carousels and galleries', 'Scroll stories', 'Text and marquees', 'Buttons, menus, loaders and UI', 'Shader and developer tools'];
   for (const c of new Set(data.map((d) => d.category))) if (!order.includes(c)) order.push(c);
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
@@ -69,12 +69,12 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/21st-3d.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/21st-3d.md', out.join('\n'));
 }
 
 // ---------- Motion Primitives (MIT, catalogue only) ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/motion-primitives.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/motion-primitives.json', 'utf8'));
   const order = ['Text', 'Reveal and scroll', 'Surfaces and light', 'Interactive UI', 'Overlays'];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const out = ['# Motion Primitives catalogue', '',
@@ -95,12 +95,12 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/motion-primitives.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/motion-primitives.md', out.join('\n'));
 }
 
 // ---------- Aceternity UI (free components, catalogue only) ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/aceternity.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/aceternity.json', 'utf8'));
   const order = [...new Set(data.map((d) => d.category))];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const out = ['# Aceternity UI catalogue', '',
@@ -119,13 +119,13 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/aceternity.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/aceternity.md', out.join('\n'));
 }
 
 // ---------- Skiper UI (free components, catalogue only) ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/skiper-ui.json', 'utf8'));
-  const index = JSON.parse(readFileSync('effects/catalog/skiper-ui-index.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/skiper-ui.json', 'utf8'));
+  const index = JSON.parse(readFileSync('motion/effects/catalog/skiper-ui-index.json', 'utf8'));
   const order = [...new Set(data.map((d) => d.category))];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const out = ['# Skiper UI catalogue', '',
@@ -151,24 +151,24 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/skiper-ui.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/skiper-ui.md', out.join('\n'));
 }
 
 // ---------- Motion recipes (own build prompts, inspired by Annnimate) ----------
 {
-  const data = JSON.parse(readFileSync('effects/catalog/motion-recipes.json', 'utf8'));
+  const data = JSON.parse(readFileSync('motion/effects/catalog/motion-recipes.json', 'utf8'));
   const order = [...new Set(data.map((d) => d.category))];
   const anchor = (c) => c.toLowerCase().replace(/[^a-z0-9 -]/g, '').replace(/ /g, '-');
   const count = (l) => data.filter((d) => d.level === l).length;
   const out = ['# Motion recipes', '',
     `> ${data.length} build prompts for the motion patterns seen on award-level studio sites, written for ProUI so any of them can be built from scratch with GSAP. The pattern list was studied from [Annnimate](https://annnimate.com/animations), a paid GSAP library; the prompts are our own descriptions, no code was copied. Each row links to the original for reference.`, '',
-    '[Effects library](../README.md) · [Kits](../kits.md) · [Motion briefs](../briefs/README.md) · [Sections](../../blueprints/sections.md) · [Motion Rulebook](../../rules/motion/README.md)', '',
+    '[Effects library](../README.md) · [Kits](../kits.md) · [Motion briefs](../briefs/README.md) · [Sections](../../../pages/blueprints/sections.md) · [Motion Rulebook](../../../rules/motion/README.md)', '',
     'Recipes with a link have a full [brief](../briefs/README.md): structure, timeline, options, accessibility and mobile behaviour.', '',
     `- **Subtle**, ${count('Subtle')} recipes: any site at Subtle level and above; most of them are what makes a site feel finished`,
     `- **Modern**, ${count('Modern')} recipes: one signature recipe per page, the rest Subtle`,
     `- **Immersive**, ${count('Immersive')} recipes: one per page, heavy, lazy-loaded`, '',
     '## How to build any recipe', '', '```text',
-    'Build the <recipe> from effects/catalog/motion-recipes.md for <section> of <site>.',
+    'Build the <recipe> from motion/effects/catalog/motion-recipes.md for <section> of <site>.',
     'Stack: GSAP 3.13+ (all plugins are free), @gsap/react useGSAP in React, template refs + cleanup in Vue,',
     'or plain JS. Register only the plugins listed for the recipe.',
     'Content: <real content>. Tokens: --bg, --surface, --text, --accent, fonts, radius from the design system.',
@@ -196,19 +196,19 @@ const outputs = new Map();
     out.push('');
   }
   out.push('---', '', NOTE, '');
-  outputs.set('effects/catalog/motion-recipes.md', out.join('\n'));
+  outputs.set('motion/effects/catalog/motion-recipes.md', out.join('\n'));
 }
 
 // ---------- everything has a prompt, nothing is listed twice, every quoted number is true ----------
-const wrong = [], text = (f) => readFileSync(f, 'utf8'), folders = readdirSync('effects/fx').filter((d) => statSync(`effects/fx/${d}`).isDirectory());
-const briefs = readdirSync('effects/briefs').filter((f) => f.endsWith('.md') && f !== 'README.md'), rules = readdirSync('rules').filter((d) => existsSync(`rules/${d}/rulebook.json`)).map((d) => JSON.parse(text(`rules/${d}/rulebook.json`)).rules.length);
+const wrong = [], text = (f) => readFileSync(f, 'utf8'), folders = readdirSync('motion/effects/fx').filter((d) => statSync(`motion/effects/fx/${d}`).isDirectory());
+const briefs = readdirSync('motion/effects/briefs').filter((f) => f.endsWith('.md') && f !== 'README.md'), rules = readdirSync('rules').filter((d) => existsSync(`rules/${d}/rulebook.json`)).map((d) => JSON.parse(text(`rules/${d}/rulebook.json`)).rules.length);
 const total = rules.reduce((a, b) => a + b, 0), effects = folders.length - 1 + 10; // app-nav is one folder with ten navigations
 const listed = (file, link) => (text(file).match(new RegExp(`^- \\[[^\\]]+\\]\\(${link}\\)`, 'gm')) || []).length;
-for (const d of folders) if (d !== 'app-nav') for (const f of ['README.md', 'PROMPTS.md']) { const n = listed(`effects/fx/${f}`, `${d}/`); if (n !== 1) wrong.push(`effects/fx/${f} lists ${d} ${n} times, it should once`); }
-for (const b of briefs) { if (!/^## Prompt\n+```text\n[^`]{80,}/m.test(text(`effects/briefs/${b}`))) wrong.push(`effects/briefs/${b} has no prompt`); if (listed('effects/briefs/README.md', b.replace('.', '\\.')) !== 1) wrong.push(`effects/briefs/README.md should list ${b} once`); }
-for (const s of text('style/STYLES.md').split(/^(?=## )/m).filter((x) => x.includes('\nKeyword:'))) { const name = s.slice(3, s.indexOf('\n')); if (!s.includes('- **Prompt:**')) wrong.push(`style ${name} has no prompt`); if (!text('style/STYLES.md').includes(`- \`${name}\`: `) || !text('style/README.md').includes(`- \`${name}\`: `)) wrong.push(`style ${name} is missing in an overview`); }
-for (const m of text('style/STYLES.md').split('## Modifiers')[0].matchAll(/^- `([A-Z ]+)`: /gm)) if (m[1] !== 'FRAMER' && !text('style/STYLES.md').includes(`\n## ${m[1]}\n`)) wrong.push(`style ${m[1]} is in the overview but has no section`);
-for (const f of ['SKILL.md', 'README.md', 'MAP.md', 'effects/README.md']) for (const [, n, what] of text(f).matchAll(/(\d+)(?: Do and Don't)? (rules|rulebooks|plain effects|ready effects|small effects|motion briefs|briefs|detailed build briefs)\b/g)) { const real = what === 'rules' ? total : what === 'rulebooks' ? rules.length : what.includes('brief') ? briefs.length : effects; if (+n !== real) wrong.push(`${f} says ${n} ${what}, there are ${real}`); }
+for (const d of folders) if (d !== 'app-nav') for (const f of ['README.md', 'PROMPTS.md']) { const n = listed(`motion/effects/fx/${f}`, `${d}/`); if (n !== 1) wrong.push(`motion/effects/fx/${f} lists ${d} ${n} times, it should once`); }
+for (const b of briefs) { if (!/^## Prompt\n+```text\n[^`]{80,}/m.test(text(`motion/effects/briefs/${b}`))) wrong.push(`motion/effects/briefs/${b} has no prompt`); if (listed('motion/effects/briefs/README.md', b.replace('.', '\\.')) !== 1) wrong.push(`motion/effects/briefs/README.md should list ${b} once`); }
+for (const s of text('look/style/STYLES.md').split(/^(?=## )/m).filter((x) => x.includes('\nKeyword:'))) { const name = s.slice(3, s.indexOf('\n')); if (!s.includes('- **Prompt:**')) wrong.push(`style ${name} has no prompt`); if (!text('look/style/STYLES.md').includes(`- \`${name}\`: `) || !text('look/style/README.md').includes(`- \`${name}\`: `)) wrong.push(`style ${name} is missing in an overview`); }
+for (const m of text('look/style/STYLES.md').split('## Modifiers')[0].matchAll(/^- `([A-Z ]+)`: /gm)) if (m[1] !== 'FRAMER' && !text('look/style/STYLES.md').includes(`\n## ${m[1]}\n`)) wrong.push(`style ${m[1]} is in the overview but has no section`);
+for (const f of ['SKILL.md', 'README.md', 'MAP.md', 'motion/effects/README.md']) for (const [, n, what] of text(f).matchAll(/(\d+)(?: Do and Don't)? (rules|rulebooks|plain effects|ready effects|small effects|motion briefs|briefs|detailed build briefs)\b/g)) { const real = what === 'rules' ? total : what === 'rulebooks' ? rules.length : what.includes('brief') ? briefs.length : effects; if (+n !== real) wrong.push(`${f} says ${n} ${what}, there are ${real}`); }
 if (wrong.length) { console.error(wrong.join('\n')); process.exit(1); }
 
 let stale = 0;

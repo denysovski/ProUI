@@ -4,11 +4,11 @@
 **Leaves behind:** every page with its sections in order. The build only follows it.
 
 ## Read
-- `blueprints/site-types.md`: the pages this kind of site needs
-- `blueprints/landing-page.md` and `blueprints/sections.md`: the order, and a job for every section
-- as needed: `blueprints/pricing.md`, `cart.md`, `portfolio.md`, `service-lists.md`, `footer.md` (same folder)
-- `blueprints/conversational-contact.md`: contact without a form
-- `blueprints/legal-and-trust.md`: privacy, terms, consent
+- `pages/blueprints/site-types.md`: the pages this kind of site needs
+- `pages/blueprints/landing-page.md` and `pages/blueprints/sections.md`: the order, and a job for every section
+- as needed: `pages/blueprints/pricing.md`, `cart.md`, `portfolio.md`, `service-lists.md`, `footer.md` (same folder)
+- `pages/blueprints/conversational-contact.md`: contact without a form
+- `pages/blueprints/legal-and-trust.md`: privacy, terms, consent
 
 ## Do
 1. List the pages. Leave out the ones nobody can fill.

@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="Effects and 3D Rulebook: Modern effects, shaders and 3D from the effects library, used at the level the user chose and without hurting speed or access." width="100%">
+# Effects and 3D Rulebook
 
 [All rulebooks](../README.md) · Prefix `EF` · Design · 21 rules
 
@@ -14,7 +14,7 @@ Why does EF-01 matter here?
 
 What a finished, professional site does.
 
-- `EF-01` **Effects match the intake answer.** The effect level the user chose (none, subtle, modern, immersive 3D) caps every effect on the site. Never add 3D or shaders because the brief said "modern" without asking (`effects/levels.md`).
+- `EF-01` **Effects match the intake answer.** The effect level the user chose (none, subtle, modern, immersive 3D) caps every effect on the site. Never add 3D or shaders because the brief said "modern" without asking (`motion/effects/levels.md`).
 - `EF-02` **One hero effect per page.** Each page has at most one leading effect, usually in the first screen. Everything else supports it quietly.
 - `EF-03` **Restyle every component.** Installed components take the project's colours, radius, type and spacing tokens. Demo colours, demo text and demo images are removed.
 - `EF-04` **Lazy-load heavy effects.** WebGL, three.js, R3F and Spline load after first paint (dynamic import, `ssr: false`, or on idle/visible), never in the critical path.
@@ -24,7 +24,7 @@ What a finished, professional site does.
 - `EF-09` **Content stays real HTML.** Headlines, labels and links inside effects remain selectable text in the DOM, readable by screen readers and search engines.
 - `EF-10` **Test on a mid-range phone.** Effects are checked on a real mid-range Android phone or with 4× CPU throttling: smooth scroll, INP under 200 ms, no overheating.
 - `EF-11` **Install from the official source.** Components come from their registry (React Bits, 21st.dev) with their licence checked and recorded in the project.
-- `EF-20` **Respect the effect budget.** Count every effect that moves on its own, follows the pointer or renders on a canvas. "A few" or "a couple" means two at most on the whole site; a number the user gives is the number. List the planned effects with their places in the outline (`effects/kits.md`).
+- `EF-20` **Respect the effect budget.** Count every effect that moves on its own, follows the pointer or renders on a canvas. "A few" or "a couple" means two at most on the whole site; a number the user gives is the number. List the planned effects with their places in the outline (`motion/effects/kits.md`).
 - `EF-21` **One kit per site.** Pick one kit (Quiet, Modern dark, Modern light, Studio, Immersive, Retro, Playful) and take every effect from it, so motion, light and depth look like one family. A beam hero from one library, a shader from another and a 3D carousel from a third look assembled from demos. When the kit has nothing for a section, build that section plain.
 - `EF-23` **Credit the libraries that ask for it.** Free Skiper UI components require attribution: add a credit in the footer, colophon or credits page when one is used. Keep the MIT notice for Motion Primitives and any licence file a 21st.dev component ships with.
 

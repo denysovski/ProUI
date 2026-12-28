@@ -5,8 +5,8 @@
 
 ## Read
 - `rules IX FO`, then `ST IN`, then `MO AX`; dashboards also `DB`
-- `production/REAL-LIFE.md`: thirteen interruptions
-- `production/BREAK-TESTS.md`: the ones that fit this site
+- `code/production/REAL-LIFE.md`: thirteen interruptions
+- `code/production/BREAK-TESTS.md`: the ones that fit this site
 
 ## Do
 1. **Controls** (`IX`): press every one. Hover lifts by one per cent, it doesn't jump.

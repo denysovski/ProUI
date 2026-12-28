@@ -6,7 +6,7 @@
   "category": "Design",
   "summary": "Which pages a site needs, which sections a landing page has and in what order, and how pricing, contact and footers are built.",
   "check": [
-    "Compare the sitemap with `blueprints/site-types.md` and the section order with `blueprints/landing-page.md`.",
+    "Compare the sitemap with `pages/blueprints/site-types.md` and the section order with `pages/blueprints/landing-page.md`.",
     "Scroll the home page on a phone: the primary action is never more than one screen away.",
     "Every price, quote, logo and number on the page has a source in `DECISIONS.md`."
   ],
@@ -39,13 +39,13 @@
       "id": "PG-01",
       "kind": "do",
       "title": "Sitemap from the kind of site",
-      "text": "Start from the sitemap for the kind of site in `blueprints/site-types.md` and cut every page the business cannot fill with real content."
+      "text": "Start from the sitemap for the kind of site in `pages/blueprints/site-types.md` and cut every page the business cannot fill with real content."
     },
     {
       "id": "PG-02",
       "kind": "do",
       "title": "Sections follow the visitor's questions",
-      "text": "Order the landing page as promise, proof, detail, objections, action: hero, proof strip, product or services, how it works, deep proof, pricing, FAQ, final CTA, footer (`blueprints/landing-page.md`)."
+      "text": "Order the landing page as promise, proof, detail, objections, action: hero, proof strip, product or services, how it works, deep proof, pricing, FAQ, final CTA, footer (`pages/blueprints/landing-page.md`)."
     },
     {
       "id": "PG-03",
@@ -81,7 +81,7 @@
       "id": "PG-08",
       "kind": "do",
       "title": "Services that sell packages get tiers",
-      "text": "When a service is sold in packages, show three named packages built from the real offer, one recommended, same items in the same order, one action per card, add-ons and payment terms below (`blueprints/pricing.md`)."
+      "text": "When a service is sold in packages, show three named packages built from the real offer, one recommended, same items in the same order, one action per card, add-ons and payment terms below (`pages/blueprints/pricing.md`)."
     },
     {
       "id": "PG-09",
@@ -105,7 +105,7 @@
       "id": "PG-12",
       "kind": "do",
       "title": "Contact is easy to find",
-      "text": "A page or section labelled Contact, linked from the header and the footer, with phone, email, address and hours as real text, response time, and a short way to write (`FO-19`) (`blueprints/contact.md`)."
+      "text": "A page or section labelled Contact, linked from the header and the footer, with phone, email, address and hours as real text, response time, and a short way to write (`FO-19`) (`pages/blueprints/contact.md`)."
     },
     {
       "id": "PG-13",
@@ -117,7 +117,7 @@
       "id": "PG-14",
       "kind": "do",
       "title": "Footer size matches the site",
-      "text": "Slim for one-page sites, standard for small businesses, fat with four to six labelled columns, contact, newsletter and a legal row for companies, SaaS and shops (`blueprints/footer.md`)."
+      "text": "Slim for one-page sites, standard for small businesses, fat with four to six labelled columns, contact, newsletter and a legal row for companies, SaaS and shops (`pages/blueprints/footer.md`)."
     },
     {
       "id": "PG-16",
@@ -172,7 +172,7 @@
       "kind": "do",
       "level": "hard",
       "title": "The cart is a drawer that sells",
-      "text": "Adding to the cart opens a cart drawer from the side (a bottom sheet on phones) instead of leaving the page. Top to bottom: the items with variant, quantity and remove; a progress line toward the next free gift or free shipping; two to four products that go with the cart; then a fixed footer with the total and one solid checkout button that never scrolls away. It closes with Escape, the close button or a click outside, and traps focus while open (`AX`). Full layout: `blueprints/cart.md`."
+      "text": "Adding to the cart opens a cart drawer from the side (a bottom sheet on phones) instead of leaving the page. Top to bottom: the items with variant, quantity and remove; a progress line toward the next free gift or free shipping; two to four products that go with the cart; then a fixed footer with the total and one solid checkout button that never scrolls away. It closes with Escape, the close button or a click outside, and traps focus while open (`AX`). Full layout: `pages/blueprints/cart.md`."
     },
     {
       "id": "PG-25",
@@ -206,7 +206,7 @@
       "id": "PG-29",
       "kind": "do",
       "title": "Lookbooks people can swipe and tap",
-      "text": "A fashion lookbook is not a static grid. Each look opens full-screen in 9:16 with the image filling the screen, a stories-style progress bar showing the position, tap zones on the left and right third to go back and forward (tapping takes less effort than swiping) and swipe as a second way. The progress bar and the arrows keep it usable by keyboard and screen reader (`blueprints/lookbook.md`)."
+      "text": "A fashion lookbook is not a static grid. Each look opens full-screen in 9:16 with the image filling the screen, a stories-style progress bar showing the position, tap zones on the left and right third to go back and forward (tapping takes less effort than swiping) and swipe as a second way. The progress bar and the arrows keep it usable by keyboard and screen reader (`pages/blueprints/lookbook.md`)."
     },
     {
       "id": "PG-30",

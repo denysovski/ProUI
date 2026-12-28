@@ -1,4 +1,4 @@
-<img src="cover.jpg" alt="SEO Rulebook: Being found: technical SEO, content signals, structured data and what search engines penalise." width="100%">
+# SEO Rulebook
 
 [All rulebooks](../README.md) · Prefix `SEO` · Production · 31 rules
 
