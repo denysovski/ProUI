@@ -1,6 +1,6 @@
 # Rules
 
-[Back to ProUI](../README.md) · 28 rulebooks · 679 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 687 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -39,7 +39,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - [Forms and Checkout Rulebook](forms/README.md) `FO`, 14 rules: Forms people can finish: fields, labels, validation, errors and checkout.
 - [States Rulebook](states/README.md) `ST`, 22 rules: Every situation the interface has to handle, not only the happy path.
 - [Instant Feedback Rulebook](instant/README.md) `IN`, 21 rules: Never make the user wait: skeletons, optimistic actions, instant touch feedback, work that survives a lost connection. The difference between a product and a vibe-coded app.
-- [Motion Rulebook](motion/README.md) `MO`, 37 rules: Timing, easing and choreography that make an interface feel fast and physical.
+- [Motion Rulebook](motion/README.md) `MO`, 42 rules: Timing, easing and choreography that make an interface feel fast and physical.
 - [Accessibility Rulebook](accessibility/README.md) `AX`, 27 rules: Usable by everyone, designed in from the start. Target: WCAG 2.2 AA.
 - [Platform Conventions Rulebook](platform/README.md) `PL`, 11 rules: Principles from Apple's Human Interface Guidelines and Microsoft Fluent 2, applied to the web.
 
@@ -58,8 +58,8 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 - [Launch Essentials Rulebook](launch/README.md) `PE`, 23 rules: What every real, launched website has: system pages, legal pages, contact details, monitoring.
 - [SEO Rulebook](seo/README.md) `SEO`, 31 rules: Being found: technical SEO, content signals, structured data and what search engines penalise.
-- [Performance Rulebook](performance/README.md) `PF`, 37 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
-- [Security Rulebook](security/README.md) `SEC`, 53 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
+- [Performance Rulebook](performance/README.md) `PF`, 39 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
+- [Security Rulebook](security/README.md) `SEC`, 54 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
 - [Code Quality Rulebook](code/README.md) `CQ`, 14 rules: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines.
 - [GitHub Workflow Rulebook](github/README.md) `GH`, 18 rules: The repository, branches, commits, pull requests, CI, quality gates, deploys and releases.
 
@@ -94,6 +94,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `MO-29` One transition for filtering: fade out, swap, rise in
 - `MO-30` An intro loader only when the first screen is heavy
 - `MO-32` Warm up the scene behind the loader
+- `MO-43` One easing model for the whole project
 - `AX-16` Test accessibility before every release
 - `CP-14` Invented claims, numbers or customers
 - `PS-22` Fake scarcity and fake timers
@@ -125,6 +126,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `SEC-44` Strong, unique signing secrets
 - `SEC-45` Tenant isolation in every query
 - `SEC-47` AI tools act with the user's permissions
+- `SEC-55` Faster must stay safe
 - `CQ-11` Review generated code like a stranger's
 - `CQ-12` Cutting safety to save lines
 

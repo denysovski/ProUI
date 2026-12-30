@@ -1,6 +1,6 @@
 # Performance Rulebook
 
-[All rulebooks](../README.md) · Prefix `PF` · Production · 37 rules
+[All rulebooks](../README.md) · Prefix `PF` · Production · 39 rules
 
 **Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.**
 
@@ -10,7 +10,7 @@ Review this page against PF-01 to PF-05.
 Why does PF-01 matter here?
 ```
 
-## Do · 30
+## Do · 32
 
 What a finished, professional site does.
 
@@ -25,10 +25,10 @@ What a finished, professional site does.
 - `PF-10` **Paginate or virtualise long lists.** Lists of more than about 50–100 items are paginated, loaded in batches, or virtualised so only visible rows are rendered.
 - `PF-11` **Use a CDN.** Static files are served from a CDN close to visitors.
 - `PF-12` **Cache API responses.** API responses are cached on the client and the server wherever the data allows.
-- `PF-13` **Server-side caching.** Rendered pages or fragments are cached on the server or at the edge.
+- `PF-13` **Build the same page once.** A page that is the same for everybody is built once and handed out from the server or the edge, and built again when its content changes, also when fifty people come at the same moment. Never a page with somebody's name in it (`PF-36`). How: `code/production/SLOW-APP.md`.
 - `PF-14` **Cache expensive queries.** Expensive queries (statistics, rankings) are cached and refreshed on a schedule instead of computed per request.
 - `PF-15` **Index the database.** Columns used for lookups, filters and sorting have database indexes.
-- `PF-17` **Compress API payloads.** Return only needed fields; enable gzip or brotli.
+- `PF-17` **Compress everything the server sends as text.** HTML, JSON, CSS, JS and SVG over about 1.4 kB go out with Brotli or gzip. Hosts do it for files, your own server and API usually don't: check `content-encoding`. APIs return only the fields that are needed. No compression where a secret stands next to what the visitor typed (`SEC-55`).
 - `PF-18` **Database connection pooling.** Servers reuse a pool of database connections instead of opening a new one per request; serverless functions use the provider's pooler.
 - `PF-19` **Load balancing.** When traffic needs more than one server, a load balancer spreads it and health checks remove broken instances.
 - `PF-20` **Lighthouse audit.** Run Lighthouse before launch on every page type, on mobile, and fix what it flags.
@@ -44,6 +44,8 @@ What a finished, professional site does.
 - `PF-35` **Load test before launch.** Before a site with a server goes live, run `node scripts/load-test.mjs` against a copy with real amounts of data, up to three times the busiest hour you expect. 95 % of requests stay under 800 ms and under 1 % fail. Look at the slowest five percent, never at the average. Only your own site, never a stranger's (`code/production/SCALE.md`).
 - `PF-37` **Slow work goes into a job.** Everything that can take longer than about a second (PDF, import, e-mail, pictures, AI) is saved as a job and answered at once. A worker does it, repeats it with growing pauses, and running twice does no harm. The screen shows waiting, working, ready and failed. A table in the existing database is enough.
 - `PF-38` **Index what you filter and sort by.** Every query that people wait for has an index that starts with the filtered columns and ends with the sorted one, foreign keys included. Check with `explain analyze`: no `Seq Scan` on a table over about 10 000 rows.
+- `PF-39` **Save many things in one go.** No `await` in a loop that writes or reads row by row. Many rows go in one request, one insert and one transaction, over about 1 000 in batches. A thousand rows: 4.3 s one by one, 6 ms together (`code/production/SLOW-APP.md`). Reading row by row is `PF-16`.
+- `PF-40` **Measure first, then fix the slowest step.** Before anything is made faster, write down where the time goes (Network panel, `Server-Timing`, `explain analyze`). Repair only the biggest part, measure again, and write both numbers into the report. Ten small optimisations around one slow picture change nothing.
 
 ## Don't · 7
 

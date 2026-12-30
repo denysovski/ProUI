@@ -55,6 +55,10 @@ const CHECKS = [
     re: /repeating-linear-gradient|linear-gradient\([^)]*1px[^)]*\)\s*,\s*linear-gradient\([^)]*1px/ },
   { id: 'MO-13', level: 'warn', kind: 'style', msg: 'bouncy easing (MO-13)',
     re: /cubic-bezier\([^)]*,\s*(?:1\.\d*[1-9]|[2-9](?:\.\d+)?)\s*[,)]|easeOutBack|easeOutElastic|back\.out|elastic\.out|bounce\.out/ },
+  { id: 'MO-47', level: 'warn', kind: 'style', msg: 'everything moves at once; name the properties and use the easing model',
+    re: /transition\s*:\s*all\b|\btransition-all\b/ },
+  { id: 'MO-47', level: 'info', kind: 'style', msg: 'browser curve on something that moves; use --ease-lead or --ease-land',
+    re: /(?:transition\s*:[^;]*|,\s*)(?:transform|translate|scale|width|height|clip-path)\s+[\d.]+m?s(?:\s+(?:ease|ease-in|ease-in-out|linear))?\s*[;,}]/ },
   { id: 'SL-62', level: 'warn', kind: 'style', msg: 'extreme negative letter-spacing',
     re: /letter-spacing\s*:\s*-0?\.(?:0[5-9]|[1-9])\d*em|tracking-\[-0?\.(?:0[5-9]|[1-9])/ },
   { id: 'SL-72', level: 'warn', kind: 'markup', msg: 'scroll-reveal library hiding content at rest',
@@ -108,7 +112,7 @@ const CHECKS = [
 ];
 
 const findings = [];
-const stats = { files: 0, emDash: new Map(), backdrop: 0, lucide: 0, motion: false, reducedMotion: false, activeStates: 0, buttons: 0 };
+const stats = { files: 0, emDash: new Map(), backdrop: 0, lucide: 0, motion: false, reducedMotion: false, activeStates: 0, buttons: 0, curves: new Set() };
 
 function walk(dir) {
   let entries;
@@ -142,6 +146,7 @@ function scanFile(path, ext) {
   const rel = relative(process.cwd(), path) || path;
   if (/@keyframes|transition\s*:|gsap\.|animate\(/.test(text)) stats.motion = true;
   if (/prefers-reduced-motion|useReducedMotion|motion-reduce/.test(text)) stats.reducedMotion = true;
+  for (const m of text.matchAll(/(var\(--ease-[\w-]+,\s*)?cubic-bezier\(([^)]*)\)/g)) if (!m[1]) stats.curves.add(m[2].split(',').map(Number).join());
   stats.backdrop += (text.match(/backdrop-filter\s*:\s*blur|\bbackdrop-blur/g) || []).length;
   if (/from ['"]lucide-react['"]|lucide/.test(text)) stats.lucide++;
   stats.activeStates += (text.match(/:active\b|\bactive:|whileTap|data-pressed|aria-pressed/g) || []).length;
@@ -150,6 +155,9 @@ function scanFile(path, ext) {
     const n = (text.match(/—/g) || []).length;
     if (n > 2) stats.emDash.set(rel, n);
   }
+  if (SCRIPT.has(ext) || MARKUP.has(ext)) for (const m of text.matchAll(/\b(?:for|while)\s*(?:await\s*)?\((?:[^()]|\([^()]*\))*\)\s*(?:\{[^{}]{0,400}?)?\bawait\s+[\w.$]*(?:\.(create|insert|insertOne|update|updateOne|upsert|save|findUnique|findFirst|findOne|execute|run|query)|\bfetch)\s*\(/g)) {
+    const at = text.slice(0, m.index).split('\n').length; if (/proui-ignore/.test(text.split('\n')[at - 1])) continue; // a batch loop on purpose
+    const reads = /find|query/.test(m[1] || ''); findings.push({ id: reads ? 'PF-16' : 'PF-39', level: 'warn', file: rel, line: at, msg: 'one trip per row in a loop; do them in one go', match: m[0].replace(/\s+/g, ' ').slice(0, 80) }); }
   const lines = text.split(/\r?\n/);
   lines.forEach((line, i) => {
     if (line.length > 2000) return; // minified or data line
@@ -176,6 +184,8 @@ if (stats.lucide > 10) findings.push({ id: 'SL-29', level: 'info', file: '(proje
   msg: `Lucide used in ${stats.lucide} files: check icons have a job`, match: '' });
 if (stats.activeStates === 0 && stats.buttons > 3) findings.push({ id: 'IN-02', level: 'warn', file: '(project)', line: 0,
   msg: `${stats.buttons} buttons but no :active or pressed style anywhere`, match: '' });
+if (stats.curves.size > 6) findings.push({ id: 'MO-43', level: 'warn', file: '(project)', line: 0,
+  msg: `${stats.curves.size} different easing curves; one model has five (motion/easing/ease.css)`, match: '' });
 if (stats.motion && !stats.reducedMotion) findings.push({ id: 'AX-12', level: 'warn', file: '(project)', line: 0,
   msg: 'animations found but no prefers-reduced-motion handling', match: '' });
 

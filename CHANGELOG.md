@@ -1,5 +1,15 @@
 # Changelog
 
+## 8.2.0 (2026-12-30)
+
+One way of moving, and fast before anybody complains.
+
+- **Settle, the easing model.** `motion/easing/`: four curves, a spring without a bounce, one tempo, `ease.css` to copy, `ease.js` for GSAP, Motion and canvas, a demo. A shape starts with one side, the other follows a beat later, contents land last. Every new project uses it (`MO-43`, HARD RULE); the chain does not close the step *build* without it.
+- **Two effects on it:** `settle-menu`, a bar that opens into the whole menu, and `icon-morph`, one icon that flows into another. The older effects read the same names.
+- **Slow, and you can't tell yet** (`code/production/SLOW-APP.md`): nothing zipped, saving one by one, one slow step, waiting for the server, the same page built again. Measured, with code, and with what must stay safe.
+- **The scripts look for it:** `proui-scan` names `transition: all`, too many curves and a trip to the database per row; `proui-verify` names text sent without compression and the slowest answer of the server.
+- Eight new rules: `MO-43` to `MO-47`, `PF-39`, `PF-40`, `SEC-55`. 687 in all, 79 effects.
+
 ## 8.1.0 (2026-12-28)
 
 Light: gradients and glass that look like the real thing.

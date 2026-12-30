@@ -38,8 +38,9 @@ Signature gradient: <!-- stops, angle, interpolation, where it is used -->
 
 ## Motion
 
-- Durations: <!-- fast, base, slow -->
-- Easings: <!-- enter, move, exit -->
+- Model: <!-- ProUI Settle (motion/easing/ease.css), or the brand's own curves in the same names -->
+- Easings: <!-- lead, follow, land, leave, spring -->
+- Tempo: <!-- website, or data-tempo="app" -->
 - Focal moment: <!-- the one authored sequence, if any -->
 - Reduced motion: <!-- what replaces it -->
 

@@ -1,6 +1,6 @@
 # ProUI animate
 
-Plan motion before adding it. Load `rules/motion/README.md` and `code/recipes/RECIPES.md`.
+Plan motion before adding it. Load `motion/easing/README.md`, `rules/motion/README.md` and `code/recipes/RECIPES.md`.
 
 Write a short motion plan:
 
@@ -9,6 +9,8 @@ Write a short motion plan:
 - **Feedback:** controls that need acknowledgement (`IN-02`, `MO-08`, `DC-20`).
 - **Budget:** what is expensive, how often it runs, its reduced-motion version (`EF-05`, `AX-12`).
 
-Timing: 100–150 ms feedback, 150–300 ms state changes, 300–500 ms overlays and view changes, 500–800 ms only for
-a deliberate focal entrance. Exits faster than entrances (`MO-15`). No bounce on everyday UI (`MO-13`).
+Easing: the Settle model and only its names (`MO-43`). One side leads, the other follows a beat later, contents land last (`MO-44`, `MO-45`); icons flow into each other (`MO-46`).
+
+Timing: `--t-tap` 120 ms feedback, `--t-quick` 200 ms state changes, `--t-move` 380 ms overlays and view changes, `--t-signature` 650 ms only for
+one deliberate focal movement. Exits faster than entrances (`MO-15`). No bounce on everyday UI (`MO-13`).
 Content is visible before any animation runs (`SL-72`).

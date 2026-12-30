@@ -66,7 +66,8 @@ code to read.
 - **I21**: Check: AI tools run with the signed-in user's permissions, never an admin key · Must: must · Attack: `AT-81` · Rule: `SEC-47`
 - **I22**: Check: Sensitive fields encrypted; internal dashboards behind sign-in; no secrets in build logs · Must: must · Attack: `AT-63`, `AT-11` · Rule: `SEC-48`, `SEC-52`, `SEC-53`
 - **I23**: Check: Audit log for sign-in, role, payment and delete actions; alerts on errors and spikes · Must: should · Rule: `SEC-49`, `SEC-50`
-- **I24**: Check: [The 50](VIBE-CODED-50.md) gone through line by line · Must: must · Rule: `SEC-54`
+- **I24**: Check: Speed-ups kept their lock: batches have a maximum and an owner check on every row, shared caches hold nothing personal, no secret is zipped next to typed text, `Server-Timing` not public · Must: must · Attack: `AT-10`, `AT-12` · Rule: `SEC-55`, `PF-36`
+- **I25**: Check: [The 50](VIBE-CODED-50.md) gone through line by line · Must: must · Rule: `SEC-54`
 
 ## 5. Self-tests
 

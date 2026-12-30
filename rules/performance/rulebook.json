@@ -100,8 +100,8 @@
     {
       "id": "PF-13",
       "kind": "do",
-      "title": "Server-side caching",
-      "text": "Rendered pages or fragments are cached on the server or at the edge."
+      "title": "Build the same page once",
+      "text": "A page that is the same for everybody is built once and handed out from the server or the edge, and built again when its content changes, also when fifty people come at the same moment. Never a page with somebody's name in it (`PF-36`). How: `code/production/SLOW-APP.md`."
     },
     {
       "id": "PF-14",
@@ -124,8 +124,8 @@
     {
       "id": "PF-17",
       "kind": "do",
-      "title": "Compress API payloads",
-      "text": "Return only needed fields; enable gzip or brotli."
+      "title": "Compress everything the server sends as text",
+      "text": "HTML, JSON, CSS, JS and SVG over about 1.4 kB go out with Brotli or gzip. Hosts do it for files, your own server and API usually don't: check `content-encoding`. APIs return only the fields that are needed. No compression where a secret stands next to what the visitor typed (`SEC-55`)."
     },
     {
       "id": "PF-18",
@@ -248,6 +248,18 @@
       "kind": "do",
       "title": "Index what you filter and sort by",
       "text": "Every query that people wait for has an index that starts with the filtered columns and ends with the sorted one, foreign keys included. Check with `explain analyze`: no `Seq Scan` on a table over about 10 000 rows."
+    },
+    {
+      "id": "PF-39",
+      "kind": "do",
+      "title": "Save many things in one go",
+      "text": "No `await` in a loop that writes or reads row by row. Many rows go in one request, one insert and one transaction, over about 1 000 in batches. A thousand rows: 4.3 s one by one, 6 ms together (`code/production/SLOW-APP.md`). Reading row by row is `PF-16`."
+    },
+    {
+      "id": "PF-40",
+      "kind": "do",
+      "title": "Measure first, then fix the slowest step",
+      "text": "Before anything is made faster, write down where the time goes (Network panel, `Server-Timing`, `explain analyze`). Repair only the biggest part, measure again, and write both numbers into the report. Ten small optimisations around one slow picture change nothing."
     }
   ],
   "merged": {

@@ -1,6 +1,6 @@
 /* ProUI fx: size finder. A drawer that turns height and weight into a size, and a shop that remembers it.
    Tokens from the page: --bg, --surface, --text, --accent, --font-display. Works as a side drawer, on phones as a sheet. */
-.xsf { --sf-line: color-mix(in srgb, var(--text, #17181a) 14%, transparent); --sf-soft: color-mix(in srgb, var(--text, #17181a) 5%, transparent); --sf-mute: color-mix(in srgb, var(--text, #17181a) 66%, var(--surface, #fff)); --sf-hit: var(--accent, #17181a); --sf-on: var(--on-accent, #fff); --sf-ease: cubic-bezier(.22, 1, .36, 1);
+.xsf { --sf-line: color-mix(in srgb, var(--text, #17181a) 14%, transparent); --sf-soft: color-mix(in srgb, var(--text, #17181a) 5%, transparent); --sf-mute: color-mix(in srgb, var(--text, #17181a) 66%, var(--surface, #fff)); --sf-hit: var(--accent, #17181a); --sf-on: var(--on-accent, #fff); --sf-ease: var(--ease-land, cubic-bezier(.22, 1, .36, 1));
   position: fixed; inset: 0 0 0 auto; margin: 0; width: min(440px, 100vw); height: 100dvh; max-width: none; max-height: none; padding: 0; border: 0; color: var(--text, #17181a); background: var(--surface, #fff); font: inherit; font-size: 15px; line-height: 1.45; overflow: clip; }
 .xsf[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; animation: xsf-in .5s var(--sf-ease); }
 .xsf::backdrop { background: rgb(20 20 18 / .28); backdrop-filter: blur(14px); animation: xsf-fade .35s; }

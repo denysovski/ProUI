@@ -1,6 +1,6 @@
 # Security Rulebook
 
-[All rulebooks](../README.md) · Prefix `SEC` · Production · 53 rules
+[All rulebooks](../README.md) · Prefix `SEC` · Production · 54 rules
 
 **Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.**
 
@@ -10,7 +10,7 @@ Review this page against SEC-01 to SEC-05.
 Why does SEC-01 matter here?
 ```
 
-## Do · 40
+## Do · 41
 
 What a finished, professional site does.
 
@@ -54,6 +54,7 @@ What a finished, professional site does.
 - `SEC-52` **Internal dashboards behind sign-in.** Admin panels, analytics, queues, feature flags and database consoles are never on a public URL without authentication, and are not linked or indexed.
 - `SEC-53` **Build logs and CI without secrets.** Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run.
 - `SEC-54` **Pick a test level and run it.** Every launch states its security test level (`code/security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data.
+- `SEC-55` **Faster must stay safe.** <sub>HARD RULE</sub> Every speed-up keeps its lock. A batch has a maximum and every row in it is checked for shape and owner. A screen that shows the result early only guesses, the server decides. A shared cache holds nothing personal (`PF-36`). An answer with a secret is not compressed together with the visitor's text. `Server-Timing` is not public. The five cases: `code/production/SLOW-APP.md`.
 
 ## Don't · 13
 

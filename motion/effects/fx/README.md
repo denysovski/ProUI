@@ -2,7 +2,7 @@
 
 [Effects library](../README.md) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Seventy-seven small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Seventy-nine small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 **Every effect has a prompt:** [PROMPTS.md](PROMPTS.md). Copy its line, fill in the place and the content.
 
@@ -156,6 +156,13 @@ The ten interactions that make a product feel finished and that an agent leaves 
 - [gravity-dissolve](gravity-dissolve/): a deleted photo breaks into grains that fall faster and faster; offer Undo after it.
 
 Pick two or three from the last nine for one product. Rim glow, gravity dissolve and photo bend count against the budget (`EF-20`); the others are behaviour.
+
+## Settle set
+
+Built on the [easing model](../../easing/README.md) of ProUI, after two videos of December 2026. See them move: [demo.html](../../easing/demo.html).
+
+- [Settle menu](settle-menu/): a small bar at the bottom opens into the whole menu, wider first and taller a beat later, links land one by one, the others step back when one is pointed at (`MO-44`, `MO-45`) · Files: CSS + JS
+- [Icon morph](icon-morph/): the lines of one icon flow into another in 300 ms: save to saved, menu to close, play to pause, copy to done, or your own pair of paths (`MO-46`) · Files: CSS + JS
 
 ## App navigation set
 

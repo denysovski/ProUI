@@ -30,13 +30,13 @@
       "id": "MO-01",
       "kind": "do",
       "title": "Ease-out for entrances",
-      "text": "Things that appear start fast and settle (for example `cubic-bezier(0.22, 1, 0.36, 1)`)."
+      "text": "Things that appear start fast and settle softly: `--ease-land` (`cubic-bezier(.19, 1, .22, 1)`) from `motion/easing/ease.css`."
     },
     {
       "id": "MO-02",
       "kind": "do",
       "title": "Dropdowns at 150–250 ms",
-      "text": "Menus, selects and tooltips open quickly."
+      "text": "Menus, selects and tooltips open quickly (`--t-quick`)."
     },
     {
       "id": "MO-03",
@@ -71,8 +71,8 @@
     {
       "id": "MO-09",
       "kind": "do",
-      "title": "Ease-in-out for moves",
-      "text": "An element already on screen moving to a new position eases in and out."
+      "title": "A curve of its own for moves",
+      "text": "An element already on screen that changes place or size uses `--ease-lead` (`cubic-bezier(.2, 0, 0, 1)`): it leaves at once and stops softly. An even ease-in-out is only for loops and for movement tied to scrolling."
     },
     {
       "id": "MO-11",
@@ -89,8 +89,8 @@
     {
       "id": "MO-15",
       "kind": "do",
-      "title": "Make exits about 20 % shorter",
-      "text": "An exit runs about 20 % shorter than the matching entrance, so closing feels instant."
+      "title": "Exits are shorter than entrances",
+      "text": "Everyday things close about 20 % faster than they open. A signature movement (over 500 ms) closes in about half its time and in the opposite order: contents, height, width (`--t-out`)."
     },
     {
       "id": "MO-16",
@@ -108,7 +108,7 @@
       "id": "MO-18",
       "kind": "do",
       "title": "Crossfade icons with blur",
-      "text": "When an icon changes (menu to close, copy to check), crossfade with a small blur (about 2–4 px) and a slight scale."
+      "text": "When an icon changes (menu to close, copy to check), crossfade with a small blur (about 2–4 px) and a slight scale. When both icons are lines, let one flow into the other instead (`MO-46`)."
     },
     {
       "id": "MO-19",
@@ -138,7 +138,7 @@
       "id": "MO-23",
       "kind": "do",
       "title": "Animate only transform and opacity",
-      "text": "Moving things use `transform` and `opacity`; filter and clip-path only for short, bounded moments. Never animate `width`, `height`, `top`, `left`, `margin` or `padding` in a loop: they force layout on every frame. The one exception is a panel that opens once (`MO-37`)."
+      "text": "Moving things use `transform` and `opacity`; filter and clip-path only for short, bounded moments. Never animate `width`, `height`, `top`, `left`, `margin` or `padding` in a loop: they force layout on every frame. The one exception is a panel that opens once (`MO-37`); a big one is uncovered with `clip-path` (`motion/effects/fx/settle-menu/`)."
     },
     {
       "id": "MO-24",
@@ -245,13 +245,44 @@
       "id": "MO-41",
       "kind": "do",
       "title": "The more often, the less motion",
-      "text": "Motion is inversely proportional to how often something is used: a once-a-session moment can animate, a command used fifty times a day (keyboard shortcuts, list navigation, a frequently opened menu) appears instantly. Respond in under 400 ms either way (`IN-01`). In dashboards and tools that means 150–250 ms for changes and no page-load choreography."
+      "text": "Motion is inversely proportional to how often something is used: a once-a-session moment can animate, a command used fifty times a day (keyboard shortcuts, list navigation, a frequently opened menu) appears instantly. Respond in under 400 ms either way (`IN-01`). In dashboards and tools that means 150–250 ms for changes and no page-load choreography. `data-tempo=\"app\"` sets it for the whole tool."
     },
     {
       "id": "MO-42",
       "kind": "do",
       "title": "The interactions nobody adds unless asked",
       "text": "Ten small moves separate a finished product from a generated one: a photo that bends as it opens, a next page that slides in with a little blur, a rim glow on the one main button, a slider that snaps to the nearest stop, a window that closes faster than it opens, an answer that fades in word by word, one tooltip that travels between buttons, dot-matrix loaders, a list that opens a gap while you drag, and a deleted photo that falls apart. The fast-exit window is the default everywhere; from the rest pick two or three that fit the job, never all. Code: `motion/effects/fx/` and `premium-demo.html`."
+    },
+    {
+      "id": "MO-43",
+      "kind": "do",
+      "level": "hard",
+      "title": "One easing model for the whole project",
+      "text": "Every new project copies `motion/easing/ease.css` in the system step and moves only by its names: `--ease-lead`, `--ease-follow`, `--ease-land`, `--ease-leave`, `--ease-spring` and the `--t-` times. An existing brand with its own curves puts them into these names. Guide and demo: `motion/easing/README.md`."
+    },
+    {
+      "id": "MO-44",
+      "kind": "do",
+      "title": "Two sides, two curves, one beat apart",
+      "text": "A shape that grows in both directions starts with one side (`--ease-lead`), and the other follows about 18 % of the movement later with its own curve (`--ease-follow`): 120 ms in 650. Both at once looks like a zoom. Ready code: `motion/effects/fx/settle-menu/`."
+    },
+    {
+      "id": "MO-45",
+      "kind": "do",
+      "title": "Contents land last",
+      "text": "Text, links and buttons inside something that opens start two beats after it, 60 ms apart, six steps at most, on `--ease-land`. They are readable after a third of their time and can be clicked from the first moment (`MO-26`). On closing they go first, all together."
+    },
+    {
+      "id": "MO-46",
+      "kind": "do",
+      "title": "Icons flow, they don't swap",
+      "text": "When a pressed icon changes its meaning (save to saved, menu to close, play to pause), its lines move into the new shape in about 300 ms without a bounce, also when pressed again half way. The design names three things: this icon, that icon, this feel. Ready code: `motion/effects/fx/icon-morph/`."
+    },
+    {
+      "id": "MO-47",
+      "kind": "dont",
+      "title": "Default curves and `transition: all`",
+      "text": "`ease`, `ease-in-out`, a bare duration, Tailwind's `transition-all` or a new `cubic-bezier` in every component: they start slowly, stop hard and none matches the next. Name the properties and use the model (`MO-43`). Colour and opacity under 200 ms may stay plain, `linear` is for loops and scroll."
     }
   ],
   "merged": {

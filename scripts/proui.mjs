@@ -29,9 +29,13 @@ const verified = (full) => () => {
 };
 const names = (list) => (note) => { const miss = list.split(' ').filter((p) => !new RegExp(`\\b${p}\\b`).test(note)); return miss.length ? `the note says nothing about ${miss.join(', ')}. Write what each rulebook changed, or "${miss[0]} n/a, because …"` : ''; };
 
+// the easing model is in the code (MO-43): its names are declared somewhere and used, or the note says why not
+const eased = (note) => { if (/MO-43 n\/a, \S{4,}/.test(note)) return ''; let def = 0, used = 0; const walk = (d) => { for (const n of readdirSync(d)) { if (/^(node_modules|\.git|\.next|dist|build|out|proui|\.\w+)$/.test(n)) continue; const p = join(d, n); if (statSync(p).isDirectory()) walk(p); else if (/\.(css|scss|html?|[mc]?[jt]sx?|vue|svelte|astro)$/.test(n)) { const t = readFileSync(p, 'utf8'); if (/--ease-lead\s*:/.test(t) && /--ease-land\s*:/.test(t)) { def++; if (/The Settle|Settle model/i.test(t)) continue; } used += (t.match(/var\(--ease-(lead|follow|land|leave|spring)|css\('(lead|follow|land|leave)'|ease-(lead|follow|land|leave|spring)\b(?!\s*:)/g) || []).length; } } }; walk('.');
+  return def && used > 1 ? '' : `${def ? 'ease.css is there, but nothing moves by it' : 'the easing model is missing'}: copy motion/easing/ease.css and use its names (MO-43), or write "MO-43 n/a, because …"`; };
+
 const FULL = [
   ['ask', '01-ask', section('Intake', 8), brief], ['look', '02-look', refs(6), section('Direction', 1)], ['system', '03-system', section('Type and colour', 6)], ['outline', '04-outline', section('Outline', 4)],
-  ['first-screen', '05-first-screen', verified(false)], ['build', '06-build'],
+  ['first-screen', '05-first-screen', verified(false)], ['build', '06-build', eased],
   ['eyes', '07-eyes', names('SL DC TY CL GR LY PG PL EF IM NV'), verified(true)], ['words', '08-words', names('CP PS CM')], ['hands', '09-hands', names('IX FO DB ST IN MO AX')], ['ready', '10-ready', names('SEO LO PF CQ SEC PE')],
   ['last-look', '11-last-look', verified(true)], ['live', '12-live'],
 ], SMALL = [['change', 'small'], ['last-look', 'small', verified(false)]];

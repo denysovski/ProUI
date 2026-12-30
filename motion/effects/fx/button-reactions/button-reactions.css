@@ -6,7 +6,7 @@
 @property --xb-peel { syntax: "<length>"; inherits: true; initial-value: 0px; }
 .xb {
   --xb-bg: var(--text, #111413); --xb-fg: var(--bg, #fff); --xb-hit: var(--accent, #3b6dff); --xb-on: #fff;
-  --xb-ease: cubic-bezier(.22, 1, .36, 1); --xb-spring: cubic-bezier(.34, 1.56, .64, 1);
+  --xb-ease: var(--ease-land, cubic-bezier(.22, 1, .36, 1)); --xb-spring: cubic-bezier(.34, 1.56, .64, 1);
   position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: .55em;
   min-height: 44px; min-width: 44px; padding: 0 22px; border: 0; border-radius: 999px; font: 600 15px/1 inherit; font-family: inherit;
   color: var(--xb-fg); background: var(--xb-bg); cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
@@ -180,7 +180,7 @@
 .xb-count { min-width: 30px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; overflow: clip; } .xb-count > span { display: inline-block; animation: xb-count .3s var(--xb-ease); }
 @keyframes xb-count { from { transform: translateY(calc(var(--dir, 1) * 100%)); opacity: 0; } }
 .xb-split .xb-set { gap: 8px; } .xb-split .xb-set > * { width: 44px; height: 44px; background: var(--text, #111413); color: var(--bg, #fff); transform: translateX(calc(var(--k) * -34px)) scale(.6); transition: transform .5s cubic-bezier(.34, 1.56, .64, 1), background .2s; } .xb-split.is-open .xb-set > * { transform: none; }
-.xb-seek { display: inline-flex; max-width: 100%; align-items: center; height: 44px; width: 44px; border-radius: 999px; overflow: clip; background: var(--text, #111413); color: var(--bg, #fff); transition: width .5s cubic-bezier(.22, 1, .36, 1); }
+.xb-seek { display: inline-flex; max-width: 100%; align-items: center; height: 44px; width: 44px; border-radius: 999px; overflow: clip; background: var(--text, #111413); color: var(--bg, #fff); transition: width .5s var(--ease-land, cubic-bezier(.22, 1, .36, 1)); }
 .xb-seek button { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border: 0; background: none; color: inherit; cursor: pointer; } .xb-seek svg { width: 18px; height: 18px; }
 .xb-seek input { flex: 1; min-width: 0; height: 32px; margin-right: 6px; padding: 0 12px; border: 0; border-radius: 999px; font: inherit; font-size: 16px; background: var(--bg, #fff); color: var(--text, #111413); outline: 0; visibility: hidden; }
 .xb-seek.is-open, .xb-seek:focus-within { width: min(220px, 100%); } .xb-seek:is(.is-open, :focus-within) input { visibility: visible; } .xb-seek:focus-within { outline: 2px solid var(--accent, #3b6dff); outline-offset: 3px; }

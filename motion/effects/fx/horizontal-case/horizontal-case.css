@@ -4,7 +4,7 @@
 .xfx-hc-track { display: flex; align-items: flex-start; gap: clamp(24px, 4vw, 64px); height: 100%; padding: 12svh clamp(20px, 5vw, 72px) 0; width: max-content; will-change: transform; }
 .xfx-hc-panel { flex: none; }
 .xfx-hc-panel.text { width: min(32vw, 420px); }
-.xfx-hc-panel figure { margin: 0; overflow: hidden; border-radius: 6px; height: var(--h, 52svh); aspect-ratio: var(--ar, 4 / 5); clip-path: inset(100% 0 0 0); transition: clip-path 1s cubic-bezier(.7,0,.2,1); }
+.xfx-hc-panel figure { margin: 0; overflow: hidden; border-radius: 6px; height: var(--h, 52svh); aspect-ratio: var(--ar, 4 / 5); clip-path: inset(100% 0 0 0); transition: clip-path 1s var(--ease-lead, cubic-bezier(.7,0,.2,1)); }
 .xfx-hc-panel img { width: 115%; height: 100%; object-fit: cover; transform: translateX(var(--px, 0)) scale(1.12); transition: scale 1.4s; }
 .xfx-hc-panel.is-in figure { clip-path: inset(0 0 0 0); }
 .xfx-hc-panel.is-in img { transform: translateX(var(--px, 0)) scale(1); }

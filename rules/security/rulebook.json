@@ -358,6 +358,13 @@
       "kind": "do",
       "title": "Pick a test level and run it",
       "text": "Every launch states its security test level (`code/security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data."
+    },
+    {
+      "id": "SEC-55",
+      "kind": "do",
+      "level": "hard",
+      "title": "Faster must stay safe",
+      "text": "Every speed-up keeps its lock. A batch has a maximum and every row in it is checked for shape and owner. A screen that shows the result early only guesses, the server decides. A shared cache holds nothing personal (`PF-36`). An answer with a secret is not compressed together with the visitor's text. `Server-Timing` is not public. The five cases: `code/production/SLOW-APP.md`."
     }
   ],
   "merged": {

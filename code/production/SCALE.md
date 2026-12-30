@@ -4,6 +4,8 @@
 
 The app works for you on your computer. Then a hundred people open it at once. Five things decide what happens: caching, background jobs, database indexes, a load test and more servers. After a video by swerikcodes (December 2026), extended with code that was run and measured here. Rules: `PF-35` to `PF-38`.
 
+Look at the [five slow mistakes](SLOW-APP.md) first; they cost nothing and are often enough.
+
 **Do them in this order.** Each one is cheaper than the next, and most small sites never need the last.
 
 1. **Load test first**, so you know which request hurts. Ten minutes.

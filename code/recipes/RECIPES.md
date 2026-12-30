@@ -7,12 +7,15 @@ tokens. Load this file when implementing.
 Shared conventions:
 
 ```css
+/* copy motion/easing/ease.css into the project; these are its names (MO-43) */
 :root {
-  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);     /* entrances (MO-01) */
-  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);  /* moves (MO-09) */
-  --dur-fast: 180ms;   /* dropdowns, hovers (MO-02) */
-  --dur-base: 320ms;   /* panels, cards */
-  --dur-slow: 700ms;   /* section reveals */
+  --ease-lead: cubic-bezier(.2, 0, 0, 1);         /* moves, the first side (MO-09) */
+  --ease-follow: cubic-bezier(.3, .65, .05, 1);   /* the second side, one beat later (MO-44) */
+  --ease-land: cubic-bezier(.19, 1, .22, 1);      /* entrances and contents (MO-01) */
+  --ease-leave: cubic-bezier(.4, 0, .2, 1);       /* everything that goes away (MO-15) */
+  --t-quick: 200ms; --t-move: 380ms; --t-signature: 650ms; --t-out: 300ms;
+  --ease-out: var(--ease-land); --ease-in-out: var(--ease-lead);   /* names used in the recipes below */
+  --dur-fast: var(--t-quick); --dur-base: var(--t-move); --dur-slow: var(--t-signature);
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }

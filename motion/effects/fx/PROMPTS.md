@@ -2,7 +2,7 @@
 
 # Prompts for every effect
 
-One line for each of the seventy-seven. Replace what is in `<angle brackets>`, and put this ending under it once:
+One line for each of the seventy-nine. Replace what is in `<angle brackets>`, and put this ending under it once:
 
 ```text
 Use the ready code in motion/effects/fx/<folder>/ (markup and options are at the top of its files).
@@ -15,6 +15,8 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 
 ## Effects
 
+- [`settle-menu`](settle-menu/): Give <site> a small bar at the bottom with <name> and Menu that opens into <4 to 6 links>: width first, height 120 ms later, then the links 60 ms apart. Closes in 300 ms. Links at 44 px, no icons, no subtitles.
+- [`icon-morph`](icon-morph/): When <save> is pressed, let the icon flow from <bookmark> into <check>, feel <spring>, 300 ms, also backwards and when pressed again half way.
 - [`button-reactions`](button-reactions/): Give the buttons of <site or app> one hover reaction, <sweep>, everywhere. Where a button does work, let it show the real result: <load, copied, cart, send>. Connect each to its promise through xb:run; a failure shakes and says what went wrong. No other reactions on the site.
 - [`size-finder`](size-finder/): Put "Find my size" next to the sizes and in the header of <shop>. Use the shop's own size tables <tables>, one per brand and kind. After "Save my size": size chosen beforehand, pieces in stock in it first, a switch "Only in my size". Say that height and weight stay on the device.
 - [`ribbed-glass`](ribbed-glass/): Fill <the hero> with a glow behind ribbed glass in five colours of <hue>, from nearly black to a bright core. The core stays under a tenth of the area and away from the headline; the text stands on the dark side. Once per page.

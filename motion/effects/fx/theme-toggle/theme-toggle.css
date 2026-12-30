@@ -3,7 +3,7 @@
   inline-size: 44px; block-size: 44px; border-radius: 999px; border: 1px solid color-mix(in oklab, currentColor 25%, transparent);
   background: none; color: inherit; cursor: pointer; display: grid; place-items: center;
 }
-.xfx-theme-toggle svg { inline-size: 20px; block-size: 20px; transition: transform .5s cubic-bezier(.22, 1, .36, 1); }
+.xfx-theme-toggle svg { inline-size: 20px; block-size: 20px; transition: transform .5s var(--ease-land, cubic-bezier(.22, 1, .36, 1)); }
 :root[data-theme="dark"] .xfx-theme-toggle svg { transform: rotate(180deg); }
 .xfx-theme-toggle .xfx-sun-rays { transition: opacity .3s; }
 :root[data-theme="dark"] .xfx-theme-toggle .xfx-sun-rays { opacity: 0; }

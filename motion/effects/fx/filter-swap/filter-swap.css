@@ -4,7 +4,7 @@
    Markup: <ul class="xfx-filter" data-xfx-filter> <li data-tags="web print">…</li> … </ul>
            <button data-xfx-filter-btn="web" aria-pressed="false">Web</button> (value "*" shows all) */
 .xfx-filter > * {
-  transition: opacity 450ms cubic-bezier(0.22, 1, 0.36, 1), transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 450ms var(--ease-land, cubic-bezier(0.22, 1, 0.36, 1)), transform 600ms var(--ease-land, cubic-bezier(0.22, 1, 0.36, 1));
 }
 .xfx-filter > .is-out {
   opacity: 0;

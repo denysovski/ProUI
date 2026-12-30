@@ -12,6 +12,7 @@
 //   touch        targets under 24 px (AX), form text under 16 px that makes iPhones zoom in
 //   jumps        layout shift over 0.1, content that never appears after its scroll animation
 //   errors       console errors and failed requests
+//   slow         text sent without compression (PF-17, not on localhost), the slowest answer of your own server (PF-40)
 // Writes report.json, report.md and a screenshot of every page and width. Exit code 1 when a hard problem is left.
 // Needs Playwright:  playwright@1.66.1 from npm, with its Chromium. Ask the person before you install it; many agent workspaces have it already.
 import { createHash } from 'node:crypto';
@@ -110,6 +111,10 @@ async function main() {
     const errs = new Map(); const err = (what, where, hard = true) => errs.set(what + where, { check: 'errors', what, where, hard });
     pg.on('pageerror', (e) => err(String(e).slice(0, 140), 'script')); pg.on('console', (m) => m.type() === 'error' && !/favicon|Failed to load resource/.test(m.text()) && err(m.text().slice(0, 140), 'console'));
     let shell = false; pg.on('response', (r) => { if (r.status() === 404 && r.request().isNavigationRequest() && r.frame() === pg.mainFrame()) shell = true; }); pg.on('response', (r) => r.status() >= 400 && !(r.request().isNavigationRequest() && r.status() === 404) && err('HTTP ' + r.status(), r.url().slice(0, 110), new URL(r.url()).host === new URL(base).host)); pg.on('requestfailed', (r) => !/ERR_ABORTED/.test(r.failure()?.errorText || '') && err(r.failure()?.errorText || 'failed', r.url().slice(0, 110), new URL(r.url()).host === new URL(base).host));
+    const local = /^(localhost|127\.|\[::1\]|0\.0\.0\.0)|\.(localhost|test)$/.test(new URL(base).hostname), late = { ms: 0 }; if (w === widths[0]) pg.on('requestfinished', async (q) => { try {
+      const r = await q.response(), hd = r.headers(), u = new URL(q.url()); if (u.host !== new URL(base).host) return; const t = q.timing(), ms = Math.round(t.responseStart - t.requestStart); if (ms > late.ms) Object.assign(late, { ms, u: u.pathname });
+      if (!local && r.status() === 200 && /^(text\/|application\/(json|javascript|xml|ld\+json)|image\/svg)/.test(hd['content-type'] || '') && !hd['content-encoding']) { const n = +hd['content-length'] || (await r.body()).length; if (n > 1400) add(false, [{ check: 'slow', what: `${Math.round(n / 1024)} kB of text sent without compression (PF-17)`, where: u.pathname.slice(0, 110) }]); }
+    } catch { /* the page moved on */ } });
     await pg.addInitScript(() => { window.__cls = 0; try { new PerformanceObserver((l) => l.getEntries().forEach((e) => { if (!e.hadRecentInput) window.__cls += e.value; })).observe({ type: 'layout-shift', buffered: true }); } catch { /* old browser */ } });
     try { await pg.goto(url, { waitUntil: 'load', timeout: 45000 }); } catch (e) { add(true, [{ check: 'errors', what: 'page does not open: ' + String(e).slice(0, 90), where: url }]); await ctx.close(); continue; }
     await pg.evaluate(() => document.fonts.ready); await pg.waitForTimeout(1200); await pg.screenshot({ path: join(out, `${path.replace(/\W+/g, '-').replace(/^-|-$/g, '') || 'home'}-${w}-first.jpg`), type: 'jpeg', quality: 72 });
@@ -125,6 +130,7 @@ async function main() {
       const vis = now.texts.map((t) => ({ ...t, y: t.y - sy })).filter((t) => t.y >= 0 && t.y + t.h <= h && t.x >= 0); const st = await pg.addStyleTag({ content: '*,*::before,*::after{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important;caret-color:transparent!important;transition:none!important}' }); await pg.waitForTimeout(60);
       const shot = (await pg.screenshot({ type: 'png' })).toString('base64'); await st.evaluate((e) => e.remove()); const bad = await tool.evaluate(measure, { shot, texts: vis, k: 1 }); for (const x of bad) add(x.hard, [{ check: x.check, what: x.what, where: x.where }]);
     }
+    if (late.ms > 800) add(false, [{ check: 'slow', what: `the server thinks for ${late.ms} ms; measure its steps and fix the biggest (PF-40)`, where: late.u }]);
     errs.forEach((x) => add(x.hard, [{ check: x.check, what: x.what, where: x.where }])); await ctx.close(); process.stdout.write('.');
   }
   await b.close();

@@ -18,7 +18,7 @@
 
 ## Written for ProUI
 
-- [fx/](fx/README.md): 77 small effects and app navigations in plain HTML, CSS and JavaScript, no library, each with [a prompt](fx/PROMPTS.md) and a demo: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more
+- [fx/](fx/README.md): 79 small effects and app navigations in plain HTML, CSS and JavaScript, no library, each with [a prompt](fx/PROMPTS.md) and a demo: page transitions, tunnels, morphing dialogs, timelines, dials, glass, rebus headlines and more
 - [briefs/](briefs/README.md): 63 detailed build briefs with prompts, from page transitions and morphing UI to fluid heroes, particle morphs, liquid glass and chrome logos
 
 ## Catalogues

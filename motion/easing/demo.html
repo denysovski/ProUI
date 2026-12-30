@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Settle model</title>
+<link rel="stylesheet" href="ease.css"><link rel="stylesheet" href="../effects/fx/settle-menu/settle-menu.css"><link rel="stylesheet" href="../effects/fx/icon-morph/icon-morph.css">
+<style>
+*{box-sizing:border-box;margin:0}body{font:17px/1.5 system-ui,sans-serif;color:#171614;background:#eeece7;padding:clamp(24px,6vw,72px) clamp(16px,5vw,64px) 160px}
+main{max-width:980px;margin:0 auto;display:grid;gap:72px}h1{font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-.035em;font-weight:560;max-width:14ch}h2{font-size:26px;letter-spacing:-.02em;font-weight:560;margin-bottom:8px}p{max-width:58ch;color:#55524c}
+.lanes{display:grid;gap:14px;margin-top:28px}.lane{display:grid;grid-template-columns:minmax(120px,190px) 1fr;align-items:center;gap:20px}.lane code{font-size:14px}.track{position:relative;height:48px;border-radius:24px;background:#dedbd4}
+.track i{position:absolute;left:4px;top:4px;width:40px;height:40px;border-radius:50%;background:#171614;transition:left 900ms var(--c)}.go .track i{left:calc(100% - 44px)}.old .track i{background:#a7a299}
+.act{margin-top:20px;height:48px;padding:0 22px;border:0;border-radius:24px;background:#171614;color:#f4f2ee;font:inherit;cursor:pointer}.act:active{opacity:.85}.act:focus-visible{outline:2px solid #171614;outline-offset:3px}
+.icons{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.stage{margin-top:28px;height:360px;display:grid;place-items:center;background:#dedbd4;border-radius:28px;overflow:hidden}.sheet{width:min(420px,86%);height:280px;border-radius:26px;background:#fbfaf7;padding:28px;clip-path:inset(calc(100% - var(--h)) calc((100% - var(--w))/2) 0 round 26px);--w:120px;--h:56px;transition:--h var(--t-out) var(--ease-leave),--w var(--t-out) var(--ease-leave) calc(var(--beat)/3)}
+@property --w{syntax:"<length-percentage>";inherits:true;initial-value:120px}@property --h{syntax:"<length-percentage>";inherits:true;initial-value:56px}
+.sheet.is-open{--w:100%;--h:100%;transition:--w var(--t-signature) var(--ease-lead),--h var(--t-signature) var(--ease-follow) var(--beat)}.sheet p{color:#55524c}
+@media(max-width:560px){.lane{grid-template-columns:1fr;gap:6px}}
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Fast at first, softly at the end</h1><p style="margin-top:20px">Every movement leads with one side, follows with the other a beat later, and lets its contents land. The menu at the bottom does all three.</p></header>
+  <section id="curves"><h2>Four curves next to the usual one</h2><p>The same distance in the same time. Watch who is almost there first, and who stops hardest.</p>
+    <div class="lanes">
+      <div class="lane old"><code>ease (browser)</code><div class="track" style="--c:ease"><i></i></div></div>
+      <div class="lane"><code>--ease-lead</code><div class="track" style="--c:var(--ease-lead)"><i></i></div></div>
+      <div class="lane"><code>--ease-follow</code><div class="track" style="--c:var(--ease-follow)"><i></i></div></div>
+      <div class="lane"><code>--ease-land</code><div class="track" style="--c:var(--ease-land)"><i></i></div></div>
+      <div class="lane"><code>--ease-spring</code><div class="track" style="--c:var(--ease-spring)"><i></i></div></div>
+    </div><button class="act" id="run" type="button">Move them</button></section>
+  <section><h2>Two sides, then the contents</h2><p>Wider first, taller 120 ms later, text last. It closes in half the time, in the opposite order.</p>
+    <div class="stage"><div class="sheet"><div class="land" id="land"><h2>Your order</h2><p>Two shirts, size M</p><p style="margin-top:12px">Arrives on Thursday</p><p style="margin-top:12px">Paid by card</p></div></div></div><button class="act" id="open" type="button">Open and close</button></section>
+  <section><h2>Icons that flow</h2><p>This icon, that icon, this feel. Press them, also quickly.</p>
+    <div class="icons"><button data-xfx-icon="bookmark check" aria-label="Save"><svg viewBox="0 0 24 24"><path/></svg></button><button data-xfx-icon="menu close" aria-label="Menu"><svg viewBox="0 0 24 24"><path/></svg></button><button data-xfx-icon="play pause" aria-label="Play"><svg viewBox="0 0 24 24"><path/></svg></button><button data-xfx-icon="copy check" aria-label="Copy"><svg viewBox="0 0 24 24"><path/></svg></button><button data-xfx-icon="down up" aria-label="Details"><svg viewBox="0 0 24 24"><path/></svg></button><button data-xfx-icon="plus close" data-xfx-feel="land" aria-label="Add"><svg viewBox="0 0 24 24"><path/></svg></button></div></section>
+</main>
+<nav class="xfx-settle" aria-label="Main"><div class="xfx-settle-box">
+  <div class="xfx-settle-in" id="menu"><ul class="xfx-settle-main"><li><a href="#curves">Work</a></li><li><a href="#curves">Studio</a></li><li><a href="#curves">Journal</a></li><li><a href="#curves">Contact</a></li></ul><ul class="xfx-settle-side"><li><a href="#curves">LinkedIn</a></li><li><a href="#curves">Instagram</a></li></ul></div>
+  <div class="xfx-settle-bar"><a class="xfx-settle-brand" href="#curves">Studio</a><button type="button" aria-controls="menu" aria-expanded="false" data-open="Menu" data-close="Close">Menu</button></div>
+</div></nav>
+<script src="../effects/fx/settle-menu/settle-menu.js"></script><script src="../effects/fx/icon-morph/icon-morph.js"></script>
+<script>
+run.onclick = () => curves.classList.toggle('go');
+document.getElementById('open').onclick = () => { const s = document.querySelector('.sheet'), o = s.classList.toggle('is-open'); land.classList.toggle('is-open', o); };
+</script>
+</body></html>
