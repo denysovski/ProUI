@@ -1,0 +1,10 @@
+<!--
+title: Columns
+group: Movement
+say: Columns close and open again.
+fx: page-transitions
+tap: #go | 2200
+good: Sites with several pages. One kind for the whole site.
+prompt: Give <multi-page site> the page transition "columns" from motion/effects/fx/page-transitions/, under 900 ms, the same everywhere. Browsers that can't do it simply change the page. Reduced motion: no transition.
+-->
+<style>body{background:var(--bg)}.alt{--bg:#1c3f9e}</style><script>{const a=new URLSearchParams(location.search).has("alt");document.documentElement.dataset["xfxPt"]="columns";if(a)document.documentElement.classList.add("alt")}</script><div class="mid"><h2 class="stmt" data-xfx-pt-title id="pt" style="margin:0"></h2><a class="btn big" id="go" href="#">Next page</a></div><script>{const p=new URLSearchParams(location.search),a=p.has("alt");pt.textContent=a?"The other page":"One page";a?p.delete("alt"):p.set("alt","1");go.href="?"+p}</script>

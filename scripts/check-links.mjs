@@ -5,8 +5,9 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, normalize } from 'node:path';
 
 const root = process.argv[2] || '.', bad = [], files = [];
-const walk = (d) => { for (const n of readdirSync(join(root, d))) { if (/^(\.git|node_modules|dist)$/.test(n)) continue; const p = join(d, n); statSync(join(root, p)).isDirectory() ? walk(p) : files.push(p); } };
+const walk = (d) => { for (const n of readdirSync(join(root, d))) { if (/^(\.git|node_modules|dist|_site|showcase)$/.test(n)) continue; const p = join(d, n); statSync(join(root, p)).isDirectory() ? walk(p) : files.push(p); } };
 walk('.');
+// showcase/ is a site of its own; showcase/build.mjs checks it
 const top = new Set(readdirSync(root).filter((n) => statSync(join(root, n)).isDirectory() && !n.startsWith('.')));
 const merged = (p) => { const d = dirname(p), r = join(root, d, 'README.md'); return existsSync(r) && readFileSync(r, 'utf8').includes(`\n## ${p.slice(d.length + 1)}`); }; // files folded into their folder's README
 const has = (p) => existsSync(join(root, p)) || merged(p) || merged(dirname(p) + '/' + p.split('/').pop());

@@ -1,0 +1,9 @@
+<!--
+title: Petal loader
+group: Loading
+say: Circles around one fill clockwise, each from the side of the last.
+fx: petal-loader
+module: 1
+good: A heavy 3D first screen.
+-->
+<div class="petal-loader" data-done="false" aria-hidden="true" style="--petal-bg:#0e0e11;--petal-accent:#6f9bff;--petal-empty:#ffffff14"><div class="petal-flower"></div></div><script type="module">import{petalLoader}from"../fx/petal-loader/petal-loader.js";petalLoader(document.querySelector(".petal-loader"),{timeout:1e9})</script>

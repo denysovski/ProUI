@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.3.0 (2026-12-31)
+
+See it before you ask for it.
+
+- **[Live showcase](https://denysovski.github.io/ProUI/).** Navigation, app bars, text, buttons, scroll, photos, glass and light, forms, loading, movement and whole pages, all running on one page. Open one to see it large, on a phone's width, and to copy its prompt.
+- **One file is one demo.** `showcase/demos/`, how to add one is in `showcase/README.md`. Every push to `main` publishes it.
+- **New on the page:** a mega menu, a split bar, a side rail, a command bar, letters that change weight, lines that rise, light in the letters and letters behind ribbed glass.
+- **Fixed:** the closed bar of `settle-menu` showed square corners over a picture in Chrome.
+
 ## 8.2.0 (2026-12-30)
 
 One way of moving, and fast before anybody complains.

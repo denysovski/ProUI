@@ -1,0 +1,9 @@
+<!--
+title: Theme toggle
+group: Navigation
+say: Light and dark. The new one opens in a circle from the button.
+fx: theme-toggle
+tap: .xfx-theme-toggle | 2200
+good: Tools and reading pages.
+-->
+<style>:root[data-theme=light]{--bg:#f3f3f5;--text:#121216;--surface:#fff}:root{background:var(--bg)}body{background:var(--bg)}.tt{display:grid;gap:18px;justify-items:center}.tt h2{font-size:30px;margin:0}</style><div class="mid tt"><h2>Good evening</h2><button class="xfx-theme-toggle" data-xfx-theme-toggle aria-label="Dark theme" aria-pressed="false" style="width:56px;height:56px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" width="26" height="26"><circle cx="12" cy="12" r="4.5"/><g class="xfx-sun-rays"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg></button></div>

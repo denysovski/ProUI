@@ -11,6 +11,7 @@ The long list, for people and for the rare case when the chain doesn't send you 
 ## By need
 
 - **A whole page to start from: health, software, studio, shop, app, event**: `pages/landing/templates/README.md`
+- **See every effect running**: [denysovski.github.io/ProUI](https://denysovski.github.io/ProUI/)
 - **Buttons: thirty-six reactions, one for hover and one for each result**: `motion/effects/fx/button-reactions/`, `motion/effects/fx/buttons-demo.html` (`IX-35`)
 - **Clothes shop: find my size, remember it, show first what fits**: `pages/blueprints/size-finder.md`, `motion/effects/fx/size-finder/`, `pages/landing/templates/shop.html` (`CM-16` to `CM-19`)
 - **A web app: which part for which job, and the parts ready**: `pages/blueprints/app-components.md`, `code/recipes/app-kit/`, `look/references/saas-ui.md` (`DB-27` to `DB-29`)

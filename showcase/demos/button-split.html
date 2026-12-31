@@ -1,0 +1,12 @@
+<!--
+title: Share split
+group: Buttons
+say: Opens into three.
+hand: .xb, .xb-set > :nth-child(2), out
+fx: button-reactions
+size: small
+w: 240
+good: One reaction per site for hover, one for each kind of result.
+prompt: Use the box .xb-split from motion/effects/fx/button-reactions/ for <share split>. Opens into three. It opens on hover, focus and tap, and closes on Escape.
+-->
+<div class="mid xbs"><span class="xb-split"><button class="xb">Share</button><span class="xb-set"><a href="#link" aria-label="Copy link" data-i="copy"></a><a href="#mail" aria-label="Email" data-i="plane"></a><a href="#save" aria-label="Save" data-i="heart"></a></span></span></div><script data-after>for(const b of document.querySelectorAll('[data-demo]'))b.addEventListener('xb:run',e=>e.detail.until(new Promise(d=>{const t0=performance.now(),ms=+b.dataset.demo,k=()=>{const p=Math.min(1,(performance.now()-t0)/ms);e.detail.progress(p);p<1?setTimeout(k,60):d()};k()})));for(const x of document.querySelectorAll('[data-i]'))x.innerHTML=xbIcons[x.dataset.i]</script>

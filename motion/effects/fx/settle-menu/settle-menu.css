@@ -11,7 +11,7 @@
 .xfx-settle-box {
   --xsm-w: var(--bar-w); --xsm-h: var(--bar-h); --xsm-r: calc(var(--bar-h) / 2);
   display: flex; flex-direction: column; justify-content: flex-end; max-height: calc(100dvh - 40px); pointer-events: auto;
-  background: var(--menu-bg, rgb(17 16 15 / .82)); -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3);
+  background: var(--menu-bg, rgb(17 16 15 / .95)); /* no backdrop-filter: Chrome cuts it to the square around a round clip-path, so the corners would show */
   clip-path: inset(calc(100% - var(--xsm-h)) calc((100% - var(--xsm-w)) / 2) 0 round var(--xsm-r));
   /* closing: height first, width a moment later */
   transition: --xsm-h var(--t-out, 300ms) var(--ease-leave, cubic-bezier(.4, 0, .2, 1)), --xsm-w var(--t-out, 300ms) var(--ease-leave, cubic-bezier(.4, 0, .2, 1)) calc(var(--beat, 120ms) / 3), --xsm-r var(--t-out, 300ms) var(--ease-leave, cubic-bezier(.4, 0, .2, 1));

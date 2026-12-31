@@ -17,7 +17,7 @@ const zip = join(root, 'dist', `proui-${version}.zip`);
 const PRIVATE = ['look/style/MY-STYLE.md', 'look/style/PINS.md', 'look/references/pins.md'];
 // Left out: pictures, demos, and the JSON the readable lists are built from. Marketplaces cut packages at about 1 MB,
 // and an agent never needs both versions.
-const SKIP = /^(\.github\/|dist\/|assets\/|look\/typography\/specimens\/|CHANGELOG\.md$|scripts\/build-[a-z]+\.mjs$|rules\/[^/]+\/rulebook\.json$|motion\/effects\/catalog\/[^/]+\.json$|motion\/effects\/fx\/[^/]+\.html$|look\/references\/pins\.md$|\.gitignore$)|\.(png|jpe?g|gif|webp|mp4|woff2?|wav|mp3)$/;
+const SKIP = /^(\.github\/|dist\/|showcase\/|assets\/|look\/typography\/specimens\/|CHANGELOG\.md$|scripts\/build-[a-z]+\.mjs$|rules\/[^/]+\/rulebook\.json$|motion\/effects\/catalog\/[^/]+\.json$|motion\/effects\/fx\/[^/]+\.html$|look\/references\/pins\.md$|\.gitignore$)|\.(png|jpe?g|gif|webp|mp4|woff2?|wav|mp3)$/;
 
 // [file, exact text, replacement]; every edit must apply, so a changed source file fails loudly.
 const EDITS = [

@@ -1,0 +1,10 @@
+<!--
+title: Line rise
+group: Text
+say: A headline lands line by line, fast at first and softly at the end.
+size: wide
+w: 700
+good: The headline of a page, once.
+prompt: Bring in <headline> line by line: each line rises from behind its own edge in 1000 ms with --ease-land, 90 ms apart. The text is in the HTML and readable without the script. Once per page, not on every heading.
+-->
+<style>.lr{font-size:clamp(34px,8vw,76px);line-height:1.04;letter-spacing:-.045em;margin:0;font-weight:500}.lr span{display:block;overflow:clip;padding-bottom:.12em;margin-bottom:-.12em}.lr b{display:block;font-weight:inherit;transform:translateY(110%);transition:transform var(--t-out) var(--ease-leave)}.lr.on b{transform:none;transition:transform var(--t-land) var(--ease-land) calc(var(--i)*90ms)}</style><div class="mid"><h2 class="lr"><span><b style="--i:0">Quiet things</b></span><span><b style="--i:1">are the ones</b></span><span><b style="--i:2">you remember</b></span></h2></div><script>{const h=document.querySelector('.lr');setTimeout(()=>h.classList.add('on'),200);window.demo=async w=>{for(;;){await w(2600);h.classList.remove('on');await w(500);h.classList.add('on')}}}</script>

@@ -1,0 +1,11 @@
+<!--
+title: Confetti
+group: Buttons
+say: For something won.
+fx: button-reactions
+size: small
+w: 240
+good: One reaction per site for hover, one for each kind of result.
+prompt: Give the buttons of <site or app> the reaction "confetti" from motion/effects/fx/button-reactions/ (data-react="confetti") and no other. For something won. Where the button does real work, connect it to its promise through xb:run and show the real result.
+-->
+<div class="mid xbs"><button class="xb" data-react="confetti">Claim</button></div><script data-after>for(const b of document.querySelectorAll('[data-demo]'))b.addEventListener('xb:run',e=>e.detail.until(new Promise(d=>{const t0=performance.now(),ms=+b.dataset.demo,k=()=>{const p=Math.min(1,(performance.now()-t0)/ms);e.detail.progress(p);p<1?setTimeout(k,60):d()};k()})));for(const x of document.querySelectorAll('[data-i]'))x.innerHTML=xbIcons[x.dataset.i]</script>

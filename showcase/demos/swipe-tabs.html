@@ -1,0 +1,12 @@
+<!--
+title: Swipe between tabs
+group: App bars
+say: The marker follows the finger, not a timer.
+fx: app-nav
+size: tall
+w: 320
+good: Two to four equal lists.
+prompt: In <app>, let people swipe between <tabs>; the marker follows the finger.
+tap: .xbar button:nth-of-type(2), .xbar button:nth-of-type(3), .xbar button:nth-of-type(1) | 1500
+-->
+<style>h3{margin:0;padding:28px 20px 14px;font:500 27px/1.15 system-ui;letter-spacing:-.03em}.row{display:flex;gap:12px;align-items:center;padding:8px 20px}.row b{font-weight:400;font-size:15px}.row i{width:64px;height:64px;flex:none;border-radius:16px;background:linear-gradient(140deg,hsl(var(--h) 60% 72%),hsl(calc(var(--h) + 25) 50% 42%))}.menu{margin:18px 20px 0;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:#16150f;color:#fff;font:500 15px system-ui}.xback p{padding:0 20px}.pic{height:230px;margin:0 20px;border-radius:24px;background:linear-gradient(160deg,#9fd0d4,#1c5b66)}.xapp{position:absolute;inset:0;width:100%;height:100%;border-radius:0}</style><div class="xapp" style="--bar:#3a2417"><div class="xpager"><section><h3>Beans</h3><div class="row" style="--h:20"><i></i><b>Walk by the river</b></div><div class="row" style="--h:27"><i></i><b>Walk in the hills</b></div><div class="row" style="--h:34"><i></i><b>Walk through the old town</b></div><div class="row" style="--h:41"><i></i><b>Walk to the lake</b></div></section><section><h3>Guides</h3><div class="row" style="--h:40"><i></i><b>Walk by the river</b></div><div class="row" style="--h:47"><i></i><b>Walk in the hills</b></div><div class="row" style="--h:54"><i></i><b>Walk through the old town</b></div><div class="row" style="--h:61"><i></i><b>Walk to the lake</b></div></section><section><h3>Cafés</h3><div class="row" style="--h:10"><i></i><b>Walk by the river</b></div><div class="row" style="--h:17"><i></i><b>Walk in the hills</b></div><div class="row" style="--h:24"><i></i><b>Walk through the old town</b></div><div class="row" style="--h:31"><i></i><b>Walk to the lake</b></div></section></div><nav class="xbar" aria-label="Main"><button type="button" aria-current="true">Beans</button><button type="button">Guides</button><button type="button">Cafés</button></nav></div>

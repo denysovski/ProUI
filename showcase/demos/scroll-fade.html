@@ -1,0 +1,9 @@
+<!--
+title: Scroll fade
+group: Lists and forms
+say: Edges fade only where there is more.
+fx: scroll-fade
+good: Any list that scrolls inside.
+-->
+<div class="mid"><div class="xfx-scroll-fade sf" tabindex="0"><p>Oat bread</p><p>Butter</p><p>Six eggs</p><p>Coffee, whole beans</p><p>Tomatoes</p><p>Olive oil</p><p>Apples</p><p>Yoghurt</p><p>Honey</p><p>Rice</p><p>Lentils</p><p>Dark chocolate</p></div></div>
+<script>window.demo=async w=>{const s=document.querySelector('.sf');for(;;){await w(900);s.scrollTo({top:190,behavior:'smooth'});await w(1500);s.scrollTo({top:999,behavior:'smooth'});await w(1700);s.scrollTo({top:0,behavior:'smooth'})}}</script>

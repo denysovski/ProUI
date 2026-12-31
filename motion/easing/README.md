@@ -1,4 +1,4 @@
-[Motion](../README.md) · [Rules `MO`](../../rules/motion/README.md) · [Demo](demo.html) · [`ease.css`](ease.css) · [`ease.js`](ease.js)
+[Motion](../README.md) · [Rules `MO`](../../rules/motion/README.md) · [Demo](demo.html) · [Live](https://denysovski.github.io/ProUI/#easing-curves) · [`ease.css`](ease.css) · [`ease.js`](ease.js)
 
 # Easing: the Settle model
 

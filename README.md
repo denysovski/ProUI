@@ -4,7 +4,7 @@
 
 **The playbook for beautiful websites, for AI coding agents.**
 
-[Get ProUI on Agensi](https://agensi.io/skills/proui) · [Contents](#contents) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Licence](#licence)
+[See it live](https://denysovski.github.io/ProUI/) · [Get ProUI on Agensi](https://agensi.io/skills/proui) · [Contents](#contents) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Licence](#licence)
 
 </div>
 
@@ -49,6 +49,7 @@ The way from a wish to a live site. The agent walks through it; you decide at th
 - **[Effects](motion/effects/README.md)**: how much is enough, and which effects belong together
 - **[Easing](motion/easing/README.md)**: one way of moving for every project. Fast at first, softly at the end, one side leads and the other follows a beat later. One file to copy, with a demo
 - **[Ready effects](motion/effects/fx/README.md)**: 79 plain effects and app navigations without a library, thirty-six button reactions, a size finder, ribbed glass, real glass, nine gradients
+- **[Live showcase](https://denysovski.github.io/ProUI/)**: all of them running in the browser, each with its prompt
 - **[Motion briefs](motion/effects/briefs/README.md)**: 63 briefs for one big moment
 - **[Sounds](motion/sounds/README.md)**: off unless you say yes
 
