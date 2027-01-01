@@ -24,7 +24,7 @@ h1, h2, h3, .stmt, .onpic, .lcard b, .big-links, .tf b { font-family: var(--font
 .tile .hand { display: none; }
 
 /* in a tile only the demo itself scrolls, so a finger or a wheel always moves the page on. With "free" it belongs to the person */
-html.tile:not(.free), html.tile:not(.free) .xapp-view { overflow: hidden; } html.tile.free { overscroll-behavior: auto; }
+@media (hover: none) { html.tile:not(.free), html.tile:not(.free) .xapp-view { overflow: hidden; } }
 .sort { width: min(380px, 84vw); } .sort li { padding: 8px 6px 8px 22px; margin-bottom: 10px; border-radius: 20px; font-size: 18px; } .sort li[data-drag] { background: #1667ff !important; } .sort [data-grip] { color: #a5a7af; } .sort li[data-drag] [data-grip] { color: #fff; }
 html.tile:not(.keys) :focus-visible { outline: none; box-shadow: none; }
 [data-xfx-pt-title] { line-height: 1.3 !important; }

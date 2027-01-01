@@ -40,9 +40,10 @@ It appears first in its group. To move it, write its name into `showcase/order.t
 
 ## How the page behaves
 
-- **What is on the screen plays, everything else rests.** Demos load one at a time, a little before they come into view, and only while the page is calm. At most ten stay loaded (five on a phone). Somebody flying past sees them resting.
+- **Everything is made ready behind the loader.** On a computer all demos are loaded first, five at a time, and then sleep: no frames, no timers, no CSS animation (`shell/gate.js`), and `content-visibility` keeps their layout without looking at them. Nothing is loaded while somebody scrolls. Phones and weak computers get three and load the rest on the way, at most five at once.
+- **What is on the screen plays, everything else sleeps.** What happens only once, such as a loader or a counting number, waits for its first visitor.
 - **Every tile can be tried.** A press or a drag belongs to the demo and it stops moving by itself for a moment. The play button starts it again.
-- **The wheel always moves the page**, also over a tile. `Scroll it yourself` gives the wheel to the demo until the pointer leaves. App bars stand twice: one plays, one is yours.
+- **A demo that lives from scrolling keeps the wheel**, also at its end, so the page never moves under it. Everywhere else the wheel moves the page, and a movement that began on the page goes on over a demo. On a phone the button `Scroll it yourself` does the same. App bars stand twice: one plays, one is yours.
 - **Only the line under a tile opens its window**, with the prompt and the code.
 - Rows are planned in `build.mjs`, so the grid has no holes.
 

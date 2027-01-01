@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.7.1 (2027-01-01)
+
+- **The showcase makes everything ready first.** A short loader, then no demo has to be loaded while somebody scrolls. Sleeping demos cost nothing.
+- **A demo that lives from scrolling keeps the wheel**, so the page never moves under it.
+- **Fixed:** `scroll-draw` in the showcase never finished its line; `app-nav` threw an error while its pager had no width.
+
 ## 8.7.0 (2027-01-01)
 
 A showcase you can play with.
