@@ -1,5 +1,11 @@
 # Changelog
 
+## 8.8.2 (2027-01-01)
+
+- **The showcase for every device.** Styles are in the page and the scripts in one file: 7 files instead of 18, the first picture in half the time on a slow phone. Smaller pictures for phones, a smaller typeface, and a light mode that switches itself on when a device cannot keep up.
+- **Fixed:** on a phone the finger got caught in the first demo that scrolls and the page could not go on.
+- **Fixed:** older browsers without constructable style sheets show the demos too.
+
 ## 8.8.1 (2027-01-01)
 
 - **Fixed:** a browser that still held the page of an older version got the new files for it, and every tile stayed empty. The page now notices this and fetches itself again.

@@ -41,6 +41,8 @@ It appears first in its group. To move it, write its name into `showcase/order.t
 ## How the page behaves
 
 - **A tile is an empty box until it is on the screen.** Then its demo is put straight into the page, without an iframe, and once it is well away again it is taken out with all its timers and listeners (`shell/mount.js`). Two to four live at a time, so the page costs the same with ten demos or with a hundred. No loader, no script between the wheel and the scrolling.
+- **Two requests and the typefaces.** The build puts all styles into the page and all scripts into `app.js`. Prompts and code are loaded when a window opens. One number (`{{v}}`) stands on everything; a page held from an older version fetches itself again.
+- **Weak devices get less.** When a third of the frames come late while scrolling, `.lite` switches off the movement around the demos and lets one live at a time. With data saving on, nothing is loaded ahead.
 - **How a demo becomes a piece of the page:** the build writes `m/<name>.js` with its HTML, CSS and script. They run in a shadow root. `vh` and `vw` become the size of the tile, `document` and `window` are the tile, and `backdrop-filter` is left out.
 - **Only simple things play here.** A demo with `off:` at the top (gradients, shaders, page transitions, goo) stays in the repository but not on the page. Whole pages are still pictures in `showcase/pages/` and open in their window.
 - **Every tile can be tried.** A press or a drag belongs to the demo and it stops moving by itself for a moment. The play button starts it again.
