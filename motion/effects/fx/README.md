@@ -104,7 +104,7 @@ for the seven page transitions. Detailed build prompts for each are in [briefs](
 - [Shape stretch](shape-stretch/): plus, capsule, octagon and diamond shapes stretch tall and open onto photos; the outline is redrawn in pixels so corners stay round · Files: CSS + JS + SVG · Similar idea in: Annnimate Shape Stretch
 - [Linked panels](linked-panels/): cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck and it grows back · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Linked Panels
 - [Rebus](rebus/): a headline of words, small photos, icons and one outlined word in centred lines, like a festival poster; pops in once, photos widen on hover · Files: CSS + JS · Similar idea in: music and festival posters
-- [Glass](glass/): frosted panels that stay readable: blur and saturation behind, tint, hairline border, top highlight; solid fallback and `prefers-reduced-transparency` · Files: CSS · Similar idea in: Dribbble glassmorphism, Apple
+- [Glass](glass/): frosted panels that stay readable: blur and saturation behind, a light from the corner, a long soft shadow and no border; solid fallback and `prefers-reduced-transparency` · Files: CSS · Similar idea in: Dribbble glassmorphism, Apple
 
 ## Use one
 

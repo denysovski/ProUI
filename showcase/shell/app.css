@@ -1,14 +1,14 @@
 /* the small app that all app bars share */
-.xapp { position: absolute; inset: 0; width: 100%; height: 100%; --app-bg: #0c0f17; --app-ink: #f1f4f8; --bar: #1a2030; --bar-ink: #f1f4f8; --drawer: linear-gradient(170deg, #0a2a78, #081a47); font-family: Hanken, system-ui, sans-serif; }
+.xapp { position: absolute; inset: 0; width: 100%; height: 100%; --app-bg: #0b0b0d; --app-ink: #f3f3f5; --bar: #1c1d21; --bar-ink: #f3f3f5; --drawer: #1b1c20; font-family: "Funnel Sans", system-ui, sans-serif; }
 .xapp h3 { margin: 0; padding: 30px 20px 14px; font-size: 27px; line-height: 1.15; font-weight: 500; letter-spacing: -.03em; }
-.xapp .row { display: flex; gap: 14px; align-items: center; padding: 7px 20px; } .xapp .row b { font-weight: 400; font-size: 16px; } .xapp .row i { width: 60px; height: 60px; flex: none; border-radius: 16px; background: #1a2030 center / cover; }
-.xapp .menu { margin: 20px 20px 0; min-height: 44px; padding: 0 18px; border: 0; border-radius: 99px; background: #1a2030; color: #f1f4f8; font-weight: 500; font-size: 15px; cursor: pointer; } .xapp .menu + h3 { padding-top: 20px; }
-.xapp .xback { --app-bg: #0e1526; } .xapp .xback p { padding: 0 20px; color: #a9b4c9; } .xapp .pic { height: 250px; margin: 0 20px; border-radius: 24px; background: #1a2030 center / cover; }
+.xapp .row { display: flex; gap: 14px; align-items: center; padding: 7px 20px; } .xapp .row b { font-weight: 400; font-size: 16px; } .xapp .row i { width: 60px; height: 60px; flex: none; border-radius: 16px; background: #1c1d21 center / cover; }
+.xapp .menu { margin: 20px 20px 0; min-height: 44px; padding: 0 18px; border: 0; border-radius: 99px; background: #1c1d21; color: #f3f3f5; font-weight: 500; font-size: 15px; cursor: pointer; } .xapp .menu + h3 { padding-top: 20px; }
+.xapp .xback { --app-bg: #111214; } .xapp .xback p { padding: 0 20px; color: #a9abb3; } .xapp .pic { height: 250px; margin: 0 20px; border-radius: 24px; background: #1c1d21 center / cover; }
 .xapp-view, .xpager > * { scrollbar-width: none; } .xapp-view::-webkit-scrollbar, .xpager > *::-webkit-scrollbar { display: none; }
 /* the list fades out behind the bar, so nothing is ever read through it */
-.xapp:not(:has(.xpush))::after { content: ""; position: absolute; z-index: 2; inset: auto 0 0; height: 130px; background: linear-gradient(#0c0f1700, #0c0f17 72%); pointer-events: none; }
-.xapp .xbar > [aria-current]:not(:has(~ .xbar-dot)), .xapp .xbar .xbar-dot { background: linear-gradient(135deg, #1667ff, #4d8dff); } .xapp .xbar:has(.xbar-dot) > button { background: none; }
-.xapp .xbar { box-shadow: inset 0 0 0 1px #ffffff12, 0 14px 34px #0007; } .xapp .xgrow { --bar: linear-gradient(160deg, #1667ff, #0a2a78); background: var(--bar); z-index: 6; }
-.xapp .xpush h3 { padding: 8px 0 18px; } .xapp .xhold { background: #1f2738; color: #f1f4f8; } .xapp .xhold a:is(:hover, .hov, :focus-visible) { background: #ffffff14; } .xapp .xfind input, .xapp .xfind li a { background: #1f2738; color: #f1f4f8; } .xapp .xfind input::placeholder { color: #a9b4c9; opacity: 1; }
+.xapp:not(:has(.xpush))::after { content: ""; position: absolute; z-index: 2; inset: auto 0 0; height: 130px; background: linear-gradient(#0b0b0d00, #0b0b0d 72%); pointer-events: none; }
+.xapp .xbar > [aria-current]:not(:has(~ .xbar-dot)), .xapp .xbar .xbar-dot { background: #1667ff; } .xapp .xbar:has(.xbar-dot) > button { background: none; }
+.xapp .xbar { box-shadow: 0 14px 34px #0007; } .xapp .xgrow { --bar: #1667ff; background: var(--bar); z-index: 6; }
+.xapp .xpush h3 { padding: 8px 0 18px; } .xapp .xhold { background: #232428; color: #f3f3f5; } .xapp .xhold a:is(:hover, .hov, :focus-visible) { background: #ffffff14; } .xapp .xfind input, .xapp .xfind li a { background: #232428; color: #f3f3f5; } .xapp .xfind input::placeholder { color: #a9abb3; opacity: 1; }
 .xapp input[type="search"]::-webkit-search-cancel-button { display: none; }
 .xapp:has(.xfind)::after { transition: height var(--t-move) var(--ease-lead); } .xapp:has(.xfind li)::after { height: 330px; }

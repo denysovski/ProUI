@@ -2,8 +2,9 @@
 (() => {
   const root = document.documentElement, small = window.name === 'tile', still = matchMedia('(prefers-reduced-motion: reduce)').matches, d = document.body.dataset, rests = () => document.hidden || !!window.tileResting?.();
   document.addEventListener('click', (e) => { const a = e.target.closest('a[href]'); if (!a) return; const h = a.getAttribute('href'); if (h.startsWith('#') && h.length < 2) e.preventDefault(); else if (small && !e.defaultPrevented && a.origin === location.origin && a.pathname === location.pathname) { e.preventDefault(); location.replace(a.href); } }); // in a tile, a new page never lands in the history of the gallery
-  let touched = -1e9; const busy = () => performance.now() - touched < 3500, wait = async (ms) => { let left = ms; while (left > 0) { await new Promise((r) => setTimeout(r, Math.min(left, 200))); if (!rests() && !busy()) left -= 200; } };
-  for (const t of ['pointermove', 'pointerdown', 'keydown']) addEventListener(t, (e) => { if (e.isTrusted) touched = performance.now(); }, { passive: true, capture: true });
+  let touched = -1e9, calls = 0; const own = (d.hand || '').split(/,\s+/).map((x) => x.replace(/(!!|!|>.*)$/, '')).filter((x) => x && x !== 'out' && x !== 'body').join(', '); const busy = () => performance.now() - touched < 3500, wait = async (ms) => { let left = small && calls++ < 2 ? Math.min(ms, 260) : ms; while (left > 0) { await new Promise((r) => setTimeout(r, Math.min(left, 200))); if (!rests() && !busy()) left -= 200; } };
+  for (const t of ['pointermove', 'pointerdown', 'keydown']) addEventListener(t, (e) => { if (e.isTrusted && (!small || e.type !== 'pointermove' || (own && e.target.closest?.(own)))) touched = performance.now(); }, { passive: true, capture: true });
+  if (window.posing) return; // the still picture is taken: nothing moves by itself
   if (window.demo && !still) window.demo(wait); if (!small || still) return;
   const focus = HTMLElement.prototype.focus; HTMLElement.prototype.focus = function (o) { if (touched > 0) focus.call(this, { preventScroll: true, ...o }); };
   if (d.tap) { const [sel, ms] = d.tap.split('|').map((s) => s.trim()), list = sel.split(/,\s*/); (async () => { await wait(900); for (let i = 0; ; i = (i + 1) % list.length) { document.querySelector(list[i])?.click(); await wait(+ms || 1600); } })(); }

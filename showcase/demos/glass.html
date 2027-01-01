@@ -1,9 +1,10 @@
 <!--
 title: Frosted panel
 group: Glass and light
-say: The calm kind: blur, a tint and a bright edge. Text stays readable.
+say: A sheet of frosted glass: blur, a little light from the corner and a long shadow. No border.
 fx: glass
-w: 480
+w: 460
+font: Manrope
 good: A booking box on a photo.
 -->
-<style>.drift{position:absolute;left:0;top:0;width:100%;height:190%!important;object-fit:cover;animation:drift 9s var(--ease-leave) infinite alternate}@keyframes drift{to{transform:translateY(-45%)}}.xfx-glass{position:relative}</style><div class="fill" style="overflow:hidden;display:grid;place-items:center"><img class="drift" src="@nature-07" alt=""><div class="xfx-glass" style="padding:28px;width:300px;color:#fff"><h3 style="margin:0 0 6px;font-size:26px;font-weight:500">Book a visit</h3><p style="margin:0">We are open from nine, Tuesday to Saturday.</p></div></div>
+<style>.gl{overflow:hidden;display:grid;place-items:center;background:#08080a}.gl img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;animation:drift 12s var(--ease-leave) infinite alternate}@keyframes drift{from{transform:translate(-5%,-4%) scale(1.02)}to{transform:translate(5%,5%) scale(1.14)}}.gl .xfx-glass{width:330px;padding:26px 26px 22px}.gl h3{margin:0 0 6px;font-size:27px;font-weight:500}.gl p{margin:0;font-size:17px;line-height:1.45;color:#ffffffd9}.gl .row{display:flex;justify-content:space-between;align-items:center;margin-top:44px}.gl button{min-height:44px;padding:0 20px;border:0;border-radius:99px;background:#fff;color:#111;font:500 16px/1 var(--font-body);cursor:pointer}</style><div class="fill gl"><img src="@art-03" alt=""><div class="xfx-glass"><h3>Evening class</h3><p>Light and shadow with one lamp.</p><div class="row"><span>Tuesday, 18:30</span><button type="button">Join</button></div></div></div>

@@ -20,7 +20,7 @@
 
 /* ---- feedback on press ---- */
 .xb[data-react="press"] { box-shadow: 0 5px 0 var(--xb-hit); transform: translateY(-5px); transition: transform .12s, box-shadow .12s; }
-.xb[data-react="press"]:active { transform: none; box-shadow: 0 0 0 var(--xb-hit); }
+.xb[data-react="press"]:is(:active, .is-down) { transform: none; box-shadow: 0 0 0 var(--xb-hit); }
 .xb-wave { position: absolute; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: var(--xb-hit); animation: xb-wave .6s var(--xb-ease) forwards; }
 @keyframes xb-wave { 60% { opacity: 1; } to { transform: scale(var(--s)); opacity: 0; } }
 .xb.is-jelly { animation: xb-jelly .6s; }
@@ -42,12 +42,12 @@
 .xb[data-react="sweep"]::before { content: ""; position: absolute; inset: -1px -20%; z-index: -1; background: var(--xb-hit); transform: translateX(-102%) skewX(-14deg); transition: transform .5s var(--xb-ease); }
 .xb[data-react="draw"]::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2.5px; background: conic-gradient(from -90deg, var(--xb-hit) var(--xb-turn), transparent 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); transition: --xb-turn .7s var(--xb-ease); }
 .xb[data-react="shine"] { overflow: clip; }
-.xb[data-react="shine"]::before { content: ""; position: absolute; inset: -20% auto -20% 0; width: 34%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .55), transparent); transform: translateX(-160%) skewX(-20deg); }
+.xb[data-react="shine"]::before { content: ""; position: absolute; inset: -20% auto -20% 0; width: 34%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .55), transparent); transform: translateX(-160%) skewX(-20deg); transition: transform .8s var(--xb-ease); }
 .xb[data-react="liquid"] { overflow: clip; transition: color .3s .12s; }
 .xb[data-react="liquid"]::before { content: ""; position: absolute; left: 50%; top: 100%; width: 240px; height: 240px; margin-left: -120px; border-radius: 41%; z-index: -1; background: var(--xb-hit); transition: top .9s var(--xb-ease); animation: xb-swirl 5s linear infinite; }
 .xb[data-react="pixel"] .xb-fx { display: grid; grid-template-columns: repeat(var(--c), 1fr); }
 .xb[data-react="pixel"] .xb-fx i { background: var(--xb-hit); box-shadow: 0 0 0 .6px var(--xb-hit); opacity: 0; transition: opacity 0s calc(var(--d) * 1ms); }
-.xb[data-react="shine"]:focus-visible::before { animation: xb-shine .8s var(--xb-ease); }
+.xb[data-react="shine"]:focus-visible::before { transform: translateX(420%) skewX(-20deg); }
 .xb:is([data-react="sweep"], [data-react="liquid"], [data-react="pixel"]):focus-visible { color: var(--xb-on); }
 .xb[data-react="sweep"]:focus-visible::before { transform: translateX(0) skewX(-14deg); }
 .xb[data-react="draw"]:focus-visible::before { --xb-turn: 360deg; }
@@ -57,11 +57,10 @@
   .xb:is([data-react="sweep"], [data-react="liquid"], [data-react="pixel"]):hover { color: var(--xb-on); }
   .xb[data-react="sweep"]:hover::before { transform: translateX(0) skewX(-14deg); }
   .xb[data-react="draw"]:hover::before { --xb-turn: 360deg; }
-  .xb[data-react="shine"]:hover::before { animation: xb-shine .8s var(--xb-ease); }
+  .xb[data-react="shine"]:hover::before { transform: translateX(420%) skewX(-20deg); }
   .xb[data-react="liquid"]:hover::before { top: -110px; }
   .xb[data-react="pixel"]:hover .xb-fx i { opacity: 1; }
 }
-@keyframes xb-shine { to { transform: translateX(420%) skewX(-20deg); } }
 @keyframes xb-swirl { to { rotate: 1turn; } }
 
 /* ---- the label moves ---- */

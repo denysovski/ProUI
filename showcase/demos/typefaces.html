@@ -1,0 +1,10 @@
+<!--
+title: Typefaces
+group: Text
+say: Sixteen free typefaces that are not the usual ten. All of them may be used in paid work.
+size: wide
+w: 900
+good: The moment before any other decision.
+prompt: Propose three pairings for <brand> from look/typography/README.md: one for the headlines, one for reading. Show the same real headline in all three, say why each fits, and check the licence and the accents of my language.
+-->
+<style>FACES.tf{display:grid;place-content:center;justify-items:center;gap:18px;min-height:100vh;text-align:center}.tf b{font-weight:400;font-size:min(13vw,46vh);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}.tf span{color:var(--mute);font-size:20px}</style><div class="tf"><b id="tb"></b><span id="tn"></span></div><script>{const L=["Instrument Serif","Anton","Syne","Fraunces","Michroma","Bodoni Moda","Big Shoulders","Unbounded","Newsreader","League Gothic","Gloock","JetBrains Mono","Bricolage Grotesque","Manrope","Funnel Display","Roboto Condensed"];let i=0;const s=()=>{const f=L[i++%L.length];tb.style.fontFamily=`"${f}"`;tb.textContent="Quiet loud";tn.textContent=f};s();window.demo=async w=>{for(;;){await w(1100);await tb.animate([{opacity:1,transform:"none"},{opacity:0,transform:"translateY(-.16em)"}],{duration:200,easing:"cubic-bezier(.4,0,.2,1)"}).finished;s();tb.animate([{opacity:0,transform:"translateY(.18em)"},{opacity:1,transform:"none"}],{duration:900,easing:"cubic-bezier(.19,1,.22,1)"})}}}</script>

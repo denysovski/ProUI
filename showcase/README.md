@@ -38,12 +38,20 @@ It appears first in its group. To move it, write its name into `showcase/order.t
 
 ## Why it stays fast
 
-- **Buttons are part of the page.** Three of them show what they do at a time.
-- **Every other demo has its own frame**, loaded three at a time, closest to the screen first, and not while the page flies past. A wireframe stands in its place until then.
-- **Nothing plays that nobody sees.** `shell/gate.js` holds the next frames and the CSS animations of a demo. At most sixteen frames are kept.
-- **A slower computer plays fewer at once.** `shell/site.js` measures it.
-- Rows are planned in `build.mjs`, so the grid has no holes. The widest demos get the wide places.
+- **Nothing plays by itself.** A tile is a still picture over a wireframe. Its demo is loaded when the mouse rests on it, one at a time, and taken away again after the mouse has left. While the page scrolls, nothing starts.
+- **Buttons are part of the page** and move only under the mouse too.
+- **A demo opens in a window** with the picture first and the demo after the movement. Only transform and opacity move.
+- Rows are planned in `build.mjs`, so the grid has no holes.
 
-Photos come from Unsplash. `showcase/img/credits.json` says who took them; the footer names everybody whose photo is really used, and the build stops when a name is missing. In a demo, `@nature-01` is the photo and `@nature-01-s` a small square of it.
+## The still pictures
+
+`python3 showcase/posters.py` takes them all, `python3 showcase/posters.py my-effect` one. It plays the demo and keeps the fullest calm moment. `still: 1800` in a demo means: do not play, wait 1.8 s, take it; `still: 1500 40%` scrolls down so far first. Take a new one after every change of a demo and commit it.
+
+## Typefaces and code
+
+- `font: Gloock` gives a demo its own headline typeface. The list is in `build.mjs`, the files are in `fonts/`.
+- The window shows the prompt and the real HTML, CSS and JavaScript of the demo. The build writes them to `code/`; scripts that only move a demo here (`window.demo`) are left out.
+
+Photos come from Unsplash, the chrome, stone and ice objects were rendered for BrandIt. `showcase/img/credits.json` says who took them; the footer thanks everybody whose photo is really used, and the build stops when a name is missing. In a demo, `@nature-01` is the photo and `@nature-01-s` a small square of it.
 
 `node showcase/build.mjs` builds the site into `_site/` and says which line is missing.

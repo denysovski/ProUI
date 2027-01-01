@@ -17,8 +17,8 @@
     /** One step. Resolves to "turn" when the script has come to its end. */
     return async () => { const s = steps[i]; i = (i + 1) % steps.length; const end = i === 0 ? 'turn' : 'more'; B = size(); if (s.sel === 'out') { if (await go(B.width * .86, B.height * 1.04, 460)) leave(); await nap(700); return end; }
       const el = s.sel === 'body' ? root : root.querySelector(s.sel), r = el?.getBoundingClientRect(); if (!r?.width) { await nap(300); return end; } const X = r.left - B.left + r.width * .56, Y = r.top - B.top + r.height * .56; if (!(await go(X, Y, 560))) { leave(); return end; }
-      if (!s.act) { await nap(1000); return end; } await nap(s.act === '!' ? 260 : 120); cur.classList.add('down'); const t = at() || el; holder = null; say(t, 'pointerdown', { buttons: 1 }); held = holder || (s.dx || s.dy ? t : null);
-      if (s.dx || s.dy) { await go(X + s.dx, Y + s.dy, 900); await nap(160); } else await nap(s.act === '!!' ? 1500 : 110); say(held || t, 'pointerup'); if (!s.dx && !s.dy) say(t, 'click', { detail: 1 }); held = holder = null; cur.classList.remove('down'); await nap(1300); return end; };
+      if (!s.act) { await nap(1000); return end; } await nap(s.act === '!' ? 260 : 120); cur.classList.add('down'); const t = at() || el; holder = null; const b = t.closest('button, a'); b?.classList.add('is-down'); say(t, 'pointerdown', { buttons: 1 }); held = holder || (s.dx || s.dy ? t : null);
+      if (s.dx || s.dy) { await go(X + s.dx, Y + s.dy, 900); await nap(160); } else await nap(s.act === '!!' ? 1500 : 110); b?.classList.remove('is-down'); say(held || t, 'pointerup'); if (!s.dx && !s.dy) say(t, 'click', { detail: 1 }); held = holder = null; cur.classList.remove('down'); await nap(1300); return end; };
   }
   window.proHand = { hand, arm };
 })();

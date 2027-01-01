@@ -1,5 +1,16 @@
 # Changelog
 
+## 8.6.0 (2027-01-01)
+
+A showcase that stands still until you point at it.
+
+- **Nothing plays by itself any more.** Every tile is a picture; its demo is loaded under the mouse and taken away afterwards. Scrolling has nothing left to wait for.
+- **The code is there too.** A demo opens in a window over the page with its prompt, HTML, CSS and JavaScript, each with a copy button.
+- **Glass without a border.** `glass`, `glass-tabs`, `glass-stack`, `live-pill` and `glass-compare` are now a blur, a light from the corner and a long shadow.
+- **Gradients follow the pointer**, softly and in every frame (`gradient-field`, `ribbed-glass`; `data-follow="off"` stops it).
+- **Eighteen typefaces** instead of one, a demo that shows them, and dark pictures, portraits and 3D objects instead of light houses.
+- **Fixed:** the shine on a button broke off when the mouse left.
+
 ## 8.5.0 (2027-01-01)
 
 Hybrids, and a showcase that keeps up.

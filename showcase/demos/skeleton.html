@@ -5,6 +5,7 @@ say: Grey blocks in the real layout, and only if it takes long enough to matter.
 fx: skeleton
 w: 420
 reload: 4200
+still: 2600
 good: Orders, feeds, tables.
 -->
-<div class="mid"><div class="orders" id="orders" style="width:330px"></div></div><script data-after>{const R=orders,t=()=>Array.from({length:3},()=>`<div class="order"><div class="thumb"></div><div><p>Order name placeholder</p><p class="muted">Delivery date</p></div><p>€00</p></div>`).join("");R.innerHTML=t();const show=(e,d)=>e.innerHTML=d.map(o=>`<div class="order"><div class="thumb" style="background:url(${o[3]}) center/cover"></div><div><p>${o[0]}</p><p class="muted">${o[1]}</p></div><p>€${o[2]}</p></div>`).join(""),slow=()=>new Promise(r=>setTimeout(()=>r([["House by the pool","Two nights",840,"@home-05"],["City loft","One night",190,"@arch-01"],["White tower","Three nights",620,"@arch-02"]]),1500));xfxLoad(R,slow,show,null)}</script>
+<div class="mid"><div class="orders" id="orders" style="width:330px"></div></div><script data-after>{const R=orders,t=()=>Array.from({length:3},()=>`<div class="order"><div class="thumb"></div><div><p>Order name placeholder</p><p class="muted">Delivery date</p></div><p>€00</p></div>`).join("");R.innerHTML=t();const show=(e,d)=>e.innerHTML=d.map(o=>`<div class="order"><div class="thumb" style="background:url(${o[3]}) center/cover"></div><div><p>${o[0]}</p><p class="muted">${o[1]}</p></div><p>€${o[2]}</p></div>`).join(""),slow=()=>new Promise(r=>setTimeout(()=>r([["Grey coat","Arrives Thursday",240,"@model-01"],["Chrome box","Arrives Friday",90,"@chrome-box"],["Ice jar","Shipped",45,"@ice-jar"]]),1500));xfxLoad(R,slow,show,null)}</script>
