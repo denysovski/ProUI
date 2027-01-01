@@ -6,7 +6,7 @@ size: wide
 w: 860
 good: Tools with many actions and people who use them daily.
 prompt: Add a command bar to <app> on Ctrl K. It searches <the pages and actions> by letters in order, not only by words, marks the letters that match, moves with the arrow keys and runs with Enter. Shows the shortcut at the right. Empty result: say what to try. It is a combobox with a listbox.
-big: 1.45
+z: 1.4
 -->
 <style>.cb{position:absolute;left:50%;top:50%;translate:-50% -50%;width:min(520px,calc(100% - 32px));border-radius:22px;background:#1a1b1f;box-shadow:inset 0 0 0 1px #ffffff14,0 40px 80px #000a;overflow:hidden}.cb input{width:100%;height:62px;padding:0 22px;border:0;outline:0;background:none;color:var(--text);font:inherit;font-size:18px;border-bottom:1px solid #ffffff14}.cb ul{list-style:none;margin:0;padding:8px;height:236px;overflow:auto;scrollbar-width:thin;scrollbar-color:#444 transparent}.cb li{display:flex;align-items:center;gap:14px;height:44px;padding:0 14px;border-radius:12px;color:var(--mute);cursor:pointer}.cb li svg{width:20px}.cb li[aria-selected=true]{background:#ffffff14;color:var(--text)}.cb kbd{margin-left:auto;font:inherit;font-size:14px;color:var(--mute)}.cb mark{background:none;color:#8fb2ff}.cb p{margin:0;padding:16px 14px;color:var(--mute)}</style>
 <div class="cb"><input type="text" role="combobox" aria-expanded="true" aria-controls="cl" aria-label="What do you want to do?" placeholder="What do you want to do?"><ul id="cl" role="listbox" aria-label="Commands"></ul></div>

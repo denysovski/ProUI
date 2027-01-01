@@ -7,6 +7,7 @@ w: 1010
 sharp: 1
 good: A poster, a cover, one big moment.
 prompt: Show <one word> behind ribbed glass with WebGL, no library: draw the word once into a texture at the real pixel density, then let a shader bend it in upright ribs of about 44 px, four samples per pixel so every edge stays smooth. The bend is strongest under the pointer and drifts by itself when nobody moves. The word is in aria-label; without WebGL the plain word is shown; reduced motion draws one frame.
+off: too heavy to play on a page with many others
 -->
 <style>canvas{position:absolute;inset:0;width:100%;height:100%}</style><canvas role="img" aria-label="Reeded"></canvas>
 <script>{const c=document.querySelector('canvas'),g=c.getContext('webgl',{alpha:false,antialias:false}),t=document.createElement('canvas'),q=t.getContext('2d'),word='REEDED';

@@ -1,5 +1,13 @@
 # Changelog
 
+## 8.8.0 (2027-01-01)
+
+The showcase is built again, light enough for any computer.
+
+- **No iframes and no loader.** A demo is put into the page when its tile is on the screen and taken out when it is gone. At most a handful live at the same time.
+- **Only simple demos.** 115 stay on the page; gradients, shaders and page transitions are still in `motion/effects/fx/`, but do not play there. The one gradient is on the first screen.
+- **A new foot** with a range of hills made of dots. Under the pointer they turn into ones and zeros.
+
 ## 8.7.1 (2027-01-01)
 
 - **The showcase makes everything ready first.** A short loader, then no demo has to be loaded while somebody scrolls. Sleeping demos cost nothing.

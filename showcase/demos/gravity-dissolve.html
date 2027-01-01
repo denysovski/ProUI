@@ -5,5 +5,6 @@ say: A deleted panel breaks into grains and falls.
 fx: gravity-dissolve
 tap: #gb | 2800
 good: Deleting something, with Undo after it.
+off: too heavy to play on a page with many others
 -->
 <div class="mid" style="gap:22px;padding:12px"><img id="g" src="@plate-1" alt="" style="width:190px;border-radius:18px"><button type="button" class="btn big" id="gb">Delete the card</button></div><script data-after>gb.onclick=async()=>{await xfxDissolve(g);gb.textContent="Undo";gb.onclick=()=>location.reload()}</script>

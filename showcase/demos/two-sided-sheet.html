@@ -6,6 +6,6 @@ w: 460
 tap: .tw | 1900
 good: A bar, a chip or a card that opens.
 prompt: Let <a chip or bar> open into <a card>: width first in 650 ms (--ease-lead), height 120 ms later (--ease-follow), contents 60 ms apart (--ease-land). Closing takes 300 ms in the opposite order and can be turned round half way.
-big: 1.5
+z: 1.4
 -->
 <style>.tw{width:120px;height:56px;border-radius:28px;background:#f1f1f3;color:#111;overflow:hidden;cursor:pointer;border:0;font:inherit;text-align:left;padding:0;position:relative;transition:height var(--t-out) var(--ease-leave),width var(--t-out) var(--ease-leave) 60ms}.on .tw{width:340px;height:220px;transition:width var(--t-signature) var(--ease-lead),height var(--t-signature) var(--ease-follow) var(--beat)}.tw b{position:absolute;left:28px;top:17px;font-weight:500}.tw span{position:absolute;left:28px;opacity:0;transform:translateY(14px);transition:opacity .12s}.on .tw span{opacity:1;transform:none;transition:opacity var(--t-land) var(--ease-land),transform var(--t-land) var(--ease-land);transition-delay:calc(240ms + var(--i)*60ms)}</style><div class="mid" id="tw"><button class="tw" type="button" aria-expanded="false"><b>Order</b><span style="top:70px;--i:0">Two shirts, size M</span><span style="top:106px;--i:1">Arrives on Thursday</span><span style="top:142px;--i:2">Paid by card</span></button></div><script>{const b=document.querySelector(".tw");b.onclick=()=>b.setAttribute("aria-expanded",tw.classList.toggle("on"))}</script>

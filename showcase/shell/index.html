@@ -8,10 +8,9 @@
 <meta name="theme-color" content="#07080c"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/funnel-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/roboto-condensed.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js')</script>
-<link rel="stylesheet" href="ease.css"><link rel="stylesheet" href="site.css?{{v}}"><link rel="stylesheet" href="fx/button-reactions/button-reactions.css"><link rel="stylesheet" href="fx/ribbed-light/ribbed-light.css">
+<link rel="stylesheet" href="ease.css"><link rel="stylesheet" href="faces.css"><link rel="stylesheet" href="site.css?{{v}}"><link rel="stylesheet" href="fx/button-reactions/button-reactions.css"><link rel="stylesheet" href="fx/ribbed-light/ribbed-light.css">
 </head>
 <body>
-<div class="load" id="load" role="status"><p>Loading all the effects</p><div class="load-bar" aria-hidden="true"><i></i></div></div>
 <a class="skip" href="#hybrids">Skip to the demos</a>
 <header class="top"><div class="top-in"><a class="brand" href="#main">ProUI</a>
   <nav class="top-links" id="links" aria-label="Main"><a href="#hybrids">Hybrids</a><a href="#components">Components</a><a href="#text">Text</a><a href="#buttons">Buttons</a><a href="#scroll">Scroll</a><a href="#whole-pages">Pages</a></nav>
@@ -26,8 +25,12 @@
   <p class="none" id="none" role="status" hidden></p>
 {{sections}}
 <footer class="foot"><div class="foot-in">
-  <div class="cols"><div><a class="brand" href="#main">ProUI</a><p>A playbook for coding agents. The code of everything on this page comes with it.</p><a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></div><nav aria-label="Groups"><ul>{{nav}}</ul></nav></div>
-  <p class="made">Made by Daniel Svoboda</p></div></footer>
+  <div class="foot-top"><div class="foot-me"><a class="foot-logo" href="#main">pro<span>ui</span></a><p>A playbook for coding agents. The code of everything on this page comes with it.</p>
+    <a class="by" href="https://github.com/denysovski"><i aria-hidden="true">DS</i><span>By <b>Daniel Svoboda</b></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>
+    <div class="foot-icons"><a href="https://github.com/denysovski/ProUI" aria-label="ProUI on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.500 1.400-4.500-2.400-6-2.800M15 21.500v-3.600c0-1 .1-1.500-.5-2.100 2.900-.3 5.500-1.400 5.500-6a4.700 4.700 0 0 0-1.300-3.300 4.300 4.300 0 0 0-.1-3.200s-1.100-.3-3.600 1.300a12.300 12.300 0 0 0-6.200 0C6.300 3 5.200 3.300 5.200 3.300a4.300 4.300 0 0 0-.1 3.200A4.700 4.700 0 0 0 3.800 9.800c0 4.600 2.700 5.700 5.500 6-.6.6-.6 1.200-.5 2v3.700"/></svg></a><a href="https://agensi.io/skills/proui" aria-label="ProUI on Agensi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6zM9 8V7a3 3 0 0 1 6 0v1"/></svg></a></div></div>
+    <nav class="foot-cols" aria-label="Footer"><div><h2>Components</h2><ul>{{foot1}}</ul></div><div><h2>Movement</h2><ul>{{foot2}}</ul></div><div><h2>Guides</h2><ul><li><a href="https://github.com/denysovski/ProUI#readme">Read me</a></li><li><a href="https://github.com/denysovski/ProUI/blob/main/MAP.md">Map</a></li><li><a href="https://github.com/denysovski/ProUI/blob/main/CHANGELOG.md">What is new</a></li></ul></div><div><h2>ProUI</h2><ul><li><a href="https://agensi.io/skills/proui">Get ProUI</a></li><li><a href="https://github.com/denysovski/ProUI">GitHub</a></li></ul></div></nav></div></div>
+  <canvas class="hills" aria-hidden="true"></canvas>
+  <div class="foot-end"><p>© 2027 Daniel Svoboda</p><a href="https://github.com/denysovski/ProUI/blob/main/LICENSE.md">Licence</a></div></footer>
   </div>
 </main>
 <dialog id="view" aria-labelledby="v-title"><div class="view">
@@ -38,6 +41,6 @@
   <div class="v-nav"><button type="button" id="v-prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button><button type="button" id="v-next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></svg></button><button type="button" id="v-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
 </div></dialog>
 <script type="application/json" id="data">{{data}}</script>
-<script defer src="vendor/lenis.min.js"></script><script defer src="fx/icon-morph/icon-morph.js"></script><script defer src="fx/button-reactions/button-reactions.js"></script><script defer src="hand.js?{{v}}"></script><script defer src="site.js?{{v}}"></script><script defer src="fx/ribbed-light/ribbed-light.js"></script>
+<script defer src="fx/icon-morph/icon-morph.js"></script><script defer src="fx/button-reactions/button-reactions.js"></script><script defer src="hand.js?{{v}}"></script><script defer src="mount.js?{{v}}"></script><script defer src="site.js?{{v}}"></script><script defer src="fx/ribbed-light/ribbed-light.js"></script>
 </body>
 </html>

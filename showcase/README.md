@@ -36,14 +36,15 @@ It appears first in its group. To move it, write its name into `showcase/order.t
 - `use`: other files of this repository it needs, for example `code/recipes/app-kit/app-kit.css`.
 - `page`: shows a ready page of this repository instead.
 
-- `big: 1.5`: drawn so much larger in its tile. `sharp: 1`: full pixel density, for letters on a canvas. `knob: top`: the play button stands at the top.
+- `z: 1.5`: drawn so much larger in its tile. `rect: 1`: it places something by the position in the window. `sharp: 1`: full pixel density, for letters on a canvas. `knob: top`: the play button stands at the top.
 
 ## How the page behaves
 
-- **Everything is made ready behind the loader.** On a computer all demos are loaded first, five at a time, and then sleep: no frames, no timers, no CSS animation (`shell/gate.js`), and `content-visibility` keeps their layout without looking at them. Nothing is loaded while somebody scrolls. Phones and weak computers get three and load the rest on the way, at most five at once.
-- **What is on the screen plays, everything else sleeps.** What happens only once, such as a loader or a counting number, waits for its first visitor.
+- **A tile is an empty box until it is on the screen.** Then its demo is put straight into the page, without an iframe, and once it is well away again it is taken out with all its timers and listeners (`shell/mount.js`). Two to four live at a time, so the page costs the same with ten demos or with a hundred. No loader, no script between the wheel and the scrolling.
+- **How a demo becomes a piece of the page:** the build writes `m/<name>.js` with its HTML, CSS and script. They run in a shadow root. `vh` and `vw` become the size of the tile, `document` and `window` are the tile, and `backdrop-filter` is left out.
+- **Only simple things play here.** A demo with `off:` at the top (gradients, shaders, page transitions, goo) stays in the repository but not on the page. Whole pages are still pictures in `showcase/pages/` and open in their window.
 - **Every tile can be tried.** A press or a drag belongs to the demo and it stops moving by itself for a moment. The play button starts it again.
-- **A demo that lives from scrolling keeps the wheel**, also at its end, so the page never moves under it. Everywhere else the wheel moves the page, and a movement that began on the page goes on over a demo. On a phone the button `Scroll it yourself` does the same. App bars stand twice: one plays, one is yours.
+- **A demo that lives from scrolling keeps the wheel**, also at its end. On a phone the button `Scroll it yourself` does the same. App bars stand twice: one plays, one is yours.
 - **Only the line under a tile opens its window**, with the prompt and the code.
 - Rows are planned in `build.mjs`, so the grid has no holes.
 

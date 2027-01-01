@@ -7,5 +7,6 @@ w: 460
 tap: [role=tab]:nth-of-type(2), [role=tab]:nth-of-type(3), [role=tab]:nth-of-type(1) | 1500
 good: Two to five views over one photo.
 prompt: Use glass-tabs from motion/effects/fx/glass-tabs/ for <two to five views> over <photo or gradient>. Connect every tab to its panel with aria-controls.
+off: too heavy to play on a page with many others
 -->
 <style>.gtd{display:grid;place-items:end center;padding:26px}.gtd img{opacity:0;transition:opacity .7s var(--ease-land)}.gtd img.on{opacity:1}.gtd>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}</style><div class="fill gtd"><img class="on" src="@plate-5" alt=""><img src="@plate-9" alt=""><img src="@plate-12" alt=""><div class="xfx-gt" role="tablist" aria-label="Patterns"><button role="tab">Arcs</button><button role="tab">Dots</button><button role="tab">Ribs</button></div></div><script>document.addEventListener("gt:change",e=>document.querySelectorAll(".gtd>img").forEach((m,i)=>m.classList.toggle("on",i===e.detail.index)))</script>
