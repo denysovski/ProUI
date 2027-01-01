@@ -14,6 +14,7 @@ set in a timetable's rhythm). It never supplies the layout, the navigation model
 - one type family, fixed `rem` scale, ratio about 1.125–1.2 (`TY-02`, `TY-05`, `TY-07`)
 - standard controls and navigation (`IX-02`, `DB-02`)
 - transitions 150–250 ms, no page-load choreography, motion only for state (`MO-41`)
+- settings that leave nothing to write to support for (`DB-33`, `pages/blueprints/settings.md`)
 - every component with every state (`IX-01`), skeleton loading, teaching empty states (`IN-03`, `DB-12`)
 
 ## Self-check

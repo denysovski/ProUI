@@ -120,6 +120,12 @@
       "kind": "dont",
       "title": "Exclamation marks everywhere",
       "text": "At most one exclamation mark on a page, saved for real good news."
+    },
+    {
+      "id": "CP-23",
+      "kind": "do",
+      "title": "Two buttons that cannot be mixed up",
+      "text": "In a question, each button says its own result: \"Keep Pro\" and \"Cancel plan\", \"Keep my account\" and \"Delete account\". Never \"Cancel\" beside \"Cancel plan\", never Yes and No under a sentence that has to be read twice."
     }
   ],
   "merged": {

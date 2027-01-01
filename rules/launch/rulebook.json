@@ -164,6 +164,13 @@
       "level": "hard",
       "title": "No finishing with an open step",
       "text": "A new site or a redesign goes through the chain in order (`scripts/proui.mjs`), and the word \"done\" is used only after `check` prints that every step is closed. The last report from `scripts/proui-verify.mjs` covers every page at 360, 390, 768, 1024, 1440 and 1920 px, has no hard finding and was made after the last change. Its screenshots were opened and looked at. A step that cannot be closed is named to the person, not passed over ([workflow/README.md](../../workflow/README.md))."
+    },
+    {
+      "id": "PE-35",
+      "kind": "do",
+      "level": "hard",
+      "title": "Receipts, data, cancelling and leaving are buttons",
+      "text": "Everything people have a right to is done in the app and finished there: downloading receipts and their data, cancelling, deleting the account. Never \"write to us and we will do it\". App stores ask for deleting inside the app, and EU consumers need a clearly named withdrawal button for online contracts with a right of withdrawal. Details: `pages/blueprints/settings.md`."
     }
   ],
   "merged": {

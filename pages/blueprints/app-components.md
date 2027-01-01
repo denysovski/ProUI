@@ -34,7 +34,8 @@ An app is made of about forty parts. Most mistakes are the right part in the wro
 - **A number in a known range where feeling matters:** a slider with the number beside it. **An exact number:** a field with own arrows.
 - **One short text in place:** click to edit, Enter saves, Escape returns.
 - **One to three fields:** a *dialog*. **More, or while looking at the page behind:** a *side panel*. **A whole process:** its own page with *steps*.
-- **Settings:** rows with a name and an explanation left, the control right (**kit**).
+- **Settings:** rows with a name and the value it has now left, the control right (**kit**). The whole page, what belongs on it and what needs the password again: [settings.md](settings.md), ready in [settings.html](../../code/recipes/app-kit/settings.html).
+- **The person's own account** (email, receipts, devices, leaving): the same page, reached from their name or picture.
 
 ## Saying things
 

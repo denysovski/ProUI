@@ -1,6 +1,6 @@
 # Dashboards and Product UI Rulebook
 
-[All rulebooks](../README.md) · Prefix `DB` · Product · 28 rules
+[All rulebooks](../README.md) · Prefix `DB` · Product · 31 rules
 
 **Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.**
 
@@ -10,7 +10,7 @@ Review this page against DB-01 to DB-05.
 Why does DB-01 matter here?
 ```
 
-## Do · 24
+## Do · 27
 
 What a finished, professional site does.
 
@@ -38,6 +38,9 @@ What a finished, professional site does.
 - `DB-30` **Money: who, how much, since when.** A first screen about money answers three things in this order: how much is still open, who owes it and how many days it is late, with the reminder in the same row. Income and charts come after.
 - `DB-31` **Every card is built the same way.** Name top left, one control top right, then value, then detail. One radius, one padding, one gap on the whole screen. A card you can press shows it. Mixed cards make people read each one from the start.
 - `DB-32` **What is still to come is pale or hatched.** In bars, rings and progress the done part is solid, the open part a pale or hatched version of the same colour. Late is a word and a colour, not a third pattern.
+- `DB-33` **No app without its settings.** An app with accounts is finished only when people can look after the account alone: name, email, password, photo; notifications, light and dark, time zone; plan, receipts, cancelling; devices, data download, help, version, deleting. Grouped as Profile, Preferences, Billing and Account. Leave out what the app does not have, never what it has. Whatever is missing comes back as a support email. Plan and ready page: `pages/blueprints/settings.md`.
+- `DB-34` **A setting shows its value and answers in place.** The row says what is set now ("Time zone, Prague, now 14:10"), not only that it can be changed. Switches and choices are valid at once with a small "Saved"; text has Save and Cancel in its row. The result stands in the row too, and if the server refuses, the old value returns with the reason.
+- `DB-35` **Help knows where it was called from.** Help inside an app is a message field, not an address to copy. The version, the page and the device go with the message by themselves, a line says so, and the version can also be read and copied in the settings. Then the first answer is an answer, not "Which version do you have?".
 
 ## Don't · 4
 
@@ -68,6 +71,7 @@ These numbers said the same as another rule. They still work in prompts and lead
 
 - Load realistic data at small, normal and huge volumes.
 - Force one widget to fail; the rest keeps working.
+- Do the six things people write about, without writing: change the email, find a receipt, cancel, log out a lost phone, take the data, delete the account.
 
 ## Sources
 

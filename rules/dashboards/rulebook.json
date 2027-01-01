@@ -7,7 +7,8 @@
   "summary": "Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.",
   "check": [
     "Load realistic data at small, normal and huge volumes.",
-    "Force one widget to fail; the rest keeps working."
+    "Force one widget to fail; the rest keeps working.",
+    "Do the six things people write about, without writing: change the email, find a receipt, cancel, log out a lost phone, take the data, delete the account."
   ],
   "sources": [
     {
@@ -191,6 +192,24 @@
       "kind": "do",
       "title": "What is still to come is pale or hatched",
       "text": "In bars, rings and progress the done part is solid, the open part a pale or hatched version of the same colour. Late is a word and a colour, not a third pattern."
+    },
+    {
+      "id": "DB-33",
+      "kind": "do",
+      "title": "No app without its settings",
+      "text": "An app with accounts is finished only when people can look after the account alone: name, email, password, photo; notifications, light and dark, time zone; plan, receipts, cancelling; devices, data download, help, version, deleting. Grouped as Profile, Preferences, Billing and Account. Leave out what the app does not have, never what it has. Whatever is missing comes back as a support email. Plan and ready page: `pages/blueprints/settings.md`."
+    },
+    {
+      "id": "DB-34",
+      "kind": "do",
+      "title": "A setting shows its value and answers in place",
+      "text": "The row says what is set now (\"Time zone, Prague, now 14:10\"), not only that it can be changed. Switches and choices are valid at once with a small \"Saved\"; text has Save and Cancel in its row. The result stands in the row too, and if the server refuses, the old value returns with the reason."
+    },
+    {
+      "id": "DB-35",
+      "kind": "do",
+      "title": "Help knows where it was called from",
+      "text": "Help inside an app is a message field, not an address to copy. The version, the page and the device go with the message by themselves, a line says so, and the version can also be read and copied in the settings. Then the first answer is an answer, not \"Which version do you have?\"."
     }
   ],
   "merged": {

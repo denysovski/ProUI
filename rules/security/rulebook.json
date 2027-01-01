@@ -365,6 +365,19 @@
       "level": "hard",
       "title": "Faster must stay safe",
       "text": "Every speed-up keeps its lock. A batch has a maximum and every row in it is checked for shape and owner. A screen that shows the result early only guesses, the server decides. A shared cache holds nothing personal (`PF-36`). An answer with a secret is not compressed together with the visitor's text. `Server-Timing` is not public. The five cases: `code/production/SLOW-APP.md`."
+    },
+    {
+      "id": "SEC-56",
+      "kind": "do",
+      "level": "hard",
+      "title": "Ask again before the account changes hands",
+      "text": "Changing the email or the password, downloading all data and deleting the account ask for the password again (or the passkey, or the provider they sign in with), even inside a valid session, and the server checks it. A new email is valid only after the link sent to it is opened, and the old address gets a message with a way to stop it. Otherwise an open laptop is enough to take the account."
+    },
+    {
+      "id": "SEC-57",
+      "kind": "do",
+      "title": "People see where they are signed in, and can end it",
+      "text": "The settings list every session with device, rough place and last use, name the current one, and offer \"Log out\" for each and \"Log out everywhere else\". It ends the sessions and refresh tokens on the server. A new password ends the other sessions as well."
     }
   ],
   "merged": {

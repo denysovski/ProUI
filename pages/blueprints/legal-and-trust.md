@@ -48,7 +48,7 @@ Lighter alternative: analytics that set no cookies and collect no personal data 
 - **Newsletter**: separate, unticked consent; double opt-in; one-click unsubscribe in every email
 - **Analytics**: cookieless, or behind consent; IP anonymisation; no session replay on pages with forms
 - **Embedded maps, videos, fonts**: load after consent or use privacy modes (click to load map, `youtube-nocookie`); self-host fonts instead of loading them from a third party
-- **Accounts**: passwords hashed by the platform, passkeys or magic links where possible, account deletion in settings
+- **Accounts**: passwords hashed by the platform, passkeys or magic links where possible, receipts, data download, cancelling and account deletion as buttons in the settings ([settings.md](settings.md), `PE-35`)
 - **Data requests**: an address or form for access, correction, deletion and export requests, answered within one month
 - **Subprocessors**: list every service that receives personal data (hosting, email, analytics, CRM) in the privacy policy or a subprocessor page
 

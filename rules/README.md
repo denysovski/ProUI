@@ -1,6 +1,6 @@
 # Rules
 
-[Back to ProUI](../README.md) · 28 rulebooks · 687 rules
+[Back to ProUI](../README.md) · 28 rulebooks · 694 rules
 
 **Every rule ProUI applies, sorted by subject.** Each rulebook is a short list of Do and Don't rules with a fixed ID, so you can name a rule in a prompt, switch it off for one project, or point at it in a review.
 
@@ -45,21 +45,21 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 
 ## Product
 
-- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 28 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
+- [Dashboards and Product UI Rulebook](dashboards/README.md) `DB`, 31 rules: Dashboards, admin panels, tools and settings: shell, data, charts, tables and states.
 
 ## Content
 
-- [Copy and UX Writing Rulebook](copy/README.md) `CP`, 15 rules: Words that sound like the business and help people act: headlines, buttons, errors, claims.
+- [Copy and UX Writing Rulebook](copy/README.md) `CP`, 16 rules: Words that sound like the business and help people act: headlines, buttons, errors, claims.
 - [Persuasion and Psychology Rulebook](psychology/README.md) `PS`, 26 rules: How people actually decide, used honestly: social proof, anchoring, reciprocity, scarcity and the other effects that make a component worth acting on, with the line that turns each into a dark pattern.
 - [Commerce and Ads Rulebook](commerce/README.md) `CM`, 15 rules: How products are shown, priced and advertised by brands that sell well: the product alone on white, the promise before the problem, the professional as the comparison, whole numbers, and the proof around them.
 - [Localisation Rulebook](localization/README.md) `LO`, 9 rules: Sites in more than one language or market: language, formats, currencies and switching.
 
 ## Production
 
-- [Launch Essentials Rulebook](launch/README.md) `PE`, 23 rules: What every real, launched website has: system pages, legal pages, contact details, monitoring.
+- [Launch Essentials Rulebook](launch/README.md) `PE`, 24 rules: What every real, launched website has: system pages, legal pages, contact details, monitoring.
 - [SEO Rulebook](seo/README.md) `SEO`, 31 rules: Being found: technical SEO, content signals, structured data and what search engines penalise.
 - [Performance Rulebook](performance/README.md) `PF`, 39 rules: Fast loading, smooth interaction and stable layout, measured with Core Web Vitals.
-- [Security Rulebook](security/README.md) `SEC`, 54 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
+- [Security Rulebook](security/README.md) `SEC`, 56 rules: Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.
 - [Code Quality Rulebook](code/README.md) `CQ`, 14 rules: Less code, clearer code: think before writing, reuse what exists, change only what the task needs, prove it works with tests, and never cut validation, security or accessibility to save lines.
 - [GitHub Workflow Rulebook](github/README.md) `GH`, 18 rules: The repository, branches, commits, pull requests, CI, quality gates, deploys and releases.
 
@@ -108,6 +108,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `PE-30` AI chat answers a crisis safely
 - `PE-32` Clean up before handing over
 - `PE-34` No finishing with an open step
+- `PE-35` Receipts, data, cancelling and leaving are buttons
 - `SEO-36` Spam on other people's sites
 - `PF-34` Render 3D on demand
 - `PF-36` A shared cache with personal answers
@@ -127,6 +128,7 @@ Each rule is either a **Do** (positive: what to do) or a **Don't** (negative: wh
 - `SEC-45` Tenant isolation in every query
 - `SEC-47` AI tools act with the user's permissions
 - `SEC-55` Faster must stay safe
+- `SEC-56` Ask again before the account changes hands
 - `CQ-11` Review generated code like a stranger's
 - `CQ-12` Cutting safety to save lines
 

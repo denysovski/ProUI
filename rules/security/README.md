@@ -1,6 +1,6 @@
 # Security Rulebook
 
-[All rulebooks](../README.md) · Prefix `SEC` · Production · 54 rules
+[All rulebooks](../README.md) · Prefix `SEC` · Production · 56 rules
 
 **Protecting visitors, data, money and the budget: from headers to authentication, access control, prices and paid APIs. Attack library and checklist: code/security/.**
 
@@ -10,7 +10,7 @@ Review this page against SEC-01 to SEC-05.
 Why does SEC-01 matter here?
 ```
 
-## Do · 41
+## Do · 43
 
 What a finished, professional site does.
 
@@ -55,6 +55,8 @@ What a finished, professional site does.
 - `SEC-53` **Build logs and CI without secrets.** Secrets come from the CI secret store, are masked in logs, and are never printed, echoed or written into artefacts. Public CI logs are checked after the first run.
 - `SEC-54` **Pick a test level and run it.** Every launch states its security test level (`code/security/LEVELS.md`): automated checks for every site, a code review against the 50 vibe-coding mistakes for anything with data, a test of the running app for accounts and payments, a professional pentest for sensitive data.
 - `SEC-55` **Faster must stay safe.** <sub>HARD RULE</sub> Every speed-up keeps its lock. A batch has a maximum and every row in it is checked for shape and owner. A screen that shows the result early only guesses, the server decides. A shared cache holds nothing personal (`PF-36`). An answer with a secret is not compressed together with the visitor's text. `Server-Timing` is not public. The five cases: `code/production/SLOW-APP.md`.
+- `SEC-56` **Ask again before the account changes hands.** <sub>HARD RULE</sub> Changing the email or the password, downloading all data and deleting the account ask for the password again (or the passkey, or the provider they sign in with), even inside a valid session, and the server checks it. A new email is valid only after the link sent to it is opened, and the old address gets a message with a way to stop it. Otherwise an open laptop is enough to take the account.
+- `SEC-57` **People see where they are signed in, and can end it.** The settings list every session with device, rough place and last use, name the current one, and offer "Log out" for each and "Log out everywhere else". It ends the sessions and refresh tokens on the server. A new password ends the other sessions as well.
 
 ## Don't · 13
 

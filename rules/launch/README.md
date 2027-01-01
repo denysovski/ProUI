@@ -1,6 +1,6 @@
 # Launch Essentials Rulebook
 
-[All rulebooks](../README.md) · Prefix `PE` · Production · 23 rules
+[All rulebooks](../README.md) · Prefix `PE` · Production · 24 rules
 
 **What every real, launched website has: system pages, legal pages, contact details, monitoring.**
 
@@ -10,7 +10,7 @@ Review this page against PE-01 to PE-05.
 Why does PE-01 matter here?
 ```
 
-## Do · 21
+## Do · 22
 
 What a finished, professional site does.
 
@@ -35,6 +35,7 @@ What a finished, professional site does.
 - `PE-32` **Clean up before handing over.** <sub>HARD RULE</sub> The last pass before handoff removes dead code, unused components, routes, files and packages, merges duplicate logic, simplifies overbuilt code and fixes redundant queries, in small commits with a build and test after each, and records what changed (`code/production/CLEANUP.md`).
 - `PE-33` **Run the break tests before launch.** Try the things real people do that a demo never does: back during checkout, double taps, emoji and very long text, airplane mode, slow data, rotation, foldables, huge text, dark mode, another time zone, right-to-left, denied permissions, two devices. Record each result. See [code/production/BREAK-TESTS.md](../../code/production/BREAK-TESTS.md).
 - `PE-34` **No finishing with an open step.** <sub>HARD RULE</sub> A new site or a redesign goes through the chain in order (`scripts/proui.mjs`), and the word "done" is used only after `check` prints that every step is closed. The last report from `scripts/proui-verify.mjs` covers every page at 360, 390, 768, 1024, 1440 and 1920 px, has no hard finding and was made after the last change. Its screenshots were opened and looked at. A step that cannot be closed is named to the person, not passed over ([workflow/README.md](../../workflow/README.md)).
+- `PE-35` **Receipts, data, cancelling and leaving are buttons.** <sub>HARD RULE</sub> Everything people have a right to is done in the app and finished there: downloading receipts and their data, cancelling, deleting the account. Never "write to us and we will do it". App stores ask for deleting inside the app, and EU consumers need a clearly named withdrawal button for online contracts with a right of withdrawal. Details: `pages/blueprints/settings.md`.
 
 ## Don't · 2
 

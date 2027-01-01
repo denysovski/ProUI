@@ -16,6 +16,7 @@ The long list, for people and for the rare case when the chain doesn't send you 
 - **Clothes shop: find my size, remember it, show first what fits**: `pages/blueprints/size-finder.md`, `motion/effects/fx/size-finder/`, `pages/landing/templates/shop.html` (`CM-16` to `CM-19`)
 - **A web app: which part for which job, and the parts ready**: `pages/blueprints/app-components.md`, `code/recipes/app-kit/`, `look/references/saas-ui.md` (`DB-27` to `DB-29`)
 - **The first screen of an app: order, cards, buttons, windows, movement**: `pages/blueprints/dashboard.md` (`DB-30` to `DB-32`)
+- **Settings and the account: what belongs there, what asks for the password, a ready page**: `pages/blueprints/settings.md`, `code/recipes/app-kit/settings.html` (`DB-33` to `DB-35`, `SEC-56`, `SEC-57`, `PE-35`, `CP-23`)
 - **How everything moves: the easing model, one file to copy**: `motion/easing/README.md`, `motion/easing/ease.css` (`MO-43` to `MO-47`)
 - **Slow, and nobody feels it yet: zip, save in one go, slowest step, show at once, build once**: `code/production/SLOW-APP.md` (`PF-13`, `PF-17`, `PF-39`, `PF-40`, `IN-05`, `SEC-55`)
 - **Many users at once: load test, indexes, caching, jobs, more servers**: `code/production/SCALE.md`, `node scripts/load-test.mjs <address>` (`PF-35` to `PF-38`)

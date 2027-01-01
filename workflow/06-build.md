@@ -8,6 +8,7 @@
 - movement: `motion/easing/README.md` first, then `motion/effects/fx/README.md` (ready plain effects) with a prompt for each in `motion/effects/fx/PROMPTS.md`, `code/recipes/RECIPES.md`
 - a form or contact: `rules FO`
 - a dashboard: `code/recipes/dashboard.md`
+- an app with accounts: `pages/blueprints/settings.md`, the settings are part of the build and not something for later (`DB-33`)
 - anything that loads, saves or lists data: `code/production/SLOW-APP.md`, five mistakes that nobody feels with one user
 - search or a shop: `pages/blueprints/no-results.md`
 - anything else: `node <proui>/scripts/proui.mjs find <word>`

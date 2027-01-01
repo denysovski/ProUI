@@ -70,8 +70,10 @@ stays the same after it.
 
 **Defend.** Cookies `HttpOnly`, `Secure`, `SameSite=Lax` or `Strict`; a new session ID at sign-in and at any
 privilege change; sessions expire and can be revoked; sign-out deletes the session on the server (`SEC-09`).
+A stolen session or an open laptop must not be enough to take the account: email, password, data download and deleting
+ask for the password again (`SEC-56`), and people can end every other session themselves (`SEC-57`).
 
-**Rules.** `SEC-09`
+**Rules.** `SEC-09`, `SEC-56`, `SEC-57`
 
 ---
 

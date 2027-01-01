@@ -1,6 +1,6 @@
 # Copy and UX Writing Rulebook
 
-[All rulebooks](../README.md) · Prefix `CP` · Content · 15 rules
+[All rulebooks](../README.md) · Prefix `CP` · Content · 16 rules
 
 **Words that sound like the business and help people act: headlines, buttons, errors, claims.**
 
@@ -10,7 +10,7 @@ Review this page against CP-01 to CP-06.
 Why does CP-01 matter here?
 ```
 
-## Do · 12
+## Do · 13
 
 What a finished, professional site does.
 
@@ -26,6 +26,7 @@ What a finished, professional site does.
 - `CP-16` **Write for scanning.** Short paragraphs, meaningful subheadings, lists for steps and options, the key point first.
 - `CP-17` **Unambiguous dates and times.** Write dates in a format nobody misreads ("17 Nov 2026", "Tue 9:00–17:00") and show time zones where they matter.
 - `CP-18` **Inclusive, plain language.** Gender-neutral wording, no idioms that do not translate, explain necessary jargon once.
+- `CP-23` **Two buttons that cannot be mixed up.** In a question, each button says its own result: "Keep Pro" and "Cancel plan", "Keep my account" and "Delete account". Never "Cancel" beside "Cancel plan", never Yes and No under a sentence that has to be read twice.
 
 ## Don't · 3
 

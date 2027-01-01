@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.4.0 (2027-01-01)
+
+Settings, so that nobody has to write to support.
+
+- **[A plan for the settings page](pages/blueprints/settings.md).** Fifteen things in four groups (Profile, Preferences, Billing, Account), how each row behaves, what asks for the password again, what the server must do behind it, what stores and the law ask, a prompt and a checklist.
+- **[A ready page](code/recipes/app-kit/settings.html)** in the app kit with all fifteen working, in light, dark and on a phone. Also in the live showcase.
+- **Seven new rules:** `DB-33` to `DB-35`, `SEC-56`, `SEC-57`, `PE-35`, `CP-23`. 694 in all. The steps *build* and *ready*, `ship`, the security checklist and the map know about them.
+- **App kit:** questions name both answers (`keep: 'Keep Pro'`), a menu that opens upwards stays at its button while you search, no blue cross of the browser in its search.
+
 ## 8.3.0 (2026-12-31)
 
 See it before you ask for it.

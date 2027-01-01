@@ -142,3 +142,4 @@ page-studio
 page-event
 page-health
 page-dashboard
+page-settings

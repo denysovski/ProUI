@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 687 rules in 28 rulebooks" width="100%">
+<img src="assets/proui-cover.png" alt="ProUI: a skill for Claude and other coding agents. Websites that look made by a designer: BONE, BrandIt, HMOTA and CourtSy. 694 rules in 28 rulebooks" width="100%">
 
 **The playbook for beautiful websites, for AI coding agents.**
 
@@ -32,7 +32,7 @@ The way from a wish to a live site. The agent walks through it; you decide at th
 
 ### [pages](pages/README.md): what do I build?
 
-- **[Blueprints](pages/blueprints/README.md)**: plans of pages: sitemap, sections, pricing, contact, portfolio, cart, size finder, footer, legal pages. They say what belongs on a page and in which order, so that it makes sense before it looks good
+- **[Blueprints](pages/blueprints/README.md)**: plans of pages: sitemap, sections, pricing, contact, portfolio, cart, size finder, app settings, footer, legal pages. They say what belongs on a page and in which order, so that it makes sense before it looks good
 - **[Landing](pages/landing/README.md)**: only the page that sells: how the best are built, nineteen first screens, ten kinds
 - **[Ready landing pages](pages/landing/templates/README.md)**: six whole moving pages: health, software, studio, shop, app, event
 
@@ -69,7 +69,7 @@ The way from a wish to a live site. The agent walks through it; you decide at th
 
 ### [rules](rules/README.md): what must hold?
 
-687 rules in 28 rulebooks. Each is one Do or Don't with a fixed number, so you can name it, skip it or check it.
+694 rules in 28 rulebooks. Each is one Do or Don't with a fixed number, so you can name it, skip it or check it.
 
 Beside them: [scripts](scripts/README.md) lead the agent and check the result, [MAP.md](MAP.md) finds everything by need, [CHANGELOG.md](CHANGELOG.md) says what is new.
 
