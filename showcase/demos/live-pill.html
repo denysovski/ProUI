@@ -8,5 +8,6 @@ hand: .xfx-lv button!, out
 font: Onest
 good: Uploads, payments, anything that takes a moment.
 prompt: Use live-pill from motion/effects/fx/live-pill/ for <upload, payment or booking>. Connect progress() to the real progress; if it fails, show a state that says what to do.
+big: 1.35
 -->
 <div class="mid"><div class="xfx-lv"><button type="button" data-s="idle">Upload</button><div data-s="work">Sending <span class="xfx-lv-line"></span><output>0 %</output></div><div data-s="done" style="min-height:76px"><svg class="ok" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Three photos sent<br><small style="color:#b4b6bd">Everybody in the album sees them</small></span></div></div></div><script data-after>{const b=document.querySelector(".xfx-lv"),p=xfxPill(b);b.querySelector("button").onclick=()=>{p.progress(0);p.show("work");const t0=performance.now(),k=()=>{const q=Math.min(1,(performance.now()-t0)/2000);p.progress(q);q<1?setTimeout(k,70):(p.show("done"),setTimeout(()=>p.show("idle"),2300))};setTimeout(k,300)}}</script>

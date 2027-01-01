@@ -1,14 +1,11 @@
 // ProUI fx: magnetic slider. <label class="xfx-snap"><input type="range" min="1" max="5" step="1" value="3" aria-label="Rooms"></label>
-// While dragging, the knob follows the finger exactly; on release it glides to the closest whole step. Arrow keys work because it is a real input.
+// Near a stop the knob sticks a little, between two stops it runs free. Arrow keys work because it is a real input. Up to twelve stops get a label; data-labels="S M L" replaces the numbers.
 document.querySelectorAll('.xfx-snap').forEach((box) => {
-  const inp = box.querySelector('input'), min = +inp.min || 0, max = +inp.max || 100, step = +inp.step || 1, n = Math.round((max - min) / step), bar = document.createElement('b');
-  box.append(bar); for (let k = 0; k <= n && n <= 12; k++) { const dot = document.createElement('i'); dot.style.left = `calc(var(--h) / 2 + (100% - var(--h)) * ${k / n})`; box.append(dot); }
-  const show = (p, glide) => { box.toggleAttribute('data-glide', !!glide); box.style.setProperty('--p', p); }, real = () => (inp.value - min) / (max - min);
-  const at = (e) => { const r = box.getBoundingClientRect(), h = r.height; return Math.min(1, Math.max(0, (e.clientX - r.left - h / 2) / (r.width - h))); };
-  let drag = false;
-  const set = (p) => { const v = min + Math.round((p * (max - min)) / step) * step; if (+inp.value !== v) { inp.value = v; inp.dispatchEvent(new Event('input', { bubbles: true })); } };
-  inp.addEventListener('pointerdown', (e) => { e.preventDefault(); inp.focus({ preventScroll: true }); drag = true; inp.setPointerCapture(e.pointerId); show(at(e), true); set(at(e)); });
-  inp.addEventListener('pointermove', (e) => { if (drag) { show(at(e)); set(at(e)); } });
-  const end = () => { if (drag) { drag = false; show(real(), true); inp.dispatchEvent(new Event('change', { bubbles: true })); } }; inp.addEventListener('pointerup', end); inp.addEventListener('pointercancel', end);
-  inp.addEventListener('input', () => { if (!drag) show(real(), true); }); show(real());
+  const inp = box.querySelector('input'), min = +inp.min || 0, max = +inp.max || 100, step = +inp.step || 1, n = Math.round((max - min) / step), names = (box.dataset.labels || '').split(' ').filter(Boolean), add = (cls) => box.appendChild(Object.assign(document.createElement('span'), { className: cls, ariaHidden: 'true' }));
+  add('xfx-snap-track').append(Object.assign(document.createElement('span'), { className: 'xfx-snap-fill' })); add('xfx-snap-knob'); const stops = []; for (let k = 0; k <= n && n <= 12; k++) { const s = add('xfx-snap-stop'); s.style.setProperty('--at', k / n); s.textContent = names[k] || min + k * step; stops.push(s); }
+  const show = (p, glide) => { box.toggleAttribute('data-glide', !!glide); box.style.setProperty('--p', p); const k = Math.round(p * n); stops.forEach((s, i) => s.toggleAttribute('data-on', i === k)); }, real = () => (inp.value - min) / (max - min);
+  const at = (e) => { const r = box.getBoundingClientRect(), h = 30; return Math.min(1, Math.max(0, (e.clientX - r.left - h / 2) / (r.width - h))); }, pull = (p) => { const x = p * n, k = Math.round(x), d = x - k; return (k + Math.sign(d) * 4 * Math.abs(d) ** 3) / n; }; // flat around a stop, steep between two
+  let drag = false; const set = (p) => { const v = min + Math.round(p * n) * step; if (+inp.value !== v) { inp.value = v; navigator.vibrate?.(5); inp.dispatchEvent(new Event('input', { bubbles: true })); } };
+  inp.addEventListener('pointerdown', (e) => { e.preventDefault(); inp.focus({ preventScroll: true }); drag = true; box.setAttribute('data-drag', ''); inp.setPointerCapture(e.pointerId); show(pull(at(e)), true); set(at(e)); }); inp.addEventListener('pointermove', (e) => { if (drag) { show(pull(at(e))); set(at(e)); } });
+  const end = () => { if (!drag) return; drag = false; box.removeAttribute('data-drag'); show(real(), true); inp.dispatchEvent(new Event('change', { bubbles: true })); }; inp.addEventListener('pointerup', end); inp.addEventListener('pointercancel', end); inp.addEventListener('input', () => { if (!drag) show(real(), true); }); show(real());
 });

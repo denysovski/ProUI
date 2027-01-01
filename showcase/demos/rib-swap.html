@@ -1,11 +1,10 @@
 <!--
 title: Rib swap
 group: Hybrids
-say: The next photo comes in through ribs, from the middle out.
+say: The next panel slides in through upright ribs. Press anywhere for the next one.
 fx: rib-swap
 size: wide
 w: 900
-good: A few strong photos, one at a time.
-prompt: Use rib-swap from motion/effects/fx/rib-swap/ for <three to six photos>. Start it from buttons or tabs the person can press, with real alt texts.
+good: A few strong panels or photos, one at a time.
 -->
-<div class="xfx-rs fill" style="border-radius:0" data-ribs="14"><img src="@nature-02" alt="A snowy forest from above"><img src="@sport-01" alt="A runner on a red track"><img src="@sport-13" alt="Runners at night"><img src="@chrome-stack" alt="Chrome boxes"></div><script>window.demo=async w=>{for(;;){await w(2300);document.querySelector(".xfx-rs").xfxRibs.next()}}</script>
+<style>.xfx-rs>div,.xfx-rs-ribs>i>div{display:grid;place-items:center;font:500 min(27vw,46vh)/1 var(--font-display);letter-spacing:-.07em;cursor:pointer}.p1{background:#1667ff;color:#fff}.p2{background:#e4e7ee;color:#0b0b0d}.p3{background:#26272c;color:#8fb6ff}.p4{background:#0b3fae;color:#cfe0ff}</style><div class="xfx-rs fill" style="border-radius:0" data-ribs="14"><div class="p1">Slow</div><div class="p2">Bold</div><div class="p3">Calm</div><div class="p4">Loud</div></div><script data-after>{const r=document.querySelector(".xfx-rs");r.onclick=()=>r.xfxRibs.next();window.demo=async w=>{for(;;){await w(1900);r.xfxRibs.next()}}}</script>

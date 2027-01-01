@@ -1,5 +1,17 @@
 # Changelog
 
+## 8.7.0 (2027-01-01)
+
+A showcase you can play with.
+
+- **Demos play while they are on the screen** and rest when they are not. Each one can be tried in its tile, has a button that plays it again, and only the line under it opens its window.
+- **App bars stand twice:** one plays by itself, one is yours to scroll and press.
+- **No photographs.** Plain panels in blue, grey and black, larger tiles, fewer in a row.
+- **The first screen opens like a scene** and steps back in depth while the page comes over it. The bar has one line and nothing in it changes place.
+- **Made again:** `goo-accordion` (real water), `bubble-tabs` (circles that push each other), `snap-slider`, `rib-swap`, `glass-compare` (also for two whole screens), `hover-members`, `blur-lines`, and the ribbed letters, now drawn with WebGL.
+- **Softer dialogs:** `kit.confirm` grows out of the button that asked; `quick-modal` lands in three beats.
+- **Fixed:** in `gap-reorder` a row could not be dropped in the first or the last place; names in `hover-members` piled up when the pointer moved fast.
+
 ## 8.6.0 (2027-01-01)
 
 A showcase that stands still until you point at it.

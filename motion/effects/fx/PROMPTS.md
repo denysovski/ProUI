@@ -37,8 +37,8 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`petal-loader`](petal-loader/): Cover <the heavy 3D first screen> with a loader made of the brand's simple shapes, filled one by one in the accent. Hide it only after every stage of the scene has rendered once. Not for ordinary pages.
 - [`dock-menu`](dock-menu/): Build the navigation of <site> as a dark pill at the bottom centre that grows into a frosted panel, 640 ms, links 50 ms apart, while the page steps back. Escape closes it and focus stays inside.
 - [`recede-hero`](recede-hero/): Let the hero of <page> sink at 0.15 of the scroll under a growing shade while the next, light section slides over it.
-- [`blur-lines`](blur-lines/): Bring in <headline or statement> line by line: each word fades through a 4 px blur and rises a quarter of a line, 60 ms per line, once.
-- [`hover-members`](hover-members/): Show <the team> as a row of small portraits over the studio name set huge. Hovering or focusing a portrait swaps the word to that person's name; on phones a tap does.
+- [`blur-lines`](blur-lines/): Bring in <headline or statement> out of a real blur: every word sharpens and rises half a line, each line a beat after the one above. `xfxLines(el, text)` plays it again.
+- [`hover-members`](hover-members/): Show <the team or the works> as a row of cards over one giant word. The whole panel is the target: the card under the pointer opens and the word becomes its name; tap and keyboard do the same. Never more than two words at a time, so quick movement cannot pile them up.
 - [`word-split`](word-split/): Put a small photo between <word one> and <word two>. On scroll it grows until it fills the screen and cuts through three photos on the way.
 - [`scroll-fill`](scroll-fill/): Fill <one statement of 15 to 40 words> from grey to ink, word by word, as it crosses the screen. The grey must be readable too.
 - [`card-expand`](card-expand/): Let <the dark section> arrive as an inset rounded card and square off to the full width as it scrolls in; its headline rises at the end.
@@ -53,14 +53,14 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`skeleton`](skeleton/): While <orders, feed or table> loads, show grey blocks in the real layout, only after 150 ms. On a refresh keep the last data on screen.
 - [`page-transitions`](page-transitions/): Give <multi-page site> one transition: <fade, slide, window, card, wipe, columns or smoke>, under 900 ms. Browsers that can't do it simply change the page.
 - [`gooey-preloader`](gooey-preloader/): Before <heavy first screen>, let blobs merge into one disc while a counter steps to 100, then grow the disc over the hero. It waits for the real load and starts the hero on xfx:loaded.
-- [`bubble-tabs`](bubble-tabs/): Show <3 to 5 topics> as tabs whose words and photos sit in packed circles. Circles both tabs share glide, the others pop. Arrow keys work.
+- [`bubble-tabs`](bubble-tabs/): Show <3 to 5 topics> as tabs whose words are circles that really push each other. Shared circles travel, the pointer moves through them, and one can be thrown. They always fit the box and rest when they lie still.
 - [`image-tabs`](image-tabs/): Show <3 to 5 services or rooms> as tabs beside one large photo. On a change the frame pulls back to 90 %, cuts and the next photo settles from 110 %.
 - [`alternating-timeline`](alternating-timeline/): Tell <the history or process> on a centre line that follows the scroll. Entries alternate sides and each plays its own reveal once. One column on phones.
 - [`timeline-steps`](timeline-steps/): Explain <3 to 6 steps> with a photo that stays beside them. Each step wipes its own photo in on a diagonal and never stops half way. Steps have names, not numbers.
 - [`hover-index`](hover-index/): List <8 to 20 projects> in large type on dark. Rows light up by their distance from the pointer and a card in the corner wipes to the photo. Focus does the same.
 - [`floating-navbar`](floating-navbar/): Let the full-width header of <site> close into a centred pill after 120 px and fold the brand to its first letter.
 - [`gooey-menu`](gooey-menu/): Put a round button in the corner of <mobile site or app> that fans out <3 to 5 actions>. The shapes melt together on the way, the icons stay sharp, Escape closes it.
-- [`goo-accordion`](goo-accordion/): Show <4 to 8 questions> as pills; the answer pours out of its question and settles into a clean panel. Real buttons with aria-expanded.
+- [`goo-accordion`](goo-accordion/): Show <4 to 8 questions> where the answer fills with water: a stream runs out of the question, splashes, rises with waves and comes to rest behind the words. Real buttons with aria-expanded; set the two colours in data-water.
 - [`morph`](morph/): Let <a card, a row or a bento tile> grow into its detail and shrink back to the same place. The dialog is a real <dialog>, Escape closes it.
 - [`infinite-grid`](infinite-grid/): Show <15 or more pictures> on a wall that can be dragged in every direction without an end, also by swipe and arrow keys. A drag never opens a link.
 - [`orbit-gallery`](orbit-gallery/): Turn <8 to 12 photos> in a ring around <headline> with scroll and drag. Photos stay upright.
@@ -78,11 +78,11 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`photo-bend`](photo-bend/): Open <photo> from its own place to full size with a slight bend on the way. Escape and a click close it.
 - [`blur-slide`](blur-slide/): Move between <the steps of a short setup>: the next one slides in with a little blur, back goes the other way. The address changes with each step.
 - [`rim-glow`](rim-glow/): Give <the one main button> a soft light inside its edge that slowly moves between two neighbouring brand colours. No other button gets it.
-- [`snap-slider`](snap-slider/): Let people choose <rooms, guests or a size> with a slider that follows the finger and glides to the nearest stop. A real range input is underneath.
+- [`snap-slider`](snap-slider/): Let people choose <rooms, guests or a size> with a slider whose knob is drawn to every stop and glides into it when it is let go. Labels stand under the stops. A real range input is underneath.
 - [`word-stream`](word-stream/): Show <the assistant's answer> word by word as it arrives, each fading in. Screen readers get the finished text once.
 - [`travel-tip`](travel-tip/): Give <the toolbar> one shared tooltip that slides to the button you are on. 350 ms before the first, none after that.
 - [`dot-loader`](dot-loader/): For <a wait of unknown length>, show sixteen dots lighting up as <sweep, spiral, ripple or rain>. A known length gets a progress bar.
-- [`gap-reorder`](gap-reorder/): Let people reorder <the list> by dragging: the row lifts, the others make room. Arrow keys on the handle do the same, and the new order is saved.
+- [`gap-reorder`](gap-reorder/): Let people reorder <the list> by dragging: the row lifts, the others make room, and the first and last place are reachable. Arrow keys on the handle do the same, and the new order is saved.
 - [`gravity-dissolve`](gravity-dissolve/): When <a photo> is deleted, let it break into grains that fall faster and faster, under a second, then offer Undo.
 
 ## Hybrids
@@ -91,8 +91,8 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`glass-tabs`](glass-tabs/): Use glass-tabs from motion/effects/fx/glass-tabs/ for <two to five views> over <photo or gradient>. Connect every tab to its panel with aria-controls.
 - [`glass-stack`](glass-stack/): Use glass-stack from motion/effects/fx/glass-stack/ for <notices>. Newest first, five at most, every one can be removed, nothing that needs an answer disappears by itself.
 - [`live-pill`](live-pill/): Use live-pill from motion/effects/fx/live-pill/ for <upload, payment or booking>. Connect progress() to the real progress; if it fails, show a state that says what to do.
-- [`rib-swap`](rib-swap/): Use rib-swap from motion/effects/fx/rib-swap/ for <three to six photos>. Start it from buttons or tabs the person can press, with real alt texts.
-- [`glass-compare`](glass-compare/): Use glass-compare from motion/effects/fx/glass-compare/ for <before> and <after>: the same crop, the same size, alt texts that say which is which.
+- [`rib-swap`](rib-swap/): Use rib-swap from motion/effects/fx/rib-swap/ for <three to six panels or photos>. Any element works as a panel. Start it from buttons or a press, with real alt texts for photos.
+- [`glass-compare`](glass-compare/): Use glass-compare from motion/effects/fx/glass-compare/ for <before> and <after>: two images, or two elements with data-side="before" and "after", for example a wireframe and the finished screen.
 
 ## App navigations
 

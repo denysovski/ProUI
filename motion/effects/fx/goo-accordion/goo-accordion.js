@@ -1,18 +1,26 @@
-// ProUI fx: morphing accordion. Original ProUI code. Real buttons with aria-expanded and regions.
-// <div class="xfx-ga" data-xfx-ga><div class="xfx-ga-item"><button class="xfx-ga-q"><span>Question?</span><span>+</span></button>
-//   <div class="xfx-ga-a"><div><p>Answer.</p></div></div></div>…</div>
+// ProUI fx: pouring accordion. Original ProUI code, one small canvas per open answer, no library. Real buttons with aria-expanded and regions.
+// <div class="xfx-ga" data-xfx-ga><div class="xfx-ga-item"><button class="xfx-ga-q"><span>Question?</span><span>+</span></button><div class="xfx-ga-a"><div><p>Answer.</p></div></div></div>…</div>
+// Colours: data-water="#1667ff #0b3fae" on the .xfx-ga. The surface is a row of springs that pull on their neighbours, which is how waves behave. It stops when the water is still.
 (() => {
-  if (!document.getElementById('xfx-goo')) document.body.insertAdjacentHTML('beforeend', '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="xfx-goo"><feGaussianBlur in="SourceGraphic" stdDeviation="10" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -9"/></filter></svg>');
-  document.querySelectorAll('[data-xfx-ga] .xfx-ga-item').forEach((item, n) => {
-    const q = item.querySelector('.xfx-ga-q'), a = item.querySelector('.xfx-ga-a');
-    item.insertAdjacentHTML('afterbegin', '<div class="xfx-ga-bg" aria-hidden="true"><i></i><i></i></div>');
-    const bg = item.querySelector('.xfx-ga-bg i:last-child');
-    a.id ||= `ga-${n}`; q.setAttribute('aria-controls', a.id); q.setAttribute('aria-expanded', 'false'); a.setAttribute('role', 'region');
-    q.onclick = () => {
-      const open = !item.classList.contains('is-open'), h = a.firstElementChild.offsetHeight;
-      item.classList.toggle('is-open', open); q.setAttribute('aria-expanded', String(open));
-      a.style.height = (open ? h : 0) + 'px'; bg.style.setProperty('--h', h - 8 + 'px');
-    };
-    new ResizeObserver(() => { if (item.classList.contains('is-open')) { const h = a.firstElementChild.offsetHeight; a.style.height = h + 'px'; bg.style.setProperty('--h', h - 8 + 'px'); } }).observe(a.firstElementChild);
-  });
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-xfx-ga]').forEach((root) => { const [top, deep] = (root.dataset.water || '#1f6dff #0b3fae').split(' ');
+    root.querySelectorAll('.xfx-ga-item').forEach((item, k) => {
+      const q = item.querySelector('.xfx-ga-q'), a = item.querySelector('.xfx-ga-a'), text = a.firstElementChild, cv = a.appendChild(document.createElement('canvas')), g = cv.getContext('2d'); a.prepend(cv); cv.setAttribute('aria-hidden', 'true'); a.id ||= `ga-${k}-${Math.random().toString(36).slice(2, 6)}`; q.setAttribute('aria-controls', a.id); q.setAttribute('aria-expanded', 'false'); a.setAttribute('role', 'region'); text.inert = true;
+      let W = 0, H = 0, D = 1, open = false, level = 0, t = 0, raf = 0, last = 0, head = 0, tail = 0, h = [], v = [], drops = [], air = [];
+      const size = () => { W = a.clientWidth; H = text.offsetHeight; D = Math.min(2, devicePixelRatio || 1); cv.width = W * D; cv.height = H * D; const n = Math.ceil(W / 5) + 1; if (h.length !== n) { h = Array(n).fill(0); v = Array(n).fill(0); } };
+      const hit = (x, f, w = 3) => { const c = Math.round(x / 5); for (let i = -w; i <= w; i++) if (v[c + i] !== undefined) v[c + i] += f * (1 - Math.abs(i) / (w + 1)); };
+      const X = () => W - 30 + Math.sin(t * 7) * 1.5;
+      const step = (dt) => { t += dt; const surface = H - (H - 12) * level, full = open && level >= 1;
+        if (open && !full) { if (t > .12) head = Math.min(H, head + (260 + head * 9) * dt); if (head >= surface - 2 || head >= H) { level = Math.min(1, level + dt / 1.05); hit(X(), (1500 + Math.sin(t * 13) * 2600) * dt * (1 - level * .55), 4); if (Math.random() < dt * 34) drops.push({ x: X(), y: surface, vx: (Math.random() - .62) * 190, vy: -70 - Math.random() * 130, r: 1.2 + Math.random() * 2.6 }); if (Math.random() < dt * 22) air.push({ x: X() + (Math.random() - .5) * 26, y: surface + 16 + Math.random() * 20, r: 1 + Math.random() * 2.2 }); } } else if (open) tail = Math.min(H, tail + 620 * dt); else level = Math.max(0, level - dt / .34);
+        for (let n = 0; n < 3; n++) { for (let i = 0; i < h.length; i++) v[i] += (-h[i] * 30 + ((h[i - 1] ?? h[i]) + (h[i + 1] ?? h[i]) - 2 * h[i]) * 5200) * dt / 3; for (let i = 0; i < h.length; i++) { v[i] *= 1 - 1.1 * dt / 3; h[i] += v[i] * dt / 3; } }
+        drops = drops.filter((d) => { d.vy += 720 * dt; d.x += d.vx * dt; d.y += d.vy * dt; if (d.vy > 0 && d.y > surface) { hit(d.x, 46, 1); return false; } return d.x > 0 && d.x < W; }); air = air.filter((b) => { b.y -= (26 + b.r * 12) * dt; b.x += Math.sin(t * 6 + b.r * 9) * .25; return b.y > surface + 4; }); };
+      const draw = () => { g.setTransform(D, 0, 0, D, 0, 0); g.clearRect(0, 0, W, H); const y = H - (H - 12) * level, flat = level >= 1 ? Math.max(0, 1 - tail / H) : 1, rise = level >= 1 ? -4 * (1 - flat) : 0;
+        if (open && tail < H && head > 0) { const x = X(), to = Math.min(head, y + 10); if (to > tail) { const s = g.createLinearGradient(x - 8, 0, x + 8, 0); s.addColorStop(0, top); s.addColorStop(.45, '#8fbcff'); s.addColorStop(1, top); g.fillStyle = s; g.beginPath(); g.moveTo(x - 7, tail); g.bezierCurveTo(x - 6, tail + (to - tail) * .3, x - 3.4, to * .7, x - 4 - Math.sin(t * 21), to); g.lineTo(x + 4 + Math.sin(t * 17), to); g.bezierCurveTo(x + 3.4, to * .7, x + 6, tail + (to - tail) * .3, x + 7, tail); g.fill(); } }
+        if (level > 0) { const c = g.createLinearGradient(0, y, 0, H); c.addColorStop(0, top); c.addColorStop(1, deep); g.fillStyle = c; g.beginPath(); g.moveTo(0, H); for (let i = 0; i < h.length; i++) g.lineTo(i * 5, y + rise + h[i]); g.lineTo(W, H); g.fill(); g.strokeStyle = `rgba(190,216,255,${.75 * flat + .05})`; g.lineWidth = 1.5; g.beginPath(); for (let i = 0; i < h.length; i++) g[i ? 'lineTo' : 'moveTo'](i * 5, y + rise + h[i] + .75); g.stroke(); g.fillStyle = 'rgba(200,222,255,.5)'; for (const b of air) { g.beginPath(); g.arc(b.x, b.y, b.r, 0, 7); g.fill(); } }
+        g.fillStyle = '#5b98ff'; for (const d of drops) { g.beginPath(); g.arc(d.x, d.y, d.r, 0, 7); g.fill(); } };
+      const loop = (n) => { const dt = Math.min(.033, last ? (n - last) / 1000 : .016); last = n; step(dt); draw(); if (open && level > .55) item.classList.add('is-wet'); let e = 0; for (const x of v) e = Math.max(e, Math.abs(x)); const rest = open ? level >= 1 && tail >= H && e < 1.2 && !drops.length : level <= 0 && !drops.length; raf = rest ? 0 : requestAnimationFrame(loop); if (rest) last = 0; };
+      q.addEventListener('click', () => { open = !open; item.classList.toggle('is-open', open); q.setAttribute('aria-expanded', open); text.inert = !open; size(); a.style.height = open ? `${H}px` : '0px'; if (open) { t = 0; head = 0; tail = 0; } else { item.classList.remove('is-wet'); drops = []; air = []; } if (still) { level = open ? 1 : 0; tail = H; item.classList.toggle('is-wet', open); draw(); } else if (!raf) raf = requestAnimationFrame(loop); });
+      cv.parentElement.addEventListener('pointermove', (e) => { if (!open || level < 1 || still) return; const r = a.getBoundingClientRect(); if (e.clientY - r.top < 40) { hit((e.clientX - r.left) * W / r.width, 42, 2); if (!raf) raf = requestAnimationFrame(loop); } });
+      new ResizeObserver(() => { if (!open || text.offsetHeight === H && a.clientWidth === W) return; size(); a.style.height = `${H}px`; draw(); }).observe(text);
+    }); });
 })();

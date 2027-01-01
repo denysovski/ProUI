@@ -53,8 +53,8 @@ the [seven reference sites](../../../look/inspiration/site-studies/reference-sit
 
 - [Dock menu](dock-menu/): dark pill at the bottom centre grows upward into a panel (clip-path, 650 ms, `--ease-lead`); links land 40 ms apart; the page behind recedes to 0.976 under a 35 % veil; no blur, so it does not stutter; Escape and focus trap · Files: CSS + JS · Seen on: unanim.studio
 - [Recede hero](recede-hero/): hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it · Files: CSS + JS · Seen on: unanim.studio
-- [Blur lines](blur-lines/): text appears line by line, each word fades through a 4 px blur and rises .25 em, 60 ms per line; blocks only fade through the blur · Files: CSS + JS · Seen on: unanim.studio
-- [Hover members](hover-members/): row of small portraits over a giant word; the hovered one grows, a round tag follows the pointer, the word swaps letter by letter to the name · Files: CSS + JS · Seen on: Skiper UI `skiper6`
+- [Blur lines](blur-lines/): words come out of a real blur and rise half a line, each line a beat later; can be played again with other words · Files: CSS + JS · Seen on: unanim.studio
+- [Hover members](hover-members/): cards across the whole panel over one giant word; the card under the pointer opens and the word becomes its name; never more than two words at once · Files: CSS + JS · Seen on: Skiper UI `skiper6`
 - [Word split](word-split/): a small photo between two words grows to fill the screen, pushing the words apart and cutting through photos · Files: CSS + JS · Seen on: Annnimate Word Split Expand
 - [Scroll fill](scroll-fill/): a statement fills from grey to ink word by word with the scroll · Files: CSS + JS · Seen on: jeppesen.dev, Annnimate Text Fill Wave
 - [Card expand](card-expand/): the next section arrives as an inset rounded card and squares off to full width; its headline rises at the end · Files: CSS + JS · Seen on: Annnimate Card Expand, Image Handoff
@@ -85,14 +85,14 @@ for the seven page transitions. Detailed build prompts for each are in [briefs](
 
 - [Page transitions](page-transitions/): fade, slide over, window and card with the View Transitions API (CSS only); wipe, columns and smoke as a cover that passes; titles rise on arrival; under 900 ms (`IN-24`) · Files: CSS + JS · Similar idea in: Annnimate Wipe, Card, Window, Smoke, Slide Over, Fade, Columns
 - [Gooey preloader](gooey-preloader/): blobs swirl and melt into one disc while a counter steps to 100 in four beats, the disc grows over the hero; waits for load and a minimum time, then fires `xfx:loaded` · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Gooey Preloader
-- [Bubble tabs](bubble-tabs/): each tab is a packed cluster of word and photo circles; shared circles glide on an arc, others pop; deterministic packing, wide on desktop and tall on phones; WAI tabs keys · Files: CSS + JS · Similar idea in: Annnimate Bubble Tabs
+- [Bubble tabs](bubble-tabs/): each tab is a cluster of circles with real pushing; shared ones travel, one can be thrown; always fits the box, rests when still; WAI tabs keys · Files: CSS + JS · Similar idea in: Annnimate Bubble Tabs
 - [Image tabs](image-tabs/): the frame pulls back to 90 %, hard-cuts at full speed, the next shot drifts in from 110 %; copy rises line by line; clicks mid-way continue from where the frame is · Files: CSS + JS · Similar idea in: Annnimate Image Tabs
 - [Alternating timeline](alternating-timeline/): only the centre line follows the scroll; each entry plays its own reveal (text rises, photo opens, dot becomes a ring) and reverses faster; one column on phones · Files: CSS + JS · Similar idea in: Annnimate Alternating Timeline
 - [Timeline steps](timeline-steps/): a sticky photo frame beside the steps; each step wipes its photo in on a diagonal on its own clock, so a photo never stops half covered · Files: CSS + JS · Similar idea in: Annnimate Timeline Steps
 - [Hover index](hover-index/): a lens follows the pointer down a dark list, rows light up by distance; a fixed card wipes the next photo in from the direction of travel; keyboard moves the lens too · Files: CSS + JS · Similar idea in: Annnimate Hover Index
 - [Floating navbar](floating-navbar/): full-width header that docks into a centred pill as you scroll; the brand folds to its first letter; optional hide on the way down inside one section · Files: CSS + JS · Similar idea in: Annnimate Floating Navbar
 - [Gooey menu](gooey-menu/): a floating button fans out its actions on an arc, line, grid or circle while the shapes melt together; icons stay sharp; Escape closes · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Gooey Menu, Skiper `skiper46`
-- [Morphing accordion](goo-accordion/): the answer pours out of its question pill and settles into a clean panel; real buttons and regions · Files: CSS + JS + SVG filter · Similar idea in: Annnimate Morphing Accordion
+- [Morphing accordion](goo-accordion/): the answer fills with water: a stream, splashes, waves, then calm; real buttons and regions · Files: CSS + JS, one small canvas per open answer · Similar idea in: Annnimate Morphing Accordion
 - [Morph](morph/): shared-element transitions with FLIP: a card morphs into a dialog, a row grows into a detail panel, a bento tile takes the big slot; `xfxFlip()` helper · Files: CSS + JS · Similar idea in: Annnimate Morphing Dialog, Morphing List, Bento Focus
 - [Infinite grid](infinite-grid/): a gallery that wraps in every direction; drag, swipe, sideways wheel or arrow keys, with momentum; a drag is never a click · Files: CSS + JS · Similar idea in: Annnimate Infinite Draggable Grid, Skiper `skiper73`
 - [Orbit gallery](orbit-gallery/): a ring of soft photos turns around the headline with scroll and drag; fast turns stretch the shapes while the photos counter-stretch and stay upright · Files: CSS + JS · Similar idea in: Annnimate Orbit Gallery
@@ -140,8 +140,8 @@ Two ideas in one piece, added in January 2027. All of them are live at the top o
 - [Glass tabs](glass-tabs/): glass and the Settle model. The glass reaches for the new tab first, its back side follows a beat later · Files: CSS + JS
 - [Glass stack](glass-stack/): stack scroll and toasts. Notices lie on each other and spread out on hover, focus or tap; each can be removed · Files: CSS + JS
 - [Live pill](live-pill/): settle menu, icon morph and a progress line. One pill is the button, the work and the result · Files: CSS + JS
-- [Rib swap](rib-swap/): ribbed glass and image tabs. The next photo comes in through ribs, from the middle out · Files: CSS + JS
-- [Glass compare](glass-compare/): real glass and the snap slider. Before and after with a glass handle over a real range input · Files: CSS + JS
+- [Rib swap](rib-swap/): ribbed glass and image tabs. The next panel or photo comes in through ribs, from the middle out · Files: CSS + JS
+- [Glass compare](glass-compare/): real glass and the snap slider. Two pictures or two whole screens with a glass handle over a real range input · Files: CSS + JS
 
 ## Budget and licence
 
@@ -159,11 +159,11 @@ The ten interactions that make a product feel finished and that an agent leaves 
 - [photo-bend](photo-bend/): a photo opens from its own place to full size and bends a little on the way.
 - [blur-slide](blur-slide/): the next step slides in with a little blur, back goes the other way. For short questions and settings.
 - [rim-glow](rim-glow/): a soft light inside the edge of the one main button, slowly changing between two brand colours.
-- [snap-slider](snap-slider/): follows the finger, then glides to the nearest stop; a real range input underneath.
+- [snap-slider](snap-slider/): the knob is drawn to every stop and glides into it; a real range input underneath.
 - [word-stream](word-stream/): answers fade in word by word, also while they are still arriving.
 - [travel-tip](travel-tip/): one tooltip for a group that slides to the button you are on.
 - [dot-loader](dot-loader/): sixteen dots, four orders of light: sweep, spiral, ripple, rain.
-- [gap-reorder](gap-reorder/): a dragged row lifts and the others make room, with arrow keys too.
+- [gap-reorder](gap-reorder/): a dragged row lifts and the others make room, to the first and the last place, with arrow keys too.
 - [gravity-dissolve](gravity-dissolve/): a deleted photo breaks into grains that fall faster and faster; offer Undo after it.
 
 Pick two or three from the last nine for one product. Rim glow, gravity dissolve and photo bend count against the budget (`EF-20`); the others are behaviour.

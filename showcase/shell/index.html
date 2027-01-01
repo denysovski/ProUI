@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ProUI, live: animations, effects, text and navigation you can try</title>
-<meta name="description" content="Every effect in ProUI, running in your browser. Point at navigation bars, moving text, buttons, scroll effects, glass and gradients, and copy the prompt or the code of each one.">
+<meta name="description" content="Every effect in ProUI, running in your browser. Try navigation bars, moving text, buttons, scroll effects, glass and gradients, and copy the prompt or the code of each one.">
 <link rel="canonical" href="{{site}}"><meta property="og:title" content="ProUI, live"><meta property="og:description" content="Navigation, text, buttons, scroll, glass and light. Try each one, copy its prompt or its code."><meta property="og:image" content="{{site}}share.jpg"><meta property="og:url" content="{{site}}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#07080c"><link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/funnel-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/roboto-condensed.woff2" as="font" type="font/woff2" crossorigin>
@@ -13,24 +13,24 @@
 <body>
 <a class="skip" href="#hybrids">Skip to the demos</a>
 <header class="top"><div class="top-in"><a class="brand" href="#main">ProUI</a>
-  <button class="top-menu" type="button" aria-controls="menu" aria-expanded="false"><span>Browse</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button>
-  <nav class="top-links" aria-label="Main"><a href="#hybrids">Hybrids</a><a href="#components">Components</a><a href="#text">Text</a><a href="#buttons">Buttons</a><a href="#scroll">Scroll</a><a href="#whole-pages">Pages</a></nav>
-  <div class="find" role="search" aria-label="Find a demo"><div class="find-clip"><input type="search" id="q" placeholder="Menu, text, glass" aria-label="Find a demo" autocomplete="off" tabindex="-1"></div><button type="button" id="q-open" aria-label="Search" aria-expanded="false" aria-controls="q"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM20 20l-5-5"/><path class="b" d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></div>
-  <div class="menu" id="menu" inert><div class="menu-clip"><nav aria-label="All groups"><ul>{{nav}}</ul><a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></nav></div></div>
+  <nav class="top-links" id="links" aria-label="Main"><a href="#hybrids">Hybrids</a><a href="#components">Components</a><a href="#text">Text</a><a href="#buttons">Buttons</a><a href="#scroll">Scroll</a><a href="#whole-pages">Pages</a></nav>
+  <label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM20 20l-5-5"/></svg><input type="search" id="q" placeholder="Search" aria-label="Find a demo" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
+  <a class="get" href="https://agensi.io/skills/proui">Get ProUI</a>
+  <button class="burger" type="button" aria-controls="links" aria-expanded="false" aria-label="Menu"><i></i><i></i></button></div>
 </header>
 <main id="main" tabindex="-1">
-  <section class="hero" aria-labelledby="h1"><canvas class="xfx-light" data-xfx-light="arc" data-down=".1" data-rise aria-hidden="true"></canvas>
-    <div class="hero-in"><h1 id="h1"><span><i>Motion and interface</i></span> <span><i>for AI agents</i></span></h1><p>{{count}} live pieces from ProUI. Point at one or tap it to see it move, then give its prompt or its code to your agent.</p><div class="acts"><a class="get" href="#hybrids">See them move</a><a class="quiet" href="https://agensi.io/skills/proui">Get ProUI</a></div></div></section>
+  <section class="hero" aria-labelledby="h1"><div class="scene"><canvas class="xfx-light" data-xfx-light="arc" data-down=".1" data-rise aria-hidden="true"></canvas></div>
+    <div class="hero-in"><h1 id="h1"><span><i>Motion and interface</i></span> <span><i>for AI agents</i></span></h1><p>{{count}} live pieces from ProUI. They play as you pass them, and every one of them is yours to try.</p><div class="acts"><a class="get" href="#hybrids">See them move</a><a class="quiet" href="https://agensi.io/skills/proui">Get ProUI</a></div></div></section>
+  <div class="sheet">
   <p class="none" id="none" role="status" hidden></p>
 {{sections}}
-</main>
 <footer class="foot"><div class="foot-in">
   <div class="cols"><div><a class="brand" href="#main">ProUI</a><p>A playbook for coding agents. The code of everything on this page comes with it.</p><a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></div><nav aria-label="Groups"><ul>{{nav}}</ul></nav></div>
-  <div class="thanks"><button type="button" aria-expanded="false" aria-controls="people"><span>Special thanks to</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button><div class="people" id="people" inert><div><p>The photographers on <a href="https://unsplash.com/license">Unsplash</a> whose pictures are used here. Some were cropped. The 3D objects were rendered for BrandIt.</p><ul>{{credits}}</ul></div></div></div>
   <p class="made">Made by Daniel Svoboda</p></div></footer>
+  </div>
+</main>
 <dialog id="view" aria-labelledby="v-title"><div class="view">
-  <div class="v-stage"><div class="v-frame"></div></div>
+  <div class="v-stage"><div class="v-frame"></div><button type="button" class="again" id="v-again" aria-label="Play again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.500z"/></svg></button></div>
   <div class="v-side"><div class="v-words"><h2 id="v-title"></h2><p id="v-say"></p><p class="v-for"><b>Good for</b> <span id="v-good"></span></p></div>
     <div class="v-tabs" role="tablist" aria-label="What to copy"><i aria-hidden="true"></i><button type="button" role="tab" data-tab="Prompt" aria-controls="v-code">Prompt</button><button type="button" role="tab" data-tab="HTML" aria-controls="v-code">HTML</button><button type="button" role="tab" data-tab="CSS" aria-controls="v-code">CSS</button><button type="button" role="tab" data-tab="JS" aria-controls="v-code">JS</button></div>
     <div class="v-box"><pre id="v-code" role="tabpanel" tabindex="0"></pre><button class="act" id="v-copy" type="button"><svg viewBox="0 0 24 24" data-xfx-pair="copy check"><path/></svg><span>Copy</span></button></div></div>

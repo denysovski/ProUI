@@ -28,8 +28,9 @@ looked at and measured. The pin images are not copied here because most were mad
   initial and a chrome / metallic word, as a deliberate signature. A mono only for data: counters, sizes,
   timers, SKUs.
 - **Since January 2027:** no Host Grotesk and no Hanken Grotesk, they are seen too often. Several typefaces in a showcase
-  are welcome. Cards have no border and no gradient: black on grey, blue only for the parts that do something. Nothing moves
-  by itself, it answers the mouse, and it leaves as softly as it came. Pictures are dark, black and white, people or 3D objects.
+  are welcome. Cards have no border and no gradient: black on grey, blue only for the parts that do something. Everything
+  answers the mouse and leaves as softly as it came. Pictures on real sites are dark, black and white, people or 3D objects.
+- **Showcases, since January 2027:** no photographs, only black, grey and blue panels. What is on the screen plays by itself and can be tried; a small play button starts it again. Large tiles with air, and the next section slides over the first screen in depth.
 - **Shapes:** soft radii (around 14–28 px), 1 px hairlines, frosted glass only over imagery, long soft
   shadows only for floating layers.
 - **Imagery:** desaturated, cold-lit product and editorial photography; night, snow, neon reflections;

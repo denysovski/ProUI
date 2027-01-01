@@ -1,9 +1,10 @@
 <!--
 title: Snap slider
 group: Lists and forms
-say: Follows the finger, then glides to the nearest stop.
-hand: input>90,0, input>-120,0, out
+say: The knob is drawn to every stop and glides into it when you let go.
+hand: input>150,0, input>-230,0, input>90,0, out
 fx: snap-slider
-good: Rooms, guests, a size.
+w: 460
+good: A few clear steps: people, rooms, sizes.
 -->
-<div class="mid"><label class="xfx-snap" style="width:260px"><input type="range" min="1" max="5" value="3" aria-label="People"></label></div>
+<style>.who{display:flex;align-items:baseline;gap:12px;margin:0 0 26px}.who b{font:500 76px/1 var(--font-display);letter-spacing:-.05em;min-width:1ch;font-variant-numeric:tabular-nums}.who span{font-size:20px;color:var(--mute)}</style><div class="mid"><div style="width:min(380px,82vw)"><p class="who"><b id="n">3</b><span id="u">people</span></p><label class="xfx-snap"><input type="range" min="1" max="6" value="3" aria-label="People"></label></div></div><script>document.querySelector("input").addEventListener("input",e=>{const v=e.target.value;n.textContent=v;u.textContent=v==1?"person":"people";n.animate([{transform:"translateY(.14em)",opacity:.4},{transform:"none",opacity:1}],{duration:320,easing:"cubic-bezier(.19,1,.22,1)"})})</script>

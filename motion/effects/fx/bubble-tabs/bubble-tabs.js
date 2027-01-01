@@ -1,63 +1,25 @@
-// ProUI fx: bubble tabs. Original ProUI code. WAI tabs pattern (arrows, Home, End).
+// ProUI fx: bubble tabs. Original ProUI code, no library. WAI tabs pattern (arrows, Home, End).
 // <div class="xfx-bt" data-xfx-bt><div role="tablist" aria-label="Topics"></div><div class="xfx-bt-stage" role="tabpanel"></div>
-//   <template data-tab="Design"><span data-key="type" data-size="1.3">Type</span><span data-key="p1" data-size="1"><img src="a.jpg" alt=""></span>…</template>…</div>
+//   <template data-tab="Design"><span data-key="type" data-size="1.3" data-tone="blue">Type</span>…</template>…</div>
+// The radii are chosen so that all circles always fit; the movement stops when they lie still, so it costs nothing afterwards.
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Deterministic packing: start on a spiral, pull to the centre (weaker along the long axis), push overlaps apart.
-  const pack = (items, W, H, gap = 8) => {
-    const base = Math.min(W, H) / (Math.sqrt(items.length) * 2.3);
-    const ps = items.map((it, i) => { const a = i * 2.39996, r = 8 * Math.sqrt(i + 1); return { k: it.k, r: base * it.s, x: W / 2 + Math.cos(a) * r * 6, y: H / 2 + Math.sin(a) * r * 6 }; });
-    const wide = W / H, kx = wide > 1 ? .012 / wide : .012, ky = wide > 1 ? .012 : .012 * wide;
-    for (let step = 0; step < 260; step++) {
-      for (const p of ps) { p.x += (W / 2 - p.x) * kx; p.y += (H / 2 - p.y) * ky; }
-      for (let i = 0; i < ps.length; i++) for (let j = i + 1; j < ps.length; j++) {
-        const a = ps[i], b = ps[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || .01, min = a.r + b.r + gap;
-        if (d < min) { const push = (min - d) / 2, ux = dx / d, uy = dy / d; a.x -= ux * push; a.y -= uy * push; b.x += ux * push; b.y += uy * push; }
-      }
-      for (const p of ps) { p.x = Math.max(p.r, Math.min(W - p.r, p.x)); p.y = Math.max(p.r, Math.min(H - p.r, p.y)); }
-    }
-    return new Map(ps.map((p) => [p.k, p]));
-  };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   for (const root of document.querySelectorAll('[data-xfx-bt]')) {
-    const list = root.querySelector('[role="tablist"]'), stage = root.querySelector('.xfx-bt-stage');
-    const tabs = [...root.querySelectorAll('template[data-tab]')];
-    const live = new Map(); let current = -1;
-    tabs.forEach((t, i) => {
-      const b = Object.assign(document.createElement('button'), { textContent: t.dataset.tab, role: 'tab', id: `${stage.id || 'bt'}-t${i}` });
-      b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', 'false'); b.tabIndex = -1;
-      b.onclick = () => show(i); list.append(b);
-    });
-    list.addEventListener('keydown', (e) => {
-      const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
-      let n = k ? (current + k + tabs.length) % tabs.length : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : -1;
-      if (n < 0) return; e.preventDefault(); show(n); list.children[n].focus();
-    });
-    const show = (i) => {
-      if (i === current) return; current = i;
-      [...list.children].forEach((b, j) => { b.setAttribute('aria-selected', String(j === i)); b.tabIndex = j === i ? 0 : -1; });
-      stage.setAttribute('aria-labelledby', list.children[i].id);
-      const items = [...tabs[i].content.children].map((c) => ({ k: c.dataset.key, s: +(c.dataset.size || 1), node: c }));
-      const pos = pack(items, stage.clientWidth, stage.clientHeight);
-      const dur = reduce ? 0 : 700;
-      for (const [k, el] of live) if (!pos.has(k)) {          // only in the old set: pop out
-        live.delete(k); el.animate([{ scale: 1 }, { scale: 0 }], { duration: dur * .5, easing: 'ease-in', fill: 'forwards' }).finished.then(() => el.remove());
-      }
-      items.forEach((it, n) => {
-        const p = pos.get(it.k), size = p.r * 2, to = `translate(${p.x - p.r}px, ${p.y - p.r}px)`;
-        let el = live.get(it.k);
-        if (el) {                                              // shared: glide on a shallow arc and resize
-          const from = el.style.transform, mid = from.replace(/translate\(([^,]+), ([^)]+)\)/, (_, x, y) => `translate(${x}, calc(${y} - 18px))`);
-          el.animate([{ transform: from, width: el.style.width, height: el.style.height }, { transform: mid, offset: .3 }, { transform: to, width: size + 'px', height: size + 'px' }],
-            { duration: dur, delay: n * 18, easing: 'cubic-bezier(.5,0,.2,1)' });
-        } else {                                               // new: grow in from the centre
-          el = document.createElement('div'); el.className = 'xfx-bt-c'; el.append(...[...it.node.cloneNode(true).childNodes]);
-          if (!el.querySelector('img')) el.setAttribute('role', 'listitem'); stage.append(el); live.set(it.k, el);
-          el.animate([{ scale: 0 }, { scale: 1 }], { duration: dur, delay: dur * .25 + n * 25, easing: 'cubic-bezier(.3,1.4,.5,1)', fill: 'backwards' });
-        }
-        el.style.width = el.style.height = size + 'px'; el.style.transform = to;
-      });
-    };
-    show(0);
-    let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { const c = current; current = -1; show(c); }, 200); });
+    const list = root.querySelector('[role="tablist"]'), stage = root.querySelector('.xfx-bt-stage'), tabs = [...root.querySelectorAll('template[data-tab]')], all = new Map(), mouse = { x: -1e4, y: -1e4, vx: 0, vy: 0 }; let now = -1, raf = 0, W = 0, H = 0, held = null, calm = 0;
+    tabs.forEach((t, i) => { const b = Object.assign(document.createElement('button'), { type: 'button', textContent: t.dataset.tab, id: `${stage.id || 'bt'}-t${i}`, tabIndex: -1 }); b.setAttribute('role', 'tab'); b.setAttribute('aria-selected', 'false'); b.onclick = () => show(i); list.append(b); });
+    list.addEventListener('keydown', (e) => { const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key], n = k ? (now + k + tabs.length) % tabs.length : e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : -1; if (n < 0) return; e.preventDefault(); show(n); list.children[n].focus(); });
+    const sizes = () => { W = stage.clientWidth; H = stage.clientHeight; const live = [...all.values()].filter((b) => !b.gone), sum = live.reduce((n, b) => n + b.s * b.s, 0), u = Math.min(Math.sqrt(W * H * .5 / (Math.PI * sum)), H * .44 / Math.max(...live.map((b) => b.s)), W * .3); live.forEach((b) => (b.R = u * b.s)); wake(); };
+    const wake = () => { calm = 0; if (!raf) raf = requestAnimationFrame(tick); };
+    const step = (dt) => { const L = [...all.values()], flat = Math.min(1, H / W); let e = 0;
+      for (const b of L) { const k = b.gone ? .2 : .12; b.r += (b.R - b.r) * k * dt; if (b === held) { b.vx = (mouse.x - b.x) * .35; b.vy = (mouse.y - b.y) * .35; } else { b.vx += (W / 2 - b.x) * .0016 * flat * dt; b.vy += (H / 2 - b.y) * .0024 * dt; const dx = b.x - mouse.x, dy = b.y - mouse.y, d = Math.hypot(dx, dy) || 1, reach = b.r + 34; if (!held && d < reach) { const f = (reach - d) * .05; b.vx += dx / d * f + mouse.vx * .05; b.vy += dy / d * f + mouse.vy * .05; } } b.vx *= .9; b.vy *= .9; b.x += b.vx * dt; b.y += b.vy * dt; e = Math.max(e, Math.abs(b.vx), Math.abs(b.vy), Math.abs(b.R - b.r) * .2); }
+      for (let n = 0; n < 6; n++) { for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i], b = L[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || .01, min = a.r + b.r + 8; if (d < min) { const ma = a === held ? 0 : b === held ? 1 : b.r / (a.r + b.r), p = min - d, ux = dx / d, uy = dy / d; a.x -= ux * p * ma; a.y -= uy * p * ma; b.x += ux * p * (1 - ma); b.y += uy * p * (1 - ma); const v = ((b.vx - a.vx) * ux + (b.vy - a.vy) * uy) * .5; if (v < 0) { a.vx += v * ux; a.vy += v * uy; b.vx -= v * ux; b.vy -= v * uy; } } } for (const b of L) { b.x = Math.max(b.r, Math.min(W - b.r, b.x)); b.y = Math.max(b.r, Math.min(H - b.r, b.y)); } } return e; };
+    const draw = () => { for (const [k, b] of all) { if (b.gone && b.r < 1) { b.el.remove(); all.delete(k); continue; } b.el.style.transform = `translate(${b.x}px, ${b.y}px) scale(${b.r / 50})`; } }; let last = 0;
+    const tick = (t) => { const dt = Math.min(2, last ? (t - last) / 16.7 : 1); last = t; const e = step(dt); mouse.vx *= .8; mouse.vy *= .8; draw(); calm = e < .03 && !held ? calm + 1 : 0; if (calm > 20) { raf = 0; last = 0; } else raf = requestAnimationFrame(tick); };
+    const show = (i) => { if (i === now) return; now = i; [...list.children].forEach((b, j) => { b.setAttribute('aria-selected', j === i); b.tabIndex = j === i ? 0 : -1; }); stage.setAttribute('aria-labelledby', list.children[i].id); W = stage.clientWidth; H = stage.clientHeight; const want = new Map([...tabs[i].content.children].map((c) => [c.dataset.key, c]));
+      for (const [k, b] of all) if (!want.has(k)) { b.gone = true; b.R = 0; } let n = 0; for (const [k, c] of want) { let b = all.get(k); if (!b) { const a = n * 2.4, el = document.createElement('div'); el.className = 'xfx-bt-c'; el.append(...c.cloneNode(true).childNodes); el.style.cssText = c.getAttribute('style') || ''; stage.append(el); b = { el, x: W / 2 + Math.cos(a) * W * .2, y: H / 2 + Math.sin(a) * H * .2, vx: 0, vy: 0, r: 2 }; all.set(k, b); } b.gone = false; b.s = +(c.dataset.size || 1); n++; }
+      sizes(); if (still) { for (let q = 0; q < 400; q++) step(1); draw(); } };
+    const at = (e) => { const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) * (W / r.width), y = (e.clientY - r.top) * (H / r.height); mouse.vx = Math.max(-14, Math.min(14, x - mouse.x)); mouse.vy = Math.max(-14, Math.min(14, y - mouse.y)); mouse.x = x; mouse.y = y; wake(); };
+    if (!still) { stage.addEventListener('pointermove', at); stage.addEventListener('pointerleave', () => { mouse.x = mouse.y = -1e4; }); stage.addEventListener('pointerdown', (e) => { at(e); held = [...all.values()].find((b) => Math.hypot(b.x - mouse.x, b.y - mouse.y) < b.r) || null; if (held) stage.setPointerCapture(e.pointerId); }); for (const t of ['pointerup', 'pointercancel']) stage.addEventListener(t, () => { held = null; }); }
+    show(0); new ResizeObserver(() => now >= 0 && sizes()).observe(stage);
   }
 })();
