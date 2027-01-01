@@ -1,5 +1,8 @@
 // The gallery. A demo plays while it is on the screen and rests when it is not; each one can be tried in its tile, and the line under it opens its window.
+// A browser may still hold the page of an older version and get the new files for it. Then the page is fetched once more, past the cache, before anything else happens.
+if (document.documentElement.dataset.v !== '{{v}}' || !window.PUI) { let tried; try { tried = sessionStorage.getItem('fresh') === '{{v}}'; sessionStorage.setItem('fresh', '{{v}}'); } catch {} if (!tried) fetch(location.pathname, { cache: 'reload' }).finally(() => location.reload()); else document.documentElement.classList.remove('js'); } else
 (() => {
+  window.siteRuns = true;
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], root = document.documentElement, D = JSON.parse($('#data').textContent), slugs = Object.keys(D), still = matchMedia('(prefers-reduced-motion: reduce)'), nap = (ms) => new Promise((r) => setTimeout(r, ms));
   const view = $('#view'), head = $('.top'), links = $('#links'), burger = $('.burger'), q = $('#q'), find = $('.find');
 
@@ -19,7 +22,7 @@
   const late = () => { for (const t of $$('.tile:not(.in)')) if (t.getBoundingClientRect().top < innerHeight - 40) show(t); };
 
   // ---------- a tile is empty until it is on the screen. Then its demo is put into the page, and once it is well away again it is taken out. Two or three live at a time, the rest of the page is only boxes
-  const stages = $$('.stage[data-m]'); PUI.v = [...document.scripts].find((x) => x.src.includes('site.js')).src.split('?')[1]; let chain = Promise.resolve();
+  const stages = $$('.stage[data-m]'); PUI.v = '{{v}}'; let chain = Promise.resolve();
   const put = async (st) => { st._want = st.dataset.m; const old = st._d; st._d = null; const d = await PUI.mount(st, st.dataset.m, { own: 'own' in st.dataset, still: still.matches }); if (!d) return; if (st._want !== st.dataset.m) return d.stop(); st._d = d; requestAnimationFrame(() => requestAnimationFrame(() => { d.host.classList.add('on'); setTimeout(() => old?.stop(), old ? 260 : 0); })); }, take = (st) => { st._want = null; st._d?.stop(); st._d = null; const b = $('.mine', st); if (b) mine(b, false); };
   for (const st of stages) st._again = () => st._d && put(st);
   const ahead = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { ahead.unobserve(e.target); (window.requestIdleCallback || setTimeout)(() => PUI.load(e.target.dataset.m)); } }), { rootMargin: '120% 0px' }), enter = new IntersectionObserver((es) => { for (const e of es) { const st = e.target; if (!e.isIntersecting || st._want) continue; st._want = st.dataset.m; chain = chain.then(() => (st._want ? put(st) : 0)).catch((e) => console.error(st.dataset.m, e)).then(() => nap(40)); } }, { threshold: .15 }), leave2 = new IntersectionObserver((es) => { for (const e of es) if (!e.isIntersecting && e.target._want) take(e.target); }, { rootMargin: '45% 0px' });

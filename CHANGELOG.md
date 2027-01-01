@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.8.1 (2027-01-01)
+
+- **Fixed:** a browser that still held the page of an older version got the new files for it, and every tile stayed empty. The page now notices this and fetches itself again.
+
 ## 8.8.0 (2027-01-01)
 
 The showcase is built again, light enough for any computer.
