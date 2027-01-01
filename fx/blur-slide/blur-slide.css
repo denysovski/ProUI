@@ -1,0 +1,2 @@
+/* ProUI fx: blurred page slide. The next step slides in from the side with a little blur, back goes the other way, and the height follows softly. Nothing is cut at the edge. */
+[data-xfx-steps] { position: relative; display: grid; align-items: start; } [data-xfx-steps] > * { grid-area: 1 / 1; min-width: 0; } [data-xfx-steps] > [hidden] { display: none; }

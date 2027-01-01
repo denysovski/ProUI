@@ -1,0 +1,22 @@
+PUI("floating-navbar",Object.assign({"html":"<header style=\"--fn-bg:#111113f2\" class=\"xfx-fn\" data-xfx-fn data-threshold=\"40\"><nav class=\"xfx-fn-bar\" aria-label=\"Main\"><a class=\"xfx-fn-brand\" href=\"#\">N<span class=\"rest\">ord Studio</span></a><div class=\"xfx-fn-links\"><a href=\"#\">Work</a><a href=\"#\">Services</a><a href=\"#\">FAQ</a></div><a class=\"btn\" href=\"#\">Contact</a></nav></header><header class=\"pg-hero\" style=\"background-image:url('img/plate-1.webp')\"><h1>Out on the open sea</h1></header><section class=\"pg-txt\" style=\"padding-bottom:22cqh\"><p>We make things that are used every day, so we look at the small parts for longer than anybody asks us to.</p></section>","css":":host{--font-display:\"Syne\",var(--font-body)}\n/* ProUI fx: floating navbar. Full width over the hero; past the threshold its sides close in to a centred pill\n   and the brand folds to its first letter. Only transform, inset and opacity animate. */\n.xfx-fn { position: fixed; top: 0; left: 0; right: 0; z-index: var(--z-header, 200); pointer-events: none; }\n.xfx-fn-bar { pointer-events: auto; position: relative; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px;\n  width: 100%; max-width: 100%; padding: 18px clamp(16px, 3cqw, 32px); transition: max-width .55s var(--fn-ease), padding .55s var(--fn-ease), margin .55s var(--fn-ease), transform .45s var(--fn-ease); --fn-ease: var(--ease-land, cubic-bezier(.16,1,.3,1)); }\n.xfx-fn-bar::before { content: \"\"; position: absolute; inset: 0; border-radius: 999px; background: var(--fn-bg, rgb(20 20 20 / .94)); /* no blur: a changing shape that is blurred again in every frame stutters */\n  clip-path: inset(0 50% 0 50% round 999px); opacity: 0; transition: clip-path .55s var(--fn-ease), opacity .3s; z-index: -1; }\n.xfx-fn-brand { display: inline-flex; font: 600 18px/1 var(--font-display, system-ui); letter-spacing: -.02em; color: inherit; text-decoration: none; white-space: nowrap; }\n.xfx-fn-brand .rest { display: inline-block; overflow: clip; max-width: 12ch; transition: max-width .5s var(--fn-ease), opacity .3s; }\n.xfx-fn-links { display: flex; gap: 22px; }\n.xfx-fn-links a { color: inherit; text-decoration: none; font: 500 14px/1 var(--font-body, system-ui); }\n.xfx-fn.is-docked .xfx-fn-bar { max-width: min(560px, calc(100% - 24px)); margin-top: var(--fn-offset, 14px); padding: 10px 10px 10px 18px; color: #fff; }\n.xfx-fn.is-docked .xfx-fn-bar::before { clip-path: inset(0 0 0 0 round 999px); opacity: 1; }\n.xfx-fn.is-docked .xfx-fn-brand .rest { max-width: 0; opacity: 0; }\n.xfx-fn.is-hidden .xfx-fn-bar { transform: translateY(-140%); }\n@container (max-width: 640px) { .xfx-fn-links { display: none; } }\n@media (prefers-reduced-motion: reduce) { .xfx-fn-bar, .xfx-fn-bar::before, .xfx-fn-brand .rest { transition: none; } }\n","play":"scroll","scroll":true,"tap":0,"hand":"","reload":0,"z":0,"rect":0},{run(document,window,addEventListener,removeEventListener,requestAnimationFrame,setTimeout,setInterval,scrollTo,IntersectionObserver){
+{// ProUI fx: floating navbar. Original ProUI code.
+// <header class="xfx-fn" data-xfx-fn data-threshold="120" data-hide-in="#work"><nav class="xfx-fn-bar" aria-label="Main">
+//   <a class="xfx-fn-brand" href="/">S<span class="rest">tudio Nord</span></a><div class="xfx-fn-links">…</div><a class="btn" href="/contact">Contact</a></nav></header>
+// data-hide-in: optional selector of a section where the bar hides on the way down and returns on the way up.
+(() => {
+  for (const el of document.querySelectorAll('[data-xfx-fn]')) {
+    const th = +(el.dataset.threshold || 120), zone = el.dataset.hideIn && document.querySelector(el.dataset.hideIn);
+    let last = window.scrollY, frame = 0;
+    const update = () => {
+      frame = 0; const y = window.scrollY, down = y > last; last = y;
+      el.classList.toggle('is-docked', y > th);
+      if (zone) { const r = zone.proRect(); el.classList.toggle('is-hidden', down && r.top < 80 && r.bottom > 80); }
+    };
+    addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
+    el.addEventListener('focusin', () => el.classList.remove('is-hidden'));
+    update();
+  }
+})();
+
+}
+}}));

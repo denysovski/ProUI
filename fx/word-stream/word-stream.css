@@ -1,0 +1,3 @@
+/* ProUI fx: staggered fade-in. An answer appears word by word, each word fading in. */
+.xfx-word { animation: xfx-word .38s ease-out both; animation-delay: calc(var(--i, 0) * 26ms); } @keyframes xfx-word { from { opacity: 0; filter: blur(3px); } }
+@media (prefers-reduced-motion: reduce) { .xfx-word { animation: none; } }

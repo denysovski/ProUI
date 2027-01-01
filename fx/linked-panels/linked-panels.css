@@ -1,0 +1,10 @@
+/* Calm expo-out by default (MO-13). For a rare playful moment, set --xfx-ease to a spring with a little overshoot. */
+/* ProUI fx: linked panels. Cards joined into one soft shape by concave necks; hover makes room, a hard pull snaps a neck. */
+.xfx-lp { position: relative; overflow-x: clip; display: grid; gap: var(--gap, 22px); max-width: 520px; isolation: isolate; }
+.xfx-lp-goo { position: absolute; inset: -40px; z-index: -1; filter: url(#xfx-goo); pointer-events: none; }
+.xfx-lp-goo i { position: absolute; left: 40px; right: 40px; background: var(--fill, #ecebe6); border-radius: var(--radius, 22px); transition: transform .45s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)); }
+.xfx-lp-goo b { position: absolute; left: 50%; width: var(--neck, 46%); translate: -50% 0; background: var(--fill, #ecebe6); transition: transform .45s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)), opacity .25s; }
+.xfx-lp-goo b.is-snapped { opacity: 0; }
+.xfx-lp-panel { padding: 22px 26px; border-radius: var(--radius, 22px); transition: transform .45s var(--xfx-ease, cubic-bezier(.16, 1, .3, 1)); touch-action: none; cursor: grab; }
+.xfx-lp-panel:focus-visible { outline: 2px solid var(--accent, #3b6dff); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .xfx-lp * { transition: none !important; } }

@@ -1,0 +1,15 @@
+/* ProUI fx: glass. A frosted sheet: what lies behind is blurred and a little richer, light falls in from the top left, the shadow is long and soft.
+   No border: a line around it makes it a box, not glass. Only over photos, video or rich colour (SL-04). Falls back to a solid panel. */
+.xfx-glass {
+  --g-tint: rgb(255 255 255 / .1); --g-light: rgb(255 255 255 / .26); --g-ink: #fff;
+  position: relative; isolation: isolate; overflow: hidden; color: var(--g-ink); border-radius: var(--g-r, 28px);
+  background: radial-gradient(120% 90% at 0 0, var(--g-light), transparent 62%), linear-gradient(var(--g-tint), var(--g-tint));
+  -webkit-backdrop-filter: blur(var(--g-blur, 26px)) saturate(170%) brightness(1.06); backdrop-filter: blur(var(--g-blur, 26px)) saturate(170%) brightness(1.06);
+  box-shadow: 0 30px 70px -24px rgb(0 0 0 / .55);
+}
+.xfx-glass.is-dark { --g-tint: rgb(10 10 14 / .44); --g-light: rgb(255 255 255 / .12); }
+.xfx-glass.is-light { --g-tint: rgb(255 255 255 / .56); --g-light: rgb(255 255 255 / .5); --g-ink: #111; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .xfx-glass { background: rgb(28 28 30 / .92); } .xfx-glass.is-light { background: rgb(250 250 250 / .96); } }
+@media (prefers-reduced-transparency: reduce) { .xfx-glass { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgb(28 28 30); } .xfx-glass.is-light { background: #fafafa; } }
+
+/* For a menu that opens from a pill at the bottom of the screen, use ../dock-menu/ with .xfx-glass on its panel. */

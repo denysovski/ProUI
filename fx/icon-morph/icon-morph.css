@@ -1,0 +1,6 @@
+/* ProUI fx: icon morph. The look of the icon button; the flow is in icon-morph.js. */
+[data-xfx-icon] { width: 48px; height: 48px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--icon-bg, rgb(0 0 0 / .06)); color: inherit; cursor: pointer; transition: scale var(--t-tap, 120ms) var(--ease-lead, cubic-bezier(.2, 0, 0, 1)), background-color var(--t-quick, 200ms); }
+[data-xfx-icon] svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+[data-xfx-icon]:active { scale: .94; }
+[data-xfx-icon]:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { [data-xfx-icon] { transition: none; } }

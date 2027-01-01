@@ -1,0 +1,21 @@
+/* ProUI fx: real glass. Glass that bends what is behind it, not only blurs it.
+   Two ways, the same look:
+   1. a scene: the picture behind is known (photo, video, gradient field). Works in every browser, because the glass is drawn in WebGL.
+        <section data-xfx-scene><img data-source alt=""> <div class="xfx-lens" data-lens> … </div></section>
+   2. over a living page (a bar over scrolling text): <nav class="xfx-lens" data-lens="page"> … </nav>
+        Chromium bends the page itself through an SVG filter. Safari and Firefox get the frosted version, which is the CSS below.
+   Every glass: --lens-tint, --lens-blur (px), --lens-light (where the light comes from, 0deg = above), radius from border-radius. */
+@property --lens-light { syntax: "<angle>"; inherits: true; initial-value: -38deg; }
+[data-xfx-scene] { position: relative; isolation: isolate; overflow: clip; } [data-xfx-scene] > [data-source] { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; } [data-xfx-scene] > canvas.xfx-lens-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+.xfx-lens { --lens-tint: rgb(255 255 255 / .08); --lens-blur: 7px; --lens-edge: 1; position: relative; border-radius: 26px; color: #fff; }
+/* frosted version: the start for everybody, and the end where the real one can't run */
+.xfx-lens:not(.is-real) { background: var(--lens-tint); -webkit-backdrop-filter: blur(calc(var(--lens-blur) * 1.6)) saturate(1.5) brightness(1.04); backdrop-filter: blur(calc(var(--lens-blur) * 1.6)) saturate(1.5) brightness(1.04); }
+.xfx-lens.is-page { background: var(--lens-tint); }
+/* the edge is what makes it glass: a hairline that is bright where the light hits it and opposite, and nearly gone between */
+.xfx-lens::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.2px; pointer-events: none; background: conic-gradient(from var(--lens-light), rgb(255 255 255 / .95), rgb(255 255 255 / .16) 15%, rgb(255 255 255 / .06) 32%, rgb(255 255 255 / .22) 43%, rgb(255 255 255 / .62) 50%, rgb(255 255 255 / .22) 57%, rgb(255 255 255 / .06) 68%, rgb(255 255 255 / .16) 85%, rgb(255 255 255 / .95)); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; opacity: var(--lens-edge); }
+/* thickness: light caught inside along the rim, and a shadow that is soft and low, never black */
+.xfx-lens::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; box-shadow: inset 0 1px 14px -4px rgb(255 255 255 / .34), inset 0 -10px 22px -16px rgb(255 255 255 / .3), 0 22px 44px -22px rgb(0 0 0 / .42), 0 2px 6px -2px rgb(0 0 0 / .18); }
+.xfx-lens > * { position: relative; z-index: 1; }
+.xfx-lens.is-dark { --lens-tint: rgb(14 14 18 / .34); } .xfx-lens.is-light { --lens-tint: rgb(255 255 255 / .46); --lens-edge: .9; color: #14151a; }
+@media (prefers-reduced-transparency: reduce) { .xfx-lens, .xfx-lens.is-real { background: #1d1e23 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; } .xfx-lens.is-light { background: #f6f6f7 !important; } }
+@media (prefers-contrast: more) { .xfx-lens { --lens-tint: rgb(14 14 18 / .82); } .xfx-lens.is-light { --lens-tint: rgb(255 255 255 / .92); } }

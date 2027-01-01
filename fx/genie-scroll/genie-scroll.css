@@ -1,0 +1,4 @@
+/* ProUI fx: genie scroll */
+.xfx-genie { height: 220svh; position: relative; }
+.xfx-genie-card { position: sticky; top: 0; height: 100svh; transform-origin: 50% 100%; will-change: clip-path, transform; }
+@media (prefers-reduced-motion: reduce) { .xfx-genie { height: auto; } .xfx-genie-card { position: static; height: auto; min-height: 100svh; } }

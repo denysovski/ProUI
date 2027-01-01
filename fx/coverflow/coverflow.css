@@ -1,0 +1,17 @@
+/* ProUI fx: coverflow. A native scroll-snap carousel; JS only adds the 3D tilt.
+   Works with touch, trackpad, keyboard (buttons) and without JS. */
+.xfx-coverflow { --xfx-cf-card: min(56vw, 360px); --xfx-cf-tilt: 42deg; position: relative; }
+.xfx-coverflow-track {
+  display: flex; gap: 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  padding: 72px calc(50% - var(--xfx-cf-card) / 2); perspective: 1200px; list-style: none; margin: 0;
+}
+.xfx-coverflow-track::-webkit-scrollbar { display: none; }
+.xfx-coverflow-track > li {
+  flex: 0 0 var(--xfx-cf-card); scroll-snap-align: center; transform-style: preserve-3d;
+  transform: rotateY(var(--ry, 0deg)) translateZ(var(--tz, 0px)) scale(var(--sc, 1));
+  z-index: var(--z, 1); opacity: var(--o, 1); will-change: transform; backface-visibility: hidden;
+}
+.xfx-coverflow-track img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 18px; display: block; outline: 1px solid transparent; }
+.xfx-coverflow-nav { display: flex; justify-content: center; gap: 12px; }
+.xfx-coverflow-nav button { display: grid; place-items: center; width: 52px; height: 52px; padding: 0; border: 2px solid currentColor; border-radius: 50%; background: none; color: inherit; cursor: pointer; transition: background-color .3s, color .3s; } .xfx-coverflow-nav svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; } .xfx-coverflow-nav button:hover { background: currentColor; } .xfx-coverflow-nav button:hover svg { filter: invert(1); }
+@media (prefers-reduced-motion: reduce) { .xfx-coverflow-track > li { transform: none; opacity: 1; } .xfx-coverflow-track { scroll-behavior: auto; } }

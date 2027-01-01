@@ -1,0 +1,16 @@
+/* ProUI fx: image tunnel */
+.xfx-itunnel { position: relative; height: calc(var(--xfx-itunnel-len, 4) * 100svh); background: var(--bg, #0b0b0c); }
+.xfx-itunnel-view { position: sticky; top: 0; height: 100svh; overflow: hidden; perspective: 700px; perspective-origin: 50% 50%; }
+.xfx-itunnel-world { position: absolute; inset: 0; transform-style: preserve-3d; transform: translateZ(var(--cam, 0px)); will-change: transform; }
+.xfx-itunnel-world > * { position: absolute; left: 50%; top: 50%; width: min(34vw, 340px); aspect-ratio: 4 / 3; margin: calc(min(34vw, 340px) * -.375) 0 0 calc(min(34vw, 340px) * -.5); overflow: hidden; border-radius: 6px; }
+.xfx-itunnel-world > * img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.xfx-itunnel-world > [data-wall="left"]   { transform: translateZ(var(--z)) translateX(-50vw) translateY(var(--shift)) rotateY(90deg); }
+.xfx-itunnel-world > [data-wall="right"]  { transform: translateZ(var(--z)) translateX(50vw) translateY(var(--shift)) rotateY(-90deg); }
+.xfx-itunnel-world > [data-wall="top"]    { transform: translateZ(var(--z)) translateY(-50svh) translateX(var(--shift)) rotateX(-90deg); }
+.xfx-itunnel-world > [data-wall="bottom"] { transform: translateZ(var(--z)) translateY(50svh) translateX(var(--shift)) rotateX(90deg); }
+.xfx-itunnel-world > *:focus-visible { outline: 2px solid var(--accent, #ff5a1f); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .xfx-itunnel { height: auto; } .xfx-itunnel-view { position: static; height: auto; perspective: none; }
+  .xfx-itunnel-world { position: static; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; padding: 24px; transform: none; }
+  .xfx-itunnel-world > * { position: static; width: auto; margin: 0; transform: none !important; }
+}

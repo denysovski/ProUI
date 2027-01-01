@@ -1,0 +1,38 @@
+/* ProUI easing: the Settle model. Copy this file into the project and load it before every other style.
+   One movement = a lead, a follow a beat later, and the contents landing softly. Guide: motion/easing/README.md (MO-43 to MO-46) */
+:root {
+  /* the four curves; all of them start fast and stop softly */
+  --ease-lead: cubic-bezier(.2, 0, 0, 1);        /* the shape: its first side, and anything that changes place */
+  --ease-follow: cubic-bezier(.3, .65, .05, 1);  /* the second side of the same shape, one beat later */
+  --ease-land: cubic-bezier(.19, 1, .22, 1);     /* what arrives inside it, and every entrance */
+  --ease-leave: cubic-bezier(.4, 0, .2, 1);      /* everything that goes away */
+  /* no-bounce spring for icons, switches and things let go by a finger */
+  --ease-spring: linear(0, .062, .191, .337, .475, .594, .692, .769, .829, .874, .908, .934, .952, .966, .976, .983, .988, .991, .994, .996, 1);
+
+  /* tempo: how often it is seen decides how long it takes */
+  --t-tap: 120ms;         /* pressed, hover */
+  --t-quick: 200ms;       /* menus, tooltips, tabs: many times a day */
+  --t-move: 380ms;        /* dialogs, sheets, accordions, pages in an app */
+  --t-signature: 650ms;   /* the one movement people remember, websites only */
+  --t-land: 1000ms;       /* contents after a signature; 90 % there after a third of it */
+  --t-out: 300ms;         /* closing a signature or a move */
+
+  /* rhythm */
+  --beat: 120ms;          /* how much later the second side starts: about 18 % of the movement */
+  --step: 60ms;           /* between contents, six at most */
+}
+/* in tools and dashboards nobody waits for a show */
+[data-tempo="app"] { --t-signature: 380ms; --t-land: 420ms; --t-out: 200ms; --beat: 60ms; --step: 25ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root, [data-tempo] { --t-tap: 1ms; --t-quick: 1ms; --t-move: 1ms; --t-signature: 1ms; --t-land: 1ms; --t-out: 1ms; --beat: 0ms; --step: 0ms; }
+}
+
+/* contents that land one after another: put .land on the parent and .is-open when it is there; --i is the order */
+.land > * { opacity: 0; transform: translateY(14px); transition: opacity 120ms var(--ease-leave), transform 0s 120ms; }
+.land.is-open > * {
+  opacity: 1; transform: none;
+  transition: opacity var(--t-land) var(--ease-land), transform var(--t-land) var(--ease-land);
+  transition-delay: calc(var(--beat) * 2 + min(var(--i, 0), 6) * var(--step));
+}
+.land > :nth-child(2) { --i: 1 } .land > :nth-child(3) { --i: 2 } .land > :nth-child(4) { --i: 3 } .land > :nth-child(5) { --i: 4 } .land > :nth-child(6) { --i: 5 } .land > :nth-child(n+7) { --i: 6 }

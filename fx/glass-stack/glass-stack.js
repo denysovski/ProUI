@@ -1,0 +1,8 @@
+// ProUI fx: glass stack. <ul class="xfx-gs" aria-label="Notices"><li><img …><div><b>Title</b><small>One line</small></div><button aria-label="Remove">×</button></li>…</ul>   newest first
+// Opens on hover, focus and tap. xfxStack(ul).add(html) puts a new notice on top.
+for (const ul of document.querySelectorAll('.xfx-gs')) {
+  const count = () => { [...ul.querySelectorAll(':scope > li:not(.is-gone)')].forEach((li, i) => li.style.setProperty('--i', i)); ul.style.setProperty('--n', Math.max(1, Math.min(5, ul.querySelectorAll(':scope > li:not(.is-gone)').length))); }, open = (o) => ul.classList.toggle('is-open', o); let t; count(); ul.tabIndex = 0;
+  ul.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') { clearTimeout(t); open(true); } }); ul.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') t = setTimeout(open, 220, false); }); ul.addEventListener('focusin', () => open(true)); ul.addEventListener('focusout', (e) => !ul.contains(e.relatedTarget) && !ul.matches(':hover') && open(false)); ul.addEventListener('keydown', (e) => e.key === 'Escape' && open(false));
+  ul.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return open(true); const li = b.closest('li'); li.classList.add('is-gone'); const next = li.nextElementSibling || li.previousElementSibling; count(); (next?.querySelector('button') || ul).focus({ preventScroll: true }); setTimeout(() => li.remove(), 420); });
+  ul.xfxStack = { add(html) { const li = document.createElement('li'); li.innerHTML = html; ul.prepend(li); count(); } }; window.xfxStack = (x) => x.xfxStack;
+}

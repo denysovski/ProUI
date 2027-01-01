@@ -1,0 +1,13 @@
+/* ProUI fx: image handoff. A photo card rises under the hero card, fills the frame, then lands in a slot of the next section. */
+.xfx-ih { position: relative; height: var(--len, 320svh); }
+.xfx-ih-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.xfx-ih-hero { position: absolute; inset: var(--gap, 12px); border-radius: var(--r, 24px); overflow: hidden; background: var(--surface, #ddd); }
+.xfx-ih-photo { position: absolute; inset: 0; will-change: clip-path; }
+.xfx-ih-photo img { width: 100%; height: 100%; object-fit: cover; will-change: transform; }
+.xfx-ih-next { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr minmax(0, var(--end, 46%)) 1fr; align-items: center; gap: clamp(16px, 3vw, 40px); padding: 0 clamp(16px, 4vw, 56px); pointer-events: none; }
+.xfx-ih-slot { aspect-ratio: 4 / 5; }
+.xfx-ih-copy { opacity: 0; transform: translateY(18px); transition: opacity .5s, transform .7s cubic-bezier(.2,.8,.2,1); pointer-events: auto; }
+.xfx-ih.is-landed .xfx-ih-copy { opacity: 1; transform: none; }
+.xfx-ih-copy.right { text-align: right; }
+@media (max-width: 760px) { .xfx-ih-next { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; padding-block: 72px; } .xfx-ih-copy.right { text-align: left; } }
+@media (prefers-reduced-motion: reduce) { .xfx-ih { height: auto; } .xfx-ih-stage { position: relative; height: auto; } .xfx-ih-photo { position: relative; clip-path: none !important; } .xfx-ih-copy { opacity: 1; transform: none; } }

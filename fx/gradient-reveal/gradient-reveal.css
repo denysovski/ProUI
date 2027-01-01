@@ -1,0 +1,6 @@
+/* ProUI fx: gradient reveal. A soft banded hill rises from the page and swells until its dark core fills the screen. */
+.xfx-gr { position: relative; height: 260svh; }
+.xfx-gr canvas { position: sticky; top: 0; display: block; width: 100%; height: 100svh; }
+.xfx-gr-after { position: relative; margin-top: -100svh; height: 100svh; display: grid; place-items: center; color: var(--core-ink, #f2f1ee); opacity: 0; transition: opacity .6s; pointer-events: none; }
+.xfx-gr.is-full .xfx-gr-after { opacity: 1; pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) { .xfx-gr { height: auto; } .xfx-gr canvas { display: none; } .xfx-gr-after { margin: 0; opacity: 1; background: var(--core, #0f2a1d); } }
