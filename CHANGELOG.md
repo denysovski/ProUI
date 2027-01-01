@@ -1,5 +1,9 @@
 # Changelog
 
+## 8.11.0 (2027-01-01)
+
+- **Lenis in the showcase:** the wheel moves the page softly, and so does everything that scrolls inside a demo, in its window and in the code. It runs only while something moves. Fingers, weak devices and reduced motion keep the scrolling of the browser.
+
 ## 8.10.0 (2027-01-01)
 
 - **Bubble tabs:** solid circles that never lie on top of each other; pressed into a corner for about a second they burst and the tab begins again. Slower.
