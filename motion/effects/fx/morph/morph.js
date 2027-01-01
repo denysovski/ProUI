@@ -38,10 +38,13 @@
     const list = row.parentElement, rows = [...list.children], parts = [...rows.flatMap((r) => [...r.querySelectorAll('[data-flip-id]')]), ...rows];
     flip(parts, () => { const open = !row.classList.contains('is-open'); rows.forEach((r) => r.classList.remove('is-open')); row.classList.toggle('is-open', open); row.setAttribute('aria-expanded', String(open)); });
   });
-  // Bento focus: clicking a small tile grows it into the big slot; the others re-settle.
+  // Bento focus: a small tile grows into the large place, the large one goes back into the place that became free.
   document.addEventListener('click', (e) => {
     const tile = e.target.closest('.xfx-bf > *'); if (!tile || tile.classList.contains('is-big')) return;
-    const grid = tile.parentElement, tiles = [...grid.children], big = grid.querySelector('.is-big');
-    flip(tiles, () => { big?.classList.remove('is-big'); tile.classList.add('is-big'); if (big) grid.insertBefore(tile, big); else grid.prepend(tile); });
+    const grid = tile.parentElement, big = grid.querySelector('.is-big'), two = big ? [tile, big] : [tile], from = two.map((e) => e.getBoundingClientRect()), k = grid.getBoundingClientRect().width / grid.offsetWidth || 1;
+    two.forEach((e) => e.getAnimations().filter((a) => a.id === 'bento').forEach((a) => a.cancel())); // a new press starts from where the tiles are right now
+    if (big) { const mark = document.createComment(''); big.before(mark); tile.before(big); mark.replaceWith(tile); big.classList.remove('is-big'); } tile.classList.add('is-big'); if (reduce) return;
+    two.forEach((e, i) => { const a = from[i], b = e.getBoundingClientRect(); e.style.zIndex = i ? 1 : 2; // real width and height, so neither the words nor the corners are ever stretched
+      e.animate([{ width: `${a.width / k}px`, height: `${a.height / k}px`, transform: `translate(${(a.left - b.left) / k}px, ${(a.top - b.top) / k}px)` }, { width: `${b.width / k}px`, height: `${b.height / k}px`, transform: 'none' }], { duration: 950, delay: i * 50, fill: 'backwards', easing: 'cubic-bezier(.5, 0, .1, 1)', id: 'bento' }).finished.then(() => { e.style.zIndex = ''; }, () => {}); });
   });
 })();

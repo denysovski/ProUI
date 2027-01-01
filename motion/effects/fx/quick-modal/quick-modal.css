@@ -4,5 +4,5 @@ dialog[data-xfx-modal]::backdrop { background: rgba(10,10,12,.6); opacity: 0; tr
 dialog[data-xfx-modal][open] { opacity: 1; transform: none; transition: opacity .28s var(--ease-land, ease-out), transform .52s var(--ease-lead, cubic-bezier(.2,0,0,1)); } dialog[data-xfx-modal][open]::backdrop { opacity: 1; transition-duration: .4s; }
 @starting-style { dialog[data-xfx-modal][open] { opacity: 0; transform: translateY(26px) scale(.9); } dialog[data-xfx-modal][open]::backdrop { opacity: 0; } }
 dialog[data-xfx-modal][open] > * { animation: xfx-modal-in .6s var(--ease-land, cubic-bezier(.19,1,.22,1)) .12s backwards; } dialog[data-xfx-modal][open] > * + * { animation-delay: .17s; } dialog[data-xfx-modal][open] > * + * + * { animation-delay: .22s; } @keyframes xfx-modal-in { from { opacity: 0; transform: translateY(12px); } }
-html:has(dialog[data-xfx-modal][open]) { overflow: hidden; scrollbar-gutter: stable; }
+html:has(dialog[data-xfx-modal][open]) { overflow: hidden; } html[data-bar]:has(dialog[data-xfx-modal][open]) { scrollbar-gutter: stable; } /* the place of the scrollbar is kept only where there was one, so nothing ever moves sideways */
 @media (prefers-reduced-motion: reduce) { dialog[data-xfx-modal], dialog[data-xfx-modal][open] { transform: none; } dialog[data-xfx-modal][open] > * { animation: none; } }

@@ -14,6 +14,7 @@ window.xfxLoad = async (region, load, render, key = region.id) => {
   try {
     const data = await load();
     if (key) try { localStorage.setItem('xfx:' + key, JSON.stringify(data)); } catch {}
-    render(region, data);
+    const waited = region.classList.contains('xfx-sk'); region.classList.remove('xfx-sk'); render(region, data);
+    if (waited) { region.classList.add('xfx-came'); setTimeout(() => region.classList.remove('xfx-came'), 1500); } // the contents hop in, row by row
   } finally { clearTimeout(t); region.classList.remove('xfx-sk'); region.removeAttribute('aria-busy'); }
 };

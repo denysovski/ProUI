@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.10.0 (2027-01-01)
+
+- **Bubble tabs:** solid circles that never lie on top of each other; pressed into a corner for about a second they burst and the tab begins again. Slower.
+- **Filling accordion** (was pouring): no stream any more, the water comes in from the right and goes on moving quietly, a little more under the pointer.
+- **Loaders:** eight orders of dots instead of four and six new soft shapes. The petal loader starts softly.
+- **Smoother:** hover index keeps the old picture until the new one covers it, morph moves real sizes so nothing is stretched, reorder comes down slowly and its colour fades after it, blur slide follows with its height and cuts nothing, skeleton leaves and fills row by row, dialogs close faster.
+- **Fixed:** the quick window kept a place for a scrollbar that was not there and moved the page to the left.
+- **Showcase:** five quiet seconds after somebody pressed something, the demo goes back to its first state and plays by itself again. The dark layer no longer stays after a dialog is closed. No text cursor in demos. The section with whole pages is gone.
+
 ## 8.9.0 (2027-01-01)
 
 - **Redrawn effects:** compare (one white line, only the line can be dragged), rib swap (every rib carries the old and the new picture, no empty moment), word split (one picture, a clean end), zoom text (flies through the hole of a letter, drawn as SVG and sharp at any size), count up and progress ring (digits roll on drums with a blur of their own speed and never move sideways).

@@ -162,7 +162,7 @@ The ten interactions that make a product feel finished and that an agent leaves 
 - [snap-slider](snap-slider/): the knob is drawn to every stop and glides into it; a real range input underneath.
 - [word-stream](word-stream/): answers fade in word by word, also while they are still arriving.
 - [travel-tip](travel-tip/): one tooltip for a group that slides to the button you are on.
-- [dot-loader](dot-loader/): sixteen dots, four orders of light: sweep, spiral, ripple, rain.
+- [dot-loader](dot-loader/): sixteen dots with eight orders of light (sweep, spiral, ripple, rain, wave, clock, close, snake) and six soft shapes (ring, bars, bounce, orbit, echo, tile).
 - [gap-reorder](gap-reorder/): a dragged row lifts and the others make room, to the first and the last place, with arrow keys too.
 - [gravity-dissolve](gravity-dissolve/): a deleted photo breaks into grains that fall faster and faster; offer Undo after it.
 

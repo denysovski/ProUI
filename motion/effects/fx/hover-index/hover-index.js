@@ -10,8 +10,10 @@
     const show = (i, dir) => {
       if (i === shown || !rows[i]) return; shown = i;
       const im = Object.assign(new Image(), { src: rows[i].dataset.img, alt: '' }); card.append(im);
-      im.animate([{ clipPath: dir > 0 ? 'inset(0 0 100% 0)' : 'inset(100% 0 0 0)' }, { clipPath: 'inset(0)' }], { duration: 520, easing: 'cubic-bezier(.7,0,.2,1)' })
-        .finished.then(() => { while (card.children.length > 1) card.firstChild.remove(); });
+      if (card.children.length === 1) return;
+      // the new picture always covers the old one, which gives way a little and stays until it is hidden completely
+      const under = im.previousElementSibling; im.animate([{ clipPath: dir > 0 ? 'inset(100% 0 0 0)' : 'inset(0 0 100% 0)' }, { clipPath: 'inset(0)' }], { duration: 760, easing: 'cubic-bezier(.3, 0, .1, 1)' }).finished.then(() => { while (im.previousElementSibling) im.previousElementSibling.remove(); }, () => {});
+      under.animate([{ transform: 'none' }, { transform: `translateY(${dir * -9}%) scale(1.04)` }], { duration: 760, easing: 'cubic-bezier(.3, 0, .1, 1)', fill: 'forwards' }); im.animate([{ transform: `translateY(${dir * 9}%) scale(1.04)` }, { transform: 'none' }], { duration: 760, easing: 'cubic-bezier(.3, 0, .1, 1)' });
     };
     const tick = () => {
       lens += (target - lens) * follow;

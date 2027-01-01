@@ -2,7 +2,7 @@
 
 # Live showcase
 
-Every effect of ProUI running on one page: hybrids, navigation, text, buttons, scroll, galleries, glass, forms, components, loading, movement and whole pages. It is built from the same files the guides use, so it never shows an older version.
+Every effect of ProUI running on one page: hybrids, navigation, text, buttons, scroll, galleries, glass, forms, components, loading and movement. It is built from the same files the guides use, so it never shows an older version.
 
 ## Add a demo
 
@@ -44,7 +44,7 @@ It appears first in its group. To move it, write its name into `showcase/order.t
 - **Two requests and the typefaces.** The build puts all styles into the page and all scripts into `app.js`. Prompts and code are loaded when a window opens. One number (`{{v}}`) stands on everything; a page held from an older version fetches itself again.
 - **Weak devices get less.** When a third of the frames come late while scrolling, `.lite` switches off the movement around the demos and lets one live at a time. With data saving on, nothing is loaded ahead.
 - **How a demo becomes a piece of the page:** the build writes `m/<name>.js` with its HTML, CSS and script. They run in a shadow root. `vh` and `vw` become the size of the tile, `document` and `window` are the tile, and `backdrop-filter` is left out.
-- **Only simple things play here.** A demo with `off:` at the top (gradients, shaders, page transitions, goo) stays in the repository but not on the page. Whole pages are still pictures in `showcase/pages/` and open in their window.
+- **Only simple things play here.** A demo with `off:` at the top (gradients, shaders, page transitions, goo) stays in the repository but not on the page.
 - **Every tile can be tried.** A press or a drag belongs to the demo and it stops moving by itself for a moment. The play button starts it again.
 - **A demo that lives from scrolling keeps the wheel**, also at its end. On a phone the button `Scroll it yourself` does the same. App bars stand twice: one plays, one is yours.
 - **Only the line under a tile opens its window**, with the prompt and the code.

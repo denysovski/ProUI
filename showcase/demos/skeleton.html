@@ -1,10 +1,9 @@
 <!--
 title: Skeleton
 group: Loading
-say: Grey blocks in the real layout, and only if it takes long enough to matter.
 fx: skeleton
 w: 420
-reload: 4200
 good: Orders, feeds, tables.
+say: Grey blocks in the real layout give way to the contents, row by row.
 -->
-<div class="mid"><div class="orders" id="orders" style="width:330px"></div></div><script data-after>{const R=orders,t=()=>Array.from({length:3},()=>`<div class="order"><div class="thumb"></div><div><p>Order name placeholder</p><p class="muted">Delivery date</p></div><p>€00</p></div>`).join("");R.innerHTML=t();const show=(e,d)=>e.innerHTML=d.map(o=>`<div class="order"><div class="thumb" style="background:url(${o[3]}) center/cover"></div><div><p>${o[0]}</p><p class="muted">${o[1]}</p></div><p>€${o[2]}</p></div>`).join(""),slow=()=>new Promise(r=>setTimeout(()=>r([["Grey coat","Arrives Thursday",240,"@plate-1"],["Chrome box","Arrives Friday",90,"@plate-2"],["Ice jar","Shipped",45,"@plate-3"]]),1500));xfxLoad(R,slow,show,null)}</script>
+<div class="mid"><div class="orders" id="orders" style="width:330px"></div></div><script data-after>{const R=orders,row=(o)=>`<div class="order"><div class="thumb xfx-sk-media"${o[3]?` style="background:url(${o[3]}) center/cover"`:""}></div><div><p>${o[0]}</p><p class="muted">${o[1]}</p></div><p>€${o[2]}</p></div>`,data=[["Grey coat","Arrives Thursday",240,"@plate-1"],["Chrome box","Arrives Friday",90,"@plate-2"],["Ice jar","Shipped",45,"@plate-3"]],empty=()=>{R.innerHTML=Array.from({length:3},()=>row(["Order name","Delivery date","00"])).join("");R.classList.add("xfx-sk")},load=()=>{empty();return xfxLoad(R,()=>new Promise(r=>setTimeout(()=>r(data),1900)),(e,d)=>e.innerHTML=d.map(row).join(""),null)};load();window.demo=async w=>{for(;;){await w(5600);R.classList.add("xfx-gone");await w(620);R.classList.remove("xfx-gone");load()}}}</script>

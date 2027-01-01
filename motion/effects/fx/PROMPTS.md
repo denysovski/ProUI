@@ -81,7 +81,7 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`snap-slider`](snap-slider/): Let people choose <rooms, guests or a size> with a slider whose knob is drawn to every stop and glides into it when it is let go. Labels stand under the stops. A real range input is underneath.
 - [`word-stream`](word-stream/): Show <the assistant's answer> word by word as it arrives, each fading in. Screen readers get the finished text once.
 - [`travel-tip`](travel-tip/): Give <the toolbar> one shared tooltip that slides to the button you are on. 350 ms before the first, none after that.
-- [`dot-loader`](dot-loader/): For <a wait of unknown length>, show sixteen dots lighting up as <sweep, spiral, ripple or rain>. A known length gets a progress bar.
+- [`dot-loader`](dot-loader/): For <a wait of unknown length>, show sixteen dots lighting up as <sweep, spiral, ripple, rain, wave, clock, close or snake>, or one of the soft shapes <ring, bars, bounce, orbit, echo, tile>. A known length gets a progress bar.
 - [`gap-reorder`](gap-reorder/): Let people reorder <the list> by dragging: the row lifts, the others make room, and the first and last place are reachable. Arrow keys on the handle do the same, and the new order is saved.
 - [`gravity-dissolve`](gravity-dissolve/): When <a photo> is deleted, let it break into grains that fall faster and faster, under a second, then offer Undo.
 

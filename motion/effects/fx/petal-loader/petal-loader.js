@@ -17,8 +17,8 @@ export function petalLoader(root, { timeout = 12000 } = {}) {
     petal.style.left = `${((x - 8) / 84) * 100}%`;
     petal.style.top = `${((y - 12) / 76) * 100}%`;
     petal.style.setProperty("--i", i);
-    petal.style.setProperty("--dx", `${((px - x) / len) * 104}%`);
-    petal.style.setProperty("--dy", `${((py - y) / len) * 104}%`);
+    petal.style.setProperty("--dx", `${((px - x) / len) * 112}%`);
+    petal.style.setProperty("--dy", `${((py - y) / len) * 112}%`);
     const fill = document.createElement("span");
     fill.className = "petal-fill";
     petal.append(fill);

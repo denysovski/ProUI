@@ -51,7 +51,9 @@
   overflow: hidden;
   isolation: isolate;
   background: var(--petal-empty);
+  animation: petal-in 900ms var(--ease-land, cubic-bezier(0.22, 1, 0.36, 1)) calc(var(--i) * 60ms) backwards;
 }
+@keyframes petal-in { from { opacity: 0; scale: 0.6; } }
 .petal-fill {
   position: absolute;
   inset: 0;
@@ -59,7 +61,8 @@
   background: var(--petal-accent);
   transform: translate(var(--dx), var(--dy));
   animation: petal-flow 2.8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-  animation-delay: calc(var(--i) * 170ms);
+  animation-delay: calc(500ms + var(--i) * 170ms);
+  will-change: transform;
 }
 @keyframes petal-flow {
   0% { transform: translate(var(--dx), var(--dy)); }
@@ -70,6 +73,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .petal { animation: none; }
   .petal-fill {
     animation: none;
     transform: none;

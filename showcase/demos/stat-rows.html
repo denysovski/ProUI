@@ -1,11 +1,13 @@
 <!--
 title: Number rows
 group: Components
-say: A short line on the left, one big number on the right.
 use: look/references/components.css
 w: 480
 font: Michroma
 good: Three or four facts you can prove.
 prompt: Use .q-stats from look/references/components.css for <three or four real numbers> of <brand>. One short line left, the number right, a source for each.
+reload: 6400
+fx: count-up
+say: Three facts that prove a promise. The rows come one after another and every number rolls up to its place.
 -->
-<style>:root{--canvas:transparent;--panel:#ffffff12;--panel-2:#ffffff0d;--ink:#f3f3f5;--ink-2:#a9abb3;--line:#ffffff1c;--font:var(--font-body),system-ui,sans-serif;color-scheme:dark}body{background:none}.q-meta,.q-stats p,.q-btn{font-size:14px}.q-stats b small{font-size:13px}</style><div class="full" style="align-content:center"><ul class="q-stats"><li><p>Rules with a fixed number, from colour to security</p><b>694</b></li><li><p>Effects in plain code, without a library</p><b>85</b></li><li><p>Answers one button can give</p><b>36</b></li></ul></div><script>window.demo=async w=>{const L=[...document.querySelectorAll(".q-stats li")];for(;;){L.forEach((l,i)=>l.animate([{opacity:0,transform:"translateY(18px)"},{opacity:1,transform:"none"}],{duration:1000,delay:i*90,easing:"cubic-bezier(.19,1,.22,1)",fill:"both"}));await w(4200)}}</script>
+<style>:root{--canvas:transparent;--panel:#ffffff12;--panel-2:#ffffff0d;--ink:#f3f3f5;--ink-2:#a9abb3;--line:#ffffff1c;--font:var(--font-body),system-ui,sans-serif;color-scheme:dark}body{background:none}.q-meta,.q-stats p,.q-btn{font-size:14px}.q-stats b small{font-size:13px}.q-stats{gap:10px}.q-stats li{animation:nr 1.1s cubic-bezier(.19,1,.22,1) calc(var(--i)*340ms + 200ms) backwards}@keyframes nr{from{opacity:0;transform:translateY(26px)}}@media (prefers-reduced-motion:reduce){.q-stats li{animation:none}}</style><div class="full" style="align-content:center"><ul class="q-stats"><li style="--i:0"><p>Rules with a fixed number, from colour to security</p><b><span data-xfx-count="694" data-duration="1700" data-delay="350">694</span></b></li><li style="--i:1"><p>Effects in plain code, without a library</p><b><span data-xfx-count="85" data-duration="1700" data-delay="690">85</span></b></li><li style="--i:2"><p>Answers one button can give</p><b><span data-xfx-count="36" data-duration="1700" data-delay="1030">36</span></b></li></ul></div>
