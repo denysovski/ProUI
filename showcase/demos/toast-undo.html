@@ -1,0 +1,10 @@
+<!--
+title: Toast with undo
+group: Components
+say: Done at once, and one press brings it back.
+use: code/recipes/app-kit/app-kit.css code/recipes/app-kit/app-kit.js
+w: 420
+good: Archive, remove, move. No question before.
+prompt: Use kit.toast from code/recipes/app-kit/app-kit.js after <archive or remove> in <app>, with Undo instead of a question before.
+-->
+<style>:root{--seed:#1f63f0;--base:oklch(.5 .03 262);--font:Hanken,system-ui,sans-serif;--r-control:12px;--r-panel:16px}body{background:none;font-size:16px}.b{height:46px;padding:0 20px;font-size:16px}.menu :is(button,label){min-height:42px;border-radius:10px}.menu input[type=search]{height:42px}.menu .hov{background:var(--hover)}.toast{font-size:16px}</style><div class="mid"><button class="b solid" id="ar" type="button">Archive the message</button></div><script data-after>ar.onclick=()=>kit.toast("Message archived",{action:"Undo",ms:2600});window.demo=async w=>{for(;;){await w(1000);ar.click();await w(3300)}}</script>

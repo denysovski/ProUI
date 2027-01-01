@@ -1,0 +1,10 @@
+<!--
+title: A question before deleting
+group: Components
+say: The button says what happens. The safe one has the focus.
+use: code/recipes/app-kit/app-kit.css code/recipes/app-kit/app-kit.js
+w: 460
+good: Only what cannot be undone.
+prompt: Use kit.confirm from code/recipes/app-kit/app-kit.js before <deleting> in <app>: both answers say what they do, the focus starts on the safe one.
+-->
+<style>:root{--seed:#1f63f0;--base:oklch(.5 .03 262);--font:Hanken,system-ui,sans-serif;--r-control:12px;--r-panel:16px}body{background:none;font-size:16px}.b{height:46px;padding:0 20px;font-size:16px}.menu :is(button,label){min-height:42px;border-radius:10px}.menu input[type=search]{height:42px}.menu .hov{background:var(--hover)}.toast{font-size:16px}</style><style>.dlg{border-radius:24px}.dlg h2{font-size:22px}</style><div class="mid"><button class="b" id="dl" type="button">Delete the project</button></div><script data-after>dl.onclick=()=>kit.confirm({title:"Delete this project?",text:"Its 24 files go with it. This cannot be undone.",verb:"Delete project",keep:"Keep it"});window.demo=async w=>{for(;;){await w(1000);dl.click();await w(2600);document.querySelector("dialog button")?.click();await w(900)}}</script>

@@ -1,3 +1,9 @@
+ribbed-light
+glass-tabs
+live-pill
+rib-swap
+glass-stack
+glass-compare
 settle-menu
 floating-navbar
 dock-menu
@@ -143,3 +149,11 @@ page-event
 page-health
 page-dashboard
 page-settings
+feature-cards
+select-menu
+stat-rows
+toast-undo
+service-cards
+ask-first
+ui-sounds
+palettes

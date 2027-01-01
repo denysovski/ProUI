@@ -1,0 +1,11 @@
+<!--
+title: Ribbed light
+group: Hybrids
+say: Light behind upright ribs. It rises once and then costs nothing.
+fx: ribbed-light
+size: wide
+w: 900
+good: The background of a whole page, or one strong card.
+prompt: Use ribbed-light from motion/effects/fx/ribbed-light/ as the background of <page>: shape <arc, wave, crown, horizon, rise or rings>, five colours from the darkest to the lightest of <brand>, data-rise on the first screen, data-dim .5 where text stands on it. Never redraw it while scrolling.
+-->
+<div class="fill"><canvas class="xfx-light" data-xfx-light="arc" data-rise aria-hidden="true"></canvas></div><script>window.demo=async w=>{const c=document.querySelector("canvas");let i=0;for(;;){await w(2600);c.animate([{opacity:1},{opacity:0}],{duration:300,fill:"forwards"});await w(320);xfxLight(c,{shape:["wave","crown","rise","arc"][i++%4]});c.animate([{opacity:0,transform:"translateY(8%)"},{opacity:1,transform:"none"}],{duration:900,easing:"cubic-bezier(.19,1,.22,1)",fill:"forwards"})}}</script>

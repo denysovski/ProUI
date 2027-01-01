@@ -1,5 +1,14 @@
 # Changelog
 
+## 8.5.0 (2027-01-01)
+
+Hybrids, and a showcase that keeps up.
+
+- **Six hybrid effects:** `ribbed-light` (the light of the LUNIS handbook as a background), `glass-tabs`, `glass-stack`, `live-pill`, `rib-swap` and `glass-compare`. 85 effects in all, each with a prompt.
+- **New showcase:** a first screen with the ribbed light, a glass bar that goes away on the way down and returns on the way up, smooth scrolling with Lenis, photos from Unsplash with their authors in the footer, and two new groups, Hybrids and Components.
+- **Much lighter:** buttons without a frame each, three demos loading at a time, wireframes, and nothing that plays off the screen.
+- **Fixed in the effects:** `dock-menu` stuttered (a blurred panel over a moving page, and focus jumping in the middle), the shrinking app bar closed off centre, the old name in `hover-members` was drawn over the whole section, `floating-navbar` blurred a changing shape in every frame, `gradient-reveal` drew six times more points than anybody sees, and a like button now says its number to screen readers.
+
 ## 8.4.0 (2027-01-01)
 
 Settings, so that nobody has to write to support.

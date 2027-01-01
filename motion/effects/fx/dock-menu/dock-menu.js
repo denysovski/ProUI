@@ -19,16 +19,17 @@
     links.forEach((a, i) => a.style.setProperty('--i', i));
     panel.inert = true;
     const page = document.querySelector('[data-xfx-recede]');
-    const set = (open) => {
+    panel.tabIndex = -1; panel.style.outline = '0';
+    const set = (open, byKey) => {
       if (open && page) page.style.transformOrigin = `50% ${scrollY - page.offsetTop + innerHeight / 2}px`;
       dock.classList.toggle('is-open', open);
       document.documentElement.classList.toggle('xfx-dock-open', open);
       bar.setAttribute('aria-expanded', String(open));
       bar.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
       panel.inert = !open;
-      if (open) setTimeout(() => links[0]?.focus({ preventScroll: true }), 220);
+      if (open) (byKey ? links[0] : panel).focus({ preventScroll: true }); // at once, never in the middle of the movement; the ring only for the keyboard
     };
-    bar.addEventListener('click', () => set(!dock.classList.contains('is-open')));
+    bar.addEventListener('click', (e) => set(!dock.classList.contains('is-open'), e.isTrusted && e.detail === 0));
     veil.addEventListener('click', () => set(false));
     links.forEach((a) => a.addEventListener('click', () => set(false)));
     document.addEventListener('keydown', (e) => {

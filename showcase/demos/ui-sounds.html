@@ -1,0 +1,11 @@
+<!--
+title: Interface sounds
+group: Components
+say: Nine small sounds made in the browser. Off until you turn them on.
+use: motion/sounds/ui-sounds.js
+w: 480
+hand: .sg button:nth-child(1), .sg button:nth-child(5), .sg button:nth-child(7), .sg button:nth-child(9), out
+good: Games, tools and toys. Never a shop.
+prompt: Use motion/sounds/ui-sounds.js in <app> for <two or three moments>. Off by default, a visible switch, the choice is remembered.
+-->
+<style>.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:min(420px,90vw)}.sg button{min-height:64px;border:0;border-radius:18px;background:#ffffff12;box-shadow:inset 0 0 0 1px #ffffff14,inset 0 1px 0 #ffffff24;color:var(--text);font:inherit;cursor:pointer;transition:background var(--t-quick)}.sg button:is(:hover,.hov){background:#1667ff}.sg+button{justify-self:center}</style><div class="mid"><div class="sg"><button type="button" data-xsound="tick" data-s="tick">Tick</button><button type="button" data-xsound="tap" data-s="tap">Tap</button><button type="button" data-xsound="soft" data-s="soft">Soft</button><button type="button" data-xsound="toggle-on" data-s="toggle-on">On</button><button type="button" data-xsound="toggle-off" data-s="toggle-off">Off</button><button type="button" data-xsound="whoosh" data-s="whoosh">Whoosh</button><button type="button" data-xsound="pop" data-s="pop">Pop</button><button type="button" data-xsound="success" data-s="success">Success</button><button type="button" data-xsound="error" data-s="error">Error</button></div><button type="button" class="btn" data-xsound-toggle aria-pressed="false">Sound off</button></div><script data-after>document.querySelectorAll("[data-s]").forEach(b=>{b.removeAttribute("data-xsound");b.onclick=()=>window.xsound?.play(b.dataset.s)})</script>

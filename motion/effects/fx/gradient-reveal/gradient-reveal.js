@@ -11,7 +11,7 @@
     const from = hex(root.dataset.from || '#f2f1ea'), mid = hex(root.dataset.mid || '#9fd48a'), core = hex(root.dataset.core || '#0f2a1d');
     const bands = +(root.dataset.bands || 9), leanOn = root.dataset.lean !== '0';
     let w, h, lean = 0, leanT = 0, frame = 0, visible = false;
-    const size = () => { const d = Math.min(devicePixelRatio, 1.5); w = cv.clientWidth; h = cv.clientHeight; cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0); };
+    const size = () => { const d = .4; /* it is blurred, so fewer points look the same and cost a sixth */ w = cv.clientWidth; h = cv.clientHeight; cv.width = w * d; cv.height = h * d; cx.setTransform(d, 0, 0, d, 0, 0); };
     const hill = (cxp, base, height, width, flat) => {      // a smooth hill: a cosine bump with flattened shoulders
       cx.beginPath(); cx.moveTo(0, h + 2);
       for (let x = 0; x <= w; x += 8) { const u = (x - cxp) / width; const y = Math.abs(u) >= 1 ? 0 : Math.pow((Math.cos(u * Math.PI) + 1) / 2, 1 - flat * .8); cx.lineTo(x, base - y * height); }
@@ -23,7 +23,7 @@
       const p = Math.min(1, t / .8), grow = p * p * (3 - 2 * p);
       cx.clearRect(0, 0, w, h);
       const peakX = w / 2 + lean * w * .08 * (1 - grow), height = h * (.25 + grow * 2.2), width = w * (.45 + grow * 1.4);
-      cx.filter = `blur(${4 + grow * 30}px)`;
+      cx.filter = `blur(${(4 + grow * 30) * .4}px)`;
       for (let b = 0; b < bands; b++) {
         const k = b / (bands - 1), col = k < .5 ? mix(from, mid, k * 2) : mix(mid, core, (k - .5) * 2);
         cx.fillStyle = `rgb(${col})`; const s = 1 - k * .82;

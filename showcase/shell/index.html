@@ -5,23 +5,30 @@
 <title>ProUI, live: animations, effects, text and navigation you can try</title>
 <meta name="description" content="Every effect in ProUI, running in your browser. Try navigation bars, moving text, buttons, scroll effects, glass and gradients, and copy the prompt that builds each one.">
 <link rel="canonical" href="{{site}}"><meta property="og:title" content="ProUI, live"><meta property="og:description" content="Navigation, text, buttons, scroll, glass and light. Try each one and copy its prompt."><meta property="og:image" content="{{site}}share.jpg"><meta property="og:url" content="{{site}}"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0d"><link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="ease.css"><link rel="stylesheet" href="fx/settle-menu/settle-menu.css"><link rel="stylesheet" href="site.css?{{v}}">
+<meta name="theme-color" content="#07080c"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hanken.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/roboto-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="ease.css"><link rel="stylesheet" href="site.css?{{v}}"><link rel="stylesheet" href="fx/button-reactions/button-reactions.css"><link rel="stylesheet" href="fx/ribbed-light/ribbed-light.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to the demos</a>
-<aside class="side"><a class="brand" href="#main">ProUI</a>
-  <label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM20 20l-5-5"/></svg><input type="search" id="q" placeholder="Find one" aria-label="Find a demo" autocomplete="off"></label>
-  <nav aria-label="Groups"><i class="mark" aria-hidden="true"></i><ul>{{nav}}</ul></nav>
-  <a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></aside>
+<a class="skip" href="#hybrids">Skip to the demos</a>
+<header class="top"><div class="top-in"><a class="brand" href="#main">ProUI</a>
+  <button class="top-menu" type="button" aria-controls="menu" aria-expanded="false"><span>Browse</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button>
+  <nav class="top-links" aria-label="Main"><a href="#hybrids">Hybrids</a><a href="#components">Components</a><a href="#text">Text</a><a href="#buttons">Buttons</a><a href="#scroll">Scroll</a><a href="#whole-pages">Pages</a></nav>
+  <label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM20 20l-5-5"/></svg><input type="search" id="q" placeholder="Search" aria-label="Find a demo" autocomplete="off"><kbd aria-hidden="true">Ctrl K</kbd></label>
+  <a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></div>
+  <div class="menu" id="menu" inert><div class="menu-clip"><nav aria-label="All groups"><ul>{{nav}}</ul><a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></nav></div></div>
+</header>
+<canvas class="xfx-light is-page" data-xfx-light="arc" data-down=".12" data-rise aria-hidden="true"></canvas>
 <main id="main" tabindex="-1">
-  <header class="intro"><h1>Every effect in ProUI, running</h1><p>Try them right here. Open one to see it large, with the prompt that builds it on your site.</p></header>
+  <section class="hero" aria-labelledby="h1">
+    <div class="hero-in"><h1 id="h1"><span><i>Motion and interface</i></span> <span><i>for AI agents</i></span></h1><p>{{count}} live pieces from ProUI. Try one here, then give its prompt to your agent and it builds the same on your site.</p><div class="acts"><a class="get" href="#hybrids">See them move</a><a class="quiet" href="https://agensi.io/skills/proui">Get ProUI</a></div></div></section>
   <p class="none" id="none" role="status" hidden></p>
 {{sections}}
-  <footer><p>ProUI is a playbook for coding agents. The code of everything you see here comes with it.</p><p><a href="https://agensi.io/skills/proui">Get ProUI on Agensi</a><span>Made by Daniel Svoboda</span></p></footer>
 </main>
-<nav class="xfx-settle" aria-label="Groups, on phones"><div class="xfx-settle-box"><div class="xfx-settle-in" id="menu"><ul class="xfx-settle-main">{{nav}}</ul></div><div class="xfx-settle-bar"><a class="xfx-settle-brand" href="#main">ProUI</a><button type="button" aria-controls="menu" aria-expanded="false" data-open="Browse" data-close="Close">Browse</button></div></div></nav>
+<footer class="foot"><div class="end come"><canvas class="xfx-light" data-xfx-light="arc" data-down=".2" aria-hidden="true"></canvas><h2>Give your agent the whole playbook</h2><p>The code of everything on this page comes with ProUI, together with the rules for when to use it.</p><a class="get" href="https://agensi.io/skills/proui">Get ProUI</a></div>
+  <div class="cols"><div><a class="brand" href="#main">ProUI</a><p>A playbook for coding agents.<br>Made by Daniel Svoboda.</p></div><nav aria-label="Groups"><ul>{{nav}}</ul></nav></div>
+  <p class="credits">Photos from <a href="https://unsplash.com/license">Unsplash</a> by {{credits}}. Some were cropped. Thank you.</p></footer>
 <dialog id="view" aria-labelledby="v-title"><div class="view">
   <div class="v-stage"><div class="v-frame"></div></div>
   <div class="v-side land"><h2 id="v-title"></h2><p id="v-say"></p>
@@ -31,6 +38,6 @@
   <div class="v-bar"><div class="seg" role="group" aria-label="Width"><button type="button" data-width="full" aria-pressed="true">Wide</button><button type="button" data-width="phone" aria-pressed="false">Phone</button></div><button type="button" id="v-again">Again</button><a id="v-alone" target="_blank" rel="noopener">On its own</a><span class="gap"></span><button type="button" id="v-prev" class="ico" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button><button type="button" id="v-next" class="ico" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M10 6l6 6-6 6"/></svg></button><button type="button" id="v-close" class="ico" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
 </div></dialog>
 <script type="application/json" id="data">{{data}}</script>
-<script src="fx/settle-menu/settle-menu.js"></script><script src="fx/icon-morph/icon-morph.js"></script><script src="site.js?{{v}}"></script>
+<script defer src="vendor/lenis.min.js"></script><script defer src="fx/icon-morph/icon-morph.js"></script><script defer src="fx/button-reactions/button-reactions.js"></script><script defer src="hand.js?{{v}}"></script><script defer src="site.js?{{v}}"></script><script defer src="fx/ribbed-light/ribbed-light.js"></script>
 </body>
 </html>

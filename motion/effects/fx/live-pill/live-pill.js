@@ -1,0 +1,7 @@
+// ProUI fx: live pill. <div class="xfx-lv"><button data-s="idle">Upload</button><div data-s="work">Sending <span class="xfx-lv-line"></span><output>0 %</output></div><div data-s="done"><svg class="ok" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Sent</div></div>
+// const pill = xfxPill(el);  pill.show('work');  pill.progress(.4);  pill.show('done')      Show only progress that is real. Every state is read out.
+window.xfxPill = (el) => { if (el.xfxPill) return el.xfxPill; const parts = [...el.querySelectorAll(':scope > [data-s]')], say = el.appendChild(document.createElement('span')); say.setAttribute('role', 'status'); say.style.cssText = 'position:absolute;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%);visibility:visible'; let now;
+  const size = () => { if (!now) return; el.style.setProperty('--lw', `${Math.ceil(now.offsetWidth)}px`); el.style.setProperty('--lh', `${Math.ceil(now.offsetHeight)}px`); };
+  const show = (s) => { now = parts.find((p) => p.dataset.s === s); parts.forEach((p) => { p.classList.toggle('is-on', p === now); p.inert = p !== now; }); size(); say.textContent = s === parts[0].dataset.s ? '' : (now.dataset.say || now.textContent).trim(); };
+  document.fonts?.ready.then(size); show(parts[0].dataset.s); return (el.xfxPill = { show, progress(p) { el.style.setProperty('--p', p); const o = el.querySelector('output'); if (o) o.textContent = `${Math.round(p * 100)} %`; } }); };
+document.querySelectorAll('.xfx-lv').forEach(window.xfxPill);

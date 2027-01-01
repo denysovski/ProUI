@@ -1,6 +1,6 @@
 ---
 name: proui
-description: ProUI, the playbook for beautiful websites. Use it for almost any frontend or visual web task - building, redesigning, styling, fixing, critiquing or auditing a website, landing page, portfolio, e-shop, web app, dashboard, single page or component in HTML, CSS, JS, React, Next.js, Astro, Svelte, Vue or Tailwind; choosing fonts, colours, gradients, buttons, layout, copy or images; adding animations, effects, 3D, scroll or page transitions; SEO, accessibility, speed or security of a site. Also when the user names ProUI, a ProUI command (critique, audit, polish, ship), a rule ID or a style keyword such as MODERN SWISS, or says no slop or make it not look vibecoded. Holds site blueprints, colour and type methods, effect kits, 79 plain effects and app navigations, 63 motion briefs, references, a twelve-step chain led by a script and a browser check and 694 rules.
+description: ProUI, the playbook for beautiful websites. Use it for almost any frontend or visual web task - building, redesigning, styling, fixing, critiquing or auditing a website, landing page, portfolio, e-shop, web app, dashboard, single page or component in HTML, CSS, JS, React, Next.js, Astro, Svelte, Vue or Tailwind; choosing fonts, colours, gradients, buttons, layout, copy or images; adding animations, effects, 3D, scroll or page transitions; SEO, accessibility, speed or security of a site. Also when the user names ProUI, a ProUI command (critique, audit, polish, ship), a rule ID or a style keyword such as MODERN SWISS, or says no slop or make it not look vibecoded. Holds site blueprints, colour and type methods, effect kits, 85 plain effects and app navigations, 63 motion briefs, references, a twelve-step chain led by a script and a browser check and 694 rules.
 ---
 
 # ProUI
@@ -74,7 +74,7 @@ node <this folder>/scripts/proui.mjs read code/recipes/dropdowns.md
 
 - **What to build:** `pages/blueprints/` (plans), `pages/landing/` and six ready pages in `pages/landing/templates/`, `workflow/modes/`
 - **How it looks:** `look/style/`, `look/typography/`, `look/colors/`, `look/references/`, `look/inspiration/`
-- **What moves:** `motion/effects/` (79 ready ones in `fx/`), `motion/easing/` (how all of it moves), `motion/sounds/`
+- **What moves:** `motion/effects/` (85 ready ones in `fx/`), `motion/easing/` (how all of it moves), `motion/sounds/`
 - **What it is built from:** `code/recipes/` (with `app-kit/` for web apps), `code/toolkit/`
 - **What sells and gets found:** `grow/psychology/`, `grow/seo/`, `grow/analytics/`
 - **What keeps it alive:** `code/production/` (slow without knowing: `SLOW-APP.md`, many users: `SCALE.md`), `code/security/`

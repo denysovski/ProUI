@@ -2,7 +2,7 @@
 
 [Effects library](../README.md) · [See all of them live](https://denysovski.github.io/ProUI/) · [Demo page](demo.html) · [Skiper UI catalogue](../catalog/skiper-ui.md) · [Kits](../kits.md)
 
-**Seventy-nine small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
+**Eighty-five small effects and app navigations, written for ProUI from scratch.** Plain HTML, CSS and JavaScript, no library and no credit line. They cover the most useful ideas of the free Skiper UI set, so a site can have them without Framer Motion or Swiper. Each one works with keyboard and touch, keeps real text in the page, and has a reduced-motion version.
 
 **Every effect has a prompt:** [PROMPTS.md](PROMPTS.md). Copy its line, fill in the place and the content.
 
@@ -51,7 +51,7 @@ the [seven reference sites](../../../look/inspiration/site-studies/reference-sit
 [Annnimate catalogue](../catalog/annnimate.md). Timings are the measured ones; the code is new. Open
 [motion-demo.html](motion-demo.html) to try all of them on one page.
 
-- [Dock menu](dock-menu/): dark pill at the bottom centre grows upward into a frosted panel (clip-path, 640 ms sheet curve); links rise 50 ms apart; the page behind recedes to 0.976 under a 35 % veil; Escape and focus trap · Files: CSS + JS · Seen on: unanim.studio
+- [Dock menu](dock-menu/): dark pill at the bottom centre grows upward into a panel (clip-path, 650 ms, `--ease-lead`); links land 40 ms apart; the page behind recedes to 0.976 under a 35 % veil; no blur, so it does not stutter; Escape and focus trap · Files: CSS + JS · Seen on: unanim.studio
 - [Recede hero](recede-hero/): hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it · Files: CSS + JS · Seen on: unanim.studio
 - [Blur lines](blur-lines/): text appears line by line, each word fades through a 4 px blur and rises .25 em, 60 ms per line; blocks only fade through the blur · Files: CSS + JS · Seen on: unanim.studio
 - [Hover members](hover-members/): row of small portraits over a giant word; the hovered one grows, a round tag follows the pointer, the word swaps letter by letter to the name · Files: CSS + JS · Seen on: Skiper UI `skiper6`
@@ -131,6 +131,17 @@ The gooey effect needs this filter once per page:
 
 Colours come from the page tokens (`--bg`, `--surface`, `--text`, `--accent`, `--font-display`, `--font-mono`).
 Open [demo.html](demo.html) locally to see all of them; the demo uses generated gradients instead of photos.
+
+## Hybrid set
+
+Two ideas in one piece, added in January 2027. All of them are live at the top of [the showcase](https://denysovski.github.io/ProUI/#hybrids).
+
+- [Ribbed light](ribbed-light/): light behind upright ribs as the background of a page or a card, from the LUNIS handbook. Six shapes, drawn once, so scrolling costs nothing · Files: CSS + JS (canvas)
+- [Glass tabs](glass-tabs/): glass and the Settle model. The glass reaches for the new tab first, its back side follows a beat later · Files: CSS + JS
+- [Glass stack](glass-stack/): stack scroll and toasts. Notices lie on each other and spread out on hover, focus or tap; each can be removed · Files: CSS + JS
+- [Live pill](live-pill/): settle menu, icon morph and a progress line. One pill is the button, the work and the result · Files: CSS + JS
+- [Rib swap](rib-swap/): ribbed glass and image tabs. The next photo comes in through ribs, from the middle out · Files: CSS + JS
+- [Glass compare](glass-compare/): real glass and the snap slider. Before and after with a glass handle over a real range input · Files: CSS + JS
 
 ## Budget and licence
 

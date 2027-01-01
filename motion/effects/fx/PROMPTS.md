@@ -2,7 +2,7 @@
 
 # Prompts for every effect
 
-One line for each of the seventy-nine. Replace what is in `<angle brackets>`, and put this ending under it once:
+One line for each of the eighty-five. Replace what is in `<angle brackets>`, and put this ending under it once:
 
 ```text
 Use the ready code in motion/effects/fx/<folder>/ (markup and options are at the top of its files).
@@ -84,6 +84,15 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`dot-loader`](dot-loader/): For <a wait of unknown length>, show sixteen dots lighting up as <sweep, spiral, ripple or rain>. A known length gets a progress bar.
 - [`gap-reorder`](gap-reorder/): Let people reorder <the list> by dragging: the row lifts, the others make room. Arrow keys on the handle do the same, and the new order is saved.
 - [`gravity-dissolve`](gravity-dissolve/): When <a photo> is deleted, let it break into grains that fall faster and faster, under a second, then offer Undo.
+
+## Hybrids
+
+- [`ribbed-light`](ribbed-light/): Use ribbed-light from motion/effects/fx/ribbed-light/ as the background of <page>: shape <arc, wave, crown, horizon, rise or rings>, five colours from the darkest to the lightest of <brand>, data-rise on the first screen, data-dim .5 where text stands on it. Never redraw it while scrolling.
+- [`glass-tabs`](glass-tabs/): Use glass-tabs from motion/effects/fx/glass-tabs/ for <two to five views> over <photo or gradient>. Connect every tab to its panel with aria-controls.
+- [`glass-stack`](glass-stack/): Use glass-stack from motion/effects/fx/glass-stack/ for <notices>. Newest first, five at most, every one can be removed, nothing that needs an answer disappears by itself.
+- [`live-pill`](live-pill/): Use live-pill from motion/effects/fx/live-pill/ for <upload, payment or booking>. Connect progress() to the real progress; if it fails, show a state that says what to do.
+- [`rib-swap`](rib-swap/): Use rib-swap from motion/effects/fx/rib-swap/ for <three to six photos>. Start it from buttons or tabs the person can press, with real alt texts.
+- [`glass-compare`](glass-compare/): Use glass-compare from motion/effects/fx/glass-compare/ for <before> and <after>: the same crop, the same size, alt texts that say which is which.
 
 ## App navigations
 

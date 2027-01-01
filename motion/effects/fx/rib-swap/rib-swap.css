@@ -1,0 +1,5 @@
+/* ProUI fx: rib swap. Hybrid of ribbed glass and image tabs: the next photo comes in through upright ribs that rise one after another, from the middle out. */
+.xfx-rs { position: relative; overflow: hidden; border-radius: var(--radius, 24px); background: #10182b; isolation: isolate; } .xfx-rs > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; } .xfx-rs > img.is-on { opacity: 1; }
+.xfx-rs-ribs { position: absolute; inset: 0; display: flex; } .xfx-rs-ribs i { position: relative; flex: 1; margin-right: -.5px; overflow: hidden; clip-path: inset(100% 0 0); animation: xfx-rib var(--t-signature, 650ms) var(--ease-lead, cubic-bezier(.2, 0, 0, 1)) calc(var(--d) * 46ms) forwards; }
+.xfx-rs-ribs img { position: absolute; top: 0; height: 100%; max-width: none; object-fit: cover; animation: xfx-rib-in var(--t-land, 1s) var(--ease-land, cubic-bezier(.19, 1, .22, 1)) calc(var(--d) * 46ms) both; }
+@keyframes xfx-rib { to { clip-path: inset(0); } } @keyframes xfx-rib-in { from { transform: translateY(12%) scale(1.08); } }
