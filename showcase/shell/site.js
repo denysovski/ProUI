@@ -7,7 +7,7 @@ if (document.documentElement.dataset.v !== '{{v}}' || !window.PUI) { let tried; 
   const view = $('#view'), head = $('.top'), links = $('#links'), burger = $('.burger'), q = $('#q'), find = $('.find');
 
   // Lenis: the wheel moves the page softly, and everything that scrolls inside a demo in the same way. It works only while something moves. Fingers, weak devices (.lite) and reduced motion keep the scrolling of the browser
-  const code = $('#v-code'), lenis = window.Lenis && !still.matches ? new Lenis({ autoRaf: true, lerp: .1, allowNestedScroll: 'smooth', virtualScroll: ({ event }) => !(root.classList.contains('lite') || (root.classList.contains('locked') && !event.composedPath().includes(code))) }) : null;
+  const code = $('#v-code'), lenis = window.Lenis && matchMedia('(hover: hover)').matches && !still.matches ? new Lenis({ autoRaf: true, lerp: .1, allowNestedScroll: 'smooth', virtualScroll: ({ event }) => !(root.classList.contains('lite') || (root.classList.contains('locked') && !event.composedPath().includes(code))) }) : null;
   const goTo = (el, now) => { if (!el) return; const y = Math.max(0, el.getBoundingClientRect().top + scrollY - 92), far = Math.abs(y - scrollY) > innerHeight * 3; if (lenis) lenis.scrollTo(y, now || far ? { immediate: true } : { duration: 1.3, easing: (t) => 1 - (1 - t) ** 4 }); else scrollTo({ top: y, behavior: 'instant' }); };
 
   // ---------- the bar: clear at the very top, away on the way down, back on the way up. It reads the real position, so Lenis never confuses it
