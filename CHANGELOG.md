@@ -1,5 +1,12 @@
 # Changelog
 
+## 8.9.0 (2027-01-01)
+
+- **Redrawn effects:** compare (one white line, only the line can be dragged), rib swap (every rib carries the old and the new picture, no empty moment), word split (one picture, a clean end), zoom text (flies through the hole of a letter, drawn as SVG and sharp at any size), count up and progress ring (digits roll on drums with a blur of their own speed and never move sideways).
+- **Buttons:** the label turns white wherever the colour passes under it (ripple, spotlight, download), the download number runs softly, the border of draw is a real line that also leaves smoothly, a thinner fold on peel, the arrow sits in the middle of the line.
+- **Smoother:** hide header leaves in a quarter of a second, icon morph swells, leans and comes back, hover members show one name at a time, coverflow has clean edges and proper arrows.
+- **Showcase:** the demonstrating hand steps aside as soon as a real pointer comes into the tile, so the first link always answers. Shorter pages inside the demos, a gliding mark in the side rail that closes when you leave, pointer cursor on everything that can be pressed.
+
 ## 8.8.2 (2027-01-01)
 
 - **The showcase for every device.** Styles are in the page and the scripts in one file: 7 files instead of 18, the first picture in half the time on a slow phone. Smaller pictures for phones, a smaller typeface, and a light mode that switches itself on when a device cannot keep up.

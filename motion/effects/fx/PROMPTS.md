@@ -39,7 +39,7 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`recede-hero`](recede-hero/): Let the hero of <page> sink at 0.15 of the scroll under a growing shade while the next, light section slides over it.
 - [`blur-lines`](blur-lines/): Bring in <headline or statement> out of a real blur: every word sharpens and rises half a line, each line a beat after the one above. `xfxLines(el, text)` plays it again.
 - [`hover-members`](hover-members/): Show <the team or the works> as a row of cards over one giant word. The whole panel is the target: the card under the pointer opens and the word becomes its name; tap and keyboard do the same. Never more than two words at a time, so quick movement cannot pile them up.
-- [`word-split`](word-split/): Put a small photo between <word one> and <word two>. On scroll it grows until it fills the screen and cuts through three photos on the way.
+- [`word-split`](word-split/): Put a small photo between <word one> and <word two>. On scroll it grows until it fills the screen and <a short sentence> arrives on it. One photo from the beginning to the end.
 - [`scroll-fill`](scroll-fill/): Fill <one statement of 15 to 40 words> from grey to ink, word by word, as it crosses the screen. The grey must be readable too.
 - [`card-expand`](card-expand/): Let <the dark section> arrive as an inset rounded card and square off to the full width as it scrolls in; its headline rises at the end.
 - [`focus-words`](focus-words/): Move four corner brackets from word to word through <short statement> while scrolling. The framed word stays sharp, the rest softens but stays readable.
@@ -64,7 +64,7 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`morph`](morph/): Let <a card, a row or a bento tile> grow into its detail and shrink back to the same place. The dialog is a real <dialog>, Escape closes it.
 - [`infinite-grid`](infinite-grid/): Show <15 or more pictures> on a wall that can be dragged in every direction without an end, also by swipe and arrow keys. A drag never opens a link.
 - [`orbit-gallery`](orbit-gallery/): Turn <8 to 12 photos> in a ring around <headline> with scroll and drag. Photos stay upright.
-- [`zoom-text`](zoom-text/): Enlarge <one word> while scrolling until the camera flies between two of its letters into <next section>.
+- [`zoom-text`](zoom-text/): Enlarge <one word> while scrolling until the camera flies through the hole of one of its letters (data-letter: a, b, d, e, g, o, p, q) into <next section>. Choose a typeface with open holes.
 - [`image-handoff`](image-handoff/): Let <one photo> rise under the hero, fill the screen and land in its real place in <next section> while the text arrives from both sides.
 - [`gradient-reveal`](gradient-reveal/): Before <dark section>, let a soft banded hill rise and swell until its dark core fills the screen. Three colours from the palette.
 - [`horizontal-case`](horizontal-case/): Turn the scroll of <one case study> into a sideways walk through text and photos of different sizes. On phones it is a normal column.
@@ -92,7 +92,7 @@ An effect with a [brief](../briefs/README.md) has a longer prompt there, for bui
 - [`glass-stack`](glass-stack/): Use glass-stack from motion/effects/fx/glass-stack/ for <notices>. Newest first, five at most, every one can be removed, nothing that needs an answer disappears by itself.
 - [`live-pill`](live-pill/): Use live-pill from motion/effects/fx/live-pill/ for <upload, payment or booking>. Connect progress() to the real progress; if it fails, show a state that says what to do.
 - [`rib-swap`](rib-swap/): Use rib-swap from motion/effects/fx/rib-swap/ for <three to six panels or photos>. Any element works as a panel. Start it from buttons or a press, with real alt texts for photos.
-- [`glass-compare`](glass-compare/): Use glass-compare from motion/effects/fx/glass-compare/ for <before> and <after>: two images, or two elements with data-side="before" and "after", for example a wireframe and the finished screen.
+- [`glass-compare`](glass-compare/): Use glass-compare from motion/effects/fx/glass-compare/ for <before> and <after>: two images, or two elements with data-side="before" and "after", for example a wireframe and the finished screen. One white line with an arrow on each side; only the line can be dragged, so keep both pictures dark or coloured where it stands.
 
 ## App navigations
 

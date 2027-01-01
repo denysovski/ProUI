@@ -36,3 +36,5 @@ html.tile:not(.keys) :focus-visible { outline: none; box-shadow: none; }
 @media (max-width: 480px) { .zoomed > .mid > *, .zoomed > .cb, .zoomed > .sb, .zoomed > .big-links > *, .zoomed > .full > * { zoom: 1; } } @media (max-width: 250px) { .win .xapp { zoom: .68; } }
 /* a finger always gets out of a tile again */
 @media (hover: none) { .win .body, .win .body * { overscroll-behavior-y: auto !important; } .win:not(.own) .xapp-view, .win .cb ul { overflow: hidden; } }
+/* whatever answers a press says so */
+.win :is(a, button, summary, label, select, [role="tab"], [role="option"], [role="button"], [data-xfx-row], .xfx-hi-row) { cursor: pointer; } .win [data-grip] { cursor: grab; } .win [data-grip]:active { cursor: grabbing; } .win .xback { cursor: grab; }

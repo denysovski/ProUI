@@ -1,23 +1,10 @@
-// ProUI fx: count up. Usage: <span data-xfx-count="12500" data-prefix="" data-suffix=" +" data-decimals="0" data-duration="1600">12 500 +</span>
+// ProUI fx: count up. Usage: <span data-xfx-count="12500" data-prefix="" data-suffix=" +" data-decimals="0" data-duration="1900">12 500 +</span>
 // The final value is in the HTML, so search engines, screen readers and no-JS visitors see it. Runs once in view.
 (() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const ease = (t) => 1 - Math.pow(1 - t, 4);
-  const lang = document.documentElement.lang || undefined;
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      io.unobserve(e.target);
-      const el = e.target, to = parseFloat(el.dataset.xfxCount), dec = parseInt(el.dataset.decimals || '0', 10);
-      const fmt = new Intl.NumberFormat(lang, { minimumFractionDigits: dec, maximumFractionDigits: dec });
-      const pre = el.dataset.prefix || '', suf = el.dataset.suffix || '', dur = parseInt(el.dataset.duration || '1600', 10);
-      el.setAttribute('aria-label', pre + fmt.format(to) + suf);
-      const inner = document.createElement('span'); inner.setAttribute('aria-hidden', 'true'); el.replaceChildren(inner);
-      if (reduce) { inner.textContent = pre + fmt.format(to) + suf; continue; }
-      const t0 = performance.now();
-      const tick = (now) => { const t = Math.min(1, (now - t0) / dur); inner.textContent = pre + fmt.format(to * ease(t)) + suf; if (t < 1) requestAnimationFrame(tick); };
-      requestAnimationFrame(tick);
-    }
-  }, { threshold: .6 });
-  document.querySelectorAll('[data-xfx-count]').forEach((el) => io.observe(el));
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches, lang = document.documentElement.lang || undefined;
+  const run = async (el) => { const dec = +el.dataset.decimals || 0, text = (el.dataset.prefix || '') + new Intl.NumberFormat(lang, { minimumFractionDigits: dec, maximumFractionDigits: dec }).format(+el.dataset.xfxCount) + (el.dataset.suffix || ''), ms = +el.dataset.duration || 1900; await document.fonts?.ready; el.setAttribute('role', 'img'); el.setAttribute('aria-label', text); if (still) { el.textContent = text; return; }
+    const probe = document.createElement('span'); probe.style.cssText = 'position:absolute;visibility:hidden'; el.append(probe); let wide = 0; for (let n = 0; n < 10; n++) { probe.textContent = n; wide = Math.max(wide, probe.getBoundingClientRect().width / (el.getBoundingClientRect().width / el.offsetWidth || 1)); } probe.remove();
+    const row = document.createElement('span'), digits = [...text].filter((c) => /\d/.test(c)).length; row.className = 'xfx-cu'; row.setAttribute('aria-hidden', 'true'); let k = 0; for (const c of text) { const s = document.createElement('span'); row.append(s); if (!/\d/.test(c)) { s.textContent = c; continue; } const laps = k + 1, goal = laps * 10 + +c, drum = document.createElement('i'); s.className = 'xfx-cu-d'; s.style.width = `${Math.ceil(wide * 10) / 10}px`; drum.innerHTML = Array.from({ length: goal + 1 }, (_, n) => `<b>${n % 10}</b>`).join(''); s.append(drum); const o = { duration: ms * (.72 + .28 * (k + 1) / digits), fill: 'both' }; drum.animate([{ transform: 'translateY(0)' }, { transform: `translateY(${-goal * 1.24}em)` }], { ...o, easing: 'cubic-bezier(.22, .7, .12, 1)' }); drum.animate([{ filter: 'blur(0)' }, { filter: 'blur(.07em)', offset: .08 }, { filter: 'blur(.05em)', offset: .35 }, { filter: 'blur(0)', offset: .72 }, { filter: 'blur(0)' }], o); k++; }
+    el.replaceChildren(row); };
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); run(e.target); } }), { threshold: .6 }); document.querySelectorAll('[data-xfx-count]').forEach((el) => io.observe(el));
 })();

@@ -21,8 +21,10 @@
 /* ---- feedback on press ---- */
 .xb[data-react="press"] { box-shadow: 0 5px 0 var(--xb-hit); transform: translateY(-5px); transition: transform .12s, box-shadow .12s; }
 .xb[data-react="press"]:is(:active, .is-down) { transform: none; box-shadow: 0 0 0 var(--xb-hit); }
-.xb-wave { position: absolute; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: var(--xb-hit); animation: xb-wave .6s var(--xb-ease) forwards; }
-@keyframes xb-wave { 60% { opacity: 1; } to { transform: scale(var(--s)); opacity: 0; } }
+.xb[data-react="ripple"] { transition: color .25s; } .xb[data-react="ripple"].is-wet { color: var(--xb-on); transition-duration: .08s; }
+.xb-copy { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; gap: .55em; border-radius: inherit; background: var(--xb-hit); color: var(--xb-on); pointer-events: none; }
+.xb-wave { position: absolute; width: 10px; height: 10px; margin: -5px; border-radius: 50%; background: var(--xb-hit); animation: xb-wave .85s var(--xb-ease) forwards; }
+@keyframes xb-wave { 55% { transform: scale(var(--s)); opacity: 1; } to { transform: scale(var(--s)); opacity: 0; } }
 .xb.is-jelly { animation: xb-jelly .6s; }
 @keyframes xb-jelly { 0% { transform: none; } 25% { transform: scale(1.16, .8); } 45% { transform: scale(.88, 1.14); } 65% { transform: scale(1.06, .95); } 82% { transform: scale(.98, 1.02); } 100% { transform: none; } }
 .xb.is-echo::before, .xb.is-echo::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--xb-hit); animation: xb-echo .8s var(--xb-ease) forwards; }
@@ -34,13 +36,12 @@
 .xb[data-react="magnetic"] .xb-l { transition: transform .45s var(--xb-spring); }
 .xb.is-near, .xb.is-near .xb-l { transition-duration: .12s; transition-timing-function: ease-out; }
 .xb[data-react="tilt"] { box-shadow: var(--tx, 0) var(--ty, 0) 0 var(--xb-hit); transition: transform .45s var(--xb-spring), box-shadow .45s var(--xb-spring); }
-.xb[data-react="spotlight"] .xb-fx::before { content: ""; position: absolute; left: var(--x, 50%); top: var(--y, 50%); width: 64px; height: 64px; margin: -32px; border-radius: 50%; background: var(--xb-hit); transform: scale(0); transition: transform .3s var(--xb-ease); }
-.xb[data-react="spotlight"]:hover .xb-fx::before { transform: none; }
+.xb[data-react="spotlight"] .xb-copy { clip-path: circle(var(--r, 0px) at var(--x, 50%) var(--y, 50%)); transition: clip-path .35s var(--xb-ease); } .xb[data-react="spotlight"]:hover .xb-copy { --r: 34px; }
 
 /* ---- fills and lines on hover ---- */
 .xb[data-react="sweep"] { overflow: clip; transition: color .3s; }
 .xb[data-react="sweep"]::before { content: ""; position: absolute; inset: -1px -20%; z-index: -1; background: var(--xb-hit); transform: translateX(-102%) skewX(-14deg); transition: transform .5s var(--xb-ease); }
-.xb[data-react="draw"]::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 2.5px; background: conic-gradient(from -90deg, var(--xb-hit) var(--xb-turn), transparent 0); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); transition: --xb-turn .7s var(--xb-ease); }
+.xb-ring { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; } .xb .xb-ring { width: 100%; height: 100%; } .xb-ring rect { x: 1.25px; y: 1.25px; width: calc(100% - 2.5px); height: calc(100% - 2.5px); rx: 21px; fill: none; stroke: var(--xb-hit); stroke-width: 2.5; stroke-dasharray: 1 1; stroke-dashoffset: 1; transition: stroke-dashoffset .75s cubic-bezier(.45, 0, .15, 1); }
 .xb[data-react="shine"] { overflow: clip; }
 .xb[data-react="shine"]::before { content: ""; position: absolute; inset: -20% auto -20% 0; width: 34%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .55), transparent); transform: translateX(-160%) skewX(-20deg); transition: transform .8s var(--xb-ease); }
 .xb[data-react="liquid"] { overflow: clip; transition: color .3s .12s; }
@@ -50,13 +51,13 @@
 .xb[data-react="shine"]:focus-visible::before { transform: translateX(420%) skewX(-20deg); }
 .xb:is([data-react="sweep"], [data-react="liquid"], [data-react="pixel"]):focus-visible { color: var(--xb-on); }
 .xb[data-react="sweep"]:focus-visible::before { transform: translateX(0) skewX(-14deg); }
-.xb[data-react="draw"]:focus-visible::before { --xb-turn: 360deg; }
+.xb[data-react="draw"]:focus-visible rect { stroke-dashoffset: 0; }
 .xb[data-react="liquid"]:focus-visible::before { top: -110px; }
 .xb[data-react="pixel"]:focus-visible .xb-fx i { opacity: 1; }
 @media (hover: hover) {
   .xb:is([data-react="sweep"], [data-react="liquid"], [data-react="pixel"]):hover { color: var(--xb-on); }
   .xb[data-react="sweep"]:hover::before { transform: translateX(0) skewX(-14deg); }
-  .xb[data-react="draw"]:hover::before { --xb-turn: 360deg; }
+  .xb[data-react="draw"]:hover rect { stroke-dashoffset: 0; }
   .xb[data-react="shine"]:hover::before { transform: translateX(420%) skewX(-20deg); }
   .xb[data-react="liquid"]:hover::before { top: -110px; }
   .xb[data-react="pixel"]:hover .xb-fx i { opacity: 1; }
@@ -68,7 +69,7 @@
 .xb-roll > span { position: relative; display: inline-block; transition: transform .42s var(--xb-ease) calc(var(--i) * 18ms); }
 .xb-roll > span::after { content: attr(data-c); position: absolute; left: 0; top: 100%; }
 .xb:is(:hover, :focus-visible) > .xb-l > .xb-roll > span { transform: translateY(-100%); }
-.xb-arrow { position: relative; display: inline-grid; overflow: clip; width: 1.2em; height: 1.2em; }
+.xb-arrow { position: relative; display: grid; place-items: center; overflow: clip; width: 1.2em; height: 1.2em; } .xb-arrow svg { display: block; width: 1.2em; height: 1.2em; }
 .xb-arrow svg { grid-area: 1 / 1; transition: transform .4s var(--xb-ease); }
 .xb-arrow svg:last-child { transform: translateX(-130%); color: var(--xb-hit); }
 .xb:is(:hover, :focus-visible) .xb-arrow svg:first-child { transform: translateX(130%); }
@@ -82,7 +83,7 @@
 .xb[data-react="peel"]:is(:hover, :focus-visible) { --xb-peel: 40px; }
 .xb-under { position: absolute; right: 12px; top: 0; bottom: 0; display: grid; place-items: center; color: var(--xb-on); z-index: -2; }
 .xb-face { display: grid; place-items: center; min-height: 44px; padding: 0 28px; background: var(--xb-bg); clip-path: polygon(0 0, calc(100% - var(--xb-peel)) 0, calc(100% - var(--xb-peel) * 1.5) 100%, 0 100%); }
-.xb[data-react="peel"]::after { content: ""; position: absolute; top: -6px; bottom: -6px; right: calc(var(--xb-peel) * 1.25 - 5px); width: calc(var(--xb-peel) * .42); transform: skewX(-21deg); background: linear-gradient(90deg, rgb(0 0 0 / .35), #f4f4f2 38%, #cfcfca 72%, #8d8d88); border-radius: 3px; }
+.xb[data-react="peel"]::after { content: ""; position: absolute; top: -6px; bottom: -6px; right: calc(var(--xb-peel) * 1.25 - 2px); width: calc(var(--xb-peel) * .14); transform: skewX(-21deg); background: linear-gradient(90deg, rgb(0 0 0 / .35), #f4f4f2 38%, #cfcfca 72%, #8d8d88); border-radius: 3px; }
 
 /* ---- extras around the button ---- */
 .xb-tip { position: absolute; bottom: calc(100% + 9px); left: 50%; padding: 6px 10px; border-radius: 8px; font-size: 12px; white-space: nowrap; background: var(--xb-hit); color: var(--xb-on); transform: translate(-50%, 6px) scale(.9); opacity: 0; transition: transform .35s var(--xb-spring), opacity .15s; pointer-events: none; }
@@ -107,8 +108,7 @@
 .xb-ok path { stroke-dasharray: 24; stroke-dashoffset: 24; }
 .is-done > .xb-ok { opacity: 1; } .is-done > .xb-ok path { stroke-dashoffset: 0; transition: stroke-dashoffset .35s .1s var(--xb-ease); }
 .xb.is-done[data-react="load"] { background: var(--xb-hit); color: var(--xb-on); }
-.xb[data-react="download"] .xb-fx::before { content: ""; position: absolute; inset: 0; background: var(--xb-hit); transform: scaleX(var(--p, 0)); transform-origin: 0 50%; transition: transform .25s linear, opacity .4s; }
-.xb.is-over[data-react="download"] .xb-fx::before { opacity: 0; }
+.xb[data-react="download"] .xb-copy { clip-path: inset(0 calc(100% - var(--p, 0) * 100%) 0 0); transition: opacity .4s; } .xb.is-over[data-react="download"] .xb-copy { opacity: 0; }
 .xb.is-wait[data-react="download"] svg { animation: xb-bob .6s ease-in-out infinite alternate; }
 @keyframes xb-bob { to { transform: translateY(3px); } }
 .xb-num { font-variant-numeric: tabular-nums; min-width: 3.1ch; text-align: right; }

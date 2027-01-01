@@ -55,7 +55,7 @@ the [seven reference sites](../../../look/inspiration/site-studies/reference-sit
 - [Recede hero](recede-hero/): hero sinks at 0.15 of the scroll, its photo drifts −7 % → 0, a black shade grows to 0.78 while the white section slides over it · Files: CSS + JS · Seen on: unanim.studio
 - [Blur lines](blur-lines/): words come out of a real blur and rise half a line, each line a beat later; can be played again with other words · Files: CSS + JS · Seen on: unanim.studio
 - [Hover members](hover-members/): cards across the whole panel over one giant word; the card under the pointer opens and the word becomes its name; never more than two words at once · Files: CSS + JS · Seen on: Skiper UI `skiper6`
-- [Word split](word-split/): a small photo between two words grows to fill the screen, pushing the words apart and cutting through photos · Files: CSS + JS · Seen on: Annnimate Word Split Expand
+- [Word split](word-split/): a small photo between two words grows to fill the screen, pushing the words out of it, and a sentence arrives on it · Files: CSS + JS · Seen on: Annnimate Word Split Expand
 - [Scroll fill](scroll-fill/): a statement fills from grey to ink word by word with the scroll · Files: CSS + JS · Seen on: jeppesen.dev, Annnimate Text Fill Wave
 - [Card expand](card-expand/): the next section arrives as an inset rounded card and squares off to full width; its headline rises at the end · Files: CSS + JS · Seen on: Annnimate Card Expand, Image Handoff
 - [Focus words](focus-words/): four corner brackets glide from word to word; the rest of the text softens · Files: CSS + JS · Seen on: Annnimate Focus Text, motiveone.com brackets
@@ -96,7 +96,7 @@ for the seven page transitions. Detailed build prompts for each are in [briefs](
 - [Morph](morph/): shared-element transitions with FLIP: a card morphs into a dialog, a row grows into a detail panel, a bento tile takes the big slot; `xfxFlip()` helper · Files: CSS + JS · Similar idea in: Annnimate Morphing Dialog, Morphing List, Bento Focus
 - [Infinite grid](infinite-grid/): a gallery that wraps in every direction; drag, swipe, sideways wheel or arrow keys, with momentum; a drag is never a click · Files: CSS + JS · Similar idea in: Annnimate Infinite Draggable Grid, Skiper `skiper73`
 - [Orbit gallery](orbit-gallery/): a ring of soft photos turns around the headline with scroll and drag; fast turns stretch the shapes while the photos counter-stretch and stay upright · Files: CSS + JS · Similar idea in: Annnimate Orbit Gallery
-- [Zoom through text](zoom-text/): a giant word grows until the camera flies through the gap between two letters into the next section · Files: CSS + JS · Similar idea in: Annnimate Zoom Through Text
+- [Zoom through text](zoom-text/): a giant word grows until the camera flies through the hole of a letter into the next section; drawn as SVG, so the edge stays sharp · Files: CSS + JS · Similar idea in: Annnimate Zoom Through Text
 - [Image handoff](image-handoff/): a photo card rises under the hero card, fills the frame, then lands in a real empty slot of the next section while its copy arrives from both sides · Files: CSS + JS · Similar idea in: Annnimate Image Handoff
 - [Gradient reveal](gradient-reveal/): a soft banded hill rises from the page and swells until its dark core fills the screen; plain 2D canvas, leans toward the pointer · Files: Canvas + JS · Similar idea in: Annnimate Gradient Reveal
 - [Horizontal case](horizontal-case/): vertical scroll walks sideways through a magazine strip; photos wipe up and settle, lines rise, a hairline shows progress; stacks on phones · Files: CSS + JS · Similar idea in: Annnimate Horizontal Case Study
@@ -141,7 +141,7 @@ Two ideas in one piece, added in January 2027. All of them are live at the top o
 - [Glass stack](glass-stack/): stack scroll and toasts. Notices lie on each other and spread out on hover, focus or tap; each can be removed · Files: CSS + JS
 - [Live pill](live-pill/): settle menu, icon morph and a progress line. One pill is the button, the work and the result · Files: CSS + JS
 - [Rib swap](rib-swap/): ribbed glass and image tabs. The next panel or photo comes in through ribs, from the middle out · Files: CSS + JS
-- [Glass compare](glass-compare/): real glass and the snap slider. Two pictures or two whole screens with a glass handle over a real range input · Files: CSS + JS
+- [Compare](glass-compare/): two pictures or two whole screens and one white line between them that can be dragged; a real range input for the keyboard · Files: CSS + JS
 
 ## Budget and licence
 

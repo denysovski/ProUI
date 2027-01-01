@@ -15,10 +15,11 @@
     const go = (X, Y, ms) => new Promise((done) => { const a = x, b = y, t0 = performance.now(), f = (n) => { if (!free()) { cur.style.opacity = 0; return done(false); } const look = beat++ % 3 === 0; if (look && local) B = size(); cur.style.opacity = 1; const p = Math.min(1, Math.max(0, (n - t0) / ms)), e = 1 - (1 - p) ** 3; x = a + (X - a) * e; y = b + (Y - b) * e; cur.style.transform = `translate(${x}px, ${y}px)`; if (held) say(held, 'pointermove', { buttons: 1 }); else if (look || p === 1) { const el = at(); see(el); say(el, 'pointermove'); } p < 1 ? requestAnimationFrame(f) : done(true); }; requestAnimationFrame(f); });
     const leave = () => { see(null); const box = root.querySelector('.is-open'); if (box) { say(local ? root : document.body, 'pointerdown'); acting = true; for (const q of box.querySelectorAll('input')) q.dispatchEvent(new FocusEvent('blur')); acting = false; } cur.style.opacity = 0; };
     /** One step. Resolves to "turn" when the script has come to its end. */
-    return async () => { const s = steps[i]; i = (i + 1) % steps.length; const end = i === 0 ? 'turn' : 'more'; B = size(); if (s.sel === 'out') { if (await go(B.width * .86, B.height * 1.04, 460)) leave(); await nap(700); return end; }
+    const step = async () => { const s = steps[i]; i = (i + 1) % steps.length; const end = i === 0 ? 'turn' : 'more'; B = size(); if (s.sel === 'out') { if (await go(B.width * .86, B.height * 1.04, 460)) leave(); await nap(700); return end; }
       const el = s.sel === 'body' ? root : root.querySelector(s.sel), r = el?.getBoundingClientRect(); if (!r?.width) { await nap(300); return end; } const X = r.left - B.left + r.width * .56, Y = r.top - B.top + r.height * .56; if (!(await go(X, Y, 560))) { leave(); return end; }
       if (!s.act) { await nap(1000); return end; } await nap(s.act === '!' ? 260 : 120); cur.classList.add('down'); const t = at() || el; holder = null; const b = t.closest('button, a'); b?.classList.add('is-down'); say(t, 'pointerdown', { buttons: 1 }); held = holder || (s.dx || s.dy ? t : null);
       if (s.dx || s.dy) { await go(X + s.dx, Y + s.dy, 900); await nap(160); } else await nap(s.act === '!!' ? 1500 : 110); b?.classList.remove('is-down'); say(held || t, 'pointerup'); if (!s.dx && !s.dy) say(t, 'click', { detail: 1 }); held = holder = null; cur.classList.remove('down'); await nap(1300); return end; };
+    step.leave = () => { held = null; cur.classList.remove('down'); leave(); }; return step;
   }
   window.proHand = { hand, arm };
 })();
